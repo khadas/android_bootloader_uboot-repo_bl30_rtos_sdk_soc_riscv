@@ -9,4 +9,5 @@ aml_library_include_directories(
 aml_library_sources(
 	clk.c
 	power_domain.c
+	dsp.c
 )

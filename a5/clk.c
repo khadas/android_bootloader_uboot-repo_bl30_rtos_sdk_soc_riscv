@@ -20,8 +20,6 @@
 #include "suspend.h"
 #include "uart.h"
 
-extern uint32_t get_reason_flag(void);
-
 void set_time(uint32_t val)
 {
 #ifdef ARM_CPU
@@ -188,16 +186,6 @@ void disable_pll(int id)
 int oscin_ctrl_reg;
 void vCLK_resume(uint32_t st_f)
 {
-	int xIdx = 0;
-
-	if ((!st_f) && (get_reason_flag() != VAD_WAKEUP)) {
-		wakeup_dsp();
-		vTaskDelay(pdMS_TO_TICKS(90));
-		xIdx = WAKEUP_FROM_OTHER_KEY;
-		xTransferMessageAsync(AODSPA_CHANNEL, MBX_CMD_SUSPEND_WITH_DSP, &xIdx, 4);
-		clear_dsp_wakeup_trigger();
-	}
-
 	if (st_f) {
 		/* switch osc_clk back*/
 		REG32(CLKCTRL_SYSOSCIN_CTRL) = 1;
@@ -214,13 +202,7 @@ void vCLK_resume(uint32_t st_f)
 		power_switch_to_wraper(PWR_ON);
 		/* open mem_pd of srama and sramb */
 		REG32(PWRCTRL_MEM_PD2) = 0x0;
-	} else {
-
-		xIdx = WAIT_SWITCH_TO_24MHZ;
-		xTransferMessageAsync(AODSPA_CHANNEL, MBX_CMD_SUSPEND_WITH_DSP, &xIdx, 4);
-		vTaskDelay(pdMS_TO_TICKS(90));
 	}
-
 	// In a55 boot code
 	REG32(PWRCTRL_ACCESS_CTRL) = 0x0; // default access pwrctrl
 }
@@ -251,10 +233,5 @@ void vCLK_suspend(uint32_t st_f)
 		oscin_ctrl_reg = REG32(CLKCTRL_OSCIN_CTRL);
 		REG32(CLKCTRL_OSCIN_CTRL) = 0;
 		printf("run at 11.171MHz, 24MHz osc clk off\n");
-	} else {
-		xIdx = WAIT_SWITCH_TO_RTC_PLL;
-		xTransferMessageAsync(AODSPA_CHANNEL, MBX_CMD_SUSPEND_WITH_DSP, &xIdx, 4);
-		vTaskDelay(pdMS_TO_TICKS(90));
-		printf("run at 24MHz, 24MHz osc clk off\n");
 	}
 }

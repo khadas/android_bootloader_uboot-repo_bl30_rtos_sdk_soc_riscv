@@ -13,12 +13,14 @@ aml_library_sources(
 	n200_func.c
 	interrupt_control_pic.c
 	${SOC}/soc_business.c
+	${SOC}/mailbox_soc.c
 )
 else()
 aml_library_sources(
 	n200_func.c
 	interrupt_control_eclic.c
 	${SOC}/soc_business.c
+	${SOC}/mailbox_soc.c
 )
 endif()
 

@@ -28,7 +28,7 @@ enum meson_pwm_id {
 
 #define PwmMesonVolt_Duty 1
 
-/* There are x pwm controllers in s7d */
+/* There are x pwm controllers in s6 */
 enum pwm_chip_id {
 	PWM_A = 0,
 	PWM_B,
@@ -39,11 +39,12 @@ enum pwm_chip_id {
 	PWM_MUX,
 };
 
-/* VDDEE VDDCPU in s7d */
+/* VDDEE VDDCPU in s6 */
 enum pwm_voltage_id {
 	VDDEE_VOLT = 0,
 	VDDCPU_VOLT,
 	VDDDDR_VOLT,
+	VDDCPU_VOLT2,
 };
 
 struct xPwmMesonVoltage {

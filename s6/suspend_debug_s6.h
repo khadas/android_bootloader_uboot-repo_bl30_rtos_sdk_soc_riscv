@@ -10,11 +10,12 @@
 #if BL30_SUSPEND_DEBUG_EN
 extern struct xPwmMesonVoltage vddee_table[];
 extern struct xPwmMesonVoltage vddcpu_table[];
+extern struct xPwmMesonVoltage vddcpu_table_board_2[];
 extern struct xPwmMesonVoltage vdd_ddr_table[];
 
 static inline void show_pwm_regs(void)
 {
-	uint32_t duty_reg, vol, table_size;
+	uint32_t duty_reg, vol, table_size, board_id;
 
 	if (IS_EN(BL30_SHOW_PWM_VOLT)) {
 		// printf("PADCTRL_PIN_MUX_REGD 0x%x\n", REG32(PADCTRL_PIN_MUX_REGD));
@@ -46,12 +47,23 @@ static inline void show_pwm_regs(void)
 
 		if (xGpioGetValue(GPIO_TEST_N) != GPIO_LEVEL_LOW) {
 			duty_reg = REG32(PWM_PWM_F);
-			table_size = vPwmMesonGetVoltTableSize(VDDCPU_VOLT);
-			for (int i = 0; i < table_size; i++)
-				if (duty_reg == vddcpu_table[i].Duty_reg) {
-					vol = vddcpu_table[i].Voltage_mv;
-					break;
+			board_id = (REG32(SYSCTRL_SEC_STATUS_REG4) >> 8) & 0xff;
+			printf("vddcpu board_id: %d\n", board_id);
+			if (board_id < 2) {
+				table_size = vPwmMesonGetVoltTableSize(VDDCPU_VOLT);
+				for (int i = 0; i < table_size; i++)
+					if (duty_reg == vddcpu_table[i].Duty_reg) {
+						vol = vddcpu_table[i].Voltage_mv;
+						break;
+					}
+			} else {
+				table_size = vPwmMesonGetVoltTableSize(VDDCPU_VOLT2);
+				for (int i = 0; i < table_size; i++)
+					if (duty_reg == vddcpu_table_board_2[i].Duty_reg) {
+						vol = vddcpu_table_board_2[i].Voltage_mv;
+						break;
 				}
+			}
 			printf("PWM_PWM_F 0x%x, vddcpu vol %d mV\n", duty_reg, vol);
 		} else
 			printf("vddcpu is poweroff\n");

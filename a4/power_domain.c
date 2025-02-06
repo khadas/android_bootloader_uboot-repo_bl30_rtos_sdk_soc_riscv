@@ -382,7 +382,7 @@ char *get_domain_name(enum PM domain)
 		break;
 
 	default:
-		printf("Error: %s wrong\n", __func__);
+		printf("Error %s\n", __func__);
 		break;
 	}
 
@@ -480,7 +480,7 @@ void do_reset(enum PM domain, uint32_t pwr_state)
 void power_switch_to_domains(enum PM domain, uint32_t pwr_state)
 {
 	if (pwr_state == PWR_ON) {
-		printf("[PWR]: Power on %s domain.\n", get_domain_name(domain));
+		printf("poweron %s dm\n", get_domain_name(domain));
 		// assert reset
 		do_reset(domain, PWR_OFF);
 
@@ -517,7 +517,7 @@ void power_switch_to_domains(enum PM domain, uint32_t pwr_state)
 		}
 
 	} else {
-		printf("[PWR]: power off %s domain.\n", get_domain_name(domain));
+		printf("poweroff %s dm\n", get_domain_name(domain));
 		// reset
 		do_reset(domain, PWR_OFF);
 
@@ -556,7 +556,7 @@ void start_hw_pwrctrl_fsm_off(enum PM domain)
 		*P_PWRCTRL_AOCPU_FSM_START_OFF = 1;
 		break;
 	default:
-		printf("Error: %s wrong!\n", __func__);
+		printf("Error:%s!\n", __func__);
 		break;
 	}
 }
@@ -582,9 +582,9 @@ void dump_fsm_status(void)
 {
 	//BIT4=1 core0 enter wfi,bit5 core1 ...
 	printf("sys_cpu_status7=0x%x\n", *P_CPUCTRL_SYS_CPU_STATUS7);
-	printf("fsm_sts0=0x%x\n", *P_PWRCTRL_CPU0_FSM_STS0);
-	printf("fsm_sts1=0x%x\n", *P_PWRCTRL_CPU1_FSM_STS0);
-	printf("fsm_sts2=0x%x\n", *P_PWRCTRL_CPU2_FSM_STS0);
-	printf("fsm_sts3=0x%x\n", *P_PWRCTRL_CPU3_FSM_STS0);
-	printf("fsm_sts_top=0x%x\n", *P_PWRCTRL_CPUTOP_FSM_STS0);
+	printf("fsm0=0x%x\n", *P_PWRCTRL_CPU0_FSM_STS0);
+	printf("fsm1=0x%x\n", *P_PWRCTRL_CPU1_FSM_STS0);
+	printf("fsm2=0x%x\n", *P_PWRCTRL_CPU2_FSM_STS0);
+	printf("fsm3=0x%x\n", *P_PWRCTRL_CPU3_FSM_STS0);
+	printf("fsm_top=0x%x\n", *P_PWRCTRL_CPUTOP_FSM_STS0);
 }

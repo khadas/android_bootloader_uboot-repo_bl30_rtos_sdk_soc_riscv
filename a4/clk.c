@@ -155,134 +155,6 @@ void set_sys_div_clk(int sel, int div)
 	 */
 	udelay(25);
 }
-/*
- * clk_util_set_dsp_clk
- * freq_sel:
- *           0:800MHz  fclk_2p5
- *           1:400MHz  fclk_5
- *           2:500MHz  fclk_4
- *           3:666MHz  fclk_3
- *           4:333Mhz  fclk_3/2
- *           5:250Mhz  fclk_4/2
- *           6:200Mhz  fclk_5/2
- *           7:100Mhz  fclk_5/4
- *           8:24Mhz   oscin
- *           10:3Mhz    oscin/8
- *           others:400MHz  fclk_5
- *
- *.clk0            (cts_oscin_clk          ),
- *.clk1            (fclk_div2p5            ),
- *.clk2            (fclk_div3              ),
- *.clk3            (rtc_pll_clk            ),
- *.clk4            (hifi_pll_clk           ),
- *.clk5            (fclk_div4              ),
- *.clk6            (gp1_pll_clk            ),
- *.clk7            (cts_rtc_clk            ),
- */
-
-/*  --------------------------------------------------
- *               clk_util_set_dsp_clk
- * --------------------------------------------------
- */
-
-void clk_util_set_dsp_clk(uint32_t id, uint32_t freq_sel)
-{
-	uint32_t control;
-	uint32_t clk_sel;
-	uint32_t clk_div;
-	uint32_t addr = CLKCTRL_DSPA_CLK_CTRL0;
-
-	switch (id) {
-	case 0:
-		addr = CLKCTRL_DSPA_CLK_CTRL0;
-		break;
-	//default : addr = CLKCTRL_DSPB_CLK_CTRL0; break;
-	default:
-		printf("CLK_UTIL:Error, no dspb here\n");
-		break;
-	}
-
-	//Make sure not busy from last setting and we currently match the last setting
-	control = REG32(addr);
-
-	switch (freq_sel) {
-	case 0:
-		clk_sel = 1;
-		clk_div = 0;
-		printf("CLK_UTIL:dsp[%d]:fclk2p5:800MHz\n", id);
-		break;
-	case 1:
-		clk_sel = 1;
-		clk_div = 1;
-		printf("CLK_UTIL:dsp[%d]:fclk5:400MHz\n", id);
-		break;
-	case 2:
-		clk_sel = 5;
-		clk_div = 0;
-		printf("CLK_UTIL:dsp[%d]:fclk4:500MHz\n", id);
-		break;
-	case 3:
-		clk_sel = 2;
-		clk_div = 0;
-		printf("CLK_UTIL:dsp[%d]:fclk/3:667MHz\n", id);
-		break;
-	case 4:
-		clk_sel = 2;
-		clk_div = 1;
-		printf("CLK_UTIL:dsp[%d]:fclk3/2:333MHz\n", id);
-		break;
-	case 5:
-		clk_sel = 5;
-		clk_div = 1;
-		printf("CLK_UTIL:dsp[%d]:fclk4/2:250MHz\n", id);
-		break;
-	case 6:
-		clk_sel = 1;
-		clk_div = 3;
-		printf("CLK_UTIL:dsp[%d]:fclk5/2:200MHz\n", id);
-		break;
-	case 7:
-		clk_sel = 1;
-		clk_div = 7;
-		printf("CLK_UTIL:dsp[%d]:fclk5/4:100MHz\n", id);
-		break;
-	case 8:
-		clk_sel = 0;
-		clk_div = 0;
-		printf("CLK_UTIL:dsp[%d]:oscin:24MHz\n", id);
-		break;
-	case 10:
-		clk_sel = 0;
-		clk_div = 7;
-		printf("CLK_UTIL:dsp[%d]:oscin/8:3MHz\n", id);
-		break;
-	case 11:
-		clk_sel = 3;
-		clk_div = 0;
-		printf("CLK_UTIL:dsp[%d]:rtc pll:122.88MHz\n", id);
-		break;
-	case 12:
-		clk_sel = 7;
-		clk_div = 0;
-		printf("CLK_UTIL:dsp[%d]:rtc clk:24MHz\n", id);
-		break;
-	default:
-		clk_sel = 1;
-		clk_div = 7;
-		printf("CLK_UTIL:dsp[%d]:fclk5:400MHz\n", id);
-		break;
-	}
-
-	//if sync_mux ==1, sel mux 0
-	if (control & (1 << 15))
-		control = (control & ~((1 << 15) | (0x3ff << 0) | (0x7 << 10))) | (1 << 13) |
-			  (1 << 29) | (clk_div << 0) | (clk_sel << 10);
-	else
-		control = (control & ~((1 << 15) | (0x3ff << 16) | (0x7 << 26))) | (1 << 13) |
-			  (1 << 29) | (clk_div << 16) | (clk_sel << 26) | (1 << 15);
-
-	REG32(addr) = control;
-}
 
 void disable_pll(int id)
 {
@@ -309,7 +181,7 @@ void disable_pll(int id)
 		REG32(AM_DDR_PLL_CNTL0) = (1 << 29);
 		break;
 	default:
-		printf("Error: PLL is not in the list\n");
+		printf("Error: PLL is not in list\n");
 		break;
 	}
 }
@@ -373,7 +245,7 @@ void vCLK_resume(uint32_t st_f)
 
 void vCLK_suspend(uint32_t st_f)
 {
-	printf("[AOCPU]: enter vCLK suspend.\n");
+	printf("enter vCLK suspend\n");
 
 	if (st_f) {
 		/* poweroff wrapper */
@@ -396,6 +268,6 @@ void vCLK_suspend(uint32_t st_f)
 		/* power off osc_clk */
 		REG32(CLKCTRL_SYSOSCIN_CTRL) = 0;
 	} else {
-		printf("[AOCPU]: running at 24MHz.\n");
+		printf("run at 24MHz\n");
 	}
 }

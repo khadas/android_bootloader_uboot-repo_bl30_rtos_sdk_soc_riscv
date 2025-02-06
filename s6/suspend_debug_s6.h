@@ -19,13 +19,13 @@ static inline void show_pwm_regs(void)
 
 	if (IS_EN(BL30_SHOW_PWM_VOLT)) {
 		// printf("PADCTRL_PIN_MUX_REGD 0x%x\n", REG32(PADCTRL_PIN_MUX_REGD));
-		printf("PADCTRL_GPIOE_DS 0x%x\n", REG32(PADCTRL_GPIOE_DS));
-		printf("CLKCTRL_PWM_CLK_CD_CTRL 0x%x\n", REG32(CLKCTRL_PWM_CLK_CD_CTRL));
-		printf("CLKCTRL_PWM_CLK_EF_CTRL 0x%x\n", REG32(CLKCTRL_PWM_CLK_EF_CTRL));
-		printf("CLKCTRL_PWM_CLK_AB_CTRL 0x%x\n", REG32(CLKCTRL_PWM_CLK_AB_CTRL));
-		printf("PWM_MISC_REG_D 0x%x\n", REG32(PWM_MISC_REG_D));//EE
-		printf("PWM_MISC_REG_F 0x%x\n", REG32(PWM_MISC_REG_F));//CPU
-		printf("PWM_MISC_REG_A 0x%x\n", REG32(PWM_MISC_REG_A));//DDR
+		printf("GPIOE_DS 0x%x\n", REG32(PADCTRL_GPIOE_DS));
+		printf("PWM_CLK_CD 0x%x\n", REG32(CLKCTRL_PWM_CLK_CD_CTRL));
+		printf("PWM_CLK_EF 0x%x\n", REG32(CLKCTRL_PWM_CLK_EF_CTRL));
+		printf("PWM_CLK_AB 0x%x\n", REG32(CLKCTRL_PWM_CLK_AB_CTRL));
+		printf("PWM_REG_D 0x%x\n", REG32(PWM_MISC_REG_D));//EE
+		printf("PWM_REG_F 0x%x\n", REG32(PWM_MISC_REG_F));//CPU
+		printf("PWM_REG_A 0x%x\n", REG32(PWM_MISC_REG_A));//DDR
 
 		duty_reg = REG32(PWM_PWM_D);
 		table_size = vPwmMesonGetVoltTableSize(VDDEE_VOLT);
@@ -34,7 +34,7 @@ static inline void show_pwm_regs(void)
 				vol = vddee_table[i].Voltage_mv;
 				break;
 			}
-		printf("PWM_PWM_D 0x%x, vddee vol %d mV\n", duty_reg, vol);
+		printf("PWM_D 0x%x, vddee %d mV\n", duty_reg, vol);
 
 		duty_reg = REG32(PWM_PWM_A);
 		table_size = vPwmMesonGetVoltTableSize(VDDDDR_VOLT);
@@ -43,7 +43,7 @@ static inline void show_pwm_regs(void)
 				vol = vdd_ddr_table[i].Voltage_mv;
 				break;
 			}
-		printf("PWM_PWM_A 0x%x, vddddr vol %d mV\n", duty_reg, vol);
+		printf("PWM_A 0x%x, vddddr %d mV\n", duty_reg, vol);
 
 		if (xGpioGetValue(GPIO_TEST_N) != GPIO_LEVEL_LOW) {
 			duty_reg = REG32(PWM_PWM_F);
@@ -64,7 +64,7 @@ static inline void show_pwm_regs(void)
 						break;
 				}
 			}
-			printf("PWM_PWM_F 0x%x, vddcpu vol %d mV\n", duty_reg, vol);
+			printf("PWM_F 0x%x, vddcpu %d mV\n", duty_reg, vol);
 		} else
 			printf("vddcpu is poweroff\n");
 	} //BL30_SHOW_PWM_VOLT

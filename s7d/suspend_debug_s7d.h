@@ -16,12 +16,12 @@ static inline void show_pwm_regs(void)
 	uint32_t duty_reg, vol, table_size;
 
 	if (IS_EN(BL30_SHOW_PWM_VOLT)) {
-		// printf("PADCTRL_PIN_MUX_REGD 0x%x\n", REG32(PADCTRL_PIN_MUX_REGD));
-		printf("PADCTRL_GPIOE_DS 0x%x\n", REG32(PADCTRL_GPIOE_DS));
-		printf("CLKCTRL_PWM_CLK_IJ_CTRL 0x%x\n", REG32(CLKCTRL_PWM_CLK_IJ_CTRL));
-		printf("CLKCTRL_PWM_CLK_GH_CTRL 0x%x\n", REG32(CLKCTRL_PWM_CLK_GH_CTRL));
-		printf("PWM_MISC_REG_J 0x%x\n", REG32(PWM_MISC_REG_J));
-		printf("PWM_MISC_REG_H 0x%x\n", REG32(PWM_MISC_REG_H));
+		// printf("PIN_MUX_REGD 0x%x\n", REG32(PADCTRL_PIN_MUX_REGD));
+		printf("GPIOE_DS 0x%x\n", REG32(PADCTRL_GPIOE_DS));
+		printf("PWM_CLK_IJ 0x%x\n", REG32(CLKCTRL_PWM_CLK_IJ_CTRL));
+		printf("PWM_CLK_GH 0x%x\n", REG32(CLKCTRL_PWM_CLK_GH_CTRL));
+		printf("PWM_REG_J 0x%x\n", REG32(PWM_MISC_REG_J));
+		printf("PWM_REG_H 0x%x\n", REG32(PWM_MISC_REG_H));
 		duty_reg = REG32(PWM_PWM_H);
 		table_size = vPwmMesonGetVoltTableSize(VDDEE_VOLT);
 		for (int i = 0; i < table_size; i++)
@@ -29,7 +29,7 @@ static inline void show_pwm_regs(void)
 				vol = vddee_table[i].Voltage_mv;
 				break;
 			}
-		printf("PWM_PWM_H 0x%x,vddee vol %d mV\n", duty_reg, vol);
+		printf("PWM_H 0x%x,vddee %d mV\n", duty_reg, vol);
 
 		if (xGpioGetValue(GPIO_TEST_N) != GPIO_LEVEL_LOW) {
 			duty_reg = REG32(PWM_PWM_J);
@@ -39,7 +39,7 @@ static inline void show_pwm_regs(void)
 					vol = vddcpu_table[i].Voltage_mv;
 					break;
 				}
-			printf("PWM_PWM_J 0x%x,  vddcpu vol %d mV\n", duty_reg, vol);
+			printf("PWM_J 0x%x, vddcpu %d mV\n", duty_reg, vol);
 		} else
 			printf("vddcpu is poweroff\n");
 	}

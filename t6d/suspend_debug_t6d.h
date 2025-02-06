@@ -22,7 +22,7 @@ static inline void show_pwm_regs(void)
 				vol = vddee_table[i].Voltage_mv;
 				break;
 			}
-		printf("PWM_PWM_A 0x%x,vddee vol %d mV\n", temp_val, vol);
+		printf("PWM_A 0x%x,vddee %d mV\n", temp_val, vol);
 
 		if (REG32(PWM_MISC_REG_B) & (1 << 0)) {
 			temp_val = REG32(PWM_PWM_B);
@@ -36,11 +36,11 @@ static inline void show_pwm_regs(void)
 		} else
 			printf("vddcpu is poweroff\n");
 
-		printf("CLKCTRL_PWM_CLK_AB_CTRL 0x%x\n", REG32(CLKCTRL_PWM_CLK_AB_CTRL));
-		printf("PWM_MISC_REG_A 0x%x\n", REG32(PWM_MISC_REG_A));
-		printf("PWM_MISC_REG_B 0x%x\n", REG32(PWM_MISC_REG_B));
-		printf("PADCTRL_PIN_MUX_REGD 0x%x\n", REG32(PADCTRL_PIN_MUX_REGD));
-		printf("PADCTRL_GPIOE_DS 0x%x\n", REG32(PADCTRL_GPIOE_DS));
+		printf("PWM_CLK_AB 0x%x\n", REG32(CLKCTRL_PWM_CLK_AB_CTRL));
+		printf("PWM_REG_A 0x%x\n", REG32(PWM_MISC_REG_A));
+		printf("PWM_REG_B 0x%x\n", REG32(PWM_MISC_REG_B));
+		printf("PIN_MUX_REGD 0x%x\n", REG32(PADCTRL_PIN_MUX_REGD));
+		printf("GPIOE_DS 0x%x\n", REG32(PADCTRL_GPIOE_DS));
 	}
 }
 

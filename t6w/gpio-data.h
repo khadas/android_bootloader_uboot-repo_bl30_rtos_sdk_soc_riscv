@@ -15,7 +15,7 @@
 extern "C" {
 #endif
 
-#define	GPIO_NUM_MAX	129 /* actual numbers of pins */
+#define	GPIO_NUM_MAX	141 /* actual numbers of pins */
 #define	BANK_NUM_MAX	12  /* numbers of gpio bank */
 #define	IRQ_REG_NUM	8   /* numbers of irq relative reg */
 
@@ -35,6 +35,11 @@ extern "C" {
 #define GPIOW_10			10
 #define GPIOW_11			11
 #define GPIOW_12			12
+#define GPIOW_13			13
+#define GPIOW_14			14
+#define GPIOW_15			15
+#define GPIOW_16			16
+#define GPIOW_17			17
 
 /* 32:63 */
 #define GPIOD_0				32
@@ -56,7 +61,6 @@ extern "C" {
 /* 64:95 */
 #define GPIOE_0				64
 #define GPIOE_1				65
-#define GPIOE_2				66
 
 /* 96:127 */
 #define GPIOB_0				96
@@ -134,6 +138,14 @@ extern "C" {
 #define GPIOH_19			259
 #define GPIOH_20			260
 #define GPIOH_21			261
+#define GPIOH_22			262
+#define GPIOH_23			263
+#define GPIOH_24			264
+#define GPIOH_25			265
+#define GPIOH_26			266
+#define GPIOH_27			267
+#define GPIOH_28			268
+#define GPIOH_29			269
 
 /* 288:319 */
 #define GPIOM_0				288

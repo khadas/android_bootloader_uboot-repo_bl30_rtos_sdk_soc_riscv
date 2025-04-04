@@ -15,11 +15,11 @@ static inline void show_pwm_regs(void)
 	uint32_t temp_val, vol, table_size;
 
 	if (IS_EN(BL30_SHOW_PWM_VOLT)) {
-		printf("PADCTRL_PIN_MUX_REGD 0x%x\n", REG32(PADCTRL_PIN_MUX_REGD));
-		printf("PADCTRL_GPIOE_DS 0x%x\n", REG32(PADCTRL_GPIOE_DS));
-		printf("CLKCTRL_PWM_CLK_AB_CTRL 0x%x\n", REG32(CLKCTRL_PWM_CLK_AB_CTRL));
-		printf("PWM_MISC_REG_A 0x%x\n", REG32(PWM_MISC_REG_A));
-		printf("PWM_MISC_REG_B 0x%x\n", REG32(PWM_MISC_REG_B));
+		printf("PWM_CLK_AB 0x%x\n", REG32(CLKCTRL_PWM_CLK_AB_CTRL));
+		printf("PWM_REG_A 0x%x\n", REG32(PWM_MISC_REG_A));
+		printf("PWM_REG_B 0x%x\n", REG32(PWM_MISC_REG_B));
+		printf("PIN_MUX_REGD 0x%x\n", REG32(PADCTRL_PIN_MUX_REGD));
+		printf("GPIOE_DS 0x%x\n", REG32(PADCTRL_GPIOE_DS));
 		temp_val = REG32(PWM_PWM_A);
 		table_size = vPwmMesonGetVoltTableSize(VDDEE_VOLT);
 		for (int i = 0; i < table_size; i++)
@@ -27,7 +27,7 @@ static inline void show_pwm_regs(void)
 				vol = vddee_table[i].Voltage_mv;
 				break;
 			}
-		printf("PWM_PWM_A 0x%x,vddee vol %d mV\n", temp_val, vol);
+		printf("PWM_A 0x%x,vddee %d mV\n", temp_val, vol);
 
 		if (REG32(PWM_MISC_REG_B) & (1 << 0)) {
 			temp_val = REG32(PWM_PWM_B);
@@ -42,6 +42,7 @@ static inline void show_pwm_regs(void)
 			printf("vddcpu is poweroff\n");
 	}
 }
+
 static const char * const cpu_str[] = {
 	[0] = "CPU0",
 	[1] = "CPU1",
@@ -61,7 +62,7 @@ static inline void dump_cpuN_fsm_regs(uint32_t i)
 
 static inline void dump_cpu_fsm_regs(void)
 {
-	/* for t6d,dump fsm regs */
+	/* for t6w, have core0~3 and cpu_top &cpu4 */
 	if (IS_EN(BL30_DUMP_CPU_FSM)) {
 		for (int id = 0; id < 7; id++)
 			dump_cpuN_fsm_regs(id);

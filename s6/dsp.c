@@ -9,10 +9,9 @@
 #include "suspend.h"
 #include "mailbox-api.h"
 
-extern uint32_t suspend_flag;
 static void *xMboxVadWakeup(void *msg)
 {
-	*(uint32_t *)msg = suspend_flag;
+	*(uint32_t *)msg = (uint32_t)get_suspend_flag();
 	uint32_t buf[4] = {0};
 
 	buf[0] = VAD_WAKEUP;

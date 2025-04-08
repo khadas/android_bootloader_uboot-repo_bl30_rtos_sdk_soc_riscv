@@ -7,7 +7,7 @@
 //
 // Project name: t6w
 //
-// Create time: Wed Sep 25 17:18:47 CST 2024 by leilei.ge
+// Create time: Wed Dec 11 18:57:51 CST 2024 by leilei.ge
 //
 // ./REG_LIST_RTL.h
 //
@@ -20,7 +20,7 @@
 
 
 #ifndef VERIFICATION
-    #include "p_dos_register.h"
+    //#include "p_dos_register.h"
 #endif
 
 //
@@ -256,6 +256,56 @@
 #define P_AMLUSB_C29                               (volatile uint32_t *)0xfe37c074
 #define P_AMLUSB_C30                               (volatile uint32_t *)0xfe37c078
 #define P_AMLUSB_C31                               (volatile uint32_t *)0xfe37c07c
+//========================================================================
+//  APB2BTC
+//========================================================================
+// -----------------------------------------------
+// REG_BASE:  REGISTER_BASE_ADDR = 0xfe018000
+// -----------------------------------------------
+#define P_APB2BTC_SHIFT_CTRL                       (volatile uint32_t *)0xfe018000
+#define P_APB2BTC_SHIFT_EMA                        (volatile uint32_t *)0xfe018004
+#define P_APB2BTC_SHIFT_STATUS                     (volatile uint32_t *)0xfe018008
+#define P_APB2BTC_BTC_DI_MSK00                     (volatile uint32_t *)0xfe01800c
+#define P_APB2BTC_BTC_DI_MSK01                     (volatile uint32_t *)0xfe018010
+#define P_APB2BTC_BTC_DI_MSK02                     (volatile uint32_t *)0xfe018014
+#define P_APB2BTC_BTC_DI_MSK03                     (volatile uint32_t *)0xfe018018
+#define P_APB2BTC_BTC_DI_MSK04                     (volatile uint32_t *)0xfe01801c
+#define P_APB2BTC_BTC_DI_MSK05                     (volatile uint32_t *)0xfe018020
+#define P_APB2BTC_BTC_DI_MSK06                     (volatile uint32_t *)0xfe018024
+#define P_APB2BTC_BTC_DI_MSK07                     (volatile uint32_t *)0xfe018028
+#define P_APB2BTC_BTC_DI_MSK08                     (volatile uint32_t *)0xfe01802c
+#define P_APB2BTC_BTC_DI_MSK09                     (volatile uint32_t *)0xfe018030
+#define P_APB2BTC_BTC_DI_MSK10                     (volatile uint32_t *)0xfe018034
+#define P_APB2BTC_BTC_DI_MSK11                     (volatile uint32_t *)0xfe018038
+#define P_APB2BTC_BTC_DI_MSK12                     (volatile uint32_t *)0xfe01803c
+#define P_APB2BTC_BTC_DI_MSK13                     (volatile uint32_t *)0xfe018040
+#define P_APB2BTC_BTC_DI_MSK14                     (volatile uint32_t *)0xfe018044
+#define P_APB2BTC_BTC_DI_MSK15                     (volatile uint32_t *)0xfe018048
+#define P_APB2BTC_BTC_DI_MSK16                     (volatile uint32_t *)0xfe01804c
+#define P_APB2BTC_BTC_DI_MSK17                     (volatile uint32_t *)0xfe018050
+#define P_APB2BTC_BTC_DI_MSK18                     (volatile uint32_t *)0xfe018054
+#define P_APB2BTC_SHIFT_TMODE                      (volatile uint32_t *)0xfe018058
+#define P_APB2BTC_LOCK00                           (volatile uint32_t *)0xfe018060
+#define P_APB2BTC_LOCK01                           (volatile uint32_t *)0xfe018064
+#define P_APB2BTC_LOCK02                           (volatile uint32_t *)0xfe018068
+#define P_APB2BTC_LOCK03                           (volatile uint32_t *)0xfe01806c
+#define P_APB2BTC_LOCK04                           (volatile uint32_t *)0xfe018070
+#define P_APB2BTC_LOCK05                           (volatile uint32_t *)0xfe018074
+#define P_APB2BTC_LOCK06                           (volatile uint32_t *)0xfe01807c
+#define P_APB2BTC_LOCK07                           (volatile uint32_t *)0xfe018080
+#define P_APB2BTC_LOCK08                           (volatile uint32_t *)0xfe018084
+#define P_APB2BTC_LOCK09                           (volatile uint32_t *)0xfe018088
+#define P_APB2BTC_LOCK10                           (volatile uint32_t *)0xfe01808c
+#define P_APB2BTC_LOCK11                           (volatile uint32_t *)0xfe018090
+#define P_APB2BTC_LOCK12                           (volatile uint32_t *)0xfe018094
+#define P_APB2BTC_LOCK13                           (volatile uint32_t *)0xfe018098
+#define P_APB2BTC_LOCK14                           (volatile uint32_t *)0xfe01809c
+#define P_APB2BTC_LOCK15                           (volatile uint32_t *)0xfe0180a0
+#define P_APB2BTC_LOCK16                           (volatile uint32_t *)0xfe0180a4
+#define P_APB2BTC_LOCK17                           (volatile uint32_t *)0xfe0180a8
+#define P_APB2BTC_LOCK18                           (volatile uint32_t *)0xfe0180ac
+#define P_APB2BTC_LOCK19                           (volatile uint32_t *)0xfe0180b0
+#define P_APB2BTC_IRQ_CTRL                         (volatile uint32_t *)0xfe0180b4
 //========================================================================
 //  PAD_CTRL
 //========================================================================
@@ -507,12 +557,12 @@
 //`define SYSCTRL_EDP_TEST_CTRL1                  10'h71
 #define P_SYSCTRL_HDMIRXPLL_TEST_CTRL              (volatile uint32_t *)0xfe0101c8
 #define P_SYSCTRL_AXI_PIPE_CTRL9                   (volatile uint32_t *)0xfe0101cc
-//`define SYSCTRL_AXI_PIPE_CTRL10                 10'h74
-//`define SYSCTRL_AXI_PIPE_CTRL11                 10'h75
-//`define SYSCTRL_AXI_PIPE_CTRL12                 10'h76
-//`define SYSCTRL_AXI_PIPE_CTRL13                 10'h77
-//`define SYSCTRL_AXI_PIPE_CTRL14                 10'h78
-//`define SYSCTRL_AXI_PIPE_CTRL15                 10'h79
+#define P_SYSCTRL_AXI_PIPE_CTRL10                  (volatile uint32_t *)0xfe0101d0
+#define P_SYSCTRL_AXI_PIPE_CTRL11                  (volatile uint32_t *)0xfe0101d4
+#define P_SYSCTRL_AXI_PIPE_CTRL12                  (volatile uint32_t *)0xfe0101d8
+#define P_SYSCTRL_AXI_PIPE_CTRL13                  (volatile uint32_t *)0xfe0101dc
+#define P_SYSCTRL_AXI_PIPE_CTRL14                  (volatile uint32_t *)0xfe0101e0
+#define P_SYSCTRL_AXI_PIPE_CTRL15                  (volatile uint32_t *)0xfe0101e4
 //`define SYSCTRL_AXI_PIPE_CTRL16                 10'h7a
 #define P_SYSCTRL_DEBUG_REG0                       (volatile uint32_t *)0xfe010240
 #define P_SYSCTRL_DEBUG_REG1                       (volatile uint32_t *)0xfe010244
@@ -614,6 +664,7 @@
 #define P_SYSCTRL_MALI_CFG0                        (volatile uint32_t *)0xfe010480
 #define P_SYSCTRL_MALI_CFG1                        (volatile uint32_t *)0xfe010484
 #define P_SYSCTRL_MALI_CFG2                        (volatile uint32_t *)0xfe010488
+#define P_SYSCTRL_MALI_EMA_CTRL                    (volatile uint32_t *)0xfe01048c
 //`define SYSCTRL_SPICC_CTRL0                      10'h124
 #define P_SYSCTRL_SPICC_TRIG0                      (volatile uint32_t *)0xfe010490
 #define P_SYSCTRL_SPICC_TRIG1                      (volatile uint32_t *)0xfe010494
@@ -660,9 +711,9 @@
 //`define SYSCTRL_DDR_TEST_CTRL                    10'h163
 #define P_SYSCTRL_CIPLUS_EN_LDO                    (volatile uint32_t *)0xfe010594
 #define P_SYSCTRL_I2C_TCON_CTRL                    (volatile uint32_t *)0xfe010598
-//`define SYSCTRL_NIC_CFG0                         10'h170
-//`define SYSCTRL_NIC_CFG1                         10'h171
-//`define SYSCTRL_NIC_CFG2                         10'h172
+#define P_SYSCTRL_NIC_CFG0                         (volatile uint32_t *)0xfe0105c0
+#define P_SYSCTRL_NIC_CFG1                         (volatile uint32_t *)0xfe0105c4
+#define P_SYSCTRL_NIC_CFG2                         (volatile uint32_t *)0xfe0105c8
 #define P_SYSCTRL_NIC_CFG3                         (volatile uint32_t *)0xfe0105cc
 #define P_SYSCTRL_NIC_CFG4                         (volatile uint32_t *)0xfe0105d0
 //`define SYSCTRL_NOC_STS0                         10'h170
@@ -681,6 +732,10 @@
 //
 #define P_IOTM_CLK_CRTL                            (volatile uint32_t *)0xfe0105d8
 #define P_IOTM_REG_LOCKED                          (volatile uint32_t *)0xfe0105dc
+#define P_SYSCTRL_VPU_READY_CTRL                   (volatile uint32_t *)0xfe0105e0
+#define P_SYSCTRL_APB_DPSS_MUX_CFG                 (volatile uint32_t *)0xfe0105e4
+#define P_SYSCTRL_APB_VCBUS_MUX_CFG                (volatile uint32_t *)0xfe010600
+#define P_SYSCTRL_APB_TCON_MUX_CFG                 (volatile uint32_t *)0xfe010604
 //========================================================================
 //  CLK_CTRL
 //========================================================================
@@ -2296,13 +2351,13 @@
 #define P_RESETCTRL_SEC_WATCHDOG_CLR               (volatile uint32_t *)0xfe00211c
 #define P_RESETCTRL_WATCHDOG_DLY_CNT               (volatile uint32_t *)0xfe002120
 #define P_RESETCTRL_SEC_RESET0                     (volatile uint32_t *)0xfe002140
-//`define RESETCTRL_SEC_RESET1               8'h51
+#define P_RESETCTRL_SEC_RESET1                     (volatile uint32_t *)0xfe002144
 //`define RESETCTRL_SEC_RESET2               8'h52
 #define P_RESETCTRL_SEC_RESET0_LEVEL               (volatile uint32_t *)0xfe002180
-//`define RESETCTRL_SEC_RESET1_LEVEL         8'h61
+#define P_RESETCTRL_SEC_RESET1_LEVEL               (volatile uint32_t *)0xfe002184
 //`define RESETCTRL_SEC_RESET2_LEVEL         8'h62
 #define P_RESETCTRL_SEC_RESET0_MASK                (volatile uint32_t *)0xfe0021c0
-//`define RESETCTRL_SEC_RESET1_MASK          8'h71
+#define P_RESETCTRL_SEC_RESET1_MASK                (volatile uint32_t *)0xfe0021c4
 //`define RESETCTRL_SEC_RESET2_MASK          8'h72
 #define P_RESETCTRL_RESET0_LOCK                    (volatile uint32_t *)0xfe002200
 #define P_RESETCTRL_RESET1_LOCK                    (volatile uint32_t *)0xfe002204
@@ -2312,7 +2367,7 @@
 //`define RESETCTRL_RESET5_LOCK              8'h85
 //`define RESETCTRL_RESET6_LOCK              8'h86
 #define P_RESETCTRL_SEC_RESET0_LOCK                (volatile uint32_t *)0xfe002220
-//`define RESETCTRL_SEC_RESET1_LOCK          8'h89
+#define P_RESETCTRL_SEC_RESET1_LOCK                (volatile uint32_t *)0xfe002224
 //`define RESETCTRL_SEC_RESET2_LOCK          8'h8a
 #define P_RESETCTRL_RESET0_PROT                    (volatile uint32_t *)0xfe002240
 #define P_RESETCTRL_RESET1_PROT                    (volatile uint32_t *)0xfe002244
@@ -2322,7 +2377,7 @@
 //`define RESETCTRL_RESET5_PROT              8'h95
 //`define RESETCTRL_RESET6_PROT              8'h96
 #define P_RESETCTRL_SEC_RESET0_PROT                (volatile uint32_t *)0xfe002260
-//`define RESETCTRL_SEC_RESET1_PROT          8'h99
+#define P_RESETCTRL_SEC_RESET1_PROT                (volatile uint32_t *)0xfe002264
 //`define RESETCTRL_SEC_RESET2_PROT          8'h9a
 #define P_RESETCTRL_WATCHDOG_IRQ_OFFSET            (volatile uint32_t *)0xfe00226c
 #define P_RESETCTRL_SEC_WATCHDOG_IRQ_OFFSET        (volatile uint32_t *)0xfe002270
@@ -2347,6 +2402,7 @@
 #define P_CPUCTRL_CPU_QCHANNEL_CTRL                (volatile uint32_t *)0xfe00e188
 #define P_CPUCTRL_SYS_CPU_CLK_CTRL8                (volatile uint32_t *)0xfe00e18c
 #define P_CPUCTRL_SYS_CPU_CLK_CTRL9                (volatile uint32_t *)0xfe00e190
+#define P_CPUCTRL_CPU_RAM_EMA_LOCK                 (volatile uint32_t *)0xfe00e194
 #define P_CPUCTRL_SYS_CPU_PERIPHBASE               (volatile uint32_t *)0xfe00e200
 #define P_CPUCTRL_SYS_CPU_TARGETID                 (volatile uint32_t *)0xfe00e204
 #define P_CPUCTRL_SYS_CPU_POR_CFG0                 (volatile uint32_t *)0xfe00e240
@@ -2421,159 +2477,112 @@
 // -----------------------------------------------
 #define P_ANACTRL_SYS0PLL_CTRL0                    (volatile uint32_t *)0xfe008000
 #define P_ANACTRL_SYS0PLL_CTRL1                    (volatile uint32_t *)0xfe008004
-//`define ANACTRL_SYS0PLL_CTRL2   8'h02
-//`define ANACTRL_SYS0PLL_CTRL3   8'h03
+//`define ANACTRL_SYS0PLL_CTRL2   10'h02
+//`define ANACTRL_SYS0PLL_CTRL3   10'h03
 #define P_ANACTRL_SYS0PLL_STS                      (volatile uint32_t *)0xfe008010
 #define P_ANACTRL_SYS1PLL_CTRL0                    (volatile uint32_t *)0xfe008020
 #define P_ANACTRL_SYS1PLL_CTRL1                    (volatile uint32_t *)0xfe008024
-//`define ANACTRL_SYS1PLL_CTRL2   8'h0a
-//`define ANACTRL_SYS1PLL_CTRL3   8'h0b
+//`define ANACTRL_SYS1PLL_CTRL2   10'h0a
+//`define ANACTRL_SYS1PLL_CTRL3   10'h0b
 #define P_ANACTRL_SYS1PLL_STS                      (volatile uint32_t *)0xfe008030
 #define P_ANACTRL_FIXPLL_CTRL0                     (volatile uint32_t *)0xfe008040
 #define P_ANACTRL_FIXPLL_CTRL1                     (volatile uint32_t *)0xfe008044
-//`define ANACTRL_FIXPLL_CTRL2    8'h12
-//`define ANACTRL_FIXPLL_CTRL3    8'h13
-//`define ANACTRL_FIXPLL_CTRL4    8'h14
-//`define ANACTRL_FIXPLL_CTRL5    8'h15
-//`define ANACTRL_FIXPLL_CTRL6    8'h16
+//`define ANACTRL_FIXPLL_CTRL2    10'h12
+//`define ANACTRL_FIXPLL_CTRL3    10'h13
+//`define ANACTRL_FIXPLL_CTRL4    10'h14
+//`define ANACTRL_FIXPLL_CTRL5    10'h15
+//`define ANACTRL_FIXPLL_CTRL6    10'h16
 #define P_ANACTRL_FIXPLL_STS                       (volatile uint32_t *)0xfe00805c
 #define P_ANACTRL_GP0PLL_CTRL0                     (volatile uint32_t *)0xfe008080
 #define P_ANACTRL_GP0PLL_CTRL1                     (volatile uint32_t *)0xfe008084
 #define P_ANACTRL_GP0PLL_CTRL2                     (volatile uint32_t *)0xfe008088
 #define P_ANACTRL_GP0PLL_CTRL3                     (volatile uint32_t *)0xfe00808c
-//`define ANACTRL_GP0PLL_CTRL4    8'h24
-//`define ANACTRL_GP0PLL_CTRL5    8'h25
-//`define ANACTRL_GP0PLL_CTRL6    8'h26
+//`define ANACTRL_GP0PLL_CTRL4    10'h24
+//`define ANACTRL_GP0PLL_CTRL5    10'h25
+//`define ANACTRL_GP0PLL_CTRL6    10'h26
 #define P_ANACTRL_GP0PLL_STS                       (volatile uint32_t *)0xfe00809c
-#define P_ANACTRL_GP1PLL_CTRL0                     (volatile uint32_t *)0xfe008180
-#define P_ANACTRL_GP1PLL_CTRL1                     (volatile uint32_t *)0xfe008184
-#define P_ANACTRL_GP1PLL_CTRL2                     (volatile uint32_t *)0xfe008188
-#define P_ANACTRL_GP1PLL_CTRL3                     (volatile uint32_t *)0xfe00818c
-//`define ANACTRL_GP1PLL_CTRL4    8'h64
-//`define ANACTRL_GP1PLL_CTRL5    8'h65
-//`define ANACTRL_GP1PLL_CTRL6    8'h66
-#define P_ANACTRL_GP1PLL_STS                       (volatile uint32_t *)0xfe00819c
-#define P_ANACTRL_GP2PLL_CTRL0                     (volatile uint32_t *)0xfe0081c0
-#define P_ANACTRL_GP2PLL_CTRL1                     (volatile uint32_t *)0xfe0081c4
-#define P_ANACTRL_GP2PLL_CTRL2                     (volatile uint32_t *)0xfe0081c8
-#define P_ANACTRL_GP2PLL_CTRL3                     (volatile uint32_t *)0xfe0081cc
-//`define ANACTRL_GP2PLL_CTRL4    8'h74
-//`define ANACTRL_GP2PLL_CTRL5    8'h75
-//`define ANACTRL_GP2PLL_CTRL6    8'h76
-#define P_ANACTRL_GP2PLL_STS                       (volatile uint32_t *)0xfe0081dc
-#define P_ANACTRL_HIFIPLL_CTRL0                    (volatile uint32_t *)0xfe008100
-#define P_ANACTRL_HIFIPLL_CTRL1                    (volatile uint32_t *)0xfe008104
-#define P_ANACTRL_HIFIPLL_CTRL2                    (volatile uint32_t *)0xfe008108
-#define P_ANACTRL_HIFIPLL_CTRL3                    (volatile uint32_t *)0xfe00810c
-//`define ANACTRL_HIFIPLL_CTRL4    8'h44
-//`define ANACTRL_HIFIPLL_CTRL5    8'h45
-//`define ANACTRL_HIFIPLL_CTRL6    8'h46
-#define P_ANACTRL_HIFIPLL_STS                      (volatile uint32_t *)0xfe00811c
-#define P_ANACTRL_HIFI1PLL_CTRL0                   (volatile uint32_t *)0xfe0080c0
-#define P_ANACTRL_HIFI1PLL_CTRL1                   (volatile uint32_t *)0xfe0080c4
-#define P_ANACTRL_HIFI1PLL_CTRL2                   (volatile uint32_t *)0xfe0080c8
-#define P_ANACTRL_HIFI1PLL_CTRL3                   (volatile uint32_t *)0xfe0080cc
-//`define ANACTRL_HIFI1PLL_CTRL4    8'h34
-//`define ANACTRL_HIFI1PLL_CTRL5    8'h35
-//`define ANACTRL_HIFI1PLL_CTRL6    8'h36
-#define P_ANACTRL_HIFI1PLL_STS                     (volatile uint32_t *)0xfe0080dc
-#define P_ANACTRL_USBPLL_CTRL0                     (volatile uint32_t *)0xfe008140
-#define P_ANACTRL_USBPLL_CTRL1                     (volatile uint32_t *)0xfe008144
-//`define ANACTRL_USBPLL_CTRL2   8'h52
-//`define ANACTRL_USBPLL_CTRL3   8'h53
-#define P_ANACTRL_USBPLL_STS                       (volatile uint32_t *)0xfe008150
-//`define ANACTRL_PCIEPLL_CTRL0    8'h50
-//`define ANACTRL_PCIEPLL_CTRL1    8'h51
-//`define ANACTRL_PCIEPLL_CTRL2    8'h52
-//`define ANACTRL_PCIEPLL_CTRL3    8'h53
-//`define ANACTRL_PCIEPLL_CTRL4    8'h54
-//`define ANACTRL_PCIEPLL_CTRL5    8'h55
-//`define ANACTRL_PCIEPLL_STS      8'h56
-//`define ANACTRL_MPLL_CTRL0       8'h60
-//`define ANACTRL_MPLL_CTRL1       8'h61
-//`define ANACTRL_MPLL_CTRL2       8'h62
-//`define ANACTRL_MPLL_CTRL3       8'h63
-//`define ANACTRL_MPLL_CTRL4       8'h64
-//`define ANACTRL_MPLL_CTRL5       8'h65
-//`define ANACTRL_MPLL_CTRL6       8'h66
-//`define ANACTRL_MPLL_CTRL7       8'h67
-//`define ANACTRL_MPLL_CTRL8       8'h68
-//`define ANACTRL_MPLL_STS         8'h69
-//`define ANACTRL_HDMIPLL_CTRL0    8'h70
-//`define ANACTRL_HDMIPLL_CTRL1    8'h71
-//`define ANACTRL_HDMIPLL_CTRL2    8'h72
-//`define ANACTRL_HDMIPLL_CTRL3    8'h73
-//`define ANACTRL_HDMIPLL_CTRL4    8'h74
-//`define ANACTRL_HDMIPLL_CTRL5    8'h75
-//`define ANACTRL_HDMIPLL_CTRL6    8'h76
-//`define ANACTRL_HDMIPLL_STS      8'h77
-//`define ANACTRL_HDMIPLL_VLOCK    8'h79
-//`define ANACTRL_HDMIPHY_CTRL0    8'h80
-//`define ANACTRL_HDMIPHY_CTRL1    8'h81
-//`define ANACTRL_HDMIPHY_CTRL2    8'h82
-//`define ANACTRL_HDMIPHY_CTRL3    8'h83
-//`define ANACTRL_HDMIPHY_CTRL4    8'h84
-//`define ANACTRL_HDMIPHY_CTRL5    8'h85
-//`define ANACTRL_HDMIPHY_STS      8'h86
-#define P_ANACTRL_DADC_CNTL                        (volatile uint32_t *)0xfe008240
-#define P_ANACTRL_DADC_CNTL2                       (volatile uint32_t *)0xfe008244
-#define P_ANACTRL_DADC_CNTL3                       (volatile uint32_t *)0xfe008248
-#define P_ANACTRL_DADC_CNTL4                       (volatile uint32_t *)0xfe00824c
-#define P_ANACTRL_S2_DADC_CNTL                     (volatile uint32_t *)0xfe008250
-#define P_ANACTRL_S2_DADC_CNTL2                    (volatile uint32_t *)0xfe008254
-#define P_ANACTRL_DADC_RDBK0_I                     (volatile uint32_t *)0xfe008258
-#define P_ANACTRL_ADC_PLL_CNTL                     (volatile uint32_t *)0xfe00825c
-#define P_ANACTRL_ADC_PLL_CNTL1                    (volatile uint32_t *)0xfe008260
-#define P_ANACTRL_ADC_PLL_CNTL2                    (volatile uint32_t *)0xfe008264
-//`define ANACTRL_ADC_PLL_CNTL3    8'h9a
-//`define ANACTRL_ADC_PLL_CNTL4    8'h9b
-//`define ANACTRL_ADC_PLL_CNTL5    8'h9c
-//`define ANACTRL_ADC_PLL_CNTL6    8'h9d
-#define P_ANACTRL_ADC_PLL_STS                      (volatile uint32_t *)0xfe008278
-#define P_ANACTRL_CVBS_DETECT_CNTL                 (volatile uint32_t *)0xfe00827c
-#define P_ANACTRL_HDMIRX_AUD_PLL_CNTL              (volatile uint32_t *)0xfe008280
-#define P_ANACTRL_HDMIRX_AUD_PLL_CNTL2             (volatile uint32_t *)0xfe008284
-#define P_ANACTRL_HDMIRX_AUD_PLL_CNTL3             (volatile uint32_t *)0xfe008288
-#define P_ANACTRL_HDMIRX_AUD_PLL_STS               (volatile uint32_t *)0xfe00828c
-#define P_ANACTRL_HDMIRX_AUD_PLL4X_SCAN_CNTL       (volatile uint32_t *)0xfe008290
-//`define ANACTRL_MIPICSI_CTRL0    8'h90
-//`define ANACTRL_MIPICSI_CTRL1    8'h91
-//`define ANACTRL_MIPICSI_CTRL2    8'h92
-//`define ANACTRL_MIPICSI_CTRL3    8'h93
-//`define ANACTRL_MIPICSI_CTRL4    8'h94
-//`define ANACTRL_MIPICSI_CTRL5    8'h95
+#define P_ANACTRL_GP1PLL_CTRL0                     (volatile uint32_t *)0xfe0080c0
+#define P_ANACTRL_GP1PLL_CTRL1                     (volatile uint32_t *)0xfe0080c4
+#define P_ANACTRL_GP1PLL_CTRL2                     (volatile uint32_t *)0xfe0080c8
+#define P_ANACTRL_GP1PLL_CTRL3                     (volatile uint32_t *)0xfe0080cc
+//`define ANACTRL_GP1PLL_CTRL4    10'h34
+//`define ANACTRL_GP1PLL_CTRL5    10'h35
+//`define ANACTRL_GP1PLL_CTRL6    10'h36
+#define P_ANACTRL_GP1PLL_STS                       (volatile uint32_t *)0xfe0080dc
+#define P_ANACTRL_GP2PLL_CTRL0                     (volatile uint32_t *)0xfe008100
+#define P_ANACTRL_GP2PLL_CTRL1                     (volatile uint32_t *)0xfe008104
+#define P_ANACTRL_GP2PLL_CTRL2                     (volatile uint32_t *)0xfe008108
+#define P_ANACTRL_GP2PLL_CTRL3                     (volatile uint32_t *)0xfe00810c
+//`define ANACTRL_GP2PLL_CTRL4    10'h44
+//`define ANACTRL_GP2PLL_CTRL5    10'h45
+//`define ANACTRL_GP2PLL_CTRL6    10'h46
+#define P_ANACTRL_GP2PLL_STS                       (volatile uint32_t *)0xfe00811c
+#define P_ANACTRL_HIFIPLL_CTRL0                    (volatile uint32_t *)0xfe008140
+#define P_ANACTRL_HIFIPLL_CTRL1                    (volatile uint32_t *)0xfe008144
+#define P_ANACTRL_HIFIPLL_CTRL2                    (volatile uint32_t *)0xfe008148
+#define P_ANACTRL_HIFIPLL_CTRL3                    (volatile uint32_t *)0xfe00814c
+//`define ANACTRL_HIFIPLL_CTRL4    10'h54
+//`define ANACTRL_HIFIPLL_CTRL5    10'h55
+//`define ANACTRL_HIFIPLL_CTRL6    10'h56
+#define P_ANACTRL_HIFIPLL_STS                      (volatile uint32_t *)0xfe00815c
+#define P_ANACTRL_HIFI1PLL_CTRL0                   (volatile uint32_t *)0xfe008180
+#define P_ANACTRL_HIFI1PLL_CTRL1                   (volatile uint32_t *)0xfe008184
+#define P_ANACTRL_HIFI1PLL_CTRL2                   (volatile uint32_t *)0xfe008188
+#define P_ANACTRL_HIFI1PLL_CTRL3                   (volatile uint32_t *)0xfe00818c
+//`define ANACTRL_HIFI1PLL_CTRL4    10'h64
+//`define ANACTRL_HIFI1PLL_CTRL5    10'h65
+//`define ANACTRL_HIFI1PLL_CTRL6    10'h66
+#define P_ANACTRL_HIFI1PLL_STS                     (volatile uint32_t *)0xfe00819c
+//`define ANACTRL_USBPLL_CTRL0   10'h50
+//`define ANACTRL_USBPLL_CTRL1   10'h51
+//`define ANACTRL_USBPLL_CTRL2   10'h52
+//`define ANACTRL_USBPLL_CTRL3   10'h53
+//`define ANACTRL_USBPLL_STS     10'h54
+//`define ANACTRL_PCIEPLL_CTRL0    10'h50
+//`define ANACTRL_PCIEPLL_CTRL1    10'h51
+//`define ANACTRL_PCIEPLL_CTRL2    10'h52
+//`define ANACTRL_PCIEPLL_CTRL3    10'h53
+//`define ANACTRL_PCIEPLL_CTRL4    10'h54
+//`define ANACTRL_PCIEPLL_CTRL5    10'h55
+//`define ANACTRL_PCIEPLL_STS      10'h56
+#define P_ANACTRL_ADC_PLL_CNTL                     (volatile uint32_t *)0xfe0081c0
+#define P_ANACTRL_ADC_PLL_CNTL1                    (volatile uint32_t *)0xfe0081c4
+#define P_ANACTRL_ADC_PLL_CNTL2                    (volatile uint32_t *)0xfe0081c8
+//`define ANACTRL_ADC_PLL_CNTL3    10'h73
+//`define ANACTRL_ADC_PLL_CNTL4    10'h74
+//`define ANACTRL_ADC_PLL_CNTL5    10'h75
+//`define ANACTRL_ADC_PLL_CNTL6    10'h76
+#define P_ANACTRL_ADC_PLL_STS                      (volatile uint32_t *)0xfe0081dc
+#define P_ANACTRL_HDMIRX_AUD_PLL_CNTL              (volatile uint32_t *)0xfe008200
+#define P_ANACTRL_HDMIRX_AUD_PLL_CNTL2             (volatile uint32_t *)0xfe008204
+#define P_ANACTRL_HDMIRX_AUD_PLL_CNTL3             (volatile uint32_t *)0xfe008208
+#define P_ANACTRL_HDMIRX_AUD_PLL_STS               (volatile uint32_t *)0xfe00820c
+#define P_ANACTRL_HDMIRX_AUD_PLL4X_SCAN_CNTL       (volatile uint32_t *)0xfe008210
+#define P_ANACTRL_DADC_CNTL                        (volatile uint32_t *)0xfe008640
+#define P_ANACTRL_DADC_CNTL2                       (volatile uint32_t *)0xfe008644
+#define P_ANACTRL_DADC_CNTL3                       (volatile uint32_t *)0xfe008648
+#define P_ANACTRL_DADC_CNTL4                       (volatile uint32_t *)0xfe00864c
+#define P_ANACTRL_S2_DADC_CNTL                     (volatile uint32_t *)0xfe008650
+#define P_ANACTRL_S2_DADC_CNTL2                    (volatile uint32_t *)0xfe008654
+#define P_ANACTRL_DADC_RDBK0_I                     (volatile uint32_t *)0xfe008658
+#define P_ANACTRL_CVBS_DETECT_CNTL                 (volatile uint32_t *)0xfe00867c
+//`define ANACTRL_MIPICSI_CTRL0    10'h90
+//`define ANACTRL_MIPICSI_CTRL1    10'h91
+//`define ANACTRL_MIPICSI_CTRL2    10'h92
+//`define ANACTRL_MIPICSI_CTRL3    10'h93
+//`define ANACTRL_MIPICSI_CTRL4    10'h94
+//`define ANACTRL_MIPICSI_CTRL5    10'h95
 //
-//`define ANACTRL_MIPIDSI_CTRL0    8'hA0
-//`define ANACTRL_MIPIDSI_CTRL1    8'hA1
-//`define ANACTRL_MIPIDSI_CTRL2    8'hA2
-//`define ANACTRL_MIPIDSI_STS      8'hA3
-#define P_ANACTRL_MISC_PZQ_CTRL                    (volatile uint32_t *)0xfe008298
-#define P_ANACTRL_VDAC_CTRL0                       (volatile uint32_t *)0xfe0082c0
-#define P_ANACTRL_VDAC_CTRL1                       (volatile uint32_t *)0xfe0082c4
-#define P_ANACTRL_POR_CTRL                         (volatile uint32_t *)0xfe0082d8
-#define P_ANACTRL_LOCK_BIT                         (volatile uint32_t *)0xfe0082e0
-#define P_ANACTRL_PROT_BIT                         (volatile uint32_t *)0xfe0082e4
-//`define ANACTRL_MCLK_PLL_CNTL0   8'hC0
-//`define ANACTRL_MCLK_PLL_CNTL1   8'hC1
-//`define ANACTRL_MCLK_PLL_CNTL2   8'hC2
-//`define ANACTRL_MCLK_PLL_CNTL3   8'hC3
-//`define ANACTRL_MCLK_PLL_CNTL4   8'hC4
-//`define ANACTRL_MCLK_PLL_STS     8'hC5
-//`define ANACTRL_DIF_PHY_CNTL17    8'hd8
-//`define ANACTRL_DIF_PHY_CNTL18    8'hd9
-//`define ANACTRL_DIF_PHY_CNTL19    8'hda
-//`define ANACTRL_DIF_PHY_CNTL20    8'hdb
-//`define ANACTRL_DIF_PHY_CNTL21    8'hdc
-//`define ANACTRL_TCON_PLL1_CNTL0   8'he5
-//`define ANACTRL_TCON_PLL1_CNTL1   8'he6
-//`define ANACTRL_TCON_PLL1_CNTL2   8'he7
-//`define ANACTRL_TCON_PLL1_CNTL3   8'he8
-//`define ANACTRL_TCON_PLL1_CNTL4   8'he9
-//`define ANACTRL_TCON_PLL2_CNTL0   8'hea
-//`define ANACTRL_TCON_PLL2_CNTL1   8'heb
-//`define ANACTRL_TCON_PLL2_CNTL2   8'hec
-//`define ANACTRL_TCON_PLL2_CNTL3   8'hed
-//`define ANACTRL_TCON_PLL2_CNTL4   8'hee
+//`define ANACTRL_MIPIDSI_CTRL0    10'hA0
+//`define ANACTRL_MIPIDSI_CTRL1    10'hA1
+//`define ANACTRL_MIPIDSI_CTRL2    10'hA2
+//`define ANACTRL_MIPIDSI_STS      10'hA3
+#define P_ANACTRL_MISC_PZQ_CTRL                    (volatile uint32_t *)0xfe008698
+#define P_ANACTRL_VDAC_CTRL0                       (volatile uint32_t *)0xfe0086c0
+#define P_ANACTRL_VDAC_CTRL1                       (volatile uint32_t *)0xfe0086c4
+#define P_ANACTRL_POR_CTRL                         (volatile uint32_t *)0xfe0086d8
+#define P_ANACTRL_LOCK_BIT                         (volatile uint32_t *)0xfe0086e0
+#define P_ANACTRL_PROT_BIT                         (volatile uint32_t *)0xfe0086e4
 //========================================================================
 //  VX1_LVDS_CTRL - Registers
 //========================================================================
@@ -3784,6 +3793,7 @@
 #define P_EE_AUDIO_SPDIFOUT_GAIN3                  (volatile uint32_t *)0xfe3304d4
 #define P_EE_AUDIO_SPDIFOUT_GAIN_EN                (volatile uint32_t *)0xfe3304d8
 #define P_EE_AUDIO_SPDIFOUT_GAIN_CTRL              (volatile uint32_t *)0xfe3304dc
+#define P_EE_AUDIO_SPDIFOUT_CTRL2                  (volatile uint32_t *)0xfe3304e0
 #define P_EE_AUDIO_TDMOUT_A_CTRL0                  (volatile uint32_t *)0xfe330500
 #define P_EE_AUDIO_TDMOUT_A_CTRL1                  (volatile uint32_t *)0xfe330504
 #define P_EE_AUDIO_TDMOUT_A_SWAP0                  (volatile uint32_t *)0xfe330508
@@ -3887,6 +3897,7 @@
 #define P_EE_AUDIO_SPDIFOUT_B_GAIN3                (volatile uint32_t *)0xfe3306d4
 #define P_EE_AUDIO_SPDIFOUT_B_GAIN_EN              (volatile uint32_t *)0xfe3306d8
 #define P_EE_AUDIO_SPDIFOUT_B_GAIN_CTRL            (volatile uint32_t *)0xfe3306dc
+#define P_EE_AUDIO_SPDIFOUT_B_CTRL2                (volatile uint32_t *)0xfe3306e0
 #define P_EE_AUDIO_SPDIFOUT_MUX                    (volatile uint32_t *)0xfe3306e8
 #define P_EE_AUDIO_TORAM_CTRL0                     (volatile uint32_t *)0xfe330700
 #define P_EE_AUDIO_TORAM_CTRL1                     (volatile uint32_t *)0xfe330704
@@ -5460,7 +5471,8 @@
 //Bit 28,    reg_hold_time_en       unsigned, RW, default = 0,hold min time enable
 //Bit 27,    reg_hold_soft_clr_en   unsigned, RW, default = 0,0 auto clear hold at next valid 1 clear hold with reg_mute_hold_clr
 //Bit 26:24, reg_hold_time_tick_sel unsigned, RW, default = 0,hold min time tick select
-//Bit 23:0,  reg_hold_min_time      unsigned, RW, default = 0,hold min time
+//Bit 23,    reg_dmac_prbs_enable   unsigned, RW, default = 0,prbs enable
+//Bit 22:0,  reg_hold_min_time      unsigned, RW, default = 0,hold min time
 #define P_EARCTX_FE_STAT0                          (volatile uint32_t *)0xfe33346c
 //Bit 31:0,  ro_fe_stat0          unsigned, RW, default = 0,
 #define P_EARCTX_SPDIFOUT_STAT                     (volatile uint32_t *)0xfe333470
@@ -9673,10 +9685,13 @@
 #define P_IOTM_ARB_QOS_WEIGHT                      (volatile uint32_t *)0xfe80707c
 #define P_IOTM_CTRL_MODE                           (volatile uint32_t *)0xfe807080
 #define P_IOTM_AXI_ADDR                            (volatile uint32_t *)0xfe807084
- //`define    IOTM_REG_LOCKED            12'h22
 #define P_IOTM_AXI_SIZE                            (volatile uint32_t *)0xfe807088
 #define P_IOTM_FAIL_READ_DATA                      (volatile uint32_t *)0xfe80708c
 #define P_IOTM_WTDRST_MAGIC_DATA                   (volatile uint32_t *)0xfe807090
+#define P_IOTM_SW_DEBUG0                           (volatile uint32_t *)0xfe807094
+#define P_IOTM_SW_DEBUG1                           (volatile uint32_t *)0xfe807098
+#define P_IOTM_SW_DEBUG2                           (volatile uint32_t *)0xfe80709c
+#define P_IOTM_SW_DEBUG3                           (volatile uint32_t *)0xfe8070a0
 #define P_IOTM_IDENTIFIER_CIDR0                    (volatile uint32_t *)0xfe807ff0
 #define P_IOTM_IDENTIFIER_CIDR1                    (volatile uint32_t *)0xfe807ff4
 #define P_IOTM_IDENTIFIER_CIDR2                    (volatile uint32_t *)0xfe807ff8
@@ -9705,18 +9720,20 @@
 // synopsys translate_off
 // synopsys translate_on
 //===========================================================================
+// -----------------------------------------------
+// REG_BASE:  RDMA_VCBUS_BASE = 0x11
+// -----------------------------------------------
 //===========================================================================
 //
 // Reading file:  ./rdma_regs.h
 //
 //===========================================================================
-// RDMA registers 0x00 - 0xff
+// RDMA registers 0x00 - 0xbf
 //===========================================================================
 //==========================================ctrl regs==========================================
-#define P_RDMA_CTRL                                (volatile uint32_t *)0x3faffc00000
-//Bit 31:24     ctrl_clr_rdma_done_int                  //unsigned, WO, default = 0, clear int. Write 1 to reset rdma_int level to 0. No need to clear this bit.
-//Bit 23        ctrl_clr_err                            //unsigned, WO, default = 0, clear RDMA err
-//Bit 22:12     reserved
+#define P_RDMA_CTRL                                (volatile uint32_t *)0xff804400
+//Bit 31:16     ctrl_clr_rdma_done_int                  //unsigned, WO, default = 0, clear int. Write 1 to reset rdma_int level to 0. No need to clear this bit.
+//Bit 15        ctrl_clr_err                            //unsigned, WO, default = 0, clear rdma err
 //Bit 11:10     ctrl_ram_wr_burst_size                  //unsigned, RW, default = 0
 //Bit 9:8       ctrl_ram_rd_burst_size                  //unsigned, RW, default = 0
 //Bit 7         ctrl_ddr_wr_urgent                      //unsigned, RW, default = 0
@@ -9725,30 +9742,33 @@
 //Bit 3:2       ctrl_ahb_rd_burst_size                  //unsigned, RW, default = 0, ABH read request burst size, 0:16 1:24: 2:32 3:48
 //Bit 1         ctrl_sw_reset                           //unsigned, RW, default = 0, 1=Reset RDMA logic except register
 //Bit 0         ctrl_free_clk_enable                    //unsigned, RW, default = 0, Enable clock gating. 1=No clock gating, enable free clock
-#define P_RDMA_SRAM_CNTL                           (volatile uint32_t *)0x3faffc00004
+#define P_RDMA_SRAM_CNTL                           (volatile uint32_t *)0xff804404
 //Bit 31:18     reserved
 //Bit 17        ram_incr_mode                           //unsigned, RW, default = 0, increase mode, 0=SRAM address increment after RDMA_SRAM_REGDATA; 1=SRAM address increment after RDMA_SRAM_REGADDR
 //Bit 16        ram_wr_int                              //unsigned, RW, default = 0, rd/wr mode, 0=Write; 1=Read
 //Bit 15:10     reserved
 //Bit 9:0       ram_addr_int                            //unsigned, RW, default = 0, init sram addr
-#define P_RDMA_SRAM_REGADDR                        (volatile uint32_t *)0x3faffc00008
+#define P_RDMA_SRAM_REGADDR                        (volatile uint32_t *)0xff804408
 //Bit 31:16     reserved
 //Bit 15:0      ram_regaddr                             //unsigned, RW, default = 0, reg addr which write to sram or read from sram
-#define P_RDMA_SRAM_REGDATA                        (volatile uint32_t *)0x3faffc0000c
+#define P_RDMA_SRAM_REGDATA                        (volatile uint32_t *)0xff80440c
 //Bit 31:0      ram_regdata                             //unsigned, RW, default = 0, reg data which write to sram or read from sram
-#define P_RDMA_STATUS                              (volatile uint32_t *)0x3faffc00010
-//Bit 31:24     rdma_done_flag                          //unsigned, RO, default = 0
-//Bit 23        reserved
-//Bit 22        err_axi_wrfifo_undflow                  //unsigned, RO, default = 0
-//Bit 21        err_axi_wrfifo_ovrflow                  //unsigned, RO, default = 0
-//Bit 20        err_axi_rdfifo_ovrflow                  //unsigned, RO, default = 0
-//Bit 19:28     axi_w_st                                //unsigned, RO, default = 0
-//Bit 17:16     axi_aw_st                               //unsigned, RO, default = 0
-//Bit 15:14     axi_ar_st                               //unsigned, RO, default = 0
-//Bit 13:11     rdma_id_axi                             //unsigned, RO, default = 0, axi RDMA channel id
-//Bit 10:8      rdma_id_pipe                            //unsigned, RO, default = 0, sram RDMA channel id
-//Bit 7 :0      req_latch                               //unsigned, RO, default = 0, req_latch. Requests that are yet to be serviced. E.g. 0000=No request; 0001=Req 0 waiting; 1100=Req 2 and 3 waiting.
-#define P_RDMA_STATUS2                             (volatile uint32_t *)0x3faffc00018
+#define P_RDMA_STATUS                              (volatile uint32_t *)0xff804410
+//Bit 31:30     reserved
+//Bit 29:28     axi_w_st                                //unsigned, RO, default = 0
+//Bit 27:26     axi_aw_st                               //unsigned, RO, default = 0
+//Bit 25:24     axi_ar_st                               //unsigned, RO, default = 0
+//Bit 23:20     rdma_id_axi                             //unsigned, RO, default = 0, axi rdma channel id
+//Bit 19:16     rdma_id_pipe                            //unsigned, RO, default = 0, sram rdma channel id
+//Bit 15:0      req_latch                               //unsigned, RO, default = 0, req_latch. Requests that are yet to be serviced. E.g. 0000=No request; 0001=Req 0 waiting; 1100=Req 2 and 3 waiting.
+#define P_RDMA_STATUS1                             (volatile uint32_t *)0xff804414
+//Bit 31:20     reserved
+//Bit 19:4      rdma_done_flag                          //unsigned, RO, default = 0
+//Bit 3         reserved
+//Bit 2         err_axi_wrfifo_underflow                //unsigned, RO, default = 0
+//Bit 1         err_axi_wrfifo_ovrflow                  //unsigned, RO, default = 0
+//Bit 0         err_axi_rdfifo_ovrflow                  //unsigned, RO, default = 0
+#define P_RDMA_STATUS2                             (volatile uint32_t *)0xff804418
 //Bit 31:30     reserved
 //Bit 29:24     shr_wrfifo_cnt                          //unsigned, RO, default = 0
 //Bit 23:22     reserved
@@ -9757,31 +9777,31 @@
 //Bit 13:8      axi_wrfifo_room                         //unsigned, RO, default = 0
 //Bit 7:6       reserved
 //Bit 5:0       axi_rdfifo_room                         //unsigned, RO, default = 0
-#define P_RDMA_STATUS3                             (volatile uint32_t *)0x3faffc0001c
-//Bit 31:29     reserved
-//Bit 28:27     ram_req_st                              //unsigned, RO, default = 0
-//Bit 26:24     rdma_id_ram                             //unsigned, RO, default = 0
+#define P_RDMA_STATUS3                             (volatile uint32_t *)0xff80441c
+//Bit 31:30     reserved
+//Bit 29:28     ram_req_st                              //unsigned, RO, default = 0
+//Bit 27:24     rdma_id_ram                             //unsigned, RO, default = 0
 //Bit 23:8      axi_b_pending                           //unsigned, RO, default = 0
 //Bit 7:0       axi_aw_pending                          //unsigned, RO, default = 0
 //==========================================man regs==========================================
-#define P_RDMA_ACCESS_MAN                          (volatile uint32_t *)0x3faffc00040
+#define P_RDMA_ACCESS_MAN                          (volatile uint32_t *)0xff804440
 //Bit 31:4      reserved
 //Bit 3         ctrl_buf_sel_man                        //unsigned, RW, default = 0, 0:select ddr 1:select sram
 //Bit 2         ctrl_cbus_write_man                     //unsigned, RW, default = 0, Register read/write mode for manual-start. 1=Register write; 0=Register read
 //Bit 1         ctrl_cbus_addr_incr_man                 //unsigned, RW, default = 0, 1=Incremental register access for manual-start; 0=Non-incremental (individual) register access
 //Bit 0         ctrl_start_man                          //unsigned, WO, default = 0, Write 1 to this bit to manual-start DMA. This bit always read back 0
-#define P_RDMA_AHB_START_ADDR_MAN_MSB              (volatile uint32_t *)0x3faffc00044
+#define P_RDMA_AHB_START_ADDR_MAN_MSB              (volatile uint32_t *)0xff804444
 //Bit 31:2      reserved
 //Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for manual start DMA
-#define P_RDMA_AHB_START_ADDR_MAN                  (volatile uint32_t *)0x3faffc00048
+#define P_RDMA_AHB_START_ADDR_MAN                  (volatile uint32_t *)0xff804448
 //Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for manual start DMA
-#define P_RDMA_AHB_END_ADDR_MAN_MSB                (volatile uint32_t *)0x3faffc0004c
+#define P_RDMA_AHB_END_ADDR_MAN_MSB                (volatile uint32_t *)0xff80444c
 //Bit 31:2      reserved
 //Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for manual start DMA
-#define P_RDMA_AHB_END_ADDR_MAN                    (volatile uint32_t *)0x3faffc00050
+#define P_RDMA_AHB_END_ADDR_MAN                    (volatile uint32_t *)0xff804450
 //Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for manual start DMA
 //==========================================auto regs==========================================
-#define P_RDMA_ACCESS_AUTO                         (volatile uint32_t *)0x3faffc00080
+#define P_RDMA_ACCESS_AUTO                         (volatile uint32_t *)0xff804480
 //Bit 24:8      reserved
 //Bit    7      ctrl_cbus_write_3                       //unsigned, RW, default = 0, Register read/write mode for auto-start 3. 1=Register write; 0=Register read
 //Bit    6      ctrl_cbus_write_2                       //unsigned, RW, default = 0, Register read/write mode for auto-start 2. 1=Register write; 0=Register read
@@ -9791,7 +9811,7 @@
 //Bit    2      ctrl_cbus_addr_incr_2                   //unsigned, RW, default = 0, 1=Incremental register access for auto-start 2; 0=Non-incremental (individual) register access
 //Bit    1      ctrl_cbus_addr_incr_1                   //unsigned, RW, default = 0, 1=Incremental register access for auto-start 1; 0=Non-incremental (individual) register access
 //Bit    0      reserved
-#define P_RDMA_ACCESS_AUTO2                        (volatile uint32_t *)0x3faffc00084
+#define P_RDMA_ACCESS_AUTO2                        (volatile uint32_t *)0xff804484
 //Bit 31:8      reserved
 //Bit    7      ctrl_cbus_write_7                       //unsigned, RW, default = 0, Register read/write mode for auto-start 7. 1=Register write; 0=Register read
 //Bit    6      ctrl_cbus_write_6                       //unsigned, RW, default = 0, Register read/write mode for auto-start 6. 1=Register write; 0=Register read
@@ -9801,100 +9821,743 @@
 //Bit    2      ctrl_cbus_addr_incr_6                   //unsigned, RW, default = 0, 1=Incremental register access for auto-start 6; 0=Non-incremental (individual) register access
 //Bit    1      ctrl_cbus_addr_incr_5                   //unsigned, RW, default = 0, 1=Incremental register access for auto-start 5; 0=Non-incremental (individual) register access
 //Bit    0      ctrl_cbus_addr_incr_4                   //unsigned, RW, default = 0, 1=Incremental register access for auto-start 4; 0=Non-incremental (individual) register access
-#define P_RDMA_ACCESS_AUTO4                        (volatile uint32_t *)0x3faffc0008c
-//Bit 31:8   reserved
-//Bit 7      ctrl_buf_sel_7                             //unsigned, RW, default = 0
-//Bit 6      ctrl_buf_sel_6                             //unsigned, RW, default = 0
-//Bit 5      ctrl_buf_sel_5                             //unsigned, RW, default = 0
-//Bit 4      ctrl_buf_sel_4                             //unsigned, RW, default = 0
-//Bit 3      ctrl_buf_sel_3                             //unsigned, RW, default = 0
-//Bit 2      ctrl_buf_sel_2                             //unsigned, RW, default = 0
-//Bit 1      ctrl_buf_sel_1                             //unsigned, RW, default = 0
+#define P_RDMA_ACCESS_AUTO3                        (volatile uint32_t *)0xff804488
+//Bit   31:16   reserved
+//Bit   15      ctrl_cbus_write_15                      //unsigned, RW, default = 0, Register read/write mode for auto-start 15. 1=Register write; 0=Register read
+//Bit   14      ctrl_cbus_write_14                      //unsigned, RW, default = 0, Register read/write mode for auto-start 14. 1=Register write; 0=Register read
+//Bit   13      ctrl_cbus_write_13                      //unsigned, RW, default = 0, Register read/write mode for auto-start 13. 1=Register write; 0=Register read
+//Bit   12      ctrl_cbus_write_12                      //unsigned, RW, default = 0, Register read/write mode for auto-start 12. 1=Register write; 0=Register read
+//Bit   11      ctrl_cbus_write_11                      //unsigned, RW, default = 0, Register read/write mode for auto-start 11. 1=Register write; 0=Register read
+//Bit   10      ctrl_cbus_write_10                      //unsigned, RW, default = 0, Register read/write mode for auto-start 10. 1=Register write; 0=Register read
+//Bit    9      ctrl_cbus_write_9                       //unsigned, RW, default = 0, Register read/write mode for auto-start 9. 1=Register write; 0=Register read
+//Bit    8      ctrl_cbus_write_8                       //unsigned, RW, default = 0, Register read/write mode for auto-start 8. 1=Register write; 0=Register read
+//Bit    7      ctrl_cbus_addr_incr_15                  //unsigned, RW, default = 0, 1=Incremental register access for auto-start 15; 0=Non-incremental (individual) register access
+//Bit    6      ctrl_cbus_addr_incr_14                  //unsigned, RW, default = 0, 1=Incremental register access for auto-start 14; 0=Non-incremental (individual) register access
+//Bit    5      ctrl_cbus_addr_incr_13                  //unsigned, RW, default = 0, 1=Incremental register access for auto-start 13; 0=Non-incremental (individual) register access
+//Bit    4      ctrl_cbus_addr_incr_12                  //unsigned, RW, default = 0, 1=Incremental register access for auto-start 12; 0=Non-incremental (individual) register access
+//Bit    3      ctrl_cbus_addr_incr_11                  //unsigned, RW, default = 0, 1=Incremental register access for auto-start 11; 0=Non-incremental (individual) register access
+//Bit    2      ctrl_cbus_addr_incr_10                  //unsigned, RW, default = 0, 1=Incremental register access for auto-start 10; 0=Non-incremental (individual) register access
+//Bit    1      ctrl_cbus_addr_incr_9                   //unsigned, RW, default = 0, 1=Incremental register access for auto-start 9; 0=Non-incremental (individual) register access
+//Bit    0      ctrl_cbus_addr_incr_8                   //unsigned, RW, default = 0, 1=Incremental register access for auto-start 8; 0=Non-incremental (individual) register access
+#define P_RDMA_ACCESS_AUTO4                        (volatile uint32_t *)0xff80448c
+//Bit 31:16  reserved
+//Bit 15     ctrl_buf_sel_15                     //unsigned, RW, default = 0
+//Bit 14     ctrl_buf_sel_14                     //unsigned, RW, default = 0
+//Bit 13     ctrl_buf_sel_13                     //unsigned, RW, default = 0
+//Bit 12     ctrl_buf_sel_12                     //unsigned, RW, default = 0
+//Bit 11     ctrl_buf_sel_11                     //unsigned, RW, default = 0
+//Bit 10     ctrl_buf_sel_10                     //unsigned, RW, default = 0
+//Bit 9      ctrl_buf_sel_9                      //unsigned, RW, default = 0
+//Bit 8      ctrl_buf_sel_8                      //unsigned, RW, default = 0
+//Bit 7      ctrl_buf_sel_7                      //unsigned, RW, default = 0
+//Bit 6      ctrl_buf_sel_6                      //unsigned, RW, default = 0
+//Bit 5      ctrl_buf_sel_5                      //unsigned, RW, default = 0
+//Bit 4      ctrl_buf_sel_4                      //unsigned, RW, default = 0
+//Bit 3      ctrl_buf_sel_3                      //unsigned, RW, default = 0
+//Bit 2      ctrl_buf_sel_2                      //unsigned, RW, default = 0
+//Bit 1      ctrl_buf_sel_1                      //unsigned, RW, default = 0
 //Bit 0      reserved
-#define P_RDMA_AUTO_SRC1_SEL                       (volatile uint32_t *)0x3faffc00090
+#define P_RDMA_AUTO_SRC1_SEL                       (volatile uint32_t *)0xff804490
 //Bit 31:0      ctrl_enable_int_1                       //unsigned, RW, default = 0
-#define P_RDMA_AHB_START_ADDR_1_MSB                (volatile uint32_t *)0x3faffc00094
+#define P_RDMA_AHB_START_ADDR_1_MSB                (volatile uint32_t *)0xff804494
 //Bit 31:2      reserved
 //Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 1
-#define P_RDMA_AHB_START_ADDR_1                    (volatile uint32_t *)0x3faffc00098
+#define P_RDMA_AHB_START_ADDR_1                    (volatile uint32_t *)0xff804498
 //Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 1
-#define P_RDMA_AHB_END_ADDR_1_MSB                  (volatile uint32_t *)0x3faffc0009c
+#define P_RDMA_AHB_END_ADDR_1_MSB                  (volatile uint32_t *)0xff80449c
 //Bit 31:2      reserved
 //Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 1
-#define P_RDMA_AHB_END_ADDR_1                      (volatile uint32_t *)0x3faffc000a0
+#define P_RDMA_AHB_END_ADDR_1                      (volatile uint32_t *)0xff8044a0
 //Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 1
-#define P_RDMA_AUTO_SRC2_SEL                       (volatile uint32_t *)0x3faffc000a4
+#define P_RDMA_AUTO_SRC2_SEL                       (volatile uint32_t *)0xff8044a4
 //Bit 31:0      ctrl_enable_int_2                       //unsigned, RW, default = 0
-#define P_RDMA_AHB_START_ADDR_2_MSB                (volatile uint32_t *)0x3faffc000a8
+#define P_RDMA_AHB_START_ADDR_2_MSB                (volatile uint32_t *)0xff8044a8
 //Bit 31:2      reserved
 //Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 2
-#define P_RDMA_AHB_START_ADDR_2                    (volatile uint32_t *)0x3faffc000ac
+#define P_RDMA_AHB_START_ADDR_2                    (volatile uint32_t *)0xff8044ac
 //Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 2
-#define P_RDMA_AHB_END_ADDR_2_MSB                  (volatile uint32_t *)0x3faffc000b0
+#define P_RDMA_AHB_END_ADDR_2_MSB                  (volatile uint32_t *)0xff8044b0
 //Bit 31:2      reserved
 //Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 2
-#define P_RDMA_AHB_END_ADDR_2                      (volatile uint32_t *)0x3faffc000b4
+#define P_RDMA_AHB_END_ADDR_2                      (volatile uint32_t *)0xff8044b4
 //Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 2
-#define P_RDMA_AUTO_SRC3_SEL                       (volatile uint32_t *)0x3faffc000b8
+#define P_RDMA_AUTO_SRC3_SEL                       (volatile uint32_t *)0xff8044b8
 //Bit 31:0      ctrl_enable_int_3                       //unsigned, RW, default = 0
-#define P_RDMA_AHB_START_ADDR_3_MSB                (volatile uint32_t *)0x3faffc000bc
+#define P_RDMA_AHB_START_ADDR_3_MSB                (volatile uint32_t *)0xff8044bc
 //Bit 31:2      reserved
 //Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 3
-#define P_RDMA_AHB_START_ADDR_3                    (volatile uint32_t *)0x3faffc000c0
+#define P_RDMA_AHB_START_ADDR_3                    (volatile uint32_t *)0xff8044c0
 //Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 3
-#define P_RDMA_AHB_END_ADDR_3_MSB                  (volatile uint32_t *)0x3faffc000c4
+#define P_RDMA_AHB_END_ADDR_3_MSB                  (volatile uint32_t *)0xff8044c4
 //Bit 31:2      reserved
 //Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 3
-#define P_RDMA_AHB_END_ADDR_3                      (volatile uint32_t *)0x3faffc000c8
+#define P_RDMA_AHB_END_ADDR_3                      (volatile uint32_t *)0xff8044c8
 //Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 3
-#define P_RDMA_AUTO_SRC4_SEL                       (volatile uint32_t *)0x3faffc000cc
+#define P_RDMA_AUTO_SRC4_SEL                       (volatile uint32_t *)0xff8044cc
 //Bit 31:0      ctrl_enable_int_4                       //unsigned, RW, default = 0
-#define P_RDMA_AHB_START_ADDR_4_MSB                (volatile uint32_t *)0x3faffc000d0
+#define P_RDMA_AHB_START_ADDR_4_MSB                (volatile uint32_t *)0xff8044d0
 //Bit 31:2      reserved
 //Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 4
-#define P_RDMA_AHB_START_ADDR_4                    (volatile uint32_t *)0x3faffc000d4
+#define P_RDMA_AHB_START_ADDR_4                    (volatile uint32_t *)0xff8044d4
 //Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 4
-#define P_RDMA_AHB_END_ADDR_4_MSB                  (volatile uint32_t *)0x3faffc000d8
+#define P_RDMA_AHB_END_ADDR_4_MSB                  (volatile uint32_t *)0xff8044d8
 //Bit 31:2      reserved
 //Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 4
-#define P_RDMA_AHB_END_ADDR_4                      (volatile uint32_t *)0x3faffc000dc
+#define P_RDMA_AHB_END_ADDR_4                      (volatile uint32_t *)0xff8044dc
 //Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 4
-#define P_RDMA_AUTO_SRC5_SEL                       (volatile uint32_t *)0x3faffc000e0
+#define P_RDMA_AUTO_SRC5_SEL                       (volatile uint32_t *)0xff8044e0
 //Bit 31:0      ctrl_enable_int_5                       //unsigned, RW, default = 0
-#define P_RDMA_AHB_START_ADDR_5_MSB                (volatile uint32_t *)0x3faffc000e4
+#define P_RDMA_AHB_START_ADDR_5_MSB                (volatile uint32_t *)0xff8044e4
 //Bit 31:2      reserved
 //Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 5
-#define P_RDMA_AHB_START_ADDR_5                    (volatile uint32_t *)0x3faffc000e8
+#define P_RDMA_AHB_START_ADDR_5                    (volatile uint32_t *)0xff8044e8
 //Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 5
-#define P_RDMA_AHB_END_ADDR_5_MSB                  (volatile uint32_t *)0x3faffc000ec
+#define P_RDMA_AHB_END_ADDR_5_MSB                  (volatile uint32_t *)0xff8044ec
 //Bit 31:2      reserved
 //Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 5
-#define P_RDMA_AHB_END_ADDR_5                      (volatile uint32_t *)0x3faffc000f0
+#define P_RDMA_AHB_END_ADDR_5                      (volatile uint32_t *)0xff8044f0
 //Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 5
-#define P_RDMA_AUTO_SRC6_SEL                       (volatile uint32_t *)0x3faffc000f4
+#define P_RDMA_AUTO_SRC6_SEL                       (volatile uint32_t *)0xff8044f4
 //Bit 31:0      ctrl_enable_int_6                       //unsigned, RW, default = 0
-#define P_RDMA_AHB_START_ADDR_6_MSB                (volatile uint32_t *)0x3faffc000f8
+#define P_RDMA_AHB_START_ADDR_6_MSB                (volatile uint32_t *)0xff8044f8
 //Bit 31:2      reserved
 //Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 6
-#define P_RDMA_AHB_START_ADDR_6                    (volatile uint32_t *)0x3faffc000fc
+#define P_RDMA_AHB_START_ADDR_6                    (volatile uint32_t *)0xff8044fc
 //Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 6
-#define P_RDMA_AHB_END_ADDR_6_MSB                  (volatile uint32_t *)0x3faffc00100
+#define P_RDMA_AHB_END_ADDR_6_MSB                  (volatile uint32_t *)0xff804500
 //Bit 31:2      reserved
 //Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 6
-#define P_RDMA_AHB_END_ADDR_6                      (volatile uint32_t *)0x3faffc00104
+#define P_RDMA_AHB_END_ADDR_6                      (volatile uint32_t *)0xff804504
 //Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 6
-#define P_RDMA_AUTO_SRC7_SEL                       (volatile uint32_t *)0x3faffc00108
+#define P_RDMA_AUTO_SRC7_SEL                       (volatile uint32_t *)0xff804508
 //Bit 31:0      ctrl_enable_int_7                       //unsigned, RW, default = 0
-#define P_RDMA_AHB_START_ADDR_7_MSB                (volatile uint32_t *)0x3faffc0010c
+#define P_RDMA_AHB_START_ADDR_7_MSB                (volatile uint32_t *)0xff80450c
 //Bit 31:2      reserved
 //Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 7
-#define P_RDMA_AHB_START_ADDR_7                    (volatile uint32_t *)0x3faffc00110
+#define P_RDMA_AHB_START_ADDR_7                    (volatile uint32_t *)0xff804510
 //Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 7
-#define P_RDMA_AHB_END_ADDR_7_MSB                  (volatile uint32_t *)0x3faffc00114
+#define P_RDMA_AHB_END_ADDR_7_MSB                  (volatile uint32_t *)0xff804514
 //Bit 31:2      reserved
 //Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 7
-#define P_RDMA_AHB_END_ADDR_7                      (volatile uint32_t *)0x3faffc00118
+#define P_RDMA_AHB_END_ADDR_7                      (volatile uint32_t *)0xff804518
 //Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 7
+#define P_RDMA_AUTO_SRC8_SEL                       (volatile uint32_t *)0xff80451c
+//Bit 31:0      ctrl_enable_int_8                       //unsigned, RW, default = 0
+#define P_RDMA_AHB_START_ADDR_8_MSB                (volatile uint32_t *)0xff804520
+//Bit 31:2      reserved
+//Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 8
+#define P_RDMA_AHB_START_ADDR_8                    (volatile uint32_t *)0xff804524
+//Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 8
+#define P_RDMA_AHB_END_ADDR_8_MSB                  (volatile uint32_t *)0xff804528
+//Bit 31:2      reserved
+//Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 8
+#define P_RDMA_AHB_END_ADDR_8                      (volatile uint32_t *)0xff80452c
+//Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 8
+#define P_RDMA_AUTO_SRC9_SEL                       (volatile uint32_t *)0xff804530
+//Bit 31:0      ctrl_enable_int_9                       //unsigned, RW, default = 0
+#define P_RDMA_AHB_START_ADDR_9_MSB                (volatile uint32_t *)0xff804534
+//Bit 31:2      reserved
+//Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 9
+#define P_RDMA_AHB_START_ADDR_9                    (volatile uint32_t *)0xff804538
+//Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 9
+#define P_RDMA_AHB_END_ADDR_9_MSB                  (volatile uint32_t *)0xff80453c
+//Bit 31:2      reserved
+//Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 9
+#define P_RDMA_AHB_END_ADDR_9                      (volatile uint32_t *)0xff804540
+//Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 9
+#define P_RDMA_AUTO_SRC10_SEL                      (volatile uint32_t *)0xff804544
+//Bit 31:0      ctrl_enable_int_10                      //unsigned, RW, default = 0
+#define P_RDMA_AHB_START_ADDR_10_MSB               (volatile uint32_t *)0xff804548
+//Bit 31:2      reserved
+//Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 10
+#define P_RDMA_AHB_START_ADDR_10                   (volatile uint32_t *)0xff80454c
+//Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 10
+#define P_RDMA_AHB_END_ADDR_10_MSB                 (volatile uint32_t *)0xff804550
+//Bit 31:2      reserved
+//Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 10
+#define P_RDMA_AHB_END_ADDR_10                     (volatile uint32_t *)0xff804554
+//Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 10
+#define P_RDMA_AUTO_SRC11_SEL                      (volatile uint32_t *)0xff804558
+//Bit 31:0      ctrl_enable_int_11                      //unsigned, RW, default = 0
+#define P_RDMA_AHB_START_ADDR_11_MSB               (volatile uint32_t *)0xff80455c
+//Bit 31:2      reserved
+//Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 11
+#define P_RDMA_AHB_START_ADDR_11                   (volatile uint32_t *)0xff804560
+//Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 11
+#define P_RDMA_AHB_END_ADDR_11_MSB                 (volatile uint32_t *)0xff804564
+//Bit 31:2      reserved
+//Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 11
+#define P_RDMA_AHB_END_ADDR_11                     (volatile uint32_t *)0xff804568
+//Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 11
+#define P_RDMA_AUTO_SRC12_SEL                      (volatile uint32_t *)0xff80456c
+//Bit 31:0      ctrl_enable_int_12                      //unsigned, RW, default = 0
+#define P_RDMA_AHB_START_ADDR_12_MSB               (volatile uint32_t *)0xff804570
+//Bit 31:2      reserved
+//Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 12
+#define P_RDMA_AHB_START_ADDR_12                   (volatile uint32_t *)0xff804574
+//Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 12
+#define P_RDMA_AHB_END_ADDR_12_MSB                 (volatile uint32_t *)0xff804578
+//Bit 31:2      reserved
+//Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 12
+#define P_RDMA_AHB_END_ADDR_12                     (volatile uint32_t *)0xff80457c
+//Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 12
+#define P_RDMA_AUTO_SRC13_SEL                      (volatile uint32_t *)0xff804580
+//Bit 31:0      ctrl_enable_int_13                      //unsigned, RW, default = 0
+#define P_RDMA_AHB_START_ADDR_13_MSB               (volatile uint32_t *)0xff804584
+//Bit 31:2      reserved
+//Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 13
+#define P_RDMA_AHB_START_ADDR_13                   (volatile uint32_t *)0xff804588
+//Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 13
+#define P_RDMA_AHB_END_ADDR_13_MSB                 (volatile uint32_t *)0xff80458c
+//Bit 31:2      reserved
+//Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 13
+#define P_RDMA_AHB_END_ADDR_13                     (volatile uint32_t *)0xff804590
+//Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 13
+#define P_RDMA_AUTO_SRC14_SEL                      (volatile uint32_t *)0xff804594
+//Bit 31:0      ctrl_enable_int_14                      //unsigned, RW, default = 0
+#define P_RDMA_AHB_START_ADDR_14_MSB               (volatile uint32_t *)0xff804598
+//Bit 31:2      reserved
+//Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 14
+#define P_RDMA_AHB_START_ADDR_14                   (volatile uint32_t *)0xff80459c
+//Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 14
+#define P_RDMA_AHB_END_ADDR_14_MSB                 (volatile uint32_t *)0xff8045a0
+//Bit 31:2      reserved
+//Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 14
+#define P_RDMA_AHB_END_ADDR_14                     (volatile uint32_t *)0xff8045a4
+//Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 14
+#define P_RDMA_AUTO_SRC15_SEL                      (volatile uint32_t *)0xff8045a8
+//Bit 31:0      ctrl_enable_int_15                      //unsigned, RW, default = 0
+#define P_RDMA_AHB_START_ADDR_15_MSB               (volatile uint32_t *)0xff8045ac
+//Bit 31:2      reserved
+//Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 15
+#define P_RDMA_AHB_START_ADDR_15                   (volatile uint32_t *)0xff8045b0
+//Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 15
+#define P_RDMA_AHB_END_ADDR_15_MSB                 (volatile uint32_t *)0xff8045b4
+//Bit 31:2      reserved
+//Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 15
+#define P_RDMA_AHB_END_ADDR_15                     (volatile uint32_t *)0xff8045b8
+//Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 15
+#define P_RDMA_BUF_CTRL_MAN                        (volatile uint32_t *)0xff8045c0
+//Bit 31:16     reg_buf_step_man    //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_man     //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_man     //unsiged, RW, default = 16
+#define P_RDMA_BUF_CTRL_1                          (volatile uint32_t *)0xff8045c4
+//Bit 31:16     reg_buf_step_1      //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_1       //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_1       //unsiged, RW, default = 16
+#define P_RDMA_BUF_CTRL_2                          (volatile uint32_t *)0xff8045c8
+//Bit 31:16     reg_buf_step_2      //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_2       //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_2       //unsiged, RW, default = 16
+#define P_RDMA_BUF_CTRL_3                          (volatile uint32_t *)0xff8045cc
+//Bit 31:16     reg_buf_step_3      //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_3       //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_3       //unsiged, RW, default = 16
+#define P_RDMA_BUF_CTRL_4                          (volatile uint32_t *)0xff8045d0
+//Bit 31:16     reg_buf_step_4      //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_4       //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_4       //unsiged, RW, default = 16
+#define P_RDMA_BUF_CTRL_5                          (volatile uint32_t *)0xff8045d4
+//Bit 31:16     reg_buf_step_5      //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_5       //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_5       //unsiged, RW, default = 16
+#define P_RDMA_BUF_CTRL_6                          (volatile uint32_t *)0xff8045d8
+//Bit 31:16     reg_buf_step_6      //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_6       //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_6       //unsiged, RW, default = 16
+#define P_RDMA_BUF_CTRL_7                          (volatile uint32_t *)0xff8045dc
+//Bit 31:16     reg_buf_step_7      //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_7       //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_7       //unsiged, RW, default = 16
+#define P_RDMA_BUF_CTRL_8                          (volatile uint32_t *)0xff8045e0
+//Bit 31:16     reg_buf_step_8      //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_8       //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_8       //unsiged, RW, default = 16
+#define P_RDMA_BUF_CTRL_9                          (volatile uint32_t *)0xff8045e4
+//Bit 31:16     reg_buf_step_9      //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_9       //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_9       //unsiged, RW, default = 16
+#define P_RDMA_BUF_CTRL_10                         (volatile uint32_t *)0xff8045e8
+//Bit 31:16     reg_buf_step_10     //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_10      //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_10      //unsiged, RW, default = 16
+#define P_RDMA_BUF_CTRL_11                         (volatile uint32_t *)0xff8045ec
+//Bit 31:16     reg_buf_step_11     //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_11      //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_11      //unsiged, RW, default = 16
+#define P_RDMA_BUF_CTRL_12                         (volatile uint32_t *)0xff8045f0
+//Bit 31:16     reg_buf_step_12     //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_12      //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_12      //unsiged, RW, default = 16
+#define P_RDMA_BUF_CTRL_13                         (volatile uint32_t *)0xff8045f4
+//Bit 31:16     reg_buf_step_13     //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_13      //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_13      //unsiged, RW, default = 16
+#define P_RDMA_BUF_CTRL_14                         (volatile uint32_t *)0xff8045f8
+//Bit 31:16     reg_buf_step_14     //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_14      //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_14      //unsiged, RW, default = 16
+#define P_RDMA_BUF_CTRL_15                         (volatile uint32_t *)0xff8045fc
+//Bit 31:16     reg_buf_step_15     //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_15      //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_15      //unsiged, RW, default = 16
+#define P_RDMA_BUF_LENGTH_MAN_0                    (volatile uint32_t *)0xff804600
+//Bit 31:24     reg_buf_length_man_3   //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_man_2   //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_man_1   //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_man_0   //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_MAN_1                    (volatile uint32_t *)0xff804604
+//Bit 31:24     reg_buf_length_man_7   //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_man_6   //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_man_5   //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_man_4   //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_MAN_2                    (volatile uint32_t *)0xff804608
+//Bit 31:24     reg_buf_length_man_11  //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_man_10  //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_man_9   //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_man_8   //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_MAN_3                    (volatile uint32_t *)0xff80460c
+//Bit 31:24     reg_buf_length_man_15  //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_man_14  //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_man_13  //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_man_12  //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_1_0                      (volatile uint32_t *)0xff804610
+//Bit 31:24     reg_buf_length_1_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_1_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_1_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_1_0     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_1_1                      (volatile uint32_t *)0xff804614
+//Bit 31:24     reg_buf_length_1_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_1_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_1_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_1_4     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_1_2                      (volatile uint32_t *)0xff804618
+//Bit 31:24     reg_buf_length_1_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_1_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_1_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_1_8     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_1_3                      (volatile uint32_t *)0xff80461c
+//Bit 31:24     reg_buf_length_1_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_1_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_1_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_1_12    //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_2_0                      (volatile uint32_t *)0xff804620
+//Bit 31:24     reg_buf_length_2_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_2_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_2_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_2_0     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_2_1                      (volatile uint32_t *)0xff804624
+//Bit 31:24     reg_buf_length_2_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_2_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_2_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_2_4     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_2_2                      (volatile uint32_t *)0xff804628
+//Bit 31:24     reg_buf_length_2_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_2_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_2_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_2_8     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_2_3                      (volatile uint32_t *)0xff80462c
+//Bit 31:24     reg_buf_length_2_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_2_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_2_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_2_12    //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_3_0                      (volatile uint32_t *)0xff804630
+//Bit 31:24     reg_buf_length_3_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_3_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_3_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_3_0     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_3_1                      (volatile uint32_t *)0xff804634
+//Bit 31:24     reg_buf_length_3_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_3_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_3_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_3_4     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_3_2                      (volatile uint32_t *)0xff804638
+//Bit 31:24     reg_buf_length_3_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_3_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_3_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_3_8     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_3_3                      (volatile uint32_t *)0xff80463c
+//Bit 31:24     reg_buf_length_3_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_3_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_3_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_3_12    //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_4_0                      (volatile uint32_t *)0xff804640
+//Bit 31:24     reg_buf_length_4_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_4_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_4_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_4_0     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_4_1                      (volatile uint32_t *)0xff804644
+//Bit 31:24     reg_buf_length_4_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_4_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_4_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_4_4     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_4_2                      (volatile uint32_t *)0xff804648
+//Bit 31:24     reg_buf_length_4_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_4_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_4_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_4_8     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_4_3                      (volatile uint32_t *)0xff80464c
+//Bit 31:24     reg_buf_length_4_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_4_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_4_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_4_12    //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_5_0                      (volatile uint32_t *)0xff804650
+//Bit 31:24     reg_buf_length_5_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_5_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_5_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_5_0     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_5_1                      (volatile uint32_t *)0xff804654
+//Bit 31:24     reg_buf_length_5_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_5_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_5_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_5_4     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_5_2                      (volatile uint32_t *)0xff804658
+//Bit 31:24     reg_buf_length_5_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_5_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_5_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_5_8     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_5_3                      (volatile uint32_t *)0xff80465c
+//Bit 31:24     reg_buf_length_5_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_5_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_5_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_5_12    //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_6_0                      (volatile uint32_t *)0xff804660
+//Bit 31:24     reg_buf_length_6_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_6_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_6_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_6_0     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_6_1                      (volatile uint32_t *)0xff804664
+//Bit 31:24     reg_buf_length_6_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_6_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_6_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_6_4     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_6_2                      (volatile uint32_t *)0xff804668
+//Bit 31:24     reg_buf_length_6_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_6_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_6_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_6_8     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_6_3                      (volatile uint32_t *)0xff80466c
+//Bit 31:24     reg_buf_length_6_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_6_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_6_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_6_12    //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_7_0                      (volatile uint32_t *)0xff804670
+//Bit 31:24     reg_buf_length_7_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_7_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_7_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_7_0     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_7_1                      (volatile uint32_t *)0xff804674
+//Bit 31:24     reg_buf_length_7_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_7_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_7_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_7_4     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_7_2                      (volatile uint32_t *)0xff804678
+//Bit 31:24     reg_buf_length_7_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_7_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_7_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_7_8     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_7_3                      (volatile uint32_t *)0xff80467c
+//Bit 31:24     reg_buf_length_7_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_7_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_7_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_7_12    //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_8_0                      (volatile uint32_t *)0xff804680
+//Bit 31:24     reg_buf_length_8_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_8_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_8_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_8_0     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_8_1                      (volatile uint32_t *)0xff804684
+//Bit 31:24     reg_buf_length_8_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_8_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_8_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_8_4     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_8_2                      (volatile uint32_t *)0xff804688
+//Bit 31:24     reg_buf_length_8_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_8_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_8_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_8_8     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_8_3                      (volatile uint32_t *)0xff80468c
+//Bit 31:24     reg_buf_length_8_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_8_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_8_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_8_12    //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_9_0                      (volatile uint32_t *)0xff804690
+//Bit 31:24     reg_buf_length_9_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_9_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_9_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_9_0     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_9_1                      (volatile uint32_t *)0xff804694
+//Bit 31:24     reg_buf_length_9_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_9_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_9_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_9_4     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_9_2                      (volatile uint32_t *)0xff804698
+//Bit 31:24     reg_buf_length_9_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_9_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_9_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_9_8     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_9_3                      (volatile uint32_t *)0xff80469c
+//Bit 31:24     reg_buf_length_9_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_9_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_9_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_9_12    //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_10_0                     (volatile uint32_t *)0xff8046a0
+//Bit 31:24     reg_buf_length_10_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_10_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_10_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_10_0     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_10_1                     (volatile uint32_t *)0xff8046a4
+//Bit 31:24     reg_buf_length_10_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_10_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_10_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_10_4     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_10_2                     (volatile uint32_t *)0xff8046a8
+//Bit 31:24     reg_buf_length_10_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_10_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_10_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_10_8     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_10_3                     (volatile uint32_t *)0xff8046ac
+//Bit 31:24     reg_buf_length_10_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_10_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_10_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_10_12    //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_11_0                     (volatile uint32_t *)0xff8046b0
+//Bit 31:24     reg_buf_length_11_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_11_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_11_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_11_0     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_11_1                     (volatile uint32_t *)0xff8046b4
+//Bit 31:24     reg_buf_length_11_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_11_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_11_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_11_4     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_11_2                     (volatile uint32_t *)0xff8046b8
+//Bit 31:24     reg_buf_length_11_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_11_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_11_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_11_8     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_11_3                     (volatile uint32_t *)0xff8046bc
+//Bit 31:24     reg_buf_length_11_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_11_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_11_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_11_12    //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_12_0                     (volatile uint32_t *)0xff8046c0
+//Bit 31:24     reg_buf_length_12_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_12_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_12_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_12_0     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_12_1                     (volatile uint32_t *)0xff8046c4
+//Bit 31:24     reg_buf_length_12_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_12_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_12_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_12_4     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_12_2                     (volatile uint32_t *)0xff8046c8
+//Bit 31:24     reg_buf_length_12_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_12_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_12_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_12_8     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_12_3                     (volatile uint32_t *)0xff8046cc
+//Bit 31:24     reg_buf_length_12_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_12_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_12_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_12_12    //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_13_0                     (volatile uint32_t *)0xff8046d0
+//Bit 31:24     reg_buf_length_13_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_13_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_13_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_13_0     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_13_1                     (volatile uint32_t *)0xff8046d4
+//Bit 31:24     reg_buf_length_13_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_13_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_13_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_13_4     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_13_2                     (volatile uint32_t *)0xff8046d8
+//Bit 31:24     reg_buf_length_13_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_13_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_13_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_13_8     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_13_3                     (volatile uint32_t *)0xff8046dc
+//Bit 31:24     reg_buf_length_13_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_13_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_13_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_13_12    //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_14_0                     (volatile uint32_t *)0xff8046e0
+//Bit 31:24     reg_buf_length_14_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_14_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_14_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_14_0     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_14_1                     (volatile uint32_t *)0xff8046e4
+//Bit 31:24     reg_buf_length_14_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_14_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_14_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_14_4     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_14_2                     (volatile uint32_t *)0xff8046e8
+//Bit 31:24     reg_buf_length_14_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_14_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_14_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_14_8     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_14_3                     (volatile uint32_t *)0xff8046ec
+//Bit 31:24     reg_buf_length_14_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_14_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_14_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_14_12    //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_15_0                     (volatile uint32_t *)0xff8046f0
+//Bit 31:24     reg_buf_length_15_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_15_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_15_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_15_0     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_15_1                     (volatile uint32_t *)0xff8046f4
+//Bit 31:24     reg_buf_length_15_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_15_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_15_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_15_4     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_15_2                     (volatile uint32_t *)0xff8046f8
+//Bit 31:24     reg_buf_length_15_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_15_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_15_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_15_8     //unsiged, RW, default = 0
+#define P_RDMA_BUF_LENGTH_15_3                     (volatile uint32_t *)0xff8046fc
+//Bit 31:24     reg_buf_length_15_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_15_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_15_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_15_12    //unsiged, RW, default = 0
+#define P_RDMA_INT_MODEL_SEL                       (volatile uint32_t *)0xff80473c
+//Bit 31:1      reserved
+//Bit    0      reg_rdma_int_model     //unsigned, RW, default = 0
+#define P_RDMA_BUF_CFG_EN_MAN                      (volatile uint32_t *)0xff804740
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_man   //unsigned, RW, default = 0
+#define P_RDMA_BUF_CFG_EN_1                        (volatile uint32_t *)0xff804744
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_1     //unsigned, RW, default = 0
+#define P_RDMA_BUF_CFG_EN_2                        (volatile uint32_t *)0xff804748
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_2     //unsigned, RW, default = 0
+#define P_RDMA_BUF_CFG_EN_3                        (volatile uint32_t *)0xff80474c
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_3     //unsigned, RW, default = 0
+#define P_RDMA_BUF_CFG_EN_4                        (volatile uint32_t *)0xff804750
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_4     //unsigned, RW, default = 0
+#define P_RDMA_BUF_CFG_EN_5                        (volatile uint32_t *)0xff804754
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_5     //unsigned, RW, default = 0
+#define P_RDMA_BUF_CFG_EN_6                        (volatile uint32_t *)0xff804758
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_6     //unsigned, RW, default = 0
+#define P_RDMA_BUF_CFG_EN_7                        (volatile uint32_t *)0xff80475c
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_7     //unsigned, RW, default = 0
+#define P_RDMA_BUF_CFG_EN_8                        (volatile uint32_t *)0xff804760
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_8     //unsigned, RW, default = 0
+#define P_RDMA_BUF_CFG_EN_9                        (volatile uint32_t *)0xff804764
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_9     //unsigned, RW, default = 0
+#define P_RDMA_BUF_CFG_EN_10                       (volatile uint32_t *)0xff804768
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_10    //unsigned, RW, default = 0
+#define P_RDMA_BUF_CFG_EN_11                       (volatile uint32_t *)0xff80476c
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_11    //unsigned, RW, default = 0
+#define P_RDMA_BUF_CFG_EN_12                       (volatile uint32_t *)0xff804770
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_12    //unsigned, RW, default = 0
+#define P_RDMA_BUF_CFG_EN_13                       (volatile uint32_t *)0xff804774
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_13    //unsigned, RW, default = 0
+#define P_RDMA_BUF_CFG_EN_14                       (volatile uint32_t *)0xff804778
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_14    //unsigned, RW, default = 0
+#define P_RDMA_BUF_CFG_EN_15                       (volatile uint32_t *)0xff80477c
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_15    //unsigned, RW, default = 0
+#define P_RDMA_BUF_RO_MAN                          (volatile uint32_t *)0xff804780
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_man         //unsigned, RO, default = 0
+#define P_RDMA_BUF_RO_1                            (volatile uint32_t *)0xff804784
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_1           //unsigned, RO, default = 0
+#define P_RDMA_BUF_RO_2                            (volatile uint32_t *)0xff804788
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_2           //unsigned, RO, default = 0
+#define P_RDMA_BUF_RO_3                            (volatile uint32_t *)0xff80478c
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_3           //unsigned, RO, default = 0
+#define P_RDMA_BUF_RO_4                            (volatile uint32_t *)0xff804790
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_4           //unsigned, RO, default = 0
+#define P_RDMA_BUF_RO_5                            (volatile uint32_t *)0xff804794
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_5           //unsigned, RO, default = 0
+#define P_RDMA_BUF_RO_6                            (volatile uint32_t *)0xff804798
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_6           //unsigned, RO, default = 0
+#define P_RDMA_BUF_RO_7                            (volatile uint32_t *)0xff80479c
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_7           //unsigned, RO, default = 0
+#define P_RDMA_BUF_RO_8                            (volatile uint32_t *)0xff8047a0
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_8           //unsigned, RO, default = 0
+#define P_RDMA_BUF_RO_9                            (volatile uint32_t *)0xff8047a4
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_9           //unsigned, RO, default = 0
+#define P_RDMA_BUF_RO_10                           (volatile uint32_t *)0xff8047a8
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_10          //unsigned, RO, default = 0
+#define P_RDMA_BUF_RO_11                           (volatile uint32_t *)0xff8047ac
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_11          //unsigned, RO, default = 0
+#define P_RDMA_BUF_RO_12                           (volatile uint32_t *)0xff8047b0
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_12          //unsigned, RO, default = 0
+#define P_RDMA_BUF_RO_13                           (volatile uint32_t *)0xff8047b4
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_13          //unsigned, RO, default = 0
+#define P_RDMA_BUF_RO_14                           (volatile uint32_t *)0xff8047b8
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_14          //unsigned, RO, default = 0
+#define P_RDMA_BUF_RO_15                           (volatile uint32_t *)0xff8047bc
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_15          //unsigned, RO, default = 0
+#define P_RDMA_DONE_FLAG_SEL                       (volatile uint32_t *)0xff8047c0
+//Bit 31:16     reserved
+//Bit 15:0      reg_rdma_done_flag_sel //unsigned, RW, default = 0
+#define P_RDMA_BUF_IDX_CLR                         (volatile uint32_t *)0xff8047c4
+//Bit 31:16     reserved
+//Bit 15: 0     reg_idx_clr            //unsigned, WO, default = 0
 //
 // Closing file:  ./rdma_regs.h
 //
@@ -11046,6 +11709,13 @@
 #define P_LCD_VAC_DMA_H_BGN                        (volatile uint32_t *)0xff80530c
 #define P_LCD_VAC_DMA_V_BGN                        (volatile uint32_t *)0xff805310
 #define P_LCD_VAC9001_DBG_CTRL                     (volatile uint32_t *)0xff805314
+//ambight
+#define P_LDC_AMBIGHT_HSIZE                        (volatile uint32_t *)0xff805318
+#define P_LDC_AMBIGHT_VSIZE                        (volatile uint32_t *)0xff80531c
+#define P_LDC_AMBIGHT_STAT_NUM                     (volatile uint32_t *)0xff805320
+#define P_LDC_INTP_CTRL                            (volatile uint32_t *)0xff805324
+#define P_LDC_SPI_INTP_CTRL                        (volatile uint32_t *)0xff805328
+#define P_LDC_RO_TO_BCON                           (volatile uint32_t *)0xff80532c
 //
 // Closing file:  ./lcd_regs.h
 //
@@ -12306,6 +12976,18 @@
 #define P_VIU_OSD1_OETF_3X3_OFST_0                 (volatile uint32_t *)0xff806a80
 #define P_VIU_OSD1_OETF_3X3_OFST_1                 (volatile uint32_t *)0xff806a84
 #define P_VPP_WRAP_GCLK_CTRL                       (volatile uint32_t *)0xff806a88
+#define P_VPP_DV_HOLD_CTRL                         (volatile uint32_t *)0xff806a8c
+//Bit 31:16 reserved
+//Bit 15:9  reg_ext_hdr2_dout_hold_num
+//Bit 8     reg_ext_hdr2_dout_hold_en
+//Bit 7:1   reg_ext_hdr2_din_hold_num
+//Bit 0     reg_ext_hdr2_din_hold_en
+#define P_VPP_VD_HOLD_CTRL                         (volatile uint32_t *)0xff806a90
+//Bit 31:16 reserved
+//Bit 15:9  reg_vd2_din_hold_num
+//Bit 8     reg_vd2_din_hold_en
+//Bit 7:1   reg_vd1_din_hold_num
+//Bit 0     reg_vd1_din_hold_en
 //`define OSD_BLENDO_H_START_END          8'ha9       //'d1919
 //OSD blending output horizontal start and end
 //Bit 28:16 start
@@ -16524,7 +17206,14 @@
 #define P_VPU_RO_CRC8                              (volatile uint32_t *)0xff809ca4
 #define P_VPU_RO_CRC9                              (volatile uint32_t *)0xff809ca8
 #define P_VPU_LUT_DMA_SEC_IN                       (volatile uint32_t *)0xff809cac
-#define P_VPU_TOP_MISC                             (volatile uint32_t *)0xff809c24
+//Bit 2:0     vpu_lut_dma_rd_sec_ctrl
+#define P_VPU_LUT_DMA_RD_SEC_CTRL                  (volatile uint32_t *)0xff809cb0
+//Bit 31:5    reserved
+//Bit 4       reg_vpu_lut_dma_rd_sec_timsplt
+//Bit 3:1     reserved
+//Bit 0       reg_vpu_lut_dma_rd_sec_in_t
+#define P_VPU_TOP_MISC0                            (volatile uint32_t *)0xff809c24
+//Bit 31:0   vpu_top_dummy0
 #define P_VPU_INTF_CTRL                            (volatile uint32_t *)0xff809c28
 #define P_VPU_APB_PROT_CTRL                        (volatile uint32_t *)0xff809c2c
 #define P_VPU_ENC_ERROR                            (volatile uint32_t *)0xff809c30
@@ -16535,12 +17224,20 @@
 //`define     VPU_TVDVBI_VSLATCH_ADDR   8'h12
 //Read only
 //`define     VPU_TVDVBI_WRRSP_ADDR 8'h13
+#define P_VPU_TOP_MISC1                            (volatile uint32_t *)0xff809c40
+//Bit 31:0   vpu_top_dummy1
+#define P_VPU_TOP_MISC2                            (volatile uint32_t *)0xff809c44
+//Bit 31:0   vpu_top_dummy2
+#define P_VPU_TOP_MISC3                            (volatile uint32_t *)0xff809c48
+//Bit 31:0   vpu_top_dummy3
 #define P_VPU_VDIN_PRE_ARB_CTRL                    (volatile uint32_t *)0xff809c50
 #define P_VPU_VDISP_PRE_ARB_CTRL                   (volatile uint32_t *)0xff809c54
 #define P_VPU_VPUARB2_PRE_ARB_CTRL                 (volatile uint32_t *)0xff809c58
 #define P_VPU_LUT_DMA_INTR_SEL                     (volatile uint32_t *)0xff809c5c
-//Bit 31:2    reserved
-//Bit  1:0    vpu_dma_intr_sel0        //unsigned, RW, select dma interrupt 0:venc2_go_field 1:tcon_intr 2,3: reserved
+//Bit 31:10   reserved
+//Bit    9    vpu_dma_intr_sw1         //unsigned, W1T, sw trigger for lut_dma
+//Bit    8    vpu_dma_intr_sw0         //unsigned, W1T, sw trigger for lut_dma
+//Bit  7:0    vpu_dma_intr_sel0        //unsigned, RW, select dma interrupt 0:venc2_go_field 1:tcon_intr 2,3: reserved
 // [31:21] Reserved.
 // [20:18] cntl_encx_clk_sel
 // [17:16] cntl_vencl_dpi_sel_clk
@@ -16595,6 +17292,9 @@
 #define P_VPU_AXI_QOS_WR1                          (volatile uint32_t *)0xff809ccc
 #define P_VPU_AXI_CACHE                            (volatile uint32_t *)0xff809cd0
 #define P_VPU_ARB_URG_CTRL_1                       (volatile uint32_t *)0xff809cd4
+//eco 241205,yanzhe add for dolby sec
+#define P_VPU_MISC_CTRL1                           (volatile uint32_t *)0xff809cd8
+//eco 241205,yanzhe add for dolby sec end
 //Bit 0,   if true, force vencl clk enable, otherwise, it might auto turn off by mipi DSI
 #define P_VPU_MISC_CTRL                            (volatile uint32_t *)0xff809d00
 #define P_VPU_ISP_GCLK_CTRL0                       (volatile uint32_t *)0xff809d04
@@ -17163,136 +17863,318 @@
 // Reading file:  ./viu_dma_top.h
 //
 #define P_VPU_DMA_RDMIF0_CTRL                      (volatile uint32_t *)0xff809d40
-//Bit 31:28        reserved
+//Bit 31           reserved
+//Bit 30           reg_rd0_clr_fcnt             // unsigned ,    RW , default = 0
+//Bit 29:28        reserved
 //Bit    27        reg_rd0_frm_ctrl             // unsigned ,    RW , default = 0
-//Bit    26        reg_rd0_frm_force            // unsigned ,    RW , default = 0
+//Bit    26        reg_rd0_frm_froce            // unsigned ,    RW , default = 0
 //Bit 25:24        reg_rd0_frm_ini              // unsigned ,    RW , default = 0
 //Bit 23:16        reg_rd0_enable_int           // unsigned ,    RW , default = 0     channel0 select interrupt source
-//Bit 15:13        reserved
+//Bit 15           reserved
+//Bit 14           reg_swap_64bit               // unsigned,     RW , default = 0
+//Bit 13           reg_swap_little_endian       // unsigned,     RW , default = 0
 //Bit 12:0         reg_rd0_stride               // unsigned ,    RW , default = 512   channel0 send number
 #define P_VPU_DMA_RDMIF1_CTRL                      (volatile uint32_t *)0xff809d44
-//Bit 31:28        reserved
+//Bit 31           reserved
+//Bit 30           reg_rd1_clr_fcnt             // unsigned ,    RW , default = 0
+//Bit 29:28        reserved
 //Bit    27        reg_rd1_frm_ctrl             // unsigned ,    RW , default = 0
-//Bit    26        reg_rd1_frm_force            // unsigned ,    RW , default = 0
+//Bit    26        reg_rd1_frm_froce            // unsigned ,    RW , default = 0
 //Bit 25:24        reg_rd1_frm_ini              // unsigned ,    RW , default = 0
 //Bit 23:16        reg_rd1_enable_int           // unsigned ,    RW , default = 0     channel1 select interrupt source
-//Bit 15:13        reserved
+//Bit 15           reserved
+//Bit 14           reg_swap_64bit               // unsigned,     RW , default = 0
+//Bit 13           reg_swap_little_endian       // unsigned,     RW , default = 0
 //Bit 12:0         reg_rd1_stride               // unsigned ,    RW , default = 512   channel1 send number
 #define P_VPU_DMA_RDMIF2_CTRL                      (volatile uint32_t *)0xff809d48
-//Bit 31:28        reserved
+//Bit 31           reserved
+//Bit 30           reg_rd2_clr_fcnt             // unsigned ,    RW , default = 0
+//Bit 29:28        reserved
 //Bit    27        reg_rd2_frm_ctrl             // unsigned ,    RW , default = 0
-//Bit    26        reg_rd2_frm_force            // unsigned ,    RW , default = 0
+//Bit    26        reg_rd2_frm_froce            // unsigned ,    RW , default = 0
 //Bit 25:24        reg_rd2_frm_ini              // unsigned ,    RW , default = 0
 //Bit 23:16        reg_rd2_enable_int           // unsigned ,    RW , default = 0     channel2 select interrupt source
-//Bit 15:13        reserved
+//Bit 15           reserved
+//Bit 14           reg_swap_64bit               // unsigned,     RW , default = 0
+//Bit 13           reg_swap_little_endian       // unsigned,     RW , default = 0
 //Bit 12:0         reg_rd2_stride               // unsigned ,    RW , default = 512   channel2 send number
 #define P_VPU_DMA_RDMIF3_CTRL                      (volatile uint32_t *)0xff809d4c
-//Bit 31:28        reserved
+//Bit 31           reserved
+//Bit 30           reg_rd3_clr_fcnt             // unsigned ,    RW , default = 0
+//Bit 29:28        reserved
 //Bit    27        reg_rd3_frm_ctrl             // unsigned ,    RW , default = 0
-//Bit    26        reg_rd3_frm_force            // unsigned ,    RW , default = 0
+//Bit    26        reg_rd3_frm_froce            // unsigned ,    RW , default = 0
 //Bit 25:24        reg_rd3_frm_ini              // unsigned ,    RW , default = 0
 //Bit 23:16        reg_rd3_enable_int           // unsigned ,    RW , default = 0     channel3 select interrupt source
-//Bit 15:13        reserved
+//Bit 15           reserved
+//Bit 14           reg_swap_64bit               // unsigned,     RW , default = 0
+//Bit 13           reg_swap_little_endian       // unsigned,     RW , default = 0
 //Bit 12:0         reg_rd3_stride               // unsigned ,    RW , default = 512   channel3 send number
 #define P_VPU_DMA_RDMIF4_CTRL                      (volatile uint32_t *)0xff809d50
-//Bit 31:28        reserved
+//Bit 31           reserved
+//Bit 30           reg_rd4_clr_fcnt             // unsigned ,    RW , default = 0
+//Bit 29:28        reserved
 //Bit    27        reg_rd4_frm_ctrl             // unsigned ,    RW , default = 0
-//Bit    26        reg_rd4_frm_force            // unsigned ,    RW , default = 0
+//Bit    26        reg_rd4_frm_froce            // unsigned ,    RW , default = 0
 //Bit 25:24        reg_rd4_frm_ini              // unsigned ,    RW , default = 0
 //Bit 23:16        reg_rd4_enable_int           // unsigned ,    RW , default = 0     channel4 select interrupt source
-//Bit 15:13        reserved
+//Bit 15           reserved
+//Bit 14           reg_swap_64bit               // unsigned,     RW , default = 0
+//Bit 13           reg_swap_little_endian       // unsigned,     RW , default = 0
 //Bit 12:0         reg_rd4_stride               // unsigned ,    RW , default = 512   channel4 send number
 #define P_VPU_DMA_RDMIF5_CTRL                      (volatile uint32_t *)0xff809d54
-//Bit 31:28        reserved
+//Bit 31           reserved
+//Bit 30           reg_rd5_clr_fcnt             // unsigned ,    RW , default = 0
+//Bit 29:28        reserved
 //Bit    27        reg_rd5_frm_ctrl             // unsigned ,    RW , default = 0
-//Bit    26        reg_rd5_frm_force            // unsigned ,    RW , default = 0
+//Bit    26        reg_rd5_frm_froce            // unsigned ,    RW , default = 0
 //Bit 25:24        reg_rd5_frm_ini              // unsigned ,    RW , default = 0
 //Bit 23:16        reg_rd5_enable_int           // unsigned ,    RW , default = 0     channel5 select interrupt source
-//Bit 15:13        reserved
+//Bit 15           reserved
+//Bit 14           reg_swap_64bit               // unsigned,     RW , default = 0
+//Bit 13           reg_swap_little_endian       // unsigned,     RW , default = 0
 //Bit 12:0         reg_rd5_stride               // unsigned ,    RW , default = 512   channel5 send number
 #define P_VPU_DMA_RDMIF6_CTRL                      (volatile uint32_t *)0xff809d58
-//Bit 31:28        reserved
+//Bit 31           reserved
+//Bit 30           reg_rd6_clr_fcnt             // unsigned ,    RW , default = 0
+//Bit 29:28        reserved
 //Bit    27        reg_rd6_frm_ctrl             // unsigned ,    RW , default = 0
-//Bit    26        reg_rd6_frm_force            // unsigned ,    RW , default = 0
+//Bit    26        reg_rd6_frm_froce            // unsigned ,    RW , default = 0
 //Bit 25:24        reg_rd6_frm_ini              // unsigned ,    RW , default = 0
 //Bit 23:16        reg_rd6_enable_int           // unsigned ,    RW , default = 0     channel6 select interrupt source
-//Bit 15:13        reserved
+//Bit 15           reserved
+//Bit 14           reg_swap_64bit               // unsigned,     RW , default = 0
+//Bit 13           reg_swap_little_endian       // unsigned,     RW , default = 0
 //Bit 12:0         reg_rd6_stride               // unsigned ,    RW , default = 512   channel6 send number
 #define P_VPU_DMA_RDMIF7_CTRL                      (volatile uint32_t *)0xff809d5c
-//Bit 31:28        reserved
+//Bit 31           reserved
+//Bit 30           reg_rd7_clr_fcnt             // unsigned ,    RW , default = 0
+//Bit 29:28        reserved
 //Bit    27        reg_rd7_frm_ctrl             // unsigned ,    RW , default = 0
-//Bit    26        reg_rd7_frm_force            // unsigned ,    RW , default = 0
+//Bit    26        reg_rd7_frm_froce            // unsigned ,    RW , default = 0
 //Bit 25:24        reg_rd7_frm_ini              // unsigned ,    RW , default = 0
 //Bit 23:16        reg_rd7_enable_int           // unsigned ,    RW , default = 0     channel7 select interrupt source
-//Bit 15:13        reserved
+//Bit 15           reserved
+//Bit 14           reg_swap_64bit               // unsigned,     RW , default = 0
+//Bit 13           reg_swap_little_endian       // unsigned,     RW , default = 0
 //Bit 12:0         reg_rd7_stride               // unsigned ,    RW , default = 512   channel7 send number
 #define P_VPU_DMA_RDMIF0_BADR0                     (volatile uint32_t *)0xff809d60
-//Bit 31:0  lut0_reg_baddr0
+//Bit 31:0  lut0_reg_baddr0                     // unsigned ,    RW , default = 32'h11000
 #define P_VPU_DMA_RDMIF0_BADR1                     (volatile uint32_t *)0xff809d64
-//Bit 31:0  lut0_reg_baddr1
+//Bit 31:0  lut0_reg_baddr1                     // unsigned ,    RW , default = 32'h12000
 #define P_VPU_DMA_RDMIF0_BADR2                     (volatile uint32_t *)0xff809d68
-//Bit 31:0  lut0_reg_baddr2
+//Bit 31:0  lut0_reg_baddr2                     // unsigned ,    RW , default = 32'h13000
 #define P_VPU_DMA_RDMIF0_BADR3                     (volatile uint32_t *)0xff809d6c
-//Bit 31:0  lut0_reg_baddr3
+//Bit 31:0  lut0_reg_baddr3                     // unsigned ,    RW , default = 32'h14000
 #define P_VPU_DMA_RDMIF1_BADR0                     (volatile uint32_t *)0xff809d70
-//Bit 31:0  lut1_reg_baddr0
+//Bit 31:0  lut1_reg_baddr0                     // unsigned ,    RW , default = 32'h21000
 #define P_VPU_DMA_RDMIF1_BADR1                     (volatile uint32_t *)0xff809d74
-//Bit 31:0  lut1_reg_baddr1
+//Bit 31:0  lut1_reg_baddr1                     // unsigned ,    RW , default = 32'h22000
 #define P_VPU_DMA_RDMIF1_BADR2                     (volatile uint32_t *)0xff809d78
-//Bit 31:0  lut1_reg_baddr2
+//Bit 31:0  lut1_reg_baddr2                     // unsigned ,    RW , default = 32'h23000
 #define P_VPU_DMA_RDMIF1_BADR3                     (volatile uint32_t *)0xff809d7c
-//Bit 31:0  lut1_reg_baddr3
+//Bit 31:0  lut1_reg_baddr3                     // unsigned ,    RW , default = 32'h24000
 #define P_VPU_DMA_RDMIF2_BADR0                     (volatile uint32_t *)0xff809d80
-//Bit 31:0  lut2_reg_baddr0
+//Bit 31:0  lut2_reg_baddr0                     // unsigned ,    RW , default = 32'h31000
 #define P_VPU_DMA_RDMIF2_BADR1                     (volatile uint32_t *)0xff809d84
-//Bit 31:0  lut2_reg_baddr1
+//Bit 31:0  lut2_reg_baddr1                     // unsigned ,    RW , default = 32'h32000
 #define P_VPU_DMA_RDMIF2_BADR2                     (volatile uint32_t *)0xff809d88
-//Bit 31:0  lut2_reg_baddr2
+//Bit 31:0  lut2_reg_baddr2                     // unsigned ,    RW , default = 32'h33000
 #define P_VPU_DMA_RDMIF2_BADR3                     (volatile uint32_t *)0xff809d8c
-//Bit 31:0  lut2_reg_baddr3
+//Bit 31:0  lut2_reg_baddr3                     // unsigned ,    RW , default = 32'h34000
 #define P_VPU_DMA_RDMIF3_BADR0                     (volatile uint32_t *)0xff809d90
-//Bit 31:0  lut3_reg_baddr0
+//Bit 31:0  lut3_reg_baddr0                     // unsigned ,    RW , default = 0
 #define P_VPU_DMA_RDMIF3_BADR1                     (volatile uint32_t *)0xff809d94
-//Bit 31:0  lut3_reg_baddr1
+//Bit 31:0  lut3_reg_baddr1                     // unsigned ,    RW , default = 0
 #define P_VPU_DMA_RDMIF3_BADR2                     (volatile uint32_t *)0xff809d98
-//Bit 31:0  lut3_reg_baddr2
+//Bit 31:0  lut3_reg_baddr2                     // unsigned ,    RW , default = 0
 #define P_VPU_DMA_RDMIF3_BADR3                     (volatile uint32_t *)0xff809d9c
-//Bit 31:0  lut3_reg_baddr3
+//Bit 31:0  lut3_reg_baddr3                     // unsigned ,    RW , default = 0
 #define P_VPU_DMA_RDMIF4_BADR0                     (volatile uint32_t *)0xff809da0
-//Bit 31:0  lut4_reg_baddr0
+//Bit 31:0  lut4_reg_baddr0                     // unsigned ,    RW , default = 0
 #define P_VPU_DMA_RDMIF4_BADR1                     (volatile uint32_t *)0xff809da4
-//Bit 31:0  lut4_reg_baddr1
+//Bit 31:0  lut4_reg_baddr1                     // unsigned ,    RW , default = 0
 #define P_VPU_DMA_RDMIF4_BADR2                     (volatile uint32_t *)0xff809da8
-//Bit 31:0  lut4_reg_baddr2
+//Bit 31:0  lut4_reg_baddr2                     // unsigned ,    RW , default = 0
 #define P_VPU_DMA_RDMIF4_BADR3                     (volatile uint32_t *)0xff809dac
-//Bit 31:0  lut4_reg_baddr3
+//Bit 31:0  lut4_reg_baddr3                     // unsigned ,    RW , default = 0
 #define P_VPU_DMA_RDMIF5_BADR0                     (volatile uint32_t *)0xff809db0
-//Bit 31:0  lut5_reg_baddr0
+//Bit 31:0  lut5_reg_baddr0                     // unsigned ,    RW , default = 0
 #define P_VPU_DMA_RDMIF5_BADR1                     (volatile uint32_t *)0xff809db4
-//Bit 31:0  lut5_reg_baddr1
+//Bit 31:0  lut5_reg_baddr1                     // unsigned ,    RW , default = 0
 #define P_VPU_DMA_RDMIF5_BADR2                     (volatile uint32_t *)0xff809db8
-//Bit 31:0  lut5_reg_baddr2
+//Bit 31:0  lut5_reg_baddr2                     // unsigned ,    RW , default = 0
 #define P_VPU_DMA_RDMIF5_BADR3                     (volatile uint32_t *)0xff809dbc
-//Bit 31:0  lut5_reg_baddr3
+//Bit 31:0  lut5_reg_baddr3                     // unsigned ,    RW , default = 0
 #define P_VPU_DMA_RDMIF6_BADR0                     (volatile uint32_t *)0xff809dc0
-//Bit 31:0  lut6_reg_baddr0
+//Bit 31:0  lut6_reg_baddr0                     // unsigned ,    RW , default = 0
 #define P_VPU_DMA_RDMIF6_BADR1                     (volatile uint32_t *)0xff809dc4
-//Bit 31:0  lut6_reg_baddr1
+//Bit 31:0  lut6_reg_baddr1                     // unsigned ,    RW , default = 0
 #define P_VPU_DMA_RDMIF6_BADR2                     (volatile uint32_t *)0xff809dc8
-//Bit 31:0  lut6_reg_baddr2
+//Bit 31:0  lut6_reg_baddr2                     // unsigned ,    RW , default = 0
 #define P_VPU_DMA_RDMIF6_BADR3                     (volatile uint32_t *)0xff809dcc
-//Bit 31:0  lut6_reg_baddr3
+//Bit 31:0  lut6_reg_baddr3                     // unsigned ,    RW , default = 0
 #define P_VPU_DMA_RDMIF7_BADR0                     (volatile uint32_t *)0xff809dd0
-//Bit 31:0  lut7_reg_baddr0
+//Bit 31:0  lut7_reg_baddr0                     // unsigned ,    RW , default = 0
 #define P_VPU_DMA_RDMIF7_BADR1                     (volatile uint32_t *)0xff809dd4
-//Bit 31:0  lut7_reg_baddr1
+//Bit 31:0  lut7_reg_baddr1                     // unsigned ,    RW , default = 0
 #define P_VPU_DMA_RDMIF7_BADR2                     (volatile uint32_t *)0xff809dd8
-//Bit 31:0  lut7_reg_baddr2
+//Bit 31:0  lut7_reg_baddr2                     // unsigned ,    RW , default = 0
 #define P_VPU_DMA_RDMIF7_BADR3                     (volatile uint32_t *)0xff809ddc
-//Bit 31:0  lut7_reg_baddr3
+//Bit 31:0  lut7_reg_baddr3                     // unsigned ,    RW , default = 0
 #define P_VPU_DMA_RDMIF_SEL                        (volatile uint32_t *)0xff809de0
 //Bit 31:1  reserved
 //Bit 0     lut_reg_sel                                   // unsigned ,    RW , default = 0, 0: sel lut0,1,2,...,7 1:sel lut8,9,...,15
+#define P_VPU_DMA_WRMIF_DONE_RO                    (volatile uint32_t *)0xff809de4
+//Bit 31:16 reserved
+//Bit 15:0  ro_lut_we_done                      // unsigned ,    RO , default = 0
+#define P_VPU_DMA_WRMIF0_CTRL                      (volatile uint32_t *)0xff809f58
+//Bit 31           reserved
+//Bit 30           reg_wr0_clr_fcnt             // unsigned ,    RW , default = 0
+//Bit 29:28        reg_wr0_addr_mode            // unsigned ,    RW , default = 0
+//Bit 27           reg_wr0_frm_set              // unsigned ,    RW , default = 0
+//Bit 26           reg_wr0_frm_force            // unsigned ,    RW , default = 0
+//Bit 25:18        reg_wr0_rpt_num              // unsigned ,    RW , default = 0
+//Bit 17           reserved
+//Bit 16           reg_wr0_enable               // unsigned ,    RW , default = 0     channel0 wrmif enable
+//Bit 15           reserved
+//Bit 14           reg_wr0_swap_64bit           // unsigned ,    RW,  default = 0     channel0 swap_64
+//Bit 13           reg_wr0_little_endian        // unsigned ,    RW , default = 0     channel0 little_endian
+//Bit 12:0         reg_wr0_stride               // unsigned ,    RW , default = 512   channel0 send number
+#define P_VPU_DMA_WRMIF1_CTRL                      (volatile uint32_t *)0xff809f5c
+//Bit 31           reserved
+//Bit 30           reg_wr1_clr_fcnt             // unsigned ,    RW , default = 0
+//Bit 29:28        reg_wr1_addr_mode            // unsigned ,    RW , default = 0
+//Bit 27           reg_wr1_frm_set              // unsigned ,    RW , default = 0
+//Bit 26           reg_wr1_frm_force            // unsigned ,    RW , default = 0
+//Bit 25:18        reg_wr1_rpt_num              // unsigned ,    RW , default = 0
+//Bit 17           reserved
+//Bit 16           reg_wr1_enable               // unsigned ,    RW , default = 0     channel1 wrmif enable
+//Bit 15           reserved
+//Bit 14           reg_wr1_swap_64bit           // unsigned ,    RW,  default = 0     channel1 swap_64
+//Bit 13           reg_wr1_little_endian        // unsigned ,    RW , default = 0     channel1 little_endian
+//Bit 12:0         reg_wr1_stride               // unsigned ,    RW , default = 512   channel1 send number
+#define P_VPU_DMA_WRMIF2_CTRL                      (volatile uint32_t *)0xff809f60
+//Bit 31           reserved
+//Bit 30           reg_wr2_clr_fcnt             // unsigned ,    RW , default = 0
+//Bit 29:28        reg_wr2_addr_mode            // unsigned ,    RW , default = 0
+//Bit 27           reg_wr2_frm_set              // unsigned ,    RW , default = 0
+//Bit 26           reg_wr2_frm_force            // unsigned ,    RW , default = 0
+//Bit 25:18        reg_wr2_rpt_num              // unsigned ,    RW , default = 0
+//Bit 17           reserved
+//Bit 16           reg_wr2_enable               // unsigned ,    RW , default = 0     channel2 wrmif enable
+//Bit 15           reserved
+//Bit 14           reg_wr2_swap_64bit           // unsigned ,    RW,  default = 0     channel2 swap_64
+//Bit 13           reg_wr2_little_endian        // unsigned ,    RW , default = 0     channel2 little_endian
+//Bit 12:0         reg_wr2_stride               // unsigned ,    RW , default = 512   channel2 send number
+#define P_VPU_DMA_WRMIF3_CTRL                      (volatile uint32_t *)0xff809f64
+//Bit 31           reserved
+//Bit 30           reg_wr3_clr_fcnt             // unsigned ,    RW , default = 0
+//Bit 29:28        reg_wr3_addr_mode            // unsigned ,    RW , default = 0
+//Bit 27           reg_wr3_frm_set              // unsigned ,    RW , default = 0
+//Bit 26           reg_wr3_frm_force            // unsigned ,    RW , default = 0
+//Bit 25:18        reg_wr3_rpt_num              // unsigned ,    RW , default = 0
+//Bit 17           reserved
+//Bit 16           reg_wr3_enable               // unsigned ,    RW , default = 0     channel3 wrmif enable
+//Bit 15           reserved
+//Bit 14           reg_wr3_swap_64bit           // unsigned ,    RW,  default = 0     channel3 swap_64
+//Bit 13           reg_wr3_little_endian        // unsigned ,    RW , default = 0     channel3 little_endian
+//Bit 12:0         reg_wr3_stride               // unsigned ,    RW , default = 512   channel3 send number
+#define P_VPU_DMA_WRMIF4_CTRL                      (volatile uint32_t *)0xff809f68
+//Bit 31           reserved
+//Bit 30           reg_wr4_clr_fcnt             // unsigned ,    RW , default = 0
+//Bit 29:28        reg_wr4_addr_mode            // unsigned ,    RW , default = 0
+//Bit 27           reg_wr4_frm_set              // unsigned ,    RW , default = 0
+//Bit 26           reg_wr4_frm_force            // unsigned ,    RW , default = 0
+//Bit 25:18        reg_wr4_rpt_num              // unsigned ,    RW , default = 0
+//Bit 17           reserved
+//Bit 16           reg_wr4_enable               // unsigned ,    RW , default = 0     channel4 wrmif enable
+//Bit 15           reserved
+//Bit 14           reg_wr4_swap_64bit           // unsigned ,    RW,  default = 0     channel4 swap_64
+//Bit 13           reg_wr4_little_endian        // unsigned ,    RW , default = 0     channel4 little_endian
+//Bit 12:0         reg_wr4_stride               // unsigned ,    RW , default = 512   channel4 send number
+#define P_VPU_DMA_WRMIF5_CTRL                      (volatile uint32_t *)0xff809f6c
+//Bit 31           reserved
+//Bit 30           reg_wr5_clr_fcnt             // unsigned ,    RW , default = 0
+//Bit 29:28        reg_wr5_addr_mode            // unsigned ,    RW , default = 0
+//Bit 27           reg_wr5_frm_set              // unsigned ,    RW , default = 0
+//Bit 26           reg_wr5_frm_force            // unsigned ,    RW , default = 0
+//Bit 25:18        reg_wr5_rpt_num              // unsigned ,    RW , default = 0
+//Bit 17           reserved
+//Bit 16           reg_wr5_enable               // unsigned ,    RW , default = 0     channel5 wrmif enable
+//Bit 15           reserved
+//Bit 14           reg_wr5_swap_64bit           // unsigned ,    RW,  default = 0     channel5 swap_64
+//Bit 13           reg_wr5_little_endian        // unsigned ,    RW , default = 0     channel5 little_endian
+//Bit 12:0         reg_wr5_stride               // unsigned ,    RW , default = 512   channel5 send number
+#define P_VPU_DMA_WRMIF6_CTRL                      (volatile uint32_t *)0xff809f70
+//Bit 31           reserved
+//Bit 30           reg_wr6_clr_fcnt             // unsigned ,    RW , default = 0
+//Bit 29:28        reg_wr6_addr_mode            // unsigned ,    RW , default = 0
+//Bit 27           reg_wr6_frm_set              // unsigned ,    RW , default = 0
+//Bit 26           reg_wr6_frm_force            // unsigned ,    RW , default = 0
+//Bit 25:18        reg_wr6_rpt_num              // unsigned ,    RW , default = 0
+//Bit 17           reserved
+//Bit 16           reg_wr6_enable               // unsigned ,    RW , default = 0     channel6 wrmif enable
+//Bit 15           reserved
+//Bit 14           reg_wr6_swap_64bit           // unsigned ,    RW,  default = 0     channel6 swap_64
+//Bit 13           reg_wr6_little_endian        // unsigned ,    RW , default = 0     channel6 little_endian
+//Bit 12:0         reg_wr6_stride               // unsigned ,    RW , default = 512   channel6 send number
+#define P_VPU_DMA_WRMIF7_CTRL                      (volatile uint32_t *)0xff809f74
+//Bit 31           reserved
+//Bit 30           reg_wr7_clr_fcnt             // unsigned ,    RW , default = 0
+//Bit 29:28        reg_wr7_addr_mode            // unsigned ,    RW , default = 0
+//Bit 27           reg_wr7_frm_set              // unsigned ,    RW , default = 0
+//Bit 26           reg_wr7_frm_force            // unsigned ,    RW , default = 0
+//Bit 25:18        reg_wr7_rpt_num              // unsigned ,    RW , default = 0
+//Bit 17           reserved
+//Bit 16           reg_wr7_enable               // unsigned ,    RW , default = 0     channel7 wrmif enable
+//Bit 15           reserved
+//Bit 14           reg_wr7_swap_64bit           // unsigned ,    RW,  default = 0     channel7 swap_64
+//Bit 13           reg_wr7_little_endian        // unsigned ,    RW , default = 0     channel7 little_endian
+//Bit 12:0         reg_wr7_stride               // unsigned ,    RW , default = 512   channel7 send number
+#define P_VPU_DMA_WRMIF0_BADR0                     (volatile uint32_t *)0xff809f78
+//Bit 31:0  lut0_wr_reg_baddr0
+#define P_VPU_DMA_WRMIF0_BADR1                     (volatile uint32_t *)0xff809f7c
+//Bit 31:0  lut0_wr_reg_baddr1
+#define P_VPU_DMA_WRMIF1_BADR0                     (volatile uint32_t *)0xff809f80
+//Bit 31:0  lut1_wr_reg_baddr0
+#define P_VPU_DMA_WRMIF1_BADR1                     (volatile uint32_t *)0xff809f84
+//Bit 31:0  lut1_wr_reg_baddr1
+#define P_VPU_DMA_WRMIF2_BADR0                     (volatile uint32_t *)0xff809f88
+//Bit 31:0  lut2_wr_reg_baddr0
+#define P_VPU_DMA_WRMIF2_BADR1                     (volatile uint32_t *)0xff809f8c
+//Bit 31:0  lut2_wr_reg_baddr1
+#define P_VPU_DMA_WRMIF3_BADR0                     (volatile uint32_t *)0xff809f90
+//Bit 31:0  lut3_wr_reg_baddr0
+#define P_VPU_DMA_WRMIF3_BADR1                     (volatile uint32_t *)0xff809f94
+//Bit 31:0  lut3_wr_reg_baddr1
+#define P_VPU_DMA_WRMIF4_BADR0                     (volatile uint32_t *)0xff809f98
+//Bit 31:0  lut4_wr_reg_baddr0
+#define P_VPU_DMA_WRMIF4_BADR1                     (volatile uint32_t *)0xff809f9c
+//Bit 31:0  lut4_wr_reg_baddr1
+#define P_VPU_DMA_WRMIF5_BADR0                     (volatile uint32_t *)0xff809fa0
+//Bit 31:0  lut5_wr_reg_baddr0
+#define P_VPU_DMA_WRMIF5_BADR1                     (volatile uint32_t *)0xff809fa4
+//Bit 31:0  lut5_wr_reg_baddr1
+#define P_VPU_DMA_WRMIF6_BADR0                     (volatile uint32_t *)0xff809fa8
+//Bit 31:0  lut6_wr_reg_baddr0
+#define P_VPU_DMA_WRMIF6_BADR1                     (volatile uint32_t *)0xff809fac
+//Bit 31:0  lut6_wr_reg_baddr1
+#define P_VPU_DMA_WRMIF7_BADR0                     (volatile uint32_t *)0xff809fb0
+//Bit 31:0  lut7_wr_reg_baddr0
+#define P_VPU_DMA_WRMIF7_BADR1                     (volatile uint32_t *)0xff809fb4
+//Bit 31:0  lut7_wr_reg_baddr1
+#define P_VPU_DMA_WRMIF_SEL                        (volatile uint32_t *)0xff809fb8
+//Bit 31    ro_lut_wr_hs_r    // unsigned ,    RO , default = 0
+//Bit 30:27 ro_lut_wr_id      // unsigned ,    RO , default = 0
+//Bit 26    pls_hold_clr      // unsigned ,    pls , default = 0
+//Bit 25    ro_hold_timeout   // unsigned ,    RO , default = 0
+//Bit 24:12 ro_wrmif_cnt      // unsigned ,    RO , default = 0
+//Bit 11:4  reg_hold_line     // unsigned ,    RW,  default = 8'hff
+//Bit 3     ro_lut_wr_hs_s    // unsigned ,    RO , default = 0
+//Bit 2     wrmif_hw_reset    // unsigned ,    RW , default = 0
+//Bit 1     lut_wr_cnt_sel    // unsigned ,    RW , default = 0
+//Bit 0     lut_wr_reg_sel    // unsigned ,    RW , default = 0, 0: sel lut0,1,2,...,7 1:sel lut8,9,...,15
 //
 // Closing file:  ./viu_dma_top.h
 //
@@ -17300,22 +18182,20 @@
 //`include"viu_com_rdmif_regs.h"
 #define P_VPU_DMA_RDMIF_CTRL1                      (volatile uint32_t *)0xff809f28
 #define P_VPU_DMA_RDMIF_CTRL2                      (volatile uint32_t *)0xff809f2c
-#define P_VPU_DMA_RDMIF_RO_STAT                    (volatile uint32_t *)0xff809f40
+#define P_VPU_DMA_RDMIF_RO_STAT                    (volatile uint32_t *)0xff809f30
 //0x07~0x0d
 //`include"viu_com_wrmif_regs.h"
-#define P_VPU_DMA_WRMIF_CTRL1                      (volatile uint32_t *)0xff809f44
-#define P_VPU_DMA_WRMIF_CTRL2                      (volatile uint32_t *)0xff809f48
-#define P_VPU_DMA_WRMIF_CTRL3                      (volatile uint32_t *)0xff809f4c
-#define P_VPU_DMA_WRMIF_BADDR0                     (volatile uint32_t *)0xff809f50
-#define P_VPU_DMA_WRMIF_RO_STAT                    (volatile uint32_t *)0xff809f5c
-#define P_VPU_DMA_RDMIF_CTRL                       (volatile uint32_t *)0xff809f60
-#define P_VPU_DMA_RDMIF_BADDR1                     (volatile uint32_t *)0xff809f64
-#define P_VPU_DMA_RDMIF_BADDR2                     (volatile uint32_t *)0xff809f68
-#define P_VPU_DMA_RDMIF_BADDR3                     (volatile uint32_t *)0xff809f6c
-#define P_VPU_DMA_WRMIF_CTRL                       (volatile uint32_t *)0xff809f70
-#define P_VPU_DMA_WRMIF_BADDR1                     (volatile uint32_t *)0xff809f74
-#define P_VPU_DMA_WRMIF_BADDR2                     (volatile uint32_t *)0xff809f78
-#define P_VPU_DMA_WRMIF_BADDR3                     (volatile uint32_t *)0xff809f7c
+#define P_VPU_DMA_WRMIF_CTRL1                      (volatile uint32_t *)0xff809f34
+#define P_VPU_DMA_WRMIF_CTRL2                      (volatile uint32_t *)0xff809f38
+#define P_VPU_DMA_WRMIF_RO_STAT                    (volatile uint32_t *)0xff809f3c
+#define P_VPU_DMA_RDMIF_CTRL                       (volatile uint32_t *)0xff809f44
+#define P_VPU_DMA_RDMIF_BADDR1                     (volatile uint32_t *)0xff809f48
+#define P_VPU_DMA_RDMIF_BADDR2                     (volatile uint32_t *)0xff809f4c
+#define P_VPU_DMA_RDMIF_BADDR3                     (volatile uint32_t *)0xff809f50
+#define P_VPU_DMA_WRMIF_CTRL                       (volatile uint32_t *)0xff809f54
+//`define VPU_DMA_WRMIF_BADDR1	     8'hdd
+//`define VPU_DMA_WRMIF_BADDR2         8'hde
+//`define VPU_DMA_WRMIF_BADDR3         8'hdf
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -17341,6 +18221,69 @@
 // synopsys translate_on
 //
 // Closing file:  ./vpu_top_regs.h
+//
+//===========================================================================
+// -----------------------------------------------
+// REG_BASE:  VPU_LUT_DMA_AUTO_ADDR_VCBUS_BASE = 0x28
+// -----------------------------------------------
+//===========================================================================
+//
+// Reading file:  ./vpu_lut_dma_auto_addr_regs.h
+//
+// synopsys translate_off
+// synopsys translate_on
+#define P_LUT_DMA_AUTO_ADDR_STEP_RD_0              (volatile uint32_t *)0xff80a000
+//Bit  31:16       reg_rd_lut1_frm_step         // unsigned ,    RW, default = 0  bit15:rd lut1 auto addr en ,bit14:0 rd lut1_frm_step
+//Bit  15: 0       reg_rd_lut0_frm_step         // unsigned ,    RW, default = 0  bit15:rd lut0 auto addr en ,bit14:0 rd lut0_frm_step
+#define P_LUT_DMA_AUTO_ADDR_STEP_RD_1              (volatile uint32_t *)0xff80a004
+//Bit  31:16       reg_rd_lut3_frm_step         // unsigned ,    RW, default = 0  bit15:rd lut3 auto addr en ,bit14:0 rd lut3_frm_step
+//Bit  15: 0       reg_rd_lut2_frm_step         // unsigned ,    RW, default = 0  bit15:rd lut2 auto addr en ,bit14:0 rd lut2_frm_step
+#define P_LUT_DMA_AUTO_ADDR_STEP_RD_2              (volatile uint32_t *)0xff80a008
+//Bit  31:16       reg_rd_lut5_frm_step         // unsigned ,    RW, default = 0  bit15:rd lut5 auto addr en ,bit14:0 rd lut5_frm_step
+//Bit  15: 0       reg_rd_lut4_frm_step         // unsigned ,    RW, default = 0  bit15:rd lut4 auto addr en ,bit14:0 rd lut4_frm_step
+#define P_LUT_DMA_AUTO_ADDR_STEP_RD_3              (volatile uint32_t *)0xff80a00c
+//Bit  31:16       reg_rd_lut7_frm_step         // unsigned ,    RW, default = 0  bit15:rd lut7 auto addr en ,bit14:0 rd lut7_frm_step
+//Bit  15: 0       reg_rd_lut6_frm_step         // unsigned ,    RW, default = 0  bit15:rd lut6 auto addr en ,bit14:0 rd lut6_frm_step
+#define P_LUT_DMA_AUTO_ADDR_STEP_RD_4              (volatile uint32_t *)0xff80a010
+//Bit  31:16       reg_rd_lut9_frm_step         // unsigned ,    RW, default = 0  bit15:rd lut9 auto addr en ,bit14:0 rd lut9_frm_step
+//Bit  15: 0       reg_rd_lut8_frm_step         // unsigned ,    RW, default = 0  bit15:rd lut8 auto addr en ,bit14:0 rd lut8_frm_step
+#define P_LUT_DMA_AUTO_ADDR_STEP_RD_5              (volatile uint32_t *)0xff80a014
+//Bit  31:16       reg_rd_lut11_frm_step         // unsigned ,    RW, default = 0  bit15:rd lut11 auto addr en ,bit14:0 rd lut11_frm_step
+//Bit  15: 0       reg_rd_lut10_frm_step         // unsigned ,    RW, default = 0  bit15:rd lut10 auto addr en ,bit14:0 rd lut10_frm_step
+#define P_LUT_DMA_AUTO_ADDR_STEP_RD_6              (volatile uint32_t *)0xff80a018
+//Bit  31:16       reg_rd_lut13_frm_step         // unsigned ,    RW, default = 0  bit15:rd lut13 auto addr en ,bit14:0 rd lut13_frm_step
+//Bit  15: 0       reg_rd_lut12_frm_step         // unsigned ,    RW, default = 0  bit15:rd lut12 auto addr en ,bit14:0 rd lut12_frm_step
+#define P_LUT_DMA_AUTO_ADDR_STEP_RD_7              (volatile uint32_t *)0xff80a01c
+//Bit  31:16       reg_rd_lut15_frm_step         // unsigned ,    RW, default = 0  bit15:rd lut15 auto addr en ,bit14:0 rd lut15_frm_step
+//Bit  15: 0       reg_rd_lut14_frm_step         // unsigned ,    RW, default = 0  bit15:rd lut14 auto addr en ,bit14:0 rd lut14_frm_step
+#define P_LUT_DMA_AUTO_ADDR_STEP_WR_0              (volatile uint32_t *)0xff80a020
+//Bit  31:16       reg_wr_lut1_frm_step         // unsigned ,    RW, default = 0  bit15:wr lut1 auto addr en ,bit14:0 wr lut1_frm_step
+//Bit  15: 0       reg_wr_lut0_frm_step         // unsigned ,    RW, default = 0  bit15:wr lut0 auto addr en ,bit14:0 wr lut0_frm_step
+#define P_LUT_DMA_AUTO_ADDR_STEP_WR_1              (volatile uint32_t *)0xff80a024
+//Bit  31:16       reg_wr_lut3_frm_step         // unsigned ,    RW, default = 0  bit15:wr lut3 auto addr en ,bit14:0 wr lut3_frm_step
+//Bit  15: 0       reg_wr_lut2_frm_step         // unsigned ,    RW, default = 0  bit15:wr lut2 auto addr en ,bit14:0 wr lut2_frm_step
+#define P_LUT_DMA_AUTO_ADDR_STEP_WR_2              (volatile uint32_t *)0xff80a028
+//Bit  31:16       reg_wr_lut5_frm_step         // unsigned ,    RW, default = 0  bit15:wr lut5 auto addr en ,bit14:0 wr lut5_frm_step
+//Bit  15: 0       reg_wr_lut4_frm_step         // unsigned ,    RW, default = 0  bit15:wr lut4 auto addr en ,bit14:0 wr lut4_frm_step
+#define P_LUT_DMA_AUTO_ADDR_STEP_WR_3              (volatile uint32_t *)0xff80a02c
+//Bit  31:16       reg_wr_lut7_frm_step         // unsigned ,    RW, default = 0  bit15:wr lut7 auto addr en ,bit14:0 wr lut7_frm_step
+//Bit  15: 0       reg_wr_lut6_frm_step         // unsigned ,    RW, default = 0  bit15:wr lut6 auto addr en ,bit14:0 wr lut6_frm_step
+#define P_LUT_DMA_AUTO_ADDR_STEP_WR_4              (volatile uint32_t *)0xff80a030
+//Bit  31:16       reg_wr_lut9_frm_step         // unsigned ,    RW, default = 0  bit15:wr lut9 auto addr en ,bit14:0 wr lut9_frm_step
+//Bit  15: 0       reg_wr_lut8_frm_step         // unsigned ,    RW, default = 0  bit15:wr lut8 auto addr en ,bit14:0 wr lut8_frm_step
+#define P_LUT_DMA_AUTO_ADDR_STEP_WR_5              (volatile uint32_t *)0xff80a034
+//Bit  31:16       reg_wr_lut11_frm_step         // unsigned ,    RW, default = 0  bit15:wr lut11 auto addr en ,bit14:0 wr lut11_frm_step
+//Bit  15: 0       reg_wr_lut10_frm_step         // unsigned ,    RW, default = 0  bit15:wr lut10 auto addr en ,bit14:0 wr lut10_frm_step
+#define P_LUT_DMA_AUTO_ADDR_STEP_WR_6              (volatile uint32_t *)0xff80a038
+//Bit  31:16       reg_wr_lut13_frm_step         // unsigned ,    RW, default = 0  bit15:wr lut13 auto addr en ,bit14:0 wr lut13_frm_step
+//Bit  15: 0       reg_wr_lut12_frm_step         // unsigned ,    RW, default = 0  bit15:wr lut12 auto addr en ,bit14:0 wr lut12_frm_step
+#define P_LUT_DMA_AUTO_ADDR_STEP_WR_7              (volatile uint32_t *)0xff80a03c
+//Bit  31:16       reg_wr_lut15_frm_step         // unsigned ,    RW, default = 0  bit15:wr lut15 auto addr en ,bit14:0 wr lut15_frm_step
+//Bit  15: 0       reg_wr_lut14_frm_step         // unsigned ,    RW, default = 0  bit15:wr lut14 auto addr en ,bit14:0 wr lut14_frm_step
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./vpu_lut_dma_auto_addr_regs.h
 //
 //===========================================================================
 //  MIPI CSI2 Controller Adaptor    (16'h2a00 - 16'h2aff)
@@ -20947,6 +21890,10 @@
 #define P_OSD1_HDR2_GMUT_COMP6                     (volatile uint32_t *)0xff80e3a4
 #define P_OSD1_HDR2_GMUT_COMP7                     (volatile uint32_t *)0xff80e3a8
 #define P_OSD1_HDR2_GMUT_COMP8                     (volatile uint32_t *)0xff80e3ac
+#define P_OSD1_HDR2_HIST_SLC_X_ST_ED_0             (volatile uint32_t *)0xff80e3b0
+#define P_OSD1_HDR2_HIST_SLC_X_ST_ED_1             (volatile uint32_t *)0xff80e3b4
+#define P_OSD1_HDR2_HIST_SLC_X_ST_ED_2             (volatile uint32_t *)0xff80e3b8
+#define P_OSD1_HDR2_HIST_SLC_X_ST_ED_3             (volatile uint32_t *)0xff80e3bc
 //osd1 pq
 #define P_OSD1_PQ_MATRIX_COEF00_01                 (volatile uint32_t *)0xff80e3c0
 #define P_OSD1_PQ_MATRIX_COEF02_10                 (volatile uint32_t *)0xff80e3c4
@@ -22114,6 +23061,8 @@
 #define P_VDIN_VFCE_TRIGGER                        (volatile uint32_t *)0xff810484
 #define P_VDIN_DETUNNEL_HSIZE                      (volatile uint32_t *)0xff810488
 #define P_VDIN_DETUNNEL_CTRL                       (volatile uint32_t *)0xff81048c
+#define P_VDIN_DV_HOLD_CTRL                        (volatile uint32_t *)0xff810490
+#define P_VDIN_WR_DONE_RO                          (volatile uint32_t *)0xff810494
 // 8'ha0 ~ 8'hc6
 //`include "vdin_afbc_enc_regs.h"
 // synopsys translate_off
@@ -22155,10 +23104,17 @@
 //Bit  3: 1       reg_input_format                // unsigned ,   RW,  default = 0  0: 444, 1: 422, 2: 420
 //Bit  0          reg_fmt444_comb                 // unsigned ,   RW,  default = 0  0: 444 8bit comb mode
 #define P_VFCE_CHNL0_CTRL                          (volatile uint32_t *)0xff810808
-//Bit 31:18       reserved
-//Bit 17          reg_pip_ini_ctrl                // unsigned ,   RW,  default = 0
-//Bit 16          reg_pip_mode                    // unsigned ,   RW,  default = 0
-//Bit 15: 9       reserved
+//Bit 31:28       reserved
+//Bit 27:24       reg_top_force_en                // unsigned ,   RW,  default = 4'hf top force en
+//Bit 23          reg_v_slice_mode                // unsigned ,   RW,  default = 0  1: enable v slice window store to reg
+//Bit 22          reg_h_slice_mode                // unsigned ,   RW,  default = 0  1: enable h slice window store to reg
+//Bit 21:18       reg_v_slice_num                 // unsigned ,   RW,  default = 3  slice num - 1
+//Bit 17:14       reg_h_slice_num                 // unsigned ,   RW,  default = 3  slice num - 1
+//Bit 13          pls_v_slice_clr                 // unsigned ,   W1T, default = 0  clear slice config count
+//Bit 12          pls_h_slice_clr                 // unsigned ,   W1T, default = 0  clear slice config count
+//Bit 11          reserved
+//Bit 10          reg_pip_ini_ctrl                // unsigned ,   RW,  default = 0
+//Bit  9          reg_pip_mode                    // unsigned ,   RW,  default = 0
 //Bit  8: 1       reg_trans_thr_num               // unsigned ,   RW,  default = 111 stop trans thr num
 //Bit  0          reg_trans_ctrl_en               // unsigned ,   RW,  default = 1  1:enable 0:disable, ctrl write mif full stop trans to core
 #define P_VFCE_CHNL0_DIMM_CTRL                     (volatile uint32_t *)0xff81080c
@@ -22269,10 +23225,17 @@
 //Bit  3: 1       reg_input_format                // unsigned ,   RW,  default = 0  0: 444, 1: 422, 2: 420
 //Bit  0          reg_fmt444_comb                 // unsigned ,   RW,  default = 0  0: 444 8bit comb mode
 #define P_VFCE_CHNL1_CTRL                          (volatile uint32_t *)0xff810888
-//Bit 31:18       reserved
-//Bit 17          reg_pip_ini_ctrl                // unsigned ,   RW,  default = 0
-//Bit 16          reg_pip_mode                    // unsigned ,   RW,  default = 0
-//Bit 15: 9       reserved
+//Bit 31:28       reserved
+//Bit 27:24       reg_top_force_en                // unsigned ,   RW,  default = 4'hf top force en
+//Bit 23          reg_v_slice_mode                // unsigned ,   RW,  default = 0  1: enable v slice window store to reg
+//Bit 22          reg_h_slice_mode                // unsigned ,   RW,  default = 0  1: enable h slice window store to reg
+//Bit 21:18       reg_v_slice_num                 // unsigned ,   RW,  default = 3  slice num - 1
+//Bit 17:14       reg_h_slice_num                 // unsigned ,   RW,  default = 3  slice num - 1
+//Bit 13          pls_v_slice_clr                 // unsigned ,   W1T, default = 0  clear slice config count
+//Bit 12          pls_h_slice_clr                 // unsigned ,   W1T, default = 0  clear slice config count
+//Bit 11          reserved
+//Bit 10          reg_pip_ini_ctrl                // unsigned ,   RW,  default = 0
+//Bit  9          reg_pip_mode                    // unsigned ,   RW,  default = 0
 //Bit  8: 1       reg_trans_thr_num               // unsigned ,   RW,  default = 111 stop trans thr num
 //Bit  0          reg_trans_ctrl_en               // unsigned ,   RW,  default = 1  1:enable 0:disable, ctrl write mif full stop trans to core
 #define P_VFCE_CHNL1_DIMM_CTRL                     (volatile uint32_t *)0xff81088c
@@ -22696,8 +23659,6 @@
 //Bit 13: 2       reg_loop_num                    // unsigned ,   RW,  default = 128
 //Bit  1          pls_loop_rst                    // unsigned ,   W1T, default = 0
 //Bit  0          reg_loop_mode                   // unsigned ,   RW,  default = 0
-#define P_VFCE_MIF_PLANE0_MMU_BADDR                (volatile uint32_t *)0xff81098c
-//Bit 31: 0       reg_mmu_baddr                   // unsigned ,   RW,  default = 0
 #define P_VFCE_MIF_PLANE0_AXI_STA                  (volatile uint32_t *)0xff810990
 //Bit 31: 0       ro_axi_sta                      // unsigned ,   RO   default = 0
 #define P_VFCE_MIF_PLANE0_HEAD_STA                 (volatile uint32_t *)0xff810994
@@ -22741,8 +23702,6 @@
 //Bit 13: 2       reg_loop_num                    // unsigned ,   RW,  default = 128
 //Bit  1          pls_loop_rst                    // unsigned ,   W1T, default = 0
 //Bit  0          reg_loop_mode                   // unsigned ,   RW,  default = 0
-#define P_VFCE_MIF_PLANE1_MMU_BADDR                (volatile uint32_t *)0xff8109ac
-//Bit 31: 0       reg_mmu_baddr                   // unsigned ,   RW,  default = 0
 #define P_VFCE_MIF_PLANE1_AXI_STA                  (volatile uint32_t *)0xff8109b0
 //Bit 31: 0       ro_axi_sta                      // unsigned ,   RO   default = 0
 #define P_VFCE_MIF_PLANE1_HEAD_STA                 (volatile uint32_t *)0xff8109b4
@@ -23120,9 +24079,9 @@
 //Bit 15:14        reserved
 //Bit 13: 8        reg_adpscl_max            // unsigned ,    RW, default = 24
 //Bit  7           reg_adpscl_clip_en        // unsigned ,    RW, default = 0  clip enable
-//Bit  6           reg_adpscl_bypass2       // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
-//Bit  5           reg_adpscl_bypass1       // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
-//Bit  4           reg_adpscl_bypass0       // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
+//Bit  6           reg_adpscl_bypass2        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
+//Bit  5           reg_adpscl_bypass1        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
+//Bit  4           reg_adpscl_bypass0        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
 //Bit  3: 2        reg_adpscl1_mode          // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
 //Bit  1: 0        reg_adpscl_mode           // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
 #define P_VDIN0_HDR2_ADPS_ALPHA0                   (volatile uint32_t *)0xff810d24
@@ -23232,7 +24191,7 @@
 #define P_VDIN0_HDR2_CGAIN_VIVID                   (volatile uint32_t *)0xff810d88
 //Bit 31:30        reserved
 //Bit 29:26        reg_omax_sync_gain_sft    // unsigned ,    RW, default = 0
-//Bit 25:16        reg_omax_sync_gain_sft    // unsigned ,    RW, default = 1
+//Bit 25:16        reg_omax_sync_gain        // unsigned ,    RW, default = 1
 //Bit 15: 4        reserved
 //Bit 3:2          reg_cgain_pos             // unsigned ,    RW, default = 0
 //Bit 1            reg_ogain_inser           // unsigned ,    RW, default = 0
@@ -23274,6 +24233,26 @@
 //Bit 31:30        reserved
 //Bit 29: 8        reg_hdr_comp_rat_b        // unsigned ,    RW, default = 467019
 //Bit  7: 0        reserved
+#define P_VDIN0_HDR2_HIST_SLC_X_ST_ED_0            (volatile uint32_t *)0xff810db0
+//Bit 31:29        reg_hist_slc_num          // unsigned ,    RW, default = 1
+//Bit 28:16        reg_hist_slc0_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc0_x_ed        // unsigned ,    RW, default = 239
+#define P_VDIN0_HDR2_HIST_SLC_X_ST_ED_1            (volatile uint32_t *)0xff810db4
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_slc1_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc1_x_ed        // unsigned ,    RW, default = 239
+#define P_VDIN0_HDR2_HIST_SLC_X_ST_ED_2            (volatile uint32_t *)0xff810db8
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_slc2_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc2_x_ed        // unsigned ,    RW, default = 239
+#define P_VDIN0_HDR2_HIST_SLC_X_ST_ED_3            (volatile uint32_t *)0xff810dbc
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_slc3_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc3_x_ed        // unsigned ,    RW, default = 239
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -23285,7 +24264,8 @@
 // synopsys translate_off
 // synopsys translate_on
 #define P_VDIN0_AA_DS_CTRL                         (volatile uint32_t *)0xff810e00
-//Bit 31:21        reserved
+//Bit 31:22        reserved
+//Bit 21           reg_aa_ds_buf_mode           // unsigned,   RW, default = 0  wbuf_mode
 //Bit 20           reg_aa_ds_ue_clr             // unsigned,   RW, default = 0  clr undone status
 //Bit 19:18        reserved
 //Bit 17:16        reg_gclk_ctrl                // unsigned,   RW, default = 0  gate clk ctrl
@@ -23317,7 +24297,7 @@
 //Bit 15: 0        reg_aa_ds_bb_hscp1           // unsigned ,  RW, default = 1919  ds rit posi, dft0
 #define P_VDIN0_AA_DS_BB_SCP_V                     (volatile uint32_t *)0xff810e18
 //Bit 31:16        reg_aa_ds_bb_vscp0           // unsigned ,  RW, default = 0     ds top posi, dft xsize-1
-//Bit 15: 0        reg_aa_ds_bb_vscp1           // unsigned ,  RW, default = 1079  ds bot posi, dft ysize-1
+//Bit 15: 0        reg_aa_ds_bb_vscp1           // unsigned ,  RW, default = 2159  ds bot posi, dft ysize-1
 #define P_VDIN0_AA_DS_RO_DBG                       (volatile uint32_t *)0xff810e1c
 //Bit 31:1         reserved
 //Bit 0            ro_undone_err                // unsigned ,  RO, default = 0
@@ -23776,9 +24756,9 @@
 //Bit 15:14        reserved
 //Bit 13: 8        reg_adpscl_max            // unsigned ,    RW, default = 24
 //Bit  7           reg_adpscl_clip_en        // unsigned ,    RW, default = 0  clip enable
-//Bit  6           reg_adpscl_bypass2       // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
-//Bit  5           reg_adpscl_bypass1       // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
-//Bit  4           reg_adpscl_bypass0       // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
+//Bit  6           reg_adpscl_bypass2        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
+//Bit  5           reg_adpscl_bypass1        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
+//Bit  4           reg_adpscl_bypass0        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
 //Bit  3: 2        reg_adpscl1_mode          // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
 //Bit  1: 0        reg_adpscl_mode           // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
 #define P_VDIN1_HDR2_ADPS_ALPHA0                   (volatile uint32_t *)0xff811124
@@ -23888,7 +24868,7 @@
 #define P_VDIN1_HDR2_CGAIN_VIVID                   (volatile uint32_t *)0xff811188
 //Bit 31:30        reserved
 //Bit 29:26        reg_omax_sync_gain_sft    // unsigned ,    RW, default = 0
-//Bit 25:16        reg_omax_sync_gain_sft    // unsigned ,    RW, default = 1
+//Bit 25:16        reg_omax_sync_gain        // unsigned ,    RW, default = 1
 //Bit 15: 4        reserved
 //Bit 3:2          reg_cgain_pos             // unsigned ,    RW, default = 0
 //Bit 1            reg_ogain_inser           // unsigned ,    RW, default = 0
@@ -23930,6 +24910,26 @@
 //Bit 31:30        reserved
 //Bit 29: 8        reg_hdr_comp_rat_b        // unsigned ,    RW, default = 467019
 //Bit  7: 0        reserved
+#define P_VDIN1_HDR2_HIST_SLC_X_ST_ED_0            (volatile uint32_t *)0xff8111b0
+//Bit 31:29        reg_hist_slc_num          // unsigned ,    RW, default = 1
+//Bit 28:16        reg_hist_slc0_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc0_x_ed        // unsigned ,    RW, default = 239
+#define P_VDIN1_HDR2_HIST_SLC_X_ST_ED_1            (volatile uint32_t *)0xff8111b4
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_slc1_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc1_x_ed        // unsigned ,    RW, default = 239
+#define P_VDIN1_HDR2_HIST_SLC_X_ST_ED_2            (volatile uint32_t *)0xff8111b8
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_slc2_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc2_x_ed        // unsigned ,    RW, default = 239
+#define P_VDIN1_HDR2_HIST_SLC_X_ST_ED_3            (volatile uint32_t *)0xff8111bc
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_slc3_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc3_x_ed        // unsigned ,    RW, default = 239
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -23941,7 +24941,8 @@
 // synopsys translate_off
 // synopsys translate_on
 #define P_VDIN1_AA_DS_CTRL                         (volatile uint32_t *)0xff811200
-//Bit 31:21        reserved
+//Bit 31:22        reserved
+//Bit 21           reg_aa_ds_buf_mode           // unsigned,   RW, default = 0  wbuf_mode
 //Bit 20           reg_aa_ds_ue_clr             // unsigned,   RW, default = 0  clr undone status
 //Bit 19:18        reserved
 //Bit 17:16        reg_gclk_ctrl                // unsigned,   RW, default = 0  gate clk ctrl
@@ -23973,7 +24974,7 @@
 //Bit 15: 0        reg_aa_ds_bb_hscp1           // unsigned ,  RW, default = 1919  ds rit posi, dft0
 #define P_VDIN1_AA_DS_BB_SCP_V                     (volatile uint32_t *)0xff811218
 //Bit 31:16        reg_aa_ds_bb_vscp0           // unsigned ,  RW, default = 0     ds top posi, dft xsize-1
-//Bit 15: 0        reg_aa_ds_bb_vscp1           // unsigned ,  RW, default = 1079  ds bot posi, dft ysize-1
+//Bit 15: 0        reg_aa_ds_bb_vscp1           // unsigned ,  RW, default = 2159  ds bot posi, dft ysize-1
 #define P_VDIN1_AA_DS_RO_DBG                       (volatile uint32_t *)0xff81121c
 //Bit 31:1         reserved
 //Bit 0            ro_undone_err                // unsigned ,  RO, default = 0
@@ -24154,131 +25155,121 @@
 // -----------------------------------------------
 //===========================================================================
 //
-// Reading file:  ./dolby5_inc/vpu_dolby_wrap_reg.h
+// Reading file:  ./dolby5_inc/vpu_dolby_hdr_wrap_reg.h
 //
 #define P_VPU_DOLBY_WRAP_GCLK                      (volatile uint32_t *)0xff811400
-//Bit 31:24         reserved                          // unsigned
-//Bit 23:16         reg_sw_rst                        // unsigned ,    RW, default = 0
+//Bit 31:28         reserved                          //
+//Bit 27:16         reg_sw_rst                        // unsigned ,    RW, default = 0
 //Bit 15:0          reg_gclk_ctrl                     // unsigned ,    RW, default = 0
 #define P_VPU_DOLBY_WRAP_CTRL                      (volatile uint32_t *)0xff811404
 //Bit 31            reg_dv_core2_byp                  // unsigned ,    RW, default = 0
 //Bit 30            reg_dv_sec_ctrl                   // unsigned ,    RW, default = 0
-//Bit 29:16         reserved                          // unsigned
-//Bit 15:14         reg_dolby_out_sel                 // unsigned ,    RW, default = 0
-//Bit 13:12         reg_dolby_in_sel                  // unsigned ,    RW, default = 0
-//Bit 11:4          reserved
-//Bit 3:2           reg_dv_in_sel                     // unsigned ,    RW, default = 0
-//Bit 1:0           reg_dv_out_sel                    // unsigned ,    RW, default = 0
-#define P_VPU_DOLBY_WRAP_IRQ                       (volatile uint32_t *)0xff811408
-//Bit 31:22         reserved                          // unsigned
-//Bit 21            reg_detunnel_byps                 // unsigned ,  RW,  default = 0
-//Bit 20:19         reg_detunnel_en                   // unsigned ,  RW,  default = 0
-//Bit 18:17         reg_detunnel_u_start              // unsigned ,  RW,  default = 0
-//Bit 16            reg_irq_flg_sel                   // unsigned ,  RW,  default = 0
-//Bit 15:8          reg_irq_clr                       // unsigned ,  RW,  default = 0
-//Bit 7:0           reg_irq_en                        // unsigned ,  RW,  default = 0
-#define P_VPU_DOLBY_WRAP_DTNL                      (volatile uint32_t *)0xff81140c
+//Bit 29:23         reserved
+//Bit 22            reg_crc_en                        // unsigned ,    RW, default = 0
+//Bit 21:20         reg_dv_core1_sync_sel             // unsigned ,    RW, default = 0
+//Bit 19:17         reserved
+//Bit 16:4          reg_eol_hsizem1                   // unsigned ,    RW, default = 1279
+//Bit 3:2           reg_eol_sel                       // unsigned ,    RW, default = 0
+//Bit 1             reg_hdr2_latch_en                 // unsigned ,    RW, default = 0
+//Bit 0             reg_dv_latch_en                   // unsigned ,    RW, default = 0
+#define P_VPU_DOLBY_WRAP_DTNL_CTRL                 (volatile uint32_t *)0xff811408
+//Bit 31:5          reserved                          // unsigned
+//Bit 4             reg_detunnel_byps                 // unsigned ,  RW,  default = 0
+//Bit 3:2           reg_detunnel_en                   // unsigned ,  RW,  default = 0
+//Bit 1:0           reg_detunnel_u_start              // unsigned ,  RW,  default = 0
+#define P_VPU_DOLBY_IRQ_CTRL0                      (volatile uint32_t *)0xff81140c
+//Bit 31:21         reserved
+//Bit 20            reg_irq0_flg_sel                  // unsigned ,  RW,  default = 0
+//Bit 19:18         reserved
+//Bit 17:0          reg_irq0_en                       // unsigned ,  RW,  default = 0
+#define P_VPU_DOLBY_IRQ_CTRL1                      (volatile uint32_t *)0xff811410
+//Bit 31:18         reserved
+//Bit 17:0          reg_irq0_clr                      // unsigned ,  RW,  default = 0
+#define P_VPU_DOLBY_IRQ_CTRL2                      (volatile uint32_t *)0xff811414
+//Bit 31:21         reserved
+//Bit 20            reg_irq1_flg_sel                  // unsigned ,  RW,  default = 0
+//Bit 19:8          reserved
+//Bit 7:0           reg_irq1_en                       // unsigned ,  RW,  default = 0
+#define P_VPU_DOLBY_IRQ_CTRL3                      (volatile uint32_t *)0xff811418
+//Bit 31:8          reserved
+//Bit 7:0           reg_irq1_clr                      // unsigned ,  RW,  default = 0
+#define P_VPU_DOLBY_WRAP_DTNL                      (volatile uint32_t *)0xff81141c
 //Bit 31            reserved                          // unsigned
 //Bit 30:18         reg_detunnel_hsize                // unsigned ,  RW,  default = 1920
 //Bit 17:0          reg_detunnel_sel                  // unsigned ,  RW,  default = 34658
-#define P_VPU_DOLBY_WRAP_PROB_CTRL                 (volatile uint32_t *)0xff811410
+#define P_VPU_DOLBY_WRAP_PROB_CTRL                 (volatile uint32_t *)0xff811420
 //Bit 31:8          reserved                        // unsigned
 //Bit 7:2           reg_prob_sel                    // unsigned ,  RW,  default = 0
 //Bit 1:1           reg_prob_clr                    // unsigned ,  RW,  default = 0
 //Bit 0:0           reg_prob_en                     // unsigned ,  RW,  default = 0
-#define P_VPU_DOLBY_WRAP_PROB_SIZE                 (volatile uint32_t *)0xff811414
+#define P_VPU_DOLBY_WRAP_PROB_SIZE                 (volatile uint32_t *)0xff811424
 //Bit 31:16         reg_prob_vsize                  // unsigned ,  RW,  default = 720
 //Bit 15:0          reg_prob_hsize                  // unsigned ,  RW,  default = 1280
-#define P_VPU_DOLBY_WRAP_PROB_WIN                  (volatile uint32_t *)0xff811418
+#define P_VPU_DOLBY_WRAP_PROB_WIN                  (volatile uint32_t *)0xff811428
 //Bit 31:16         reg_prob_ypos                   // unsigned ,  RW,  default = 0
 //Bit 15:0          reg_prob_xpos                   // unsigned ,  RW,  default = 0
-#define P_VPU_DOLBY_WRAP_IDAT_SWAP                 (volatile uint32_t *)0xff81141c
+#define P_VPU_DOLBY_WRAP_IDAT_SWAP                 (volatile uint32_t *)0xff81142c
 //Bit 31:18         reserved                        // unsigned
 //Bit 17:0          reg_dv_idat_swap                // unsigned ,  RW,  default = 181896
-#define P_VPU_DOLBY_WRAP_ODAT_SWAP                 (volatile uint32_t *)0xff811420
+#define P_VPU_DOLBY_WRAP_ODAT_SWAP                 (volatile uint32_t *)0xff811430
 //Bit 31:18         reserved                        // unsigned
 //Bit 17:0          reg_dv_odat_swap                // unsigned ,  RW,  default = 181896
-#define P_VPU_DOLBY_WRAP_RD_ARB_CTRL               (volatile uint32_t *)0xff811424
+#define P_VPU_DOLBY_WRAP_RD_ARB_CTRL               (volatile uint32_t *)0xff811434
 //Bit  31:26        reserved
 //Bit  25:8         reg_dv_rd_arb_weigh             // unsigned ,  RW,  default = 18'hf
 //Bit  7            reserved
 //Bit  6:4          reg_dv_rd_arb_req_en            // unsigned ,  RW,  default = 7
 //Bit  3:2          reserved
 //Bit  1:0          reg_dv_rd_arb_gclk_ctrl         // unsigned ,  RW,  default = 0
-#define P_VPU_DOLBY_WRAP_WR_ARB_CTRL               (volatile uint32_t *)0xff811428
+#define P_VPU_DOLBY_WRAP_WR_ARB_CTRL               (volatile uint32_t *)0xff811438
 //Bit  31:26        reserved
 //Bit  25:8         reg_dv_wr_arb_weigh              // unsigned ,  RW,  default = 18'hf
 //Bit  7            reserved
 //Bit  6:4          reg_dv_wr_arb_req_en             // unsigned ,  RW,  default = 7
 //Bit  3:2          reserved
 //Bit  1:0          reg_dv_wr_arb_gclk_ctrl          // unsigned ,  RW,  default = 0
-#define P_VPU_DOLBY_WRAP_HSIZE_0                   (volatile uint32_t *)0xff81142c
+#define P_VPU_DOLBY_WRAP_HSIZE_0                   (volatile uint32_t *)0xff81143c
 //Bit 31:29         reserved
-//Bit 28:16         reg_dolby_hsize_slc1             // unsigned ,  RW,  default = 0
+//Bit 28:16         reg_dolby_hsize_slc1             // unsigned ,  RW,  default = 320
 //Bit 15:13         reserved
-//Bit 12:0          reg_dolby_hsize_slc0             // unsigned ,  RW,  default = 0
-#define P_VPU_DOLBY_WRAP_HSIZE_1                   (volatile uint32_t *)0xff811430
+//Bit 12:0          reg_dolby_hsize_slc0             // unsigned ,  RW,  default = 320
+#define P_VPU_DOLBY_WRAP_HSIZE_1                   (volatile uint32_t *)0xff811440
 //Bit 31:29         reserved
-//Bit 28:16         reg_dolby_hsize_slc3             // unsigned ,  RW,  default = 0
+//Bit 28:16         reg_dolby_hsize_slc3             // unsigned ,  RW,  default = 320
 //Bit 15:13         reserved
-//Bit 12:0          reg_dolby_hsize_slc2             // unsigned ,  RW,  default = 0
-#define P_VPU_DOLBY_WRAP_CTRL1                     (volatile uint32_t *)0xff811434
+//Bit 12:0          reg_dolby_hsize_slc2             // unsigned ,  RW,  default = 320
+#define P_VPU_DOLBY_WRAP_CTRL1                     (volatile uint32_t *)0xff811444
 //Bit 31            reg_win_cut_en                   // unsigned ,  RW   default = 0
 //Bit 30:29         reserved
-//Bit 28:16         reg_dolby_vsize                  // unsigned ,  RW,  default = 0
+//Bit 28:16         reg_dolby_vsize                  // unsigned ,  RW,  default = 320
 //Bit 15:13         reserved
-//Bit 12:0          reg_dolby_hsize                  // unsigned ,  RW,  default = 0
-#define P_VPU_DOLBY_CRC_ACT_WIN_0                  (volatile uint32_t *)0xff811440
+//Bit 12:0          reg_dolby_hsize                  // unsigned ,  RW,  default = 320
+#define P_VPU_DOLBY_IPATH_SEL                      (volatile uint32_t *)0xff811448
+//Bit 31:25         reserved
+//Bit 24:22         reg_iloop_gofield_sel            // unsigned ,  RW,  default = 0
+//Bit 21:20         reg_dvc1_gofield_sel             // unsigned ,  RW,  default = 0
+//Bit 19:16         reserved
+//Bit 15:0          reg_dpath_inmux_sel              // unsigned ,  RW,  default = 16'hffff
+#define P_VPU_DOLBY_OPATH_SEL                      (volatile uint32_t *)0xff81144c
+//Bit 31:24         reserved
+//Bit 23:0          reg_dpath_outmux_sel             // unsigned ,  RW,  default = 24'hffffff
+#define P_VPU_HDR2_SIZE_IN                         (volatile uint32_t *)0xff811450
 //Bit 31:29         reserved
-//Bit 28:16         reg_crc_act_hbgn_slc1            // unsigned ,  RW,  default = 0
+//Bit 28:16         reg_hdr2_vsize_in                // unsigned ,  RW,  default = 320
 //Bit 15:13         reserved
-//Bit 12:0          reg_crc_act_hbgn_slc0            // unsigned ,  RW,  default = 0
-#define P_VPU_DOLBY_CRC_ACT_WIN_1                  (volatile uint32_t *)0xff811444
+//Bit 12:0          reg_hdr2_hsize_in                // unsigned ,  RW,  default = 320
+#define P_VPU_HDR2_SLC_HSIZE_0                     (volatile uint32_t *)0xff811454
 //Bit 31:29         reserved
-//Bit 28:16         reg_crc_act_hbgn_slc3            // unsigned ,  RW,  default = 0
+//Bit 28:16         reg_hdr2_hsize_slc1              // unsigned ,  RW,  default = 320
 //Bit 15:13         reserved
-//Bit 12:0          reg_crc_act_hbgn_slc2            // unsigned ,  RW,  default = 0
-#define P_VPU_DOLBY_CRC_ACT_WIN_2                  (volatile uint32_t *)0xff811448
+//Bit 12:0          reg_hdr2_hsize_slc0              // unsigned ,  RW,  default = 320
+#define P_VPU_HDR2_SLC_HSIZE_1                     (volatile uint32_t *)0xff811458
 //Bit 31:29         reserved
-//Bit 28:16         reg_crc_act_hend_slc1            // unsigned ,  RW,  default = 0
+//Bit 28:16         reg_hdr2_hsize_slc3              // unsigned ,  RW,  default = 320
 //Bit 15:13         reserved
-//Bit 12:0          reg_crc_act_hend_slc0            // unsigned ,  RW,  default = 0
-#define P_VPU_DOLBY_CRC_ACT_WIN_3                  (volatile uint32_t *)0xff81144c
-//Bit 31:29         reserved
-//Bit 28:16         reg_crc_act_hend_slc3            // unsigned ,  RW,  default = 0
-//Bit 15:13         reserved
-//Bit 12:0          reg_crc_act_hend_slc2            // unsigned ,  RW,  default = 0
-#define P_VPU_DOLBY_WIN_CUT_WIN_0                  (volatile uint32_t *)0xff811450
-//Bit 31:29         reserved
-//Bit 28:16         reg_win_cut_hbgn_slc1            // unsigned ,  RW,  default = 0
-//Bit 15:13         reserved
-//Bit 12:0          reg_win_cut_hbgn_slc0            // unsigned ,  RW,  default = 0
-#define P_VPU_DOLBY_WIN_CUT_WIN_1                  (volatile uint32_t *)0xff811454
-//Bit 31:29         reserved
-//Bit 28:16         reg_win_cut_hbgn_slc3            // unsigned ,  RW,  default = 0
-//Bit 15:13         reserved
-//Bit 12:0          reg_win_cut_hbgn_slc2            // unsigned ,  RW,  default = 0
-#define P_VPU_DOLBY_WIN_CUT_WIN_2                  (volatile uint32_t *)0xff811458
-//Bit 31:29         reserved
-//Bit 28:16         reg_win_cut_hend_slc1            // unsigned ,  RW,  default = 0
-//Bit 15:13         reserved
-//Bit 12:0          reg_win_cut_hend_slc0            // unsigned ,  RW,  default = 0
-#define P_VPU_DOLBY_WIN_CUT_WIN_3                  (volatile uint32_t *)0xff81145c
-//Bit 31:29         reserved
-//Bit 28:16         reg_win_cut_hend_slc3            // unsigned ,  RW,  default = 0
-//Bit 15:13         reserved
-//Bit 12:0          reg_win_cut_hend_slc2            // unsigned ,  RW,  default = 0
-#define P_VPU_DOLBY_DPATH_SEL                      (volatile uint32_t *)0xff811460
-//Bit 31:28         reserved
-//Bit 27:12         reg_dpath_out_3mux4_sel          // unsigned ,  RW,  default = 18'hffff
-//Bit 11:0          reg_dpath_in_4mux3_sel           // unsigned ,  RW,  default = 12'hfff
-#define P_VPU_HDR2_SIZE_IN                         (volatile uint32_t *)0xff811464
-//Bit 31:29         reserved
-//Bit 28:16         reg_hdr2_vsize_in                // unsigned ,  RW,  default = 0
-//Bit 15:13         reserved
-//Bit 12:0          reg_hdr2_hsize_in                // unsigned ,  RW,  default = 0
-#define P_VPU_HDR2_TOP_CTRL                        (volatile uint32_t *)0xff811468
-//Bit 31            reg_hdr2_frm_start               // unsigned ,  W1T, default = 0
+//Bit 12:0          reg_hdr2_hsize_slc2              // unsigned ,  RW,  default = 320
+#define P_VPU_HDR2_TOP_CTRL                        (volatile uint32_t *)0xff81145c
+//Bit 31            pls_hdr2_frm_start               // unsigned ,  W1T, default = 0
 //Bit 30:23         reserved
 //Bit 22:21         reg_hdr2_gclk_ctrl               // unsigned ,  RW,  default = 0
 //Bit 20            reg_hdr2_dma_mode                // unsigned ,  RW,  default = 0
@@ -24287,29 +25278,82 @@
 //Bit 3:2           reserved
 //Bit 1             reg_hdr2_go_line_sel             // unsigned ,  RW,  default = 0
 //Bit 0             reg_hdr2_frm_start_sel           // unsigned ,  RW,  default = 0
-#define P_VPU_PRIMESL_TOP_CTRL                     (volatile uint32_t *)0xff81146c
+#define P_VPU_PRIMESL_TOP_CTRL                     (volatile uint32_t *)0xff811460
 //Bit 31:3          reserved
 //Bit 2             reg_primesl_secure               // unsigned ,  RW,  default = 0
 //Bit 1:0           reg_primesl_gclk_ctrl            // unsigned ,  RW,  default = 0
-#define P_VPU_DOLBY_WRAP_RO_IRQ                    (volatile uint32_t *)0xff811480
-//Bit 31:8         reserved                          // unsigned
-//Bit 7:0          ro_irq_status                     // unsigned ,  RO,  default = 0
-#define P_VPU_DOLBY_WRAP_RO_DV0                    (volatile uint32_t *)0xff811484
+#define P_VPU_DOLBY_CRC_ACT_WIN_0                  (volatile uint32_t *)0xff811480
+//Bit 31:29         reserved
+//Bit 28:16         reg_crc_act_hbgn_slc1            // unsigned ,  RW,  default = 0
+//Bit 15:13         reserved
+//Bit 12:0          reg_crc_act_hbgn_slc0            // unsigned ,  RW,  default = 0
+#define P_VPU_DOLBY_CRC_ACT_WIN_1                  (volatile uint32_t *)0xff811484
+//Bit 31:29         reserved
+//Bit 28:16         reg_crc_act_hbgn_slc3            // unsigned ,  RW,  default = 0
+//Bit 15:13         reserved
+//Bit 12:0          reg_crc_act_hbgn_slc2            // unsigned ,  RW,  default = 0
+#define P_VPU_DOLBY_CRC_ACT_WIN_2                  (volatile uint32_t *)0xff811488
+//Bit 31:29         reserved
+//Bit 28:16         reg_crc_act_hend_slc1            // unsigned ,  RW,  default = 0
+//Bit 15:13         reserved
+//Bit 12:0          reg_crc_act_hend_slc0            // unsigned ,  RW,  default = 0
+#define P_VPU_DOLBY_CRC_ACT_WIN_3                  (volatile uint32_t *)0xff81148c
+//Bit 31:29         reserved
+//Bit 28:16         reg_crc_act_hend_slc3            // unsigned ,  RW,  default = 0
+//Bit 15:13         reserved
+//Bit 12:0          reg_crc_act_hend_slc2            // unsigned ,  RW,  default = 0
+#define P_VPU_DOLBY_WIN_CUT_WIN_0                  (volatile uint32_t *)0xff811490
+//Bit 31:29         reserved
+//Bit 28:16         reg_win_cut_hbgn_slc1            // unsigned ,  RW,  default = 0
+//Bit 15:13         reserved
+//Bit 12:0          reg_win_cut_hbgn_slc0            // unsigned ,  RW,  default = 0
+#define P_VPU_DOLBY_WIN_CUT_WIN_1                  (volatile uint32_t *)0xff811494
+//Bit 31:29         reserved
+//Bit 28:16         reg_win_cut_hbgn_slc3            // unsigned ,  RW,  default = 0
+//Bit 15:13         reserved
+//Bit 12:0          reg_win_cut_hbgn_slc2            // unsigned ,  RW,  default = 0
+#define P_VPU_DOLBY_WIN_CUT_WIN_2                  (volatile uint32_t *)0xff811498
+//Bit 31:29         reserved
+//Bit 28:16         reg_win_cut_hend_slc1            // unsigned ,  RW,  default = 0
+//Bit 15:13         reserved
+//Bit 12:0          reg_win_cut_hend_slc0            // unsigned ,  RW,  default = 0
+#define P_VPU_DOLBY_WIN_CUT_WIN_3                  (volatile uint32_t *)0xff81149c
+//Bit 31:29         reserved
+//Bit 28:16         reg_win_cut_hend_slc3            // unsigned ,  RW,  default = 0
+//Bit 15:13         reserved
+//Bit 12:0          reg_win_cut_hend_slc2            // unsigned ,  RW,  default = 0
+#define P_VPU_DOLBY_RDMA_TRIG_CTRL                 (volatile uint32_t *)0xff8114a0
+//Bit 31:20         reserved
+//Bit 19            reg_dv_slc_force                  //unsigned, RW, default = 0
+//Bit 18:16         reg_dv_slcnum_force               //unsigned, RW, default = 4
+//Bit 15            reg_hdr_slc_force                 //unsigned, RW, default = 0
+//Bit 14:12         reg_hdr_slcnum_force              //unsigned, RW, default = 4
+//Bit 11            reg_prim_slc_force                //unsigned, RW, default = 0
+//Bit 10:8          reg_prim_slcnum_force             //unsigned, RW, default = 4
+//Bit 7:1           reserved
+//Bit 0             reg_hdr2_rdma_trig_sel            //unsigned, RW, default = 0
+#define P_VPU_DOLBY_WRAP_RO_IRQ0                   (volatile uint32_t *)0xff8114c0
+//Bit 31:18        reserved
+//Bit 17:0         ro_irq0_status                    // unsigned ,  RO,  default = 0
+#define P_VPU_DOLBY_WRAP_RO_IRQ1                   (volatile uint32_t *)0xff8114c4
+//Bit 31:8         reserved
+//Bit 7:0          ro_irq1_status                    // unsigned ,  RO,  default = 0
+#define P_VPU_DOLBY_WRAP_RO_DV0                    (volatile uint32_t *)0xff8114c8
 //Bit 31:0         ro_dolby_debug0                  // unsigned ,  RO,  default = 0
-#define P_VPU_DOLBY_WRAP_RO_DV1                    (volatile uint32_t *)0xff811488
+#define P_VPU_DOLBY_WRAP_RO_DV1                    (volatile uint32_t *)0xff8114cc
 //Bit 31:0         ro_dolby_debug1                  // unsigned ,  RO,  default = 0
-#define P_VPU_DOLBY_WRAP_RO_DV2                    (volatile uint32_t *)0xff81148c
+#define P_VPU_DOLBY_WRAP_RO_DV2                    (volatile uint32_t *)0xff8114d0
 //Bit 31:0         ro_dolby_debug2                  // unsigned ,  RO,  default = 0
-#define P_VPU_DOLBY_WRAP_RO_DAT0                   (volatile uint32_t *)0xff811490
+#define P_VPU_DOLBY_WRAP_RO_DAT0                   (volatile uint32_t *)0xff8114d4
 //Bit 31:0         ro_prob_dat0                     // unsigned ,  RO,  default = 0
-#define P_VPU_DOLBY_WRAP_RO_DAT1                   (volatile uint32_t *)0xff811494
+#define P_VPU_DOLBY_WRAP_RO_DAT1                   (volatile uint32_t *)0xff8114d8
 //Bit 31:0         ro_prob_dat1                     // unsigned ,  RO,  default = 0
-#define P_VPU_DOLBY_WRAP_RO_DAT2                   (volatile uint32_t *)0xff811498
+#define P_VPU_DOLBY_WRAP_RO_DAT2                   (volatile uint32_t *)0xff8114dc
 //Bit 31:0         ro_prob_dat2                     // unsigned ,  RO,  default = 0
-#define P_VPU_DOLBY_WRAP_RO_CRC                    (volatile uint32_t *)0xff81149c
+#define P_VPU_DOLBY_WRAP_RO_CRC                    (volatile uint32_t *)0xff8114e0
 //Bit 31:0         ro_dolby_act_crc                 // unsigned ,  RO,  default = 0
 //
-// Closing file:  ./dolby5_inc/vpu_dolby_wrap_reg.h
+// Closing file:  ./dolby5_inc/vpu_dolby_hdr_wrap_reg.h
 //
 //===========================================================================
 // -----------------------------------------------
@@ -24334,9 +25378,9 @@
 //Bit 15:0  reg_rdma_size       //unsigned, RW, default=149, rdma transaction size
 #define P_DOLBY_TOP1_PYWR_CTRL                     (volatile uint32_t *)0xff811808
 //Bit 31    reg_pywrmif_sw_rst  //unsigned, W1T, default=0, sw rst for pyramid wrmif
-//Bit 30:20 reserved
-//Bit 19:4  reg_gclk_ctrl       //unsigned, RW, default=0, clk gating ctrl
-//Bit 3:1   reserved
+//Bit 30:10 reg_pyid_mux_map    //unsigned, RW, default=0
+//Bit 9     reg_pyid_mux_en     //unsigned, RW, default=0
+//Bit 8:1   reg_gclk_ctrl       //unsigned, RW, default=0, clk gating ctrl
 //Bit 0     reg_py_level        //unsigned, RW, default=1, pymid level, src pic>512x288 ? 1 : 0
 #define P_DOLBY_TOP1_PYWR_BADDR1                   (volatile uint32_t *)0xff81180c
 //Bit 31:0 reg_py_baddr1        //unsigned, RW, default=0, py1 baddr
@@ -24380,12 +25424,18 @@
 //Bit 31:0  reg_wdma_baddr0     //unsigned, RW, default=0, histogram baddr
 //
 #define P_DOLBY_TOP1_WDMA_BADDR1                   (volatile uint32_t *)0xff811840
-//Bit 31:0  reg_wdma_baddr1     //unsigned, RW, default=0, metadata baddr
-//
+//Bit 31    reg_wdma_frm_cnt_clr //unsigned, W1T, default=0
+//Bit 30:24 reserved
+//Bit 23:12 reg_wdma_baddr_step //unsigned, RW, default=0
+//Bit 11:9  reserved
+//Bit 8     reg_wdma_frm_cnt_froce_en  //unsigned, RW, default=0
+//Bit 7:4   reg_wdma_frm_cnt_force     //unsigned, RW, default=0;
+//Bit 3:0   reserved
 #define P_DOLBY_TOP1_CTRL0                         (volatile uint32_t *)0xff811844
 //Bit 31    reg_sw_reset        //unsigned, W1T, default=0, sw rst for the whole module, used as rst_n
 //Bit 30    reg_frm_rst         //unsigned, W1T, default=0, sw-triggered frm_rst
-//Bit 29:27 reserved
+//Bit 29:28 reserved
+//Bit 27    reg_core1_byps      //unsigned, RW, default=0
 //Bit 26    reg_rdmif_arsec     //unsigned, RW, default=0, pix rdmif security
 //Bit 25:24 reg_din_sel         //unsigned, RW, default=2, 1=reg_frm_rst 2=vsync as frm rst, 0/3=idle
 //Bit 23    reg_hs_sel          //unsigned, RW, default=0, 0=hsync, 1=hold hend as hsync
@@ -24393,265 +25443,65 @@
 //Bit 12:0  reg_stdly_num       //unsigned, RW, default=2, hold line cnt after frm rst to generate frm_en
 #define P_DOLBY_TOP1_CTRL1                         (volatile uint32_t *)0xff811848
 //Bit 31:29 reserved
-//Bit 28:16 reg_hold_vnum       //unsigned, RW, default=2, hold vnum
+//Bit 28:16 reg_hold_vnum       //unsigned, RW, default=4, hold vnum
 //Bit 15:13 reserved
-//Bit 12:0  reg_hold_hnum       //unsigned, RW, default=2, hold hnum
-#define P_DOLBY_TOP1_HOLD_CTRL0                    (volatile uint32_t *)0xff81184c
+//Bit 12:0  reg_hold_hnum       //unsigned, RW, default=2100, hold hnum
+#define P_DOLBY_TOP1_CTRL2                         (volatile uint32_t *)0xff81184c
+//Bit 31:30 reg_conv_mode       //unsigned, RW, default=0, 0:10bit 1:12bit detunnel, 2:12bit depack by 8bit
+//Bit 29:12 reg_tunnel_sel      //unsigned, RW, default=0, tunnel_sel
+//Bit 11    reserved
+//Bit 10    reg_pywr_en         //unsigned, RW, default=1
+//Bit 9:0   reg_int_sel         //unsigned, RW, default=0, output interrupt select, 1:shutdown 0:open bit5:0=[dos din, rdma, core1, core1b, pyra, hist]
+#define P_DOLBY_TOP1_CTRL3                         (volatile uint32_t *)0xff811850
+//Bit 31    reg_mmu_reset       //unsigned, W1T, default=0
+//Bit 30:4  reserved
+//Bit 3     reg_latch_en        //unsigned, RW, default=0
+//Bit 2     reg_yuvmif_reg_mode //unsigned, RW, default=0
+//Bit 1:0   reg_wdma_reg_mode   //unsigned, RW, default=0
+#define P_DOLBY_TOP1_HOLD_CTRL0                    (volatile uint32_t *)0xff811854
 //Bit 31:0  reg_hs_hold_num0    //unsigned, RW, default=256, delay between rdma done && pix hs
-#define P_DOLBY_TOP1_CTRL2                         (volatile uint32_t *)0xff811850
-//Bit 31:30 reg_conv_mode   //unsigned, RW, default=0, 0:10bit 1:12bit detunnel, 2:12bit depack by 8bit
-//Bit 29:12 reg_tunnel_sel  //unsigned, RW, default=0, tunnel_sel
-//Bit 11:10 reserved
-//Bit 9:0   reg_int_sel     //unsigned, RW, default=0, output interrupt select, 1:shutdown 0:open bit5:0=[dos din, rdma, core1, core1b, pyra, hist]
-//
-//
-#define P_DOLBY_TOP1_RO_0                          (volatile uint32_t *)0xff811854
+#define P_DOLBY_TOP1_LDMA_TRIG_CTRL                (volatile uint32_t *)0xff811858
+//Bit 31     pls_ldma_trig     // unsigned ,  RW,  default = 0
+//Bit 30:24  reserved
+//Bit 23:12  reg_ldma_trig_clr // unsigned ,  RW,  default = 0
+//Bit 11:0   reg_ldma_trig_en  // unsigned ,  RW,  default = 0
+#define P_DOLBY_TOP1_RDMA_TRIG_CTRL                (volatile uint32_t *)0xff81185c
+//Bit 31     pls_rdma_trig     // unsigned ,  RW,  default = 0
+//Bit 30:24  reserved
+//Bit 23:12  reg_rdma_trig_clr // unsigned ,  RW,  default = 0
+//Bit 11:0   reg_rdma_trig_en  // unsigned ,  RW,  default = 0
+#define P_DOLBY_TOP1_TRIG_RO                       (volatile uint32_t *)0xff811860
+//Bit 31:28  reserved
+//Bit 27:16  ro_rdma_trig_status // unsigned ,  RO,  default = 0
+//Bit 15:12  reserved
+//Bit 11:0   ro_ldma_trig_status // unsigned ,  RO,  default = 0
+#define P_DOLBY_TOP1_RO_0                          (volatile uint32_t *)0xff811864
 //Bit 31:0  ro_dbg0         //unsigned, RO, default=0
 //
-#define P_DOLBY_TOP1_RO_1                          (volatile uint32_t *)0xff811858
+#define P_DOLBY_TOP1_RO_1                          (volatile uint32_t *)0xff811868
 //Bit 31:0  ro_dbg1         //unsigned, RO, default=0
 //
-#define P_DOLBY_TOP1_RO_2                          (volatile uint32_t *)0xff81185c
+#define P_DOLBY_TOP1_RO_2                          (volatile uint32_t *)0xff81186c
 //Bit 31:0  ro_dbg2         //unsigned, RO, default=0
 //
-#define P_DOLBY_TOP1_RO_3                          (volatile uint32_t *)0xff811860
+#define P_DOLBY_TOP1_RO_3                          (volatile uint32_t *)0xff811870
 //Bit 31:0  ro_dbg3         //unsigned, RO, default=0
 //
-#define P_DOLBY_TOP1_RO_4                          (volatile uint32_t *)0xff811864
+#define P_DOLBY_TOP1_RO_4                          (volatile uint32_t *)0xff811874
 //Bit 31:0  ro_dbg4         //unsigned, RO, default=0
 //
-#define P_DOLBY_TOP1_RO_5                          (volatile uint32_t *)0xff811868
+#define P_DOLBY_TOP1_RO_5                          (volatile uint32_t *)0xff811878
 //Bit 31:0  ro_dbg5         //unsigned, RO, default=0
 //
-#define P_DOLBY_TOP1_RO_6                          (volatile uint32_t *)0xff81186c
+#define P_DOLBY_TOP1_RO_6                          (volatile uint32_t *)0xff81187c
 //Bit 31:0  ro_dbg6         //unsigned, RO, default=0
 //
-#define P_DOLBY_TOP1_GEN_REG                       (volatile uint32_t *)0xff811880
-//Bit 31        cntl_enable_free_clk            //unsigned, RW, default=0
-//Bit 30        cntl_sw_reset                   //unsigned, RW, default=0, pulse
-//Bit 29        cntl_reset_on_go_field          //unsigned, RW, default=0
-//Bit 28        cntl_urgent_chroma              //unsigned, RW, default=0
-//Bit 27        cntl_urgent_luma                //unsigned, RW, default=0
-//Bit 26        cntl_chroma_end_at_last_line    //unsigned, RW, default=0
-//Bit 25        cntl_luma_end_at_last_line      //unsigned, RW, default=0
-//Bit 24:19     cntl_hold_lines                 //unsigned, RW, default=0, hold lines[5:0]
-//Bit 18        cntl_last_line_mode             //unsigned, RW, default=1
-//Bit 17        reserved
-//Bit 16        cntl_demux_mode                 //unsigned, RW, default=0
-//Bit 15:14     cntl_bytes_per_pixel            //unsigned, RW, default=0
-//Bit 13:12     cntl_ddr_burst_size_cr          //unsigned, RW, default=0
-//Bit 11:10     cntl_ddr_burst_size_cb          //unsigned, RW, default=0
-//Bit 9:8       cntl_ddr_burst_size_y           //unsigned, RW, default=0
-//Bit 7         cntl_start_frame_man            //unsigned, RW, default=0, pulse
-//Bit 6         cntl_chro_rpt_lastl             //unsigned, RW, default=0
-//Bit 5         reserved
-//Bit 4         cntl_little_endian              //unsigned, RW, default=0
-//Bit 3         cntl_chroma_hz_avg              //unsigned, RW, default=0
-//Bit 2         cntl_luma_hz_avg                //unsigned, RW, default=0
-//Bit 1         cntl_st_separate_en             //unsigned, RW, default=0
-//Bit 0         cntl_enable                     //unsigned, RW, default=0
-#define P_DOLBY_TOP1_GEN_REG2                      (volatile uint32_t *)0xff811884
-//Bit 31:30     reserved
-//Bit 29        cntl_chroma_line_read_sel       //unsigned, RW, default=0
-//Bit 28        cntl_luma_line_read_sel         //unsigned, RW, default=0
-//Bit 27:26     reserved
-//Bit 25:24     cntl_shift_pat_cr               //unsigned, RW, default=0
-//Bit 23:18     reserved
-//Bit 17:16     cntl_shift_pat_cb               //unsigned, RW, default=0
-//Bit 15:10     reserved
-//Bit 9:8       cntl_shift_pat_y                //unsigned, RW, default=0
-//Bit 7         reserved
-//Bit 6         cntl_hold_lines                 //unsigned, RW, default=0, hold_lines[6]
-//Bit 5:4       reserved
-//Bit 3         cntl_y_rev                      //unsigned, RW, default=0
-//Bit 2         cntl_x_rev                      //unsigned, RW, default=0
-//Bit 1:0       cntl_color_map                  //unsigned, RW, default=0
-#define P_DOLBY_TOP1_CANVAS                        (volatile uint32_t *)0xff811888
-//Bit 31        cntl_canvas_addr_syncen         //unsigned, RW, default=0
-//Bit 30:24     reserved
-//Bit 23:16     cntl_canvas_addr2               //unsigned, RW, default=0
-//Bit 15:8      cntl_canvas_addr1               //unsigned, RW, default=0
-//Bit 7:0       cntl_canvas_addr0               //unsigned, RW, default=0
-#define P_DOLBY_TOP1_LUMA_X                        (volatile uint32_t *)0xff81188c
-//Bit 31        reserved
-//Bit 30:16     cntl_luma_x_end                //unsigned, RW, default=0
-//Bit 15        reserved
-//Bit 14:0      cntl_luma_x_start              //unsigned, RW, default=0
-#define P_DOLBY_TOP1_LUMA_Y                        (volatile uint32_t *)0xff811890
-//Bit 31:29     reserved
-//Bit 28:16     cntl_luma_y_end                //unsigned, RW, default=0
-//Bit 15:13     reserved
-//Bit 12:0      cntl_luma_y_start              //unsigned, RW, default=0
-#define P_DOLBY_TOP1_CHROMA_X                      (volatile uint32_t *)0xff811894
-//Bit 31        reserved
-//Bit 30:16     cntl_chroma_x_end                //unsigned, RW, default=0
-//Bit 15        reserved
-//Bit 14:0      cntl_chroma_x_start              //unsigned, RW, default=0
-#define P_DOLBY_TOP1_CHROMA_Y                      (volatile uint32_t *)0xff811898
-//Bit 31:29     reserved
-//Bit 28:16     cntl_chroma_y_end                //unsigned, RW, default=0
-//Bit 15:13     reserved
-//Bit 12:0      cntl_chroma_y_start              //unsigned, RW, default=0
-#define P_DOLBY_TOP1_RPT_LOOP                      (volatile uint32_t *)0xff81189c
-//Bit 31:16     reserved
-//Bit 15:8      cntl_chroma_rpt_loop           //unsigned, RW, default=0
-//Bit 7:0       cntl_luma_rpt_loop             //unsigned, RW, default=0
-#define P_DOLBY_TOP1_LUMA_RPT_PAT                  (volatile uint32_t *)0xff8118a0
-//Bit 31:0      cntl_luma_rpt_pat              //unsigned, RW, default=0
-#define P_DOLBY_TOP1_CHROMA_RPT_PAT                (volatile uint32_t *)0xff8118a4
-//Bit 31:0      cntl_chroma_rpt_pat            //unsigned, RW, default=0
-#define P_DOLBY_TOP1_DUMMY_PIXEL                   (volatile uint32_t *)0xff8118a8
-//Bit 31:0      cntl_dummy_pixel_val            //unsigned, RW, default=32'h00808000
-//
-#define P_DOLBY_TOP1_LUMA_FIFO_SIZE                (volatile uint32_t *)0xff8118ac
-//Bit 31:27     reserved
-//Bit 26:16     cntl_luma_fifo_end_ptr          //unsigned, RO, default=255
-//Bit 15:13     reserved
-//Bit 12:0      cntl_luma_fifo_size             //unsigned, RW, default=128
-#define P_DOLBY_TOP1_RANGE_MAP_Y                   (volatile uint32_t *)0xff8118b0
-//Bit 31:23     cntl_din_offset_y               //unsigned, RW, default=0
-//Bit 22:15     cntl_range_map_coef_y           //unsigned, RW, default=0
-//Bit 14        reserved
-//Bit 13:10     cntl_range_map_sr_y             //unsigned, RW, default=0
-//Bit 9:1       cntl_dout_offset_y              //unsigned, RW, default=0
-//Bit 0         cntl_range_map_en_y             //unsigned, RW, default=0
-#define P_DOLBY_TOP1_RANGE_MAP_CB                  (volatile uint32_t *)0xff8118b4
-//Bit 31:23     cntl_din_offset_cb               //unsigned, RW, default=0
-//Bit 22:15     cntl_range_map_coef_cb           //unsigned, RW, default=0
-//Bit 14        reserved
-//Bit 13:10     cntl_range_map_sr_cb             //unsigned, RW, default=0
-//Bit 9:1       cntl_dout_offset_cb              //unsigned, RW, default=0
-//Bit 0         cntl_range_map_en_cb             //unsigned, RW, default=0
-#define P_DOLBY_TOP1_RANGE_MAP_CR                  (volatile uint32_t *)0xff8118b8
-//Bit 31:23     cntl_din_offset_cr               //unsigned, RW, default=0
-//Bit 22:15     cntl_range_map_coef_cr           //unsigned, RW, default=0
-//Bit 14        reserved
-//Bit 13:10     cntl_range_map_sr_cr             //unsigned, RW, default=0
-//Bit 9:1       cntl_dout_offset_cr              //unsigned, RW, default=0
-//Bit 0         cntl_range_map_en_cr             //unsigned, RW, default=0
-#define P_DOLBY_TOP1_URGENT_CTRL                   (volatile uint32_t *)0xff8118bc
-//Bit 31:16     cntl_urgent_ctrl_luma           //unsigned, RW, default=0
-//Bit 15:0      cntl_urgent_ctrl_chroma         //unsigned, RW, default=0
-#define P_DOLBY_TOP1_GEN_REG3                      (volatile uint32_t *)0xff8118c0
-//Bit 31:27     reserved
-//Bit 26        cntl_f0_stride32aligned2        //unsigned, RW, default=0
-//Bit 25        cntl_f0_stride32aligned1        //unsigned, RW, default=0
-//Bit 24        cntl_f0_stride32aligned0        //unsigned, RW, default=0
-//Bit 23:22     cntl_f0_cav_blk_mode2           //unsigned, RW, default=0
-//Bit 21:20     cntl_f0_cav_blk_mode1           //unsigned, RW, default=0
-//Bit 19:18     cntl_f0_cav_blk_mode0           //unsigned, RW, default=0
-//Bit 17:16     cntl_abort_mode                 //unsigned, RW, default=0
-//Bit 15:14     cntl_burst_len2                 //unsigned, RW, default=2
-//Bit 13:12     cntl_burst_len1                 //unsigned, RW, default=2
-//Bit 11:10     cntl_dbg_mode                   //unsigned, RW, default=0
-//Bit 9:8       cntl_bits_mode                  //unsigned, RW, default=0
-//Bit 7         reserved
-//Bit 6:4       cntl_blk_len                    //unsigned, RW, default=3
-//Bit 3         reserved
-//Bit 2:1       cntl_burst_len0                 //unsigned, RW, default=2
-//Bit 0         cntl_64bit_rev                  //unsigned, RW, default=1
-#define P_DOLBY_TOP1_AXI_CMD_CNT                   (volatile uint32_t *)0xff8118c4
-//Bit 31:0      dbg_axi_cmd_cnt_sel             //unsigned, RO, default=0
-#define P_DOLBY_TOP1_AXI_RDAT_CNT                  (volatile uint32_t *)0xff8118c8
-//Bit 31:0      dbg_axi_rdat_cnt_sel            //unsigned, RO, default=0
-#define P_DOLBY_TOP1_FMT_CTRL                      (volatile uint32_t *)0xff8118cc
-//Bit 31        cntl_cfmt_gclk_bit_dis              //unsigned, RW, default = 0;
-//Bit 30        cntl_cfmt_soft_rst_bit              //unsigned, RW, default = 0;
-//Bit 29        reserved
-//Bit 28        cntl_chfmt_rpt_pix                  //unsigned, RW, default = 0;
-//Bit 27:24     cntl_chfmt_ini_phase                //unsigned, RW, default = 0;
-//Bit 23        cntl_chfmt_rpt_p0_en                //unsigned, RW, default = 0;
-//Bit 22:21     cntl_chfmt_yc_ratio                 //unsigned, RW, default = 0;
-//Bit 20        cntl_chfmt_en                       //unsigned, RW, default = 0;
-//Bit 19        cntl_cvfmt_phase0_always_en         //unsigned, RW, default = 0;
-//Bit 18        cntl_cvfmt_rpt_last_dis             //unsigned, RW, default = 0;
-//Bit 17        cntl_cvfmt_phase0_nrpt_en           //unsigned, RW, default = 0;
-//Bit 16        cntl_cvfmt_rpt_line0_en             //unsigned, RW, default = 0;
-//Bit 15:12     cntl_cvfmt_skip_line_num            //unsigned, RW, default = 0;
-//Bit 11:8      cntl_cvfmt_ini_phase                //unsigned, RW, default = 0;
-//Bit 7:1       cntl_cvfmt_phase_step               //unsigned, RW, default = 0;
-//Bit 0         cntl_cvfmt_en                       //unsigned, RW, default = 0;
-#define P_DOLBY_TOP1_FMT_W                         (volatile uint32_t *)0xff8118d0
-//Bit 31:29     reserved
-//Bit 28:16     cntl_chfmt_w                        //unsigned, RW, default = 0;
-//Bit 15:13     reserved
-//Bit 12:0      cntl_cvfmt_w                        //unsigned, RW, default = 0;
-#define P_DOLBY_TOP1_BADDR_Y                       (volatile uint32_t *)0xff8118d4
-//Bit 31:0      cntl_f0_baddr_y                 //unsigned, RW, default=0
-#define P_DOLBY_TOP1_BADDR_CB                      (volatile uint32_t *)0xff8118d8
-//Bit 31:0      cntl_f0_baddr_cb                 //unsigned, RW, default=0
-#define P_DOLBY_TOP1_BADDR_CR                      (volatile uint32_t *)0xff8118dc
-//Bit 31:0      cntl_f0_baddr_cr                 //unsigned, RW, default=0
-#define P_DOLBY_TOP1_STRIDE_0                      (volatile uint32_t *)0xff8118e0
-//Bit 31:29     reserved
-//Bit 28:16     cntl_f0_stride_cb               //unsigned, RW, default=256
-//Bit 15:13     reserved
-//Bit 12:0      cntl_f0_stride_y                //unsigned, RW, default=256
-#define P_DOLBY_TOP1_STRIDE_1                      (volatile uint32_t *)0xff8118e4
-//Bit 31:17     reserved
-//Bit 16        cntl_f0_acc_mode                //unsigned, RW, default=0
-//Bit 15:13     reserved
-//Bit 12:0      cntl_f0_stride_cr               //unsigned, RW, default=256
-#define P_DOLBY_TOP1_BADDR_Y_F1                    (volatile uint32_t *)0xff8118e8
-//Bit 31:0      cntl_f1_baddr_y                 //unsigned, RW, default=0
-#define P_DOLBY_TOP1_BADDR_CB_F1                   (volatile uint32_t *)0xff8118ec
-//Bit 31:0      cntl_f1_baddr_cb                 //unsigned, RW, default=0
-#define P_DOLBY_TOP1_BADDR_CR_F1                   (volatile uint32_t *)0xff8118f0
-//Bit 31:0      cntl_f1_baddr_cr                 //unsigned, RW, default=0
-#define P_DOLBY_TOP1_STRIDE_0_F1                   (volatile uint32_t *)0xff8118f4
-//Bit 31:29     reserved
-//Bit 28:16     cntl_f1_stride_cb               //unsigned, RW, default=256
-//Bit 15:13     reserved
-//Bit 12:0      cntl_f1_stride_y                //unsigned, RW, default=256
-#define P_DOLBY_TOP1_STRIDE_1_F1                   (volatile uint32_t *)0xff8118f8
-//Bit 31:27     reserved
-//Bit 26        cntl_f1_stride32aligned2        //unsigned, RW, default=0
-//Bit 25        cntl_f1_stride32aligned1        //unsigned, RW, default=0
-//Bit 24        cntl_f1_stride32aligned0        //unsigned, RW, default=0
-//Bit 23:22     cntl_f1_cav_blk_mode2           //unsigned, RW, default=0
-//Bit 21:20     cntl_f1_cav_blk_mode1           //unsigned, RW, default=0
-//Bit 19:18     cntl_f1_cav_blk_mode0           //unsigned, RW, default=0
-//Bit 17        reserved
-//Bit 16        cntl_f1_acc_mode                //unsigned, RW, default=0
-//Bit 15:13     reserved
-//Bit 12:0      cntl_f1_stride_cr               //unsigned, RW, default=256
-//`include "dolby_top1_rdmif_reg.h"
-//`define DOLBY_TOP1_GEN_REG         8'h20
-//`define DOLBY_TOP1_GEN_REG2        8'h21
-//`define DOLBY_TOP1_CANVAS0         8'h22
-//`define DOLBY_TOP1_LUMA_X0         8'h23
-//`define DOLBY_TOP1_LUMA_Y0         8'h24
-//`define DOLBY_TOP1_CHROMA_X0       8'h25
-//`define DOLBY_TOP1_CHROMA_Y0       8'h26
-//`define DOLBY_TOP1_RPT_LOOP        8'h27
-//`define DOLBY_TOP1_LUMA0_RPT_PAT   8'h28
-//`define DOLBY_TOP1_CHROMA0_RPT_PAT 8'h29
-//`define DOLBY_TOP1_DUMMY_PIXEL     8'h2a
-//`define DOLBY_TOP1_LUMA_FIFO_SIZE  8'h2b
-//`define DOLBY_TOP1_RANGE_MAP_Y     8'h2c
-//`define DOLBY_TOP1_RANGE_MAP_CB    8'h2d
-//`define DOLBY_TOP1_RANGE_MAP_CR    8'h2e
-//`define DOLBY_TOP1_URGENT_CTRL     8'h2f
-//`define DOLBY_TOP1_GEN_REG3        8'h30
-//`define DOLBY_TOP1_AXI_CMD_CNT     8'h31
-//`define DOLBY_TOP1_AXI_RDAT_CNT    8'h32
-//`define DOLBY_TOP1_FMT_CTRL        8'h33
-//`define DOLBY_TOP1_FMT_W           8'h34
-//`define DOLBY_TOP1_BADDR_Y         8'h35
-//`define DOLBY_TOP1_BADDR_CB        8'h36
-//`define DOLBY_TOP1_BADDR_CR        8'h37
-//`define DOLBY_TOP1_STRIDE_0        8'h38
-//`define DOLBY_TOP1_STRIDE_1        8'h39
-//`define DOLBY_TOP1_BADDR_Y_F1      8'h3a
-//`define DOLBY_TOP1_BADDR_CB_F1     8'h3b
-//`define DOLBY_TOP1_BADDR_CR_F1     8'h3c
-//`define DOLBY_TOP1_STRIDE_0_F1     8'h3d
-//`define DOLBY_TOP1_STRIDE_1_F1     8'h3e
 // synopsys translate_off
 // synopsys translate_on
 //
 // Closing file:  ./dolby5_inc/dolby_top1_reg.h
 //
+//include "ip_inc/mif/fmtup_reg.h"           //'h20 ~ 'h29
 //
 // Reading file:  ./dolby5_inc/dolby_pyup_reg.h
 //
@@ -24659,16 +25509,18 @@
 // synopsys translate_on
 //
 #define P_DOLBY_TOP2_PYRD_CTRL                     (volatile uint32_t *)0xff811900
-//Bit 31    reg_pyrdmif_sw_rst  //unsigned, RW, default=0, sw rst for pyramid rdmif
-//Bit 30    reg_mmu_sw_rst      //unsigned, RW, default=0, sw rst for pyramid rdmif mmu
-//Bit 29:16 reserved
+//Bit 31    pls_py_sw_rst           //unsigned, W1T, default=0, sw rst for pyup as vsync trigger
+//Bit 30    pls_mmu_sw_rst          //unsigned, W1T, default=0, sw rst for pyramid rdmif mmu
+//Bit 29    pls_dv_sw_rst           //unsigned, W1T, default=0, sw rst for dolby core ip
+//Bit 28    pls_corep_pyup_sw_rst   //unsigned, W1T, default=0, sw rst for corep all
+//Bit 27:26 pls_wrmif_sw_rst        //unsigned, W1T, default=0, sw rst for corep wrmif
+//Bit 25:17 reserved
+//Bit 16    reg_py_arsec        //unsigned, RW, default=0, security for pyramid rdmif
 //Bit 15:12 reg_py_int_sel      //unsigned, RW, default=0, int_sel for pyup
-//Bit 11:9  reserved
-//Bit 8     reg_py_arsec        //unsigned, RW, default=0, security for pyramid rdmif
-//Bit 7:4   reg_gclk_ctrl       //unsigned, RW, default=0, clk gating ctrl
+//Bit 11:4  reg_gclk_ctrl       //unsigned, RW, default=0, clk gating ctrl
 //Bit 3     reserved
-//Bit 2     reg_py_int_tri      //unsigned, RW, default=0, last frame dolby done int to trigger next frame dolby pyramid read
-//Bit 1:0   reg_py_level        //unsigned, RW, default=1, pymid level, src pic>512x288 ? 1 : 0, bit1=1 no pyramid
+//Bit 2     reg_py_int_tri      //unsigned, RW, default=1, last frame dolby done int to trigger next frame dolby pyramid read
+//Bit 1:0   reg_py_level        //unsigned, RW, default=0, pymid level, src pic>512x288 ? 1 : 0, bit1=1 no pyramid
 #define P_DOLBY_TOP2_PYRD_BADDR1                   (volatile uint32_t *)0xff811904
 //Bit 31:0 reg_py_baddr1        //unsigned, RW, default=0, py1 baddr
 #define P_DOLBY_TOP2_PYRD_BADDR2                   (volatile uint32_t *)0xff811908
@@ -24702,48 +25554,64 @@
 //Bit 31:15 reg_py_urgent       //unsigned, RW, default=0, pyramid rdmif urgent
 //Bit 14:13 reserved
 //Bit 12:0  reg_py_stride7      //unsigned, RW, default=16
-#define P_DOLBY_TOP2_PYUP_CTRL                     (volatile uint32_t *)0xff811930
-//Bit 31:5  reserved
-//Bit 4     reg_corep_pyup_sw_rst     //unsigned, RW, default=0
+#define P_DOLBY_TOP2_PYUP_CTRL0                    (volatile uint32_t *)0xff811930
+//Bit 31    reg_pyup_byps             //unsigned, RW, default=0
+//Bit 30:25 reserved
+//Bit 24    reg_latch_en              //unsigned, RW, default=0
+//Bit 23    reg_pyup_hs_mask_en       //unsigned, RW, default=1
+//Bit 22:20 reg_int_pyid_sel          //unsigned, RW, default=0
+//Bit 19:8  reg_int_line_num          //unsigned, RW, default=0
+//Bit 7:4   reserved
 //Bit 3:2   reserved
 //Bit 1     reg_corep_md_pgm_over     //unsigned, RW, default=0
 //Bit 0     reg_corep_cfg_pyramid_en  //unsigned, RW, default=0
-#define P_DOLBY_TOP2_PYR1_WGT                      (volatile uint32_t *)0xff811934
+#define P_DOLBY_TOP2_PYUP_CTRL1                    (volatile uint32_t *)0xff811934
+//Bit 31:26 reserved
+//Bit 25:24 reg_din_sel         //unsigned, RW, default=1, use core1_done 1=reg_frm_rst 2=vsync as frm rst, 0/3=idle
+//Bit 23    reg_hs_sel          //unsigned, RW, default=0, 0=hsync, 1=hold hend as hsync
+//Bit 22:13 reserved
+//Bit 12:0  reg_stdly_num       //unsigned, RW, default=2, hold line cnt after frm rst to generate frm_en
+#define P_DOLBY_TOP2_PYUP_CTRL2                    (volatile uint32_t *)0xff811938
+//Bit 31:29 reserved
+//Bit 28:16 reg_hold_vnum       //unsigned, RW, default=4, hold vnum
+//Bit 15:13 reserved
+//Bit 12:0  reg_hold_hnum       //unsigned, RW, default=2100, hold hnum
+#define P_DOLBY_TOP2_PYR1_WGT                      (volatile uint32_t *)0xff81193c
 //Bit 31:16 reg_corep_pyr1_weight1    //unsigned, RW, default=0
 //Bit 15: 0 reg_corep_pyr1_weight0    //unsigned, RW, default=0
-#define P_DOLBY_TOP2_PYR2_WGT                      (volatile uint32_t *)0xff811938
+#define P_DOLBY_TOP2_PYR2_WGT                      (volatile uint32_t *)0xff811940
 //Bit 31:16 reg_corep_pyr2_weight1    //unsigned, RW, default=0
 //Bit 15: 0 reg_corep_pyr2_weight0    //unsigned, RW, default=0
-#define P_DOLBY_TOP2_PYR3_WGT                      (volatile uint32_t *)0xff81193c
+#define P_DOLBY_TOP2_PYR3_WGT                      (volatile uint32_t *)0xff811944
 //Bit 31:16 reg_corep_pyr3_weight1    //unsigned, RW, default=0
 //Bit 15: 0 reg_corep_pyr3_weight0    //unsigned, RW, default=0
-#define P_DOLBY_TOP2_PYR4_WGT                      (volatile uint32_t *)0xff811940
+#define P_DOLBY_TOP2_PYR4_WGT                      (volatile uint32_t *)0xff811948
 //Bit 31:16 reg_corep_pyr4_weight1    //unsigned, RW, default=0
 //Bit 15: 0 reg_corep_pyr4_weight0    //unsigned, RW, default=0
-#define P_DOLBY_TOP2_PYR5_WGT                      (volatile uint32_t *)0xff811944
+#define P_DOLBY_TOP2_PYR5_WGT                      (volatile uint32_t *)0xff81194c
 //Bit 31:16 reg_corep_pyr5_weight1    //unsigned, RW, default=0
 //Bit 15: 0 reg_corep_pyr5_weight0    //unsigned, RW, default=0
-#define P_DOLBY_TOP2_PYR6_WGT                      (volatile uint32_t *)0xff811948
+#define P_DOLBY_TOP2_PYR6_WGT                      (volatile uint32_t *)0xff811950
 //Bit 31:16 reg_corep_pyr6_weight1    //unsigned, RW, default=0
 //Bit 15: 0 reg_corep_pyr6_weight0    //unsigned, RW, default=0
-#define P_DOLBY_TOP2_PYR7_WGT                      (volatile uint32_t *)0xff81194c
+#define P_DOLBY_TOP2_PYR7_WGT                      (volatile uint32_t *)0xff811954
 //Bit 31:16 reg_corep_pyr7_weight1    //unsigned, RW, default=0
 //Bit 15: 0 reg_corep_pyr7_weight0    //unsigned, RW, default=0
-#define P_DOLBY_TOP2_PYRES                         (volatile uint32_t *)0xff811950
+#define P_DOLBY_TOP2_PYRES                         (volatile uint32_t *)0xff811958
 //Bit 31:28 reserved
 //Bit 27:16 reg_corep_pyramid_yres    //unsigned, RW, default=576
 //Bit 15:12 reserved
 //Bit 11: 0 reg_corep_pyramid_xres    //unsigned, RW, default=1024
-#define P_DOLBY_TOP2_VDRES                         (volatile uint32_t *)0xff811954
+#define P_DOLBY_TOP2_VDRES                         (volatile uint32_t *)0xff81195c
 //Bit 31:16 reg_corep_vdr_yres        //unsigned, RW, default=1080
 //Bit 15:0  reg_corep_vdr_xres        //unsigned, RW, default=1920
-#define P_DOLBY_TOP2_PYUP_RO                       (volatile uint32_t *)0xff811958
+#define P_DOLBY_TOP2_PYUP_RO                       (volatile uint32_t *)0xff811960
 //Bit 31:16 reserved
 //Bit 15:12 ro_corep_pyramid_in_progress //unsigned, RO, default=0
 //Bit 11:9  reserved
 //Bit 8     ro_corep_pyramid_read_done //unsigned, RO, default=0
 //Bit 7:0   ro_corep_rdseq_state       //unsigned, RO, default=0
-#define P_DOLBY_TOP2_PYUP_WMIF_CTRL1               (volatile uint32_t *)0xff811980
+#define P_DOLBY_TOP2_PYUP_WMIF_CTRL1               (volatile uint32_t *)0xff811964
 //Bit 31:26     reserved
 //Bit 25:24     reg_sync_sel            //unsigned, RW, default=0
 //Bit 23:16     reg_canvas_id           //unsigned, RW, default=0
@@ -24757,15 +25625,15 @@
 //Bit 4         reg_x_rev               //unsigned, RW, default=0
 //Bit 3         reserved
 //Bit 2:0       reg_pack_mode           //unsigned, RW, default=1
-#define P_DOLBY_TOP2_PYUP_WMIF_CTRL2               (volatile uint32_t *)0xff811984
-//Bit 31:30     reg_sw_rst            //unsigned, RW, default=0
-//Bit 29:26     reg_auto_ctrl         //unsigned, RW, default=0
+#define P_DOLBY_TOP2_PYUP_WMIF_CTRL2               (volatile uint32_t *)0xff811968
+//Bit 31:30     reserved
+//Bit 29:26     reg_wrmif_reg_mode    //unsigned, RW, default=0
 //Bit 25:22     reserved
 //Bit 21:20     reg_int_clr           //unsigned, RW, default=0
 //Bit 19:18     reg_gclk_ctrl         //unsigned, RW, default=0
 //Bit 17        reserved
 //Bit 16:0      reg_urgent_ctrl       //unsigned, RW, default=0
-#define P_DOLBY_TOP2_PYUP_WMIF_CTRL3               (volatile uint32_t *)0xff811988
+#define P_DOLBY_TOP2_PYUP_WMIF_CTRL3               (volatile uint32_t *)0xff81196c
 //Bit 31        reserved
 //Bit 30        reg_hold_en          //unsigned, RW, default=0
 //Bit 29:24     reg_pass_num         //unsigned, RW, default=1
@@ -24774,32 +25642,24 @@
 //Bit 16        reg_acc_mode         //unsigned, RW, default=1
 //Bit 15:13     reserved
 //Bit 12:0      reg_stride           //unsigned, RW, default=4096
-#define P_DOLBY_TOP2_PYUP_WMIF_CTRL4               (volatile uint32_t *)0xff81198c
+#define P_DOLBY_TOP2_PYUP_WMIF_CTRL4               (volatile uint32_t *)0xff811970
 //Bit 31:0      reg_baddr           //unsigned, RW, default=0
-#define P_DOLBY_TOP2_PYUP_WMIF_SCOPE_X             (volatile uint32_t *)0xff811990
-//Bit 31:29     reserved
-//Bit 28:16     reg_x_end             //unsigned, RW, default=4095
-//Bit 15:13     reserved
-//Bit 12:0      reg_x_start           //unsigned, RW, default=0
-#define P_DOLBY_TOP2_PYUP_WMIF_SCOPE_Y             (volatile uint32_t *)0xff811994
-//Bit 31:29     reserved
-//Bit 28:16     reg_y_end             //unsigned, RW, default=0
-//Bit 15:13     reserved
-//Bit 12:0      reg_y_start           //unsigned, RW, default=0
-#define P_DOLBY_TOP2_PYUP_WMIF_RO_STAT             (volatile uint32_t *)0xff811998
+#define P_DOLBY_TOP2_PYUP_WMIF_RO_STAT             (volatile uint32_t *)0xff811974
 //Bit 31:16     reserved
 //Bit 15:0      reg_status           //unsigned, RO, default=0
-#define P_DOLBY_TOP2_PYUP_RO_0                     (volatile uint32_t *)0xff81199c
+#define P_DOLBY_TOP2_PYUP_RO_0                     (volatile uint32_t *)0xff811980
 //Bit 31:0  ro_dbg0         //unsigned, RO, default=0
-#define P_DOLBY_TOP2_PYUP_RO_1                     (volatile uint32_t *)0xff8119a0
+#define P_DOLBY_TOP2_PYUP_RO_1                     (volatile uint32_t *)0xff811984
 //Bit 31:0  ro_dbg1         //unsigned, RO, default=0
-#define P_DOLBY_TOP2_PYUP_RO_2                     (volatile uint32_t *)0xff8119a4
+#define P_DOLBY_TOP2_PYUP_RO_2                     (volatile uint32_t *)0xff811988
 //Bit 31:0  ro_dbg2         //unsigned, RO, default=0
-#define P_DOLBY_TOP2_PYUP_RO_3                     (volatile uint32_t *)0xff8119a8
+#define P_DOLBY_TOP2_PYUP_RO_3                     (volatile uint32_t *)0xff81198c
 //Bit 31:0  ro_dbg3         //unsigned, RO, default=0
-#define P_DOLBY_TOP2_PYRMIF_MMU_ADDR               (volatile uint32_t *)0xff8119b8
+#define P_DOLBY_TOP2_PYUP_RO_4                     (volatile uint32_t *)0xff811990
+//Bit 31:0  ro_dbg4         //unsigned, RO, default=0
+#define P_DOLBY_TOP2_PYRMIF_MMU_ADDR               (volatile uint32_t *)0xff811994
 //Bit 31:0 reg_pyrmif_mmu_addr  //unsigned, RW, default=0
-#define P_DOLBY_TOP2_PYRMIF_MMU_DATA               (volatile uint32_t *)0xff8119bc
+#define P_DOLBY_TOP2_PYRMIF_MMU_DATA               (volatile uint32_t *)0xff811998
 //Bit 31:0 reg_pyrmif_mmu_data  //unsigned, RW, default=0
 // synopsys translate_off
 // synopsys translate_on
@@ -24824,7 +25684,7 @@
 //
 #define P_DOLBY_TOP2_PIC_SIZE                      (volatile uint32_t *)0xff812000
 //Bit 31:16 reg_pic_vsize       //unsigned, RW, default=1080, dos src pic vsize
-//Bit 15:0  reg_pic_hsize       //unsigned, RW, default=1920, dos src pic hsize
+//Bit 15:0  reserved
 #define P_DOLBY_TOP2_PIC_HSIZE_S0                  (volatile uint32_t *)0xff812004
 //Bit 31:16 reg_pic_hsize_s1    //unsigned, RW, default=1920, dos src pic hsize_s1
 //Bit 15:0  reg_pic_hsize_s0    //unsigned, RW, default=1920, dos src pic hsize_s0
@@ -24862,41 +25722,48 @@
 #define P_DOLBY_TOP2_CTRL0                         (volatile uint32_t *)0xff812028
 //Bit 31    reg_sw_reset         //unsigned, W1T, default=0, sw rst for whole module, used as rst_n
 //Bit 30    reg_frm_rst          //unsigned, W1T, default=0, sw-triggered frm_rst
-//Bit 29    reserved
+//Bit 29    reg_core2_byps       //unsigned, RW, default=0
 //Bit 28    reg_eol_sel          //unsigned, RW, default=0
 //Bit 27:24 reg_top2_gclk_ctrl   //unsigned, RW, default=0
 //Bit 23:20 reg_int_sel          //unsigned, RW, default=0, 0=close,1=open, bit0: err_int(din_hend), bit1: err_int(rdma end), bit2:int(rdma_done), bit3:int(core2_done)
 //Bit 19:8  reg_int_line_num     //unsigned, RW, default=0, reg_int_sel=0, err int trigger when din_hcnt=line_num
-//Bit 7:5   reserved
+//Bit 7:6   reserved
+//Bit 5     reg_pyrd_en          //unsigned, RW, default=1
 //Bit 4     reg_rdmif_arsec      //unsigned, RW, default=0, pyrdmif arsec
-//Bit 3:0   reserved
+//Bit 3:1   reserved
+//Bit 0     reg_latch_en         //unsigned, RW, default=0
 #define P_DOLBY_TOP2_CTRL1                         (volatile uint32_t *)0xff81202c
 //Bit 31:26 reserved
 //Bit 25:24 reg_din_sel         //unsigned, RW, default=2, 1=reg_frm_rst 2=vsync as frm rst, 0/3=idle
 //Bit 23    reg_hs_sel          //unsigned, RW, default=0, 0=hsync, 1=hold hend as hsync
 //Bit 22:13 reserved
-//Bit 12:0  reg_stdly_num       //unsigned, RW, default=1, hold line cnt after frm rst to generate frm_en
+//Bit 12:0  reg_stdly_num       //unsigned, RW, default=2, hold line cnt after frm rst to generate frm_en
 #define P_DOLBY_TOP2_CTRL2                         (volatile uint32_t *)0xff812030
 //Bit 31:29 reserved
-//Bit 28:16 reg_hold_vnum       //unsigned, RW, default=5, hold vnum
+//Bit 28:16 reg_hold_vnum       //unsigned, RW, default=4, hold vnum
 //Bit 15:13 reserved
-//Bit 12:0  reg_hold_hnum       //unsigned, RW, default=3, hold hnum
-#define P_DOLBY_TOP2_RD_PYRES                      (volatile uint32_t *)0xff812034
+//Bit 12:0  reg_hold_hnum       //unsigned, RW, default=2100, hold hnum
+#define P_DOLBY_TOP2_CTRL3                         (volatile uint32_t *)0xff812034
+//Bit 31    reg_slc_hold_en     //unsigned, RW, default=1, hold enable for slice case
+//Bit 30:29 reserved
+//Bit 28:16 reg_slc_hold_vnum   //unsigned, RW, default=4, hold vnum
+//Bit 15:13 reserved
+//Bit 12:0  reg_slc_hold_hnum   //unsigned, RW, default=12, hold hnum
+#define P_DOLBY_TOP2_RD_PYRES                      (volatile uint32_t *)0xff812038
 //Bit 31:28 reserved
 //Bit 27:16 reg_corep_pyramid_yres    //unsigned, RW, default=576
-//Bit 15:12 reserved
-//Bit 11: 0 reg_corep_pyramid_xres    //unsigned, RW, default=1024
-#define P_DOLBY_TOP2_PYRES_SLC_0                   (volatile uint32_t *)0xff812038
+//Bit 15:0  reserved
+#define P_DOLBY_TOP2_PYRES_SLC_0                   (volatile uint32_t *)0xff81203c
 //Bit 31:28 reserved
 //Bit 27:16 reg_corep_pyramid_xres_s1   //unsigned, RW, default=1024
 //Bit 15:12 reserved
 //Bit 11:0  reg_corep_pyramid_xres_s0   //unsigned, RW, default=1024
-#define P_DOLBY_TOP2_PYRES_SLC_1                   (volatile uint32_t *)0xff81203c
+#define P_DOLBY_TOP2_PYRES_SLC_1                   (volatile uint32_t *)0xff812040
 //Bit 31:28 reserved
 //Bit 27:16 reg_corep_pyramid_xres_s3   //unsigned, RW, default=1024
 //Bit 15:12 reserved
 //Bit 11:0  reg_corep_pyramid_xres_s2   //unsigned, RW, default=1024
-#define P_DOLBY_TOP2_PYUP_RMIF_CTRL1               (volatile uint32_t *)0xff812040
+#define P_DOLBY_TOP2_PYUP_RMIF_CTRL1               (volatile uint32_t *)0xff812044
 //Bit 31:28     reg_pix_bits             //unsigned, RW, default=2
 //Bit 27:26     reserved
 //Bit 25:24     reg_sync_sel             //unsigned, RW, default=0
@@ -24911,15 +25778,15 @@
 //Bit 4         reg_x_rev                //unsigned, RW, default=0
 //Bit 3         reserved
 //Bit 2:0       reg_pack_mode            //unsigned, RW, default=0
-#define P_DOLBY_TOP2_PYUP_RMIF_CTRL2               (volatile uint32_t *)0xff812044
+#define P_DOLBY_TOP2_PYUP_RMIF_CTRL2               (volatile uint32_t *)0xff812048
 //Bit 31:30       reg_sw_rst            //unsigned, RW, default=0
-//Bit 29:26       reg_auto_ctrl         //unsigned, RW, default=15
+//Bit 29:26       reg_rdmif_reg_mode    //unsigned, RW, default=0
 //Bit 25:22       reg_vstep             //unsigned, RW, default=1
 //Bit 21:20       reg_int_clr           //unsigned, RW, default=0
 //Bit 19:18       reg_gclk_ctrl         //unsigned, RW, default=0
 //Bit 17          reg_rpt_line          //unsigned, RW, default=0
 //Bit 16:0        reg_urgent_ctrl       //unsigned, RW, default=0
-#define P_DOLBY_TOP2_PYUP_RMIF_CTRL3               (volatile uint32_t *)0xff812048
+#define P_DOLBY_TOP2_PYUP_RMIF_CTRL3               (volatile uint32_t *)0xff81204c
 //Bit 31          reserved
 //Bit 30          reg_hold_en          //unsigned, RW, default=0
 //Bit 29:24       reg_pass_num         //unsigned, RW, default=1
@@ -24929,47 +25796,53 @@
 //Bit 15:14       reg_block_mode       //unsigned, RW, default=0
 //Bit 13          reg_32b_align        //unsigned, RW, default=0
 //Bit 12:0        reg_stride           //unsigned, RW, default=4096
-#define P_DOLBY_TOP2_PYUP_RMIF_CTRL4               (volatile uint32_t *)0xff81204c
+#define P_DOLBY_TOP2_PYUP_RMIF_CTRL4               (volatile uint32_t *)0xff812050
 //Bit 31:0        reg_baddr           //unsigned, RW, default=0
-#define P_DOLBY_TOP2_PYUP_RMIF_SCOPE_X             (volatile uint32_t *)0xff812050
-//Bit 31:29       reserved
-//Bit 28:16       reg_x_end             //unsigned, RW, default=4095
-//Bit 15:13       reserved
-//Bit 12:0        reg_x_start           //unsigned, RW, default=0
-#define P_DOLBY_TOP2_PYUP_RMIF_SCOPE_Y             (volatile uint32_t *)0xff812054
-//Bit 31:29       reserved
-//Bit 28:16       reg_y_end             //unsigned, RW, default=0
-//Bit 15:13       reserved
-//Bit 12:0        reg_y_start           //unsigned, RW, default=0
-#define P_DOLBY_TOP2_PYUP_RMIF_RO_STAT             (volatile uint32_t *)0xff812058
+#define P_DOLBY_TOP2_PYUP_RMIF_RO_STAT             (volatile uint32_t *)0xff812054
 //Bit 31:16       reserved
 //Bit 15:0        ro_status             //unsigned, RO, default=0
-#define P_DOLBY_TOP2_PYUP_SLC_HSTART_0             (volatile uint32_t *)0xff81205c
+#define P_DOLBY_TOP2_PYUP_SLC_HSTART_0             (volatile uint32_t *)0xff812058
 //Bit 31:29       reserved
 //Bit 28:16       reg_slice_hstart_s1  //unsigned, RW, default=0
 //Bit 15:13       reserved
 //Bit 12:0        reg_slice_hstart_s0  //unsigned, RW, default=0
-#define P_DOLBY_TOP2_PYUP_SLC_HSTART_1             (volatile uint32_t *)0xff812060
+#define P_DOLBY_TOP2_PYUP_SLC_HSTART_1             (volatile uint32_t *)0xff81205c
 //Bit 31:29       reserved
 //Bit 28:16       reg_slice_hstart_s3  //unsigned, RW, default=0
 //Bit 15:13       reserved
 //Bit 12:0        reg_slice_hstart_s2  //unsigned, RW, default=0
-#define P_DOLBY_TOP2_PYUP_SLC_HEND_0               (volatile uint32_t *)0xff812064
+#define P_DOLBY_TOP2_PYUP_SLC_HEND_0               (volatile uint32_t *)0xff812060
 //Bit 31:29       reserved
 //Bit 28:16       reg_slice_hend_s1    //unsigned, RW, default=1024
 //Bit 15:13       reserved
 //Bit 12:0        reg_slice_hend_s0    //unsigned, RW, default=1024
-#define P_DOLBY_TOP2_PYUP_SLC_HEND_1               (volatile uint32_t *)0xff812068
+#define P_DOLBY_TOP2_PYUP_SLC_HEND_1               (volatile uint32_t *)0xff812064
 //Bit 31:29       reserved
 //Bit 28:16       reg_slice_hend_s3    //unsigned, RW, default=1024
 //Bit 15:13       reserved
 //Bit 12:0        reg_slice_hend_s2    //unsigned, RW, default=1024
+#define P_DOLBY_TOP2_LDMA_TRIG_CTRL                (volatile uint32_t *)0xff812068
+//Bit 31            pls_ldma_trig       //unsigned,  W1T, default = 0
+//Bit 30:24         reserved
+//Bit 23:16         ro_ldma_trig_status //unsigned ,  RO,  default = 0
+//Bit 15:8          reg_ldma_trig_clr   //unsigned ,  RW,  default = 0
+//Bit 7:0           reg_ldma_trig_en    //unsigned ,  RW,  default = 0
+#define P_DOLBY_TOP2_RDMA_TRIG_CTRL                (volatile uint32_t *)0xff81206c
+//Bit 31            pls_rdma_trig       //unsigned , W1T, default = 0
+//Bit 30:24         reserved
+//Bit 23:16         ro_rdma_trig_status //unsigned ,  RO,  default = 0
+//Bit 15:8          reg_rdma_trig_clr   //unsigned ,  RW,  default = 0
+//Bit 7:0           reg_rdma_trig_en    //unsigned ,  RW,  default = 0
+#define P_DOLBY_TOP2_BYPS_MIF_ADDR                 (volatile uint32_t *)0xff812070
+//Bit 31:0          reg_byps_baddr      //unsigned ,  RW,  default = 0
 #define P_DOLBY_TOP2_RO_0                          (volatile uint32_t *)0xff812080
 //Bit 31:0  ro_dbg0         //unsigned, RO, default=0
 #define P_DOLBY_TOP2_RO_1                          (volatile uint32_t *)0xff812084
 //Bit 31:0  ro_dbg1         //unsigned, RO, default=0
 #define P_DOLBY_TOP2_RO_2                          (volatile uint32_t *)0xff812088
 //Bit 31:0  ro_dbg2         //unsigned, RO, default=0
+#define P_DOLBY_TOP2_RO_3                          (volatile uint32_t *)0xff81208c
+//Bit 31:0  ro_dbg3         //unsigned, RO, default=0
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -25289,7 +26162,7 @@
 #define P_DOLBY_HDR2_CGAIN_VIVID                   (volatile uint32_t *)0xff813108
 //Bit 31:30        reserved
 //Bit 29:26        reg_omax_sync_gain_sft    // unsigned ,    RW, default = 0
-//Bit 25:16        reg_omax_sync_gain_sft    // unsigned ,    RW, default = 1
+//Bit 25:16        reg_omax_sync_gain        // unsigned ,    RW, default = 1
 //Bit 15: 4        reserved
 //Bit 3:2          reg_cgain_pos             // unsigned ,    RW, default = 0
 //Bit 1            reg_ogain_inser           // unsigned ,    RW, default = 0
@@ -25331,6 +26204,26 @@
 //Bit 31:30        reserved
 //Bit 29: 8        reg_hdr_comp_rat_b        // unsigned ,    RW, default = 467019
 //Bit  7: 0        reserved
+#define P_DOLBY_HDR2_HIST_SLC_X_ST_ED_0            (volatile uint32_t *)0xff813130
+//Bit 31:29        reg_hist_slc_num          // unsigned ,    RW, default = 1
+//Bit 28:16        reg_hist_slc0_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc0_x_ed        // unsigned ,    RW, default = 239
+#define P_DOLBY_HDR2_HIST_SLC_X_ST_ED_1            (volatile uint32_t *)0xff813134
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_slc1_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc1_x_ed        // unsigned ,    RW, default = 239
+#define P_DOLBY_HDR2_HIST_SLC_X_ST_ED_2            (volatile uint32_t *)0xff813138
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_slc2_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc2_x_ed        // unsigned ,    RW, default = 239
+#define P_DOLBY_HDR2_HIST_SLC_X_ST_ED_3            (volatile uint32_t *)0xff81313c
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_slc3_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc3_x_ed        // unsigned ,    RW, default = 239
 //0x80-0x9f & 0xe0-0xef
 //
 // Reading file:  ./dolby5_inc/../vpu_primesl_regs.h
@@ -25754,7 +26647,9 @@
 //Bit  3: 2        reg_vsr_dither_lut_49     // unsigned ,    RW, default = 3
 //Bit  1: 0        reg_vsr_dither_lut_48     // unsigned ,    RW, default = 0
 #define P_VPP_VSR_OFIFO                            (volatile uint32_t *)0xff814040
-//Bit 31:25       reserved
+//Bit 31:29       reserved
+//Bit 28          reg_ofifo_en               // unsigned ,    RW, default = 1
+//Bit 27:25       reserved
 //Bit 24:12       reg_ofifo_line_lenm1       // unsigned ,    RW, default = 2047
 //Bit 11          reserved
 //Bit 10: 0       reg_ofifo_buf_size         // unsigned ,    RW, default = 1024
@@ -26630,7 +27525,8 @@
 //Bit  3: 1        reserved
 //Bit  0           reg_dir_hist_win_h        // unsigned ,    RW, default = 1
 #define P_SAFA_PPS_SAD_FLAT_THD                    (volatile uint32_t *)0xff814504
-//Bit 31:24        reserved
+//Bit 31:30        reserved
+//Bit 29:24        reg_sad_flat_adp_th       // unsigned ,    RW, default = 3
 //Bit 23:16        reg_sad_flat_th2          // unsigned ,    RW, default = 10
 //Bit 15: 8        reg_sad_flat_th1          // unsigned ,    RW, default = 10
 //Bit  7: 0        reg_sad_flat_th0          // unsigned ,    RW, default = 3
@@ -27161,6 +28057,15 @@
 //Bit 23:16        reg_luma_dejag_vblank_num // unsigned ,    RW, default = 5
 //Bit 15: 8        reg_chrm_dejag_hblank_num // unsigned ,    RW, default = 5
 //Bit  7: 0        reg_chrm_dejag_vblank_num // unsigned ,    RW, default = 5
+#define P_SAFA_PPS_HOLD_PHS                        (volatile uint32_t *)0xff814688
+//Bit 31:24        reg_sharp_hblank_num      // unsigned ,    RW, default = 10
+//Bit 23:16        reg_sharp_vblank_num      // unsigned ,    RW, default = 10
+//Bit 15: 8        reserved
+//Bit  7: 4        reg_hold_num              // unsigned ,    RW, default = 1
+//Bit  3           reserved
+//Bit  2           reg_act_phs_mask          // unsigned ,    RW, default = 0
+//Bit  1           reg_hold_phs_mask         // unsigned ,    RW, default = 0
+//Bit  0           reg_frm_en_sel            // unsigned ,    RW, default = 0
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -30502,6 +31407,10 @@
 #define P_VD3_HDR2_GMUT_COMP6                      (volatile uint32_t *)0xff8165e4
 #define P_VD3_HDR2_GMUT_COMP7                      (volatile uint32_t *)0xff8165e8
 #define P_VD3_HDR2_GMUT_COMP8                      (volatile uint32_t *)0xff8165ec
+#define P_VD3_HDR2_HIST_SLC_X_ST_ED_0              (volatile uint32_t *)0xff8165f0
+#define P_VD3_HDR2_HIST_SLC_X_ST_ED_1              (volatile uint32_t *)0xff8165f4
+#define P_VD3_HDR2_HIST_SLC_X_ST_ED_2              (volatile uint32_t *)0xff8165f8
+#define P_VD3_HDR2_HIST_SLC_X_ST_ED_3              (volatile uint32_t *)0xff8165fc
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -31390,6 +32299,10 @@
 #define P_OSD2_HDR2_GMUT_COMP6                     (volatile uint32_t *)0xff816d24
 #define P_OSD2_HDR2_GMUT_COMP7                     (volatile uint32_t *)0xff816d28
 #define P_OSD2_HDR2_GMUT_COMP8                     (volatile uint32_t *)0xff816d2c
+#define P_OSD2_HDR2_HIST_SLC_X_ST_ED_0             (volatile uint32_t *)0xff816d30
+#define P_OSD2_HDR2_HIST_SLC_X_ST_ED_1             (volatile uint32_t *)0xff816d34
+#define P_OSD2_HDR2_HIST_SLC_X_ST_ED_2             (volatile uint32_t *)0xff816d38
+#define P_OSD2_HDR2_HIST_SLC_X_ST_ED_3             (volatile uint32_t *)0xff816d3c
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -31478,6 +32391,10 @@
 #define P_OSD3_HDR2_GMUT_COMP6                     (volatile uint32_t *)0xff816e64
 #define P_OSD3_HDR2_GMUT_COMP7                     (volatile uint32_t *)0xff816e68
 #define P_OSD3_HDR2_GMUT_COMP8                     (volatile uint32_t *)0xff816e6c
+#define P_OSD3_HDR2_HIST_SLC_X_ST_ED_0             (volatile uint32_t *)0xff816e70
+#define P_OSD3_HDR2_HIST_SLC_X_ST_ED_1             (volatile uint32_t *)0xff816e74
+#define P_OSD3_HDR2_HIST_SLC_X_ST_ED_2             (volatile uint32_t *)0xff816e78
+#define P_OSD3_HDR2_HIST_SLC_X_ST_ED_3             (volatile uint32_t *)0xff816e7c
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -31566,6 +32483,10 @@
 #define P_OSD4_HDR2_GMUT_COMP6                     (volatile uint32_t *)0xff816fa4
 #define P_OSD4_HDR2_GMUT_COMP7                     (volatile uint32_t *)0xff816fa8
 #define P_OSD4_HDR2_GMUT_COMP8                     (volatile uint32_t *)0xff816fac
+#define P_OSD4_HDR2_HIST_SLC_X_ST_ED_0             (volatile uint32_t *)0xff816fb0
+#define P_OSD4_HDR2_HIST_SLC_X_ST_ED_1             (volatile uint32_t *)0xff816fb4
+#define P_OSD4_HDR2_HIST_SLC_X_ST_ED_2             (volatile uint32_t *)0xff816fb8
+#define P_OSD4_HDR2_HIST_SLC_X_ST_ED_3             (volatile uint32_t *)0xff816fbc
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -32336,26 +33257,41 @@
 //Bit 31:28        reserved
 //Bit 27:14        reg_ldc_seg_x_boundary_116 // unsigned ,    RW, default = 0  the segment col boundary
 //Bit 13: 0        reg_ldc_seg_x_boundary_117 // unsigned ,    RW, default = 0  the segment col boundary
-#define P_LDC_REG_SEG_X_BOUNDARY_118_119           (volatile uint32_t *)0xff81730c
-//Bit 31:28        reserved
-//Bit 27:14        reg_ldc_seg_x_boundary_118 // unsigned ,    RW, default = 0  the segment col boundary
-//Bit 13: 0        reg_ldc_seg_x_boundary_119 // unsigned ,    RW, default = 0  the segment col boundary
-#define P_LDC_REG_SEG_X_BOUNDARY_120_121           (volatile uint32_t *)0xff817310
-//Bit 31:28        reserved
-//Bit 27:14        reg_ldc_seg_x_boundary_120 // unsigned ,    RW, default = 0  the segment col boundary
-//Bit 13: 0        reg_ldc_seg_x_boundary_121 // unsigned ,    RW, default = 0  the segment col boundary
-#define P_LDC_REG_SEG_X_BOUNDARY_122_123           (volatile uint32_t *)0xff817314
-//Bit 31:28        reserved
-//Bit 27:14        reg_ldc_seg_x_boundary_122 // unsigned ,    RW, default = 0  the segment col boundary
-//Bit 13: 0        reg_ldc_seg_x_boundary_123 // unsigned ,    RW, default = 0  the segment col boundary
-#define P_LDC_REG_SEG_X_BOUNDARY_124_125           (volatile uint32_t *)0xff817318
-//Bit 31:28        reserved
-//Bit 27:14        reg_ldc_seg_x_boundary_124 // unsigned ,    RW, default = 0  the segment col boundary
-//Bit 13: 0        reg_ldc_seg_x_boundary_125 // unsigned ,    RW, default = 0  the segment col boundary
-#define P_LDC_REG_SEG_X_BOUNDARY_126_127           (volatile uint32_t *)0xff81731c
-//Bit 31:28        reserved
-//Bit 27:14        reg_ldc_seg_x_boundary_126 // unsigned ,    RW, default = 0  the segment col boundary
-//Bit 13: 0        reg_ldc_seg_x_boundary_127 // unsigned ,    RW, default = 0  the segment col boundary
+//`define LDC_REG_SEG_X_BOUNDARY_118_119        8'hc3  //
+////Bit 31:28        reserved
+////Bit 27:14        reg_ldc_seg_x_boundary_118 // unsigned ,    RW, default = 0  the segment col boundary
+////Bit 13: 0        reg_ldc_seg_x_boundary_119 // unsigned ,    RW, default = 0  the segment col boundary
+//`define LDC_REG_SEG_X_BOUNDARY_120_121        8'hc4  //
+////Bit 31:28        reserved
+////Bit 27:14        reg_ldc_seg_x_boundary_120 // unsigned ,    RW, default = 0  the segment col boundary
+////Bit 13: 0        reg_ldc_seg_x_boundary_121 // unsigned ,    RW, default = 0  the segment col boundary
+//`define LDC_REG_SEG_X_BOUNDARY_122_123        8'hc5  //
+////Bit 31:28        reserved
+////Bit 27:14        reg_ldc_seg_x_boundary_122 // unsigned ,    RW, default = 0  the segment col boundary
+////Bit 13: 0        reg_ldc_seg_x_boundary_123 // unsigned ,    RW, default = 0  the segment col boundary
+//`define LDC_REG_SEG_X_BOUNDARY_124_125        8'hc6  //
+////Bit 31:28        reserved
+////Bit 27:14        reg_ldc_seg_x_boundary_124 // unsigned ,    RW, default = 0  the segment col boundary
+////Bit 13: 0        reg_ldc_seg_x_boundary_125 // unsigned ,    RW, default = 0  the segment col boundary
+//`define LDC_REG_SEG_X_BOUNDARY_126_127        8'hc7  //
+////Bit 31:28        reserved
+////Bit 27:14        reg_ldc_seg_x_boundary_126 // unsigned ,    RW, default = 0  the segment col boundary
+////Bit 13: 0        reg_ldc_seg_x_boundary_127 // unsigned ,    RW, default = 0  the segment col boundary
+#define P_LDC_REG_DUTY_F_ADDR_0                    (volatile uint32_t *)0xff81730c
+//Bit 31:16    reg_ldc_duty_f2_ofst           // unsigned ,    RW, default = 16'h8000
+//Bit 15: 0    reg_ldc_duty_f1_ofst           // unsigned ,    RW, default = 16'h4000
+#define P_LDC_REG_DUTY_F_ADDR_1                    (volatile uint32_t *)0xff817310
+//Bit 31:16    reg_ldc_seg_info_f1_addr_ofst  // unsigned ,    RW, default = 16'hc000
+//Bit 15: 0    reg_ldc_duty_f3_ofst           // unsigned ,    RW, default = 16'hc000
+#define P_LDC_REG_DUTY_INFO_ADDR_BASE              (volatile uint32_t *)0xff817314
+//Bit 31:24    reserved
+//Bit 23: 0    reg_ldc_duty_info_addr_base    // unsigned ,    RW, default = 24'h319000
+#define P_LDC_REG_SEG_INFO_ADDR_BASE               (volatile uint32_t *)0xff817318
+//Bit 31:24    reserved
+//Bit 23: 0    reg_ldc_seg_info_addr_base     // unsigned ,    RW, default = 24'h301000
+#define P_LDC_REG_BLK_PRFL_ADDR_SIZE               (volatile uint32_t *)0xff81731c
+//Bit 31:24    reserved
+//Bit 23: 0    reg_ldc_blk_prfl_addr_size     // unsigned ,    RW, default = 24'h300000
 #define P_LDC_REG_BLK_INTEN_BOOST                  (volatile uint32_t *)0xff817320
 //Bit 31:24        reg_ldc_block_filter_up_gain // unsigned ,    RW, default = 4  up gain
 //Bit 23:16        reg_ldc_block_filter_dn_gain // unsigned ,    RW, default = 16  down gain
@@ -32369,7 +33305,7 @@
 //Bit  7: 5        reserved
 //Bit  4           reg_ldc_block_intensity_check_3x3_en // unsigned ,    RW, default = 1  windown size to get min and max value, 0:5x5, 1: 3x3
 //Bit  3           reg_ldc_block_intensity_boost_win_h // unsigned ,    RW, default = 0  horizontal size of boost window, 0:+-2, 1:+-3
-//Bit  2           reg_ldc_block_intensity_post_filter_en // unsigned ,    RW, default = 0  enable block intensity filter post processing
+//Bit  2           reg_ldc_block_intensity_post_filter_en // unsigned ,    RW, default = 1  enable block intensity filter post processing
 //Bit  1           reg_ldc_block_intensity_post_filter_mode // unsigned ,    RW, default = 0  block intensity post processing filter coef, 0:[1 2 1; 2 4 2; 1 2 1], 1:[1 1 1; 1 8 1; 1 1 1]
 //Bit  0           reg_ldc_pixel_intensity_interp_mode // unsigned ,    RW, default = 0  pixel intensity interpolation mode, 0: bilinear interpolation, 1: curve interpolation, lut
 #define P_LDC_PIX_INTENSITY_ALPHA_X_LUT0_15        (volatile uint32_t *)0xff817328
@@ -32620,7 +33556,8 @@
 //Bit 15:8         reg_ldc_debug_force_seg_x_1     //unsigned , RW, default= 0
 //Bit 7:0          reg_ldc_debug_force_seg_x_0     //unsigned , RW, default= 0
 #define P_LDC_REG_FORCE_DUTY_EN                    (volatile uint32_t *)0xff8173fc
-//Bit 31:2         reserved
+//Bit 31:5         reserved
+//Bit 4:2          reg_ldc_hist_stat_mode           //unsigned , RW, default= 0
 //Bit 1:0          reg_ldc_debug_force_seg_mode     //unsigned , RW, default= 0
 // synopsys translate_off
 // synopsys translate_on
@@ -32723,6 +33660,10 @@
 #define P_VD1_HDR2_GMUT_COMP6                      (volatile uint32_t *)0xff818924
 #define P_VD1_HDR2_GMUT_COMP7                      (volatile uint32_t *)0xff818928
 #define P_VD1_HDR2_GMUT_COMP8                      (volatile uint32_t *)0xff81892c
+#define P_VD1_HDR2_HIST_SLC_X_ST_ED_0              (volatile uint32_t *)0xff818930
+#define P_VD1_HDR2_HIST_SLC_X_ST_ED_1              (volatile uint32_t *)0xff818934
+#define P_VD1_HDR2_HIST_SLC_X_ST_ED_2              (volatile uint32_t *)0xff818938
+#define P_VD1_HDR2_HIST_SLC_X_ST_ED_3              (volatile uint32_t *)0xff81893c
 //vd2 0x80 - 0xcc
 #define P_VD2_HDR2_CTRL                            (volatile uint32_t *)0xff818a00
 #define P_VD2_HDR2_CLK_GATE                        (volatile uint32_t *)0xff818a04
@@ -32800,6 +33741,10 @@
 #define P_VD2_HDR2_GMUT_COMP6                      (volatile uint32_t *)0xff818b24
 #define P_VD2_HDR2_GMUT_COMP7                      (volatile uint32_t *)0xff818b28
 #define P_VD2_HDR2_GMUT_COMP8                      (volatile uint32_t *)0xff818b2c
+#define P_VD2_HDR2_HIST_SLC_X_ST_ED_0              (volatile uint32_t *)0xff818b30
+#define P_VD2_HDR2_HIST_SLC_X_ST_ED_1              (volatile uint32_t *)0xff818b34
+#define P_VD2_HDR2_HIST_SLC_X_ST_ED_2              (volatile uint32_t *)0xff818b38
+#define P_VD2_HDR2_HIST_SLC_X_ST_ED_3              (volatile uint32_t *)0xff818b3c
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -32817,7 +33762,7 @@
 // synopsys translate_on
 #define P_RMIF_TOP_CTRL                            (volatile uint32_t *)0xff819400
 //Bit 31    reg_luma_only     // unsigned , RW ,default = 0
-//Bit 30    reg_psel_en       // unsigned , RW ,default = 0
+//Bit 30    reserved
 //Bit 29    reg_last_line_end // unsigned , RW ,default = 1
 //Bit 28    reg_last_line_mode// unsigned , RW ,default = 0
 //Bit 27:15 reg_luma_last_line_cnt // unsigned , RW ,default = 0
@@ -32834,8 +33779,13 @@
 //Bit 1     reg_y_rev         // unsigned , RW, default = 0, vertical reverse enable
 //Bit 0     reg_x_rev         // unsigned , RW, default = 0, horizontal reverse enable
 #define P_MIF0_RMIF_CTRL1                          (volatile uint32_t *)0xff819404
-//Bit 31:27 reserved
-//Bit 26:23 reg_mif0_shift_pat     // unsigned , RW, default = 0,
+//Bit 31    reserved
+//Bit 30    reg_field_sel          // unsigned , RW, default = 0
+//Bit 29    reg_field_rev          // unsigned , RW, default = 0
+//Bit 28:27 reg_mode_sel           // unsigned , RW ,default = 0
+//Bit 26:25 reg_latch_sel          // unsigned , RW, default = 3
+//Bit 24    reg_cav_rst            // unsigned , RW, default = 0
+//Bit 23    reg_arb_rst            // unsigned , RW, default = 0
 //Bit 22    reg_mif0_32b_align     // unsigned , RW, default = 0, 1: stride32aligned
 //Bit 21:20 reg_mif0_block_mode    // unsigned , RW, default = 0, 0: linear 1:32x32burst2  2:64x32 burst4
 //Bit 19    reg_mif0_en            // unsigned , RW, default = 0,
@@ -32848,7 +33798,8 @@
 //Bit 31:30 reg_mif0_sw_rst        // unsigned , RW, default = 0,
 //Bit 29:28 reserved
 //Bit 27:26 reg_mif0_gclk_ctrl1    // unsigned , RW, default = 0,
-//Bit 25:22 reserved
+//Bit 25:24 reg_f0_field_mode_y    // unsigned , RW, default = 0,
+//Bit 23:22 reg_f0_field_mode_c    // unsigned , RW, default = 0,
 //Bit 21:20 reg_mif0_int_clr       // unsigned , RW, default = 0
 //Bit 19:18 reg_mif0_gclk_ctrl0    // unsigned , RW, default = 0,
 //Bit 17    reserved
@@ -32858,7 +33809,8 @@
 //Bit 30    reg_mif0_hold_en       // unsigned , RW, default = 0
 //Bit 29:24 reg_mif0_pass_num      // unsigned , RW, default = 1
 //Bit 23:18 reg_mif0_hold_num      // unsigned , RW, default = 0
-//Bit 17:13 reserved
+//Bit 17    reserved
+//Bit 16:13 reg_luma_vstep0       // unsigned , RW, default = 1
 //Bit 12:0  reg_mif0_f0_stride     // unsigned , RW, default = 4096,
 #define P_MIF0_RMIF_CTRL4                          (volatile uint32_t *)0xff819410
 //Bit 31:0  reg_mif0_f0_baddr      // unsigned , RW, default = 0,
@@ -32866,13 +33818,16 @@
 //Bit 31:30  reg_mif0_lath_vld_sel     //unsigned, RW, default=0, latch use 0:frm_start 1:frm_end 2:1'b1 3: 1'b0
 //Bit 29:28  reg_mif0_lath_out_sel     //unsigned, RW, default=1, [0]: 0:use latch 1:use reg,  [1]: 0:baddr use baddr_sel 1:baddr use reg
 //Bit 27:20  reg_luma_psel_loop        //unsigned, RW, default=0,
-//Bit 19:15   reserved
+//Bit 19     reserved
+//Bit 18:17  reg_f1_field_mode_y    // unsigned , RW, default = 0,
+//Bit 16:15  reg_f1_field_mode_c    // unsigned , RW, default = 0,
 //Bit 14:7   reg_mif0_f1_canvas_id    //unsigned ,RW, default=0
 //Bit 6:3    reg_mif0_pix_bits_mode    //unsigned, RW, default=1, 0:4b 1:8b 2:16b 3:32b 4:64b 5:128b 6:12b 7:10b 8:14b
 //Bit 2:0    reg_mif0_out_pack_mode    //unsigned, RW, default=0, 0:1x 1:2x 2:4x 3:8x 4:16x 5:32x 6:64x
 #define P_MIF1_RMIF_CTRL1                          (volatile uint32_t *)0xff819418
-//Bit 31:27 reserved
-//Bit 26:23 reg_mif1_shift_pat     // unsigned , RW, default = 0,
+//Bit 31    reserved
+//Bit 30:27 reg_chrm_vstep1        // unsigned , RW, default = 1
+//Bit 26:23 reg_chrm_vstep0        // unsigned , RW, default = 1
 //Bit 22    reg_mif1_32b_align     // unsigned , RW, default = 0, 1: stride32aligned
 //Bit 21:20 reg_mif1_block_mode    // unsigned , RW, default = 0, 0: linear 1:32x32burst2  2:64x32 burst4
 //Bit 19    reg_mif1_en            // unsigned , RW, default = 0,
@@ -32885,7 +33840,7 @@
 //Bit 31:30 reg_mif1_sw_rst        // unsigned , RW, default = 0,
 //Bit 29:28 reserved
 //Bit 27:26 reg_mif1_gclk_ctrl1    // unsigned , RW, default = 0,
-//Bit 25:22 reserved
+//Bit 25:22 reg_luma_vstep1        // unsigned , RW, default = 1
 //Bit 21:20 reg_mif1_int_clr       // unsigned , RW, default = 0
 //Bit 19:18 reg_mif1_gclk_ctrl0    // unsigned , RW, default = 0,
 //Bit 17    reserved
@@ -32907,8 +33862,7 @@
 //Bit 6:3    reg_mif1_pix_bits_mode    //unsigned, RW, default=1, 0:4b 1:8b 2:16b 3:32b 4:64b 5:128b 6:12b 7:10b 8:14b
 //Bit 2:0    reg_mif1_out_pack_mode    //unsigned, RW, default=0, 0:1x 1:2x 2:4x 3:8x 4:16x 5:32x 6:64x
 #define P_MIF2_RMIF_CTRL                           (volatile uint32_t *)0xff81942c
-//Bit 31:27 reserved
-//Bit 26:23 reg_mif2_shift_pat     // unsigned , RW, default = 0,
+//Bit 31:23 reserved
 //Bit 22    reg_mif2_32b_align     // unsigned , RW, default = 0, 1: stride32aligned
 //Bit 21:20 reg_mif2_block_mode    // unsigned , RW, default = 0, 0: linear 1:32x32burst2  2:64x32 burst4
 //Bit 19    reg_mif2_en            // unsigned , RW, default = 0,
@@ -33003,29 +33957,8 @@
 //Bit 15:13   reserved
 //Bit 12:0    reg_chrm_slc3_y_start    //unsigned, RW, default=0
 #define P_RMIF_RO_STAT                             (volatile uint32_t *)0xff819478
-//Bit 31:30 reserved
-//Bit 29:0  ro_status        // unsigned , RO, default = 0 ,
-#define P_MIF0_RANGE_MAP                           (volatile uint32_t *)0xff81947c
-//Bit 31:23     reg_mif0_din_offset                   //unsigned, RW, default = 0
-//Bit 22:15     reg_mif0_range_map_coef               //unsigned, RW, default = 0
-//Bit 14        reserved
-//Bit 13:10     reg_mif0_range_map_sr                 //unsigned, RW, default = 0
-//Bit 9:1       reg_mif0_dout_offset                  //unsigned, RW, default = 0
-//Bit 0         reg_mif0_range_map_en                 //unsigned, RW, default = 0
-#define P_MIF1_RANGE_MAP                           (volatile uint32_t *)0xff819480
-//Bit 31:23     reg_mif1_din_offset                   //unsigned, RW, default = 0
-//Bit 22:15     reg_mif1_range_map_coef               //unsigned, RW, default = 0
-//Bit 14        reserved
-//Bit 13:10     reg_mif1_range_map_sr                 //unsigned, RW, default = 0
-//Bit 9:1       reg_mif1_dout_offset                  //unsigned, RW, default = 0
-//Bit 0         reg_mif1_range_map_en                 //unsigned, RW, default = 0
-#define P_MIF2_RANGE_MAP                           (volatile uint32_t *)0xff819484
-//Bit 31:23     reg_mif2_din_offset                   //unsigned, RW, default = 0
-//Bit 22:15     reg_mif2_range_map_coef               //unsigned, RW, default = 0
-//Bit 14        reserved
-//Bit 13:10     reg_mif2_range_map_sr                 //unsigned, RW, default = 0
-//Bit 9:1       reg_mif2_dout_offset                  //unsigned, RW, default = 0
-//Bit 0         reg_mif2_range_map_en                 //unsigned, RW, default = 0
+//Bit 31    reserved
+//Bit 30:0  ro_status        // unsigned , RO, default = 0 ,
 #define P_RMIF_DUMMY_PIXEL                         (volatile uint32_t *)0xff819488
 //Bit 31:0     reg_dummy_pixel_val                   //unsigned, RW, default = 8421376
 #define P_RMIF_RPT_LOOP                            (volatile uint32_t *)0xff81948c
@@ -33034,13 +33967,13 @@
 //Bit 15:8      reg_f0_chrm_rpt_loop                     //unsigned, RW, default =0
 //Bit  7:0      reg_f0_luma_rpt_loop                     //unsigned, RW, default =0
 #define P_RMIF_F0_LUMA_RPT_PAT                     (volatile uint32_t *)0xff819490
-//Bit 31:0     reg_f0_luma_rpt_pat                      //unsigned, RW, default = 8
+//Bit 31:0     reg_f0_luma_rpt_pat                      //unsigned, RW, default = 0
 #define P_RMIF_F0_CHRM_RPT_PAT                     (volatile uint32_t *)0xff819494
-//Bit 31:0     reg_f0_chrm_rpt_pat                    //unsigned, RW, default = 8
+//Bit 31:0     reg_f0_chrm_rpt_pat                    //unsigned, RW, default = 0
 #define P_RMIF_F1_LUMA_RPT_PAT                     (volatile uint32_t *)0xff819498
-//Bit 31:0     reg_f1_luma_rpt_pat                      //unsigned, RW, default = 8
+//Bit 31:0     reg_f1_luma_rpt_pat                      //unsigned, RW, default = 0
 #define P_RMIF_F1_CHRM_RPT_PAT                     (volatile uint32_t *)0xff81949c
-//Bit 31:0     reg_f1_chrm_rpt_pat                    //unsigned, RW, default = 8
+//Bit 31:0     reg_f1_chrm_rpt_pat                    //unsigned, RW, default = 0
 #define P_RMIF_F1_LUMA_YSIZE                       (volatile uint32_t *)0xff8194a0
 //Bit 31:29 reserved
 //Bit 28:16 reg_f1_luma_y_end         // unsigned , RW, default = 0, the canvas ver end pixel position
@@ -33058,9 +33991,11 @@
 #define P_RMIF_F1_MIF2_BADDR                       (volatile uint32_t *)0xff8194b0
 //Bit 31:0  reg_mif2_f1_baddr        // unsigned , RW, default = 0,
 #define P_RMIF_F1_STRIDE0                          (volatile uint32_t *)0xff8194b4
-//Bit 31:29 reserved
+//Bit 31    reserved
+//Bit 30:29 reg_chrm_psel_mode        // unsigned , RW, default = 0,
 //Bit 28:16 reg_mif1_f1_stride        // unsigned , RW, default = 0,
-//Bit 15:13 reserved
+//Bit 15    reserved
+//Bit 14:13 reg_luma_psel_mode        // unsigned , RW, default = 0,
 //Bit 12: 0 reg_mif0_f1_stride       // unsigned , RW, default = 0,
 #define P_RMIF_F1_STRIDE1                          (volatile uint32_t *)0xff8194b8
 //Bit 31:16 reg_luma_psel_pat             // unsigned , RW, default = 0,
@@ -33111,6 +34046,11 @@
 //Bit   5:4       reg_horz_skip_y       //unsigned, RW, default = 0 , luma horz skip mode : 00-y0y1, 01-y0, 10-y1, 11-(y0+y1)/2
 //Bit   3:2       reg_vert_skip_uv      //unsigned, RW, default = 0 , chroma vert skip mode : 00-y0y1, 01-y0, 10-y1, 11-(y0+y1)/2
 //Bit   1:0       reg_horz_skip_uv      //unsigned, RW, default = 0 , chroma horz skip mode : 00-y0y1, 01-y0, 10-y1, 11-(y0+y1)/2
+#define P_VFCD_CONV_BUF_LENS                       (volatile uint32_t *)0xff819508
+//Bit   31:28    reserved
+//Bit   27:16    reg_tfmt_ram_ofst1      //usigned, RW,  default =512 , t2s_unit = 32 pixel
+//Bit   15:12    reserved
+//Bit   11: 0    reg_tfmt_ram_ofst0      //usigned, RW,  default =256 , t2s_unit = 32 pixel
 #define P_VFCD_AFBC_DEC_DEF_COLOR                  (volatile uint32_t *)0xff81950c
 //Bit   31:28    reserved
 //Bit   27:16    reg_def_color_u        //usigned, RW,  default = 1023, afbc dec u default setting value
@@ -33124,7 +34064,7 @@
 //Bit   11: 0    reg_conv_lbuf_len       //usigned, RW,  default = 128, unit=16 pixel need to set = 2^n
 #define P_VFCD_AFBC_LBUF_DEPTH                     (volatile uint32_t *)0xff819514
 //Bit   31:28    reserved
-//Bit   27:16    reg_dec_lbuf_depth      //usigned, RW,  default = 64; // unit= 8 pixel
+//Bit   27:16    reg_tfmt_ram_ofst2      //usigned, RW,  default = 512; // unit= 32 pixel y_delay_buf for afbc_420_in_fmtup_,yc_sync
 //Bit   15:12    reserved
 //Bit   11:0     reg_mif_lbuf_depth      //usigned, RW,  default = 128;
 #define P_VFCD_AFBC_HEAD_BADDR                     (volatile uint32_t *)0xff819518
@@ -33135,6 +34075,18 @@
 //Bit   31:0    reg_afrc1_info_baddr      //usigned, RW,  default = 32'h0;
 #define P_VFCD_AFRC_CHRM_BODY_BADDR                (volatile uint32_t *)0xff819524
 //Bit   31:0    reg_afrc1_data_baddr      //usigned, RW,  default = 32'h00010000;
+#define P_VFCD_FIELD_SKIP_CTRL                     (volatile uint32_t *)0xff819528
+//Bit  31:18    reserved
+//Bit  17:16    reg_lens_sft_bits     //usigned,  RW,  default = 2'h0
+//Bit  15:8     reserved
+//Bit   7:6     reg_vskip_mode_1      //usigned,  RW,  default = 2'h1
+//Bit   5:4     reg_vskip_mode_0      //usigned,  RW,  default = 2'h1
+//Bit   3       pls_fst_frm           //unsigned, W1T, default = 1'h0  pulse
+//Bit   2       reg_field_ini         //usigned,  RW,  default = 1'h0
+//Bit   1       reg_field_sel         //usigned,  RW,  default = 1'h0
+//Bit   0       reg_field_skip_enable //usigned,  RW,  default = 1'h0
+#define P_VFCD_URGENT_CTRL                         (volatile uint32_t *)0xff81952c
+//Bit  31:0     reg_urgent_ctrl       //usigned,  RW,  default = 32'h0
 //======================================================================
 //0x52-0x58
 ////=====================================================================
@@ -33342,7 +34294,7 @@
 //Bit  12:0        reg_chrm_slc3_pic_xend       //unsigned ,RW,default = 319
 #define P_VFCD_TOP_CTRL0                           (volatile uint32_t *)0xff819600
 //Bit  31:29       reg_soft_rst           //unsigned, RW, default = 4
-//Bit  28:27       reserved
+//Bit  28:27       reg_mode_mux           //unsigned, RW, default = 0 [0]:addr_reg_mode [1] size_reg_mode ,=1,use_inner_reg =0 use_port_input
 //Bit  26:24       reg_slc_num            //unsigned, RW , default = 1
 //Bit  23:18       reg_afbc_gclk_ctrl     //unsigned, RW , default = 0
 //Bit  17:16       reg_afbc_vd_sel        //unsigned, RW , default = 2, 1:afbc_dec 2:nor_rdmif 3:afrc
@@ -33350,8 +34302,14 @@
 //Bit   3:2        reg_frm_start_sel      //unsigned, RW , default = 0  0:frm_start_in ; 1: holdline_cac_frm_start 2: reg_frm_start
 //Bit   1          pls_frm_end_stat       //unsigned, W1T, default = 0  frame end status
 //Bit   0          pls_frm_start          //unsigned, W1T, default = 0  pulse
+#define P_VFCD_TOP_IRQ_CTRL                        (volatile uint32_t *)0xff819604
+//Bit 31:17       reserved
+//Bit 16          reg_irq_flg_sel        //unsigned, RW, default = 0
+//Bit 15:8        pls_irq_clr            //unsigned, W1T, default = 0
+//Bit 7:0         reg_irq_en             //unsigned, RW, default = 0
 #define P_VFCD_TOP_CTRL2                           (volatile uint32_t *)0xff819608
-//Bit 31:30       reserved
+//Bit 31          reg_vfcd_en            //unsigned, RW, default = 0
+//Bit 30          reg_yc_ctrl_sep        //unsigned, RW, default = 0  //1:for yc_frm_rst/start_sep,only baddr change
 //Bit 29:20       reg_body1_ram_ofst     //unsigned, RW, default = 96 //for rdmif 3plane 2k:96 4k:192
 //Bit 19:10       reg_body0_ram_ofst     //unsigned, RW, default = 64 //for rdmif 2plane,or afrc _second_plane ram_ofst 2k:64 4k:128
 //Bit  9:4        reg_compbits_yuv       //unsigned, RW, default = 42 , //[1:0]:y,[3:2]:u,[5:4]:v,component bitwidth,00-8bit 01-9bit 10-10bit 11-12bit
@@ -33372,6 +34330,16 @@
 //Bit   6:2    reg_mmu_pre_num           //usigned, RW,default =4 ;
 //Bit   1      reg_mmu_pg_mode           //usigned, RW,default =0 ;
 //Bit   0      reg_mmu_mode_en           //usigned, RW,default =0 ;
+#define P_VFCD_DBG_CORE_0                          (volatile uint32_t *)0xff81962c
+//Bit   31:0    ro_core_info             //usigned, RO, comb_phs,cnt, core_phs,shft_phs,
+#define P_VFCD_DBG_INFO_0                          (volatile uint32_t *)0xff819630
+//Bit   31:0    ro_dec_info_0            //usigned, RO, ro_axi_abort,commif_abort,frm_end
+#define P_VFCD_DBG_INFO_1                          (volatile uint32_t *)0xff819634
+//Bit   31:0    ro_dec_info_1            //usigned, RO, t2s_abort,ro_cmd2rd_cnt,t2s_en,cbuf_room_level_x2
+#define P_VFCD_DBG_INFO_2                          (volatile uint32_t *)0xff819638
+//Bit   31:0    ro_dec_info_2            //usigned, RO, mif_abort,ro_cmd2rd_cnt,dbuf_room_level  y_plane
+#define P_VFCD_DBG_INFO_3                          (volatile uint32_t *)0xff81963c
+//Bit   31:0    ro_dec_info_3            //usigned, RO, mif_abort,ro_cmd2rd_cnt,dbuf_room_level   c_plane
 #define P_VFCD_POST_LUMA_SLC1_WIN_H                (volatile uint32_t *)0xff819780
 //Bit  31:29       reserved
 //Bit  28:16       reg_luma_slc1_post_xbgn       //unsigned ,RW,default = 0
@@ -33417,6 +34385,23 @@
 //Bit  28:16       reg_slc3_chfmt_w       //unsigned ,RW,default = 0
 //Bit  15:13       reserved
 //Bit  12:0        reg_slc3_cvfmt_w       //unsigned ,RW,default = 160
+#define P_VFCD_POST_LUMA_SIZE                      (volatile uint32_t *)0xff8197a8
+//Bit  31:29       reserved
+//Bit  28:16       reg_luma_post_win_hsize       //unsigned ,RW,default = 320
+//Bit  15:13       reserved
+//Bit  12:0        reg_luma_post_win_vsize       //unsigned ,RW,default = 240
+#define P_VFCD_POST_LUMA_SLC1_SIZE                 (volatile uint32_t *)0xff8197ac
+//Bit  31:29       reserved
+//Bit  28:16       reg_luma_post_slc1_hsize       //unsigned ,RW,default = 320
+//Bit  15:0        reserved
+#define P_VFCD_POST_LUMA_SLC2_SIZE                 (volatile uint32_t *)0xff8197b0
+//Bit  31:29       reserved
+//Bit  28:16       reg_luma_post_slc2_hsize       //unsigned ,RW,default = 320
+//Bit  15:0        reserved
+#define P_VFCD_POST_LUMA_SLC3_SIZE                 (volatile uint32_t *)0xff8197b4
+//Bit  31:29       reserved
+//Bit  28:16       reg_luma_post_slc3_hsize       //unsigned ,RW,default = 320
+//Bit  15:0        reserved
 #define P_VFCD_AFBC_VD_CFMT_CTRL                   (volatile uint32_t *)0xff8197c0
 //Bit 31    reg_cfmt_gclk_bit_dis      //unsigned, RW, default = 0 ; //  it true, disable clock, otherwise enable clock
 //Bit 30    reg_cfmt_soft_rst_bit      //unsigned, RW, default = 0 ; //  soft rst bit
@@ -33440,7 +34425,8 @@
 //Bit 15:13 reserved
 //Bit 12:0  reg_cvfmt_w                //unsigned, RW, default = 0 ;vertical formatter width
 #define P_VFCD_AFBC_VD_CFMT_H                      (volatile uint32_t *)0xff8197c8
-//Bit 31:19     reserved
+//Bit 31:20     reserved
+//Bit 19        reg_fmt_endian_sel     //unsigned, RW, default = 0, 0:fmt_in_act_bits 1:fmt_in_path_data_width
 //Bit 18        reg_fmt_size_sw_mode   //unsigned, RW, default = 0, 0:hw mode 1:sw mode for format size
 //Bit 17:16     reg_win_bypass_en      //unsigned, RW, default = 0
 //Bit 15:14     reserved
@@ -33493,6 +34479,10 @@
 //Bit  27:16       reg_pad_luma_data       //unsigned ,RW,default = 128
 //Bit  15:12       reserved
 //Bit  11:0        reg_pad_chrm_data       //unsigned ,RW,default = 128
+#define P_VFCD_POST_RO_0                           (volatile uint32_t *)0xff8197f4
+//Bit  31:0      ro_dbug_0  //unsigned ,RO , post_win_cut _hcnt/vcnt  act_end
+#define P_VFCD_POST_RO_1                           (volatile uint32_t *)0xff8197fc
+//Bit  31:0      ro_dbug_1  //unsigned ,RO , post_win_cut _hcnt/vcnt act_end
 //
 // Closing file:  ././ip_inc/vfcd/vfcd_dec_regs.h
 //
@@ -33627,6 +34617,22 @@
 //
 // Closing file:  ././ip_inc/fgrain/fgrain_regs.h
 //
+//
+// Reading file:  ././vpu_axird_intf_arb_reg.h
+//
+#define P_VPU_AXIRD_INTF_ARB_MODE                  (volatile uint32_t *)0xff81b080
+#define P_VPU_AXIRD_INTF_ARB_REQEN_SLV             (volatile uint32_t *)0xff81b084
+#define P_VPU_AXIRD_INTF_ARB_WEIGH0_SLV            (volatile uint32_t *)0xff81b088
+#define P_VPU_AXIRD_INTF_ARB_WEIGH1_SLV            (volatile uint32_t *)0xff81b08c
+#define P_VPU_AXIRD_INTF_ARB_UGT                   (volatile uint32_t *)0xff81b090
+#define P_VPU_AXIRD_INTF_ARB_LIMT0                 (volatile uint32_t *)0xff81b094
+#define P_VPU_AXIRD_INTF_ARB_STATUS                (volatile uint32_t *)0xff81b098
+#define P_VPU_AXIRD_INTF_ARB_DBG_CTRL              (volatile uint32_t *)0xff81b09c
+#define P_VPU_AXIRD_INTF_ARB_PROT                  (volatile uint32_t *)0xff81b0a0
+#define P_VPU_AXIRD_INTF_ARB_PROT_STAT             (volatile uint32_t *)0xff81b0a4
+//
+// Closing file:  ././vpu_axird_intf_arb_reg.h
+//
 //axird_arb0 8'h20~8'h3f
 //axird_arb1 8'h40~8'h5f
 //
@@ -33664,39 +34670,521 @@
 //
 // Closing file:  ././ip_inc/vpu_mmu/inc_reg/vpu_mmu_reg.h
 //
+//`include "./ip_inc/fgrain/fgrain_regs.h"          //8'ha0-8'hdf src2_fg
+//
+// Reading file:  ././ip_inc/lcevc/lcevc_pps_regs.h
+//
+// synopsys translate_off
+// synopsys translate_on
+#define P_LCEVC_PPS_CTRL                           (volatile uint32_t *)0xff81b300
+//Bit 31:21        reserved
+//Bit 20           reg_aa_ds_ue_clr             // unsigned,   RW, default = 0  clr undone status
+//Bit 19:18        reserved
+//Bit 17:16        reg_gclk_ctrl                // unsigned,   RW, default = 0  gate clk ctrl
+//Bit 15:12        reg_aa_ds_dsx_ofst           // signed ,    RW, default = 0  horizontal pixel offset for the input pixel to downsample filter
+//Bit 11:8         reg_aa_ds_dsy_ofst           // signed ,    RW, default = 0  vertical pixel offset for the input pixel to downsample filter
+//Bit 7 :6         reg_aa_ds_h_step             // unsigned,   RW, default = 1  downscale mode of x direction for me input data; 0: no downscale; 1:1/2 downscale; 2:1/4 downscale
+//Bit 5 :4         reg_aa_ds_v_step             // unsigned,   RW, default = 1  downscale mode of y direction for me input data; 0: no downscale; 1:1/2 downscale; 2:1/4 downscale
+//Bit 3 :2         reserved
+//Bit 1            reg_aa_ds_hdsc_en            // unsigned,   RW, default = 1  downscale of x direction enable
+//Bit 0            reg_aa_ds_vdsc_en            // unsigned,   RW, default = 1  downscale of y direction enable
+#define P_LCEVC_PPS_COEF_0                         (volatile uint32_t *)0xff81b304
+//Bit 31:16        reserved
+//Bit 15: 8        reg_aa_ds_dsx_coef_0         // signed ,    RW, default = 24  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
+//Bit  7: 0        reg_aa_ds_dsy_coef_0         // signed ,    RW, default = 24  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
+#define P_LCEVC_PPS_COEF_1                         (volatile uint32_t *)0xff81b308
+//Bit 31:16        reserved
+//Bit 15: 8        reg_aa_ds_dsx_coef_1         // signed ,    RW, default = 20  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
+//Bit  7: 0        reg_aa_ds_dsy_coef_1         // signed ,    RW, default = 20  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
+#define P_LCEVC_PPS_COEF_2                         (volatile uint32_t *)0xff81b30c
+//Bit 31:16        reserved
+//Bit 15: 8        reg_aa_ds_dsx_coef_2         // signed ,    RW, default = 16  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
+//Bit  7: 0        reg_aa_ds_dsy_coef_2         // signed ,    RW, default = 16  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
+#define P_LCEVC_PPS_COEF_3                         (volatile uint32_t *)0xff81b310
+//Bit 31:16        reserved
+//Bit 15: 8        reg_aa_ds_dsx_coef_3         // signed ,    RW, default = 16  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
+//Bit  7: 0        reg_aa_ds_dsy_coef_3         // signed ,    RW, default = 16  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
+#define P_LCEVC_PPS_BB_SCP_H                       (volatile uint32_t *)0xff81b314
+//Bit 31:16        reg_aa_ds_bb_hscp0           // unsigned ,  RW, default = 0     ds lft posi, dft0
+//Bit 15: 0        reg_aa_ds_bb_hscp1           // unsigned ,  RW, default = 1919  ds rit posi, dft0
+#define P_LCEVC_PPS_BB_SCP_V                       (volatile uint32_t *)0xff81b318
+//Bit 31:16        reg_aa_ds_bb_vscp0           // unsigned ,  RW, default = 0     ds top posi, dft xsize-1
+//Bit 15: 0        reg_aa_ds_bb_vscp1           // unsigned ,  RW, default = 2159  ds bot posi, dft ysize-1
+#define P_LCEVC_PPS_RO_DBG                         (volatile uint32_t *)0xff81b31c
+//Bit 31:2         reserved
+//Bit 1            ro_undone_err1                // unsigned ,  RO, default = 0
+//Bit 0            ro_undone_err0                // unsigned ,  RO, default = 0
+#define P_LCEVC_PPS_C42C44_MODE                    (volatile uint32_t *)0xff81b320
+//Bit 31: 8        reserved
+//Bit  7           reserved
+//Bit  6           reg_422to444_en           // unsigned ,    RW, default = 1
+//Bit  5: 4        reg_422to444_mode         // unsigned ,    RW, default = 3
+//Bit  3           reserved
+//Bit  2           reg_444to422_en           // unsigned ,    RW, default = 1
+//Bit  1: 0        reg_444to422_mode         // unsigned ,    RW, default = 0
+#define P_LCEVC_PPS_HSC_START_PHASE_STEP           (volatile uint32_t *)0xff81b324
+//Bit 31:28        reserved
+//Bit 27:24        reg_hsc_integer_part        // unsigned ,   RW, default = 1 integer	part	of	step
+//Bit 23: 0        reg_hsc_fraction_part       // unsigned ,   RW, default = 0 fraction	part	of	step
+#define P_LCEVC_PPS_VSC_START_PHASE_STEP           (volatile uint32_t *)0xff81b328
+//Bit 31:30        reserved
+//Bit 29           reg_post_sc_mux_sel         // unsigned ,   RW, default = 1 sel hscaler first
+//Bit 28           reg_vf_sep_coef_en          // unsigned ,   RW, default = 0
+//Bit 27:24        reg_vsc_integer_part        // unsigned ,   RW, default = 1 integer	part	of	step
+//Bit 23: 0        reg_vsc_fraction_part       // unsigned ,   RW, default = 0 fraction	part	of	step
+#define P_LCEVC_PPS_VSC_INIT                       (volatile uint32_t *)0xff81b32c
+//Bit 31:29        reserved
+//Bit 28:24        reg_vsc_ini_integer         // signed ,     RW, default = 0
+//Bit 23: 0        reg_vsc_ini_phase           // unsigned ,   RW, default = 0
+#define P_LCEVC_PPS_COMP                           (volatile uint32_t *)0xff81b330
+//Bit 31:28       reg_hold_num                 // unsigned ,   RW, default = 0
+//Bit 27          reg_act_phs_mask             // unsigned ,   RW, default = 0
+//Bit 26          reg_hold_phs_mask            // unsigned ,   RW, default = 0
+//Bit 25          reg_frm_en_sel               // unsigned ,   RW, default = 0
+//Bit 24:23       reg_hds_sel                  // unsigned ,   RW, default = 0
+//Bit 22:21       reg_vds_sel                  // unsigned ,   RW, default = 0
+//Bit 20          reg_hvds_sel                 // unsigned ,   RW, default = 0
+//Bit 19:18       reserved
+//Bit 17:14       reg_vsc_nor_rs_bits          // unsigned ,   RW, default = 7
+//Bit 13:10       reg_hsc_nor_rs_bits          // unsigned ,   RW, default = 7
+//Bit  9:8        reserved
+//Bit  7:4        reg_hds_tap_num              // unsigned ,   RW, default = 4
+//Bit  3:0        reg_vds_tap_num              // unsigned ,   RW, default = 4
+#define P_LCEVC_PPS_HSC_PHASE_CTRL_0               (volatile uint32_t *)0xff81b334
+//Bit 31:29       reserved
+//Bit 28:24       reg_hsc_ini_integer0         // signed ,     RW, default = 0
+//Bit 23:0        reg_hsc_ini_phase0           // unsigned ,   RW, default = 0
+#define P_LCEVC_PPS_HSC_PHASE_CTRL_1               (volatile uint32_t *)0xff81b338
+//Bit 31:29       reserved
+//Bit 28:24       reg_hsc_ini_integer1         // signed ,     RW, default = 0
+//Bit 23:0        reg_hsc_ini_phase1           // unsigned ,   RW, default = 0
+#define P_LCEVC_PPS_HSC_PHASE_CTRL_2               (volatile uint32_t *)0xff81b33c
+//Bit 31:29       reserved
+//Bit 28:24       reg_hsc_ini_integer2         // signed ,     RW, default = 0
+//Bit 23:0        reg_hsc_ini_phase2           // unsigned ,   RW, default = 0
+#define P_LCEVC_PPS_HSC_PHASE_CTRL_3               (volatile uint32_t *)0xff81b340
+//Bit 31:29       reserved
+//Bit 28:24       reg_hsc_ini_integer3         // signed ,     RW, default = 0
+//Bit 23:0        reg_hsc_ini_phase3           // unsigned ,   RW, default = 0
+#define P_LCEVC_PPS_OUT_HSIZE_1                    (volatile uint32_t *)0xff81b344
+//Bit 31:16        reg_out_hsize_3           // unsigned ,    RW, default = 3840
+//Bit 15:0         reg_out_hsize_2           // unsigned ,    RW, default = 3840
+#define P_LCEVC_PPS_OUT_HSIZE_0                    (volatile uint32_t *)0xff81b348
+//Bit 31:16        reg_out_hsize_1           // unsigned ,    RW, default = 3840
+//Bit 15:0         reg_out_hsize_0           // unsigned ,    RW, default = 3840
+#define P_LCEVC_PPS_OUT_VSIZE_0                    (volatile uint32_t *)0xff81b34c
+//Bit 31:16        reserved
+//Bit 15:0         reg_out_vsize             // unsigned ,    RW, default = 2160
+#define P_LCEVC_PPS_COEF_IDX                       (volatile uint32_t *)0xff81b350
+//Bit 31:13        reserved
+//Bit 12:10        reg_ctype                 //unsigned, RW, default = 0
+//Bit 9            reg_coef_s11_mode         //unsigned, RW, default = 0
+//Bit 8            reg_idx_inc               //unsigned, RW, default = 0
+//Bit 7            reg_apb_rd_coef_en        //unsigned, RW, default = 0
+//Bit 6:0          reg_index                 //unsigned, RW, default = 0
+#define P_LCEVC_PPS_COEF                           (volatile uint32_t *)0xff81b354
+//Bit 31:16        reg_coef_data_1           //unsigned, RW, default = 0
+//Bit 15:0         reg_coef_data_0           //unsigned, RW, default = 0
+#define P_LCEVC_PPS_HDS_ADDR                       (volatile uint32_t *)0xff81b378
+//Bit 31:30        reserved
+//Bit 29:24        reg_hds_coef_addr3        //usigned, RW, default = 0
+//Bit 23:22        reserved
+//Bit 21:16        reg_hds_coef_addr2        //usigned, RW, default = 32
+//Bit 15:14        reserved
+//Bit 13:8         reg_hds_coef_addr1        //usigned, RW, default = 16
+//Bit 7:6          reserved
+//Bit 5:0          reg_hds_coef_addr0        //usigned, RW, default = 0
+#define P_LCEVC_PPS_VDS_ADDR                       (volatile uint32_t *)0xff81b37c
+//Bit 31:30        reserved
+//Bit 29:24        reg_vds_coef_addr3        //usigned, RW, default = 0
+//Bit 23:22        reserved
+//Bit 21:16        reg_vds_coef_addr2        //usigned, RW, default = 32
+//Bit 15:14        reserved
+//Bit 13:8         reg_vds_coef_addr1        //usigned, RW, default = 16
+//Bit 7:6          reserved
+//Bit 5:0          reg_vds_coef_addr0        //usigned, RW, default = 0
+#define P_LCEVC_PPS_HDS_COEF0                      (volatile uint32_t *)0xff81b380
+//Bit 31:21        reg_hds_coef03            //signed, RW, default = 0
+//Bit 20:11        reserved
+//Bit 10:0         reg_hds_coef02            //signed, RW, default = 0
+#define P_LCEVC_PPS_HDS_COEF1                      (volatile uint32_t *)0xff81b384
+//Bit 31:21        reg_hds_coef01            //signed, RW, default = 0
+//Bit 20:11        reserved
+//Bit 10:0         reg_hds_coef00            //signed, RW, default = 0
+#define P_LCEVC_PPS_HDS_COEF2                      (volatile uint32_t *)0xff81b388
+//Bit 31:21        reg_hds_coef13            //signed, RW, default = 0
+//Bit 20:11        reserved
+//Bit 10:0         reg_hds_coef12            //signed, RW, default = 0
+#define P_LCEVC_PPS_HDS_COEF3                      (volatile uint32_t *)0xff81b38c
+//Bit 31:21        reg_hds_coef11            //signed, RW, default = 0
+//Bit 20:11        reserved
+//Bit 10:0         reg_hds_coef10            //signed, RW, default = 0
+#define P_LCEVC_PPS_HDS_COEF4                      (volatile uint32_t *)0xff81b390
+//Bit 31:21        reg_hds_coef23            //signed, RW, default = 0
+//Bit 20:11        reserved
+//Bit 10:0         reg_hds_coef22            //signed, RW, default = 0
+#define P_LCEVC_PPS_HDS_COEF5                      (volatile uint32_t *)0xff81b394
+//Bit 31:21        reg_hds_coef21            //signed, RW, default = 0
+//Bit 20:11        reserved
+//Bit 10:0         reg_hds_coef20            //signed, RW, default = 0
+#define P_LCEVC_PPS_HDS_COEF6                      (volatile uint32_t *)0xff81b398
+//Bit 31:21        reg_hds_coef33            //signed, RW, default = 0
+//Bit 20:11        reserved
+//Bit 10:0         reg_hds_coef32            //signed, RW, default = 0
+#define P_LCEVC_PPS_HDS_COEF7                      (volatile uint32_t *)0xff81b39c
+//Bit 31:21        reg_hds_coef31            //signed, RW, default = 0
+//Bit 20:11        reserved
+//Bit 10:0         reg_hds_coef30            //signed, RW, default = 0
+#define P_LCEVC_PPS_VDS_COEF0                      (volatile uint32_t *)0xff81b3a0
+//Bit 31:21        reg_vds_coef03            //signed, RW, default = 0
+//Bit 20:11        reserved
+//Bit 10:0         reg_vds_coef02            //signed, RW, default = 0
+#define P_LCEVC_PPS_VDS_COEF1                      (volatile uint32_t *)0xff81b3a4
+//Bit 31:21        reg_vds_coef01            //signed, RW, default = 0
+//Bit 20:11        reserved
+//Bit 10:0         reg_vds_coef00            //signed, RW, default = 0
+#define P_LCEVC_PPS_VDS_COEF2                      (volatile uint32_t *)0xff81b3a8
+//Bit 31:21        reg_vds_coef13            //signed, RW, default = 0
+//Bit 20:11        reserved
+//Bit 10:0         reg_vds_coef12            //signed, RW, default = 0
+#define P_LCEVC_PPS_VDS_COEF3                      (volatile uint32_t *)0xff81b3ac
+//Bit 31:21        reg_vds_coef11            //signed, RW, default = 0
+//Bit 20:11        reserved
+//Bit 10:0         reg_vds_coef10            //signed, RW, default = 0
+#define P_LCEVC_PPS_VDS_COEF4                      (volatile uint32_t *)0xff81b3b0
+//Bit 31:21        reg_vds_coef23            //signed, RW, default = 0
+//Bit 20:11        reserved
+//Bit 10:0         reg_vds_coef22            //signed, RW, default = 0
+#define P_LCEVC_PPS_VDS_COEF5                      (volatile uint32_t *)0xff81b3b4
+//Bit 31:21        reg_vds_coef21            //signed, RW, default = 0
+//Bit 20:11        reserved
+//Bit 10:0         reg_vds_coef20            //signed, RW, default = 0
+#define P_LCEVC_PPS_VDS_COEF6                      (volatile uint32_t *)0xff81b3b8
+//Bit 31:21        reg_vds_coef33            //signed, RW, default = 0
+//Bit 20:11        reserved
+//Bit 10:0         reg_vds_coef32            //signed, RW, default = 0
+#define P_LCEVC_PPS_VDS_COEF7                      (volatile uint32_t *)0xff81b3bc
+//Bit 31:21        reg_vds_coef31            //signed, RW, default = 0
+//Bit 20:11        reserved
+//Bit 10:0         reg_vds_coef30            //signed, RW, default = 0
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ././ip_inc/lcevc/lcevc_pps_regs.h
+//
+//
+// Reading file:  ././ip_inc/lcevc/lcevc_misc_regs.h
+//
+// synopsys translate_off
+// synopsys translate_on
+#define P_LCEVC_TOP_PPS_WIN_SLC_DIN_BEGIN_END_0    (volatile uint32_t *)0xff81b280
+//Bit 31:29        reserved
+//Bit 28:16        reg_lcevc_pps_slc_din_hbgn_0           // unsigned,   RW, default = 0
+//Bit 15:13        reserved
+//Bit 12:0         reg_lcevc_pps_slc_din_hend_0           // unsigned,   RW, default = 0
+#define P_LCEVC_TOP_PPS_WIN_SLC_DIN_BEGIN_END_1    (volatile uint32_t *)0xff81b284
+//Bit 31:29        reserved
+//Bit 28:16        reg_lcevc_pps_slc_din_hbgn_1           // unsigned,   RW, default = 0
+//Bit 15:13        reserved
+//Bit 12:0         reg_lcevc_pps_slc_din_hend_1           // unsigned,   RW, default = 0
+#define P_LCEVC_TOP_PPS_WIN_SLC_DIN_BEGIN_END_2    (volatile uint32_t *)0xff81b288
+//Bit 31:29        reserved
+//Bit 28:16        reg_lcevc_pps_slc_din_hbgn_2           // unsigned,   RW, default = 0
+//Bit 15:13        reserved
+//Bit 12:0         reg_lcevc_pps_slc_din_hend_2           // unsigned,   RW, default = 0
+#define P_LCEVC_TOP_PPS_WIN_SLC_DIN_BEGIN_END_3    (volatile uint32_t *)0xff81b28c
+//Bit 31:29        reserved
+//Bit 28:16        reg_lcevc_pps_slc_din_hbgn_3           // unsigned,   RW, default = 0
+//Bit 15:13        reserved
+//Bit 12:0         reg_lcevc_pps_slc_din_hend_3           // unsigned,   RW, default = 0
+#define P_LCEVC_TOP_PPS_WIN_SLC_DOUT_BEGIN_END_0   (volatile uint32_t *)0xff81b290
+//Bit 31:29        reserved
+//Bit 28:16        reg_lcevc_pps_slc_dout_hbgn_0          // unsigned,   RW, default = 0
+//Bit 15:13        reserved
+//Bit 12:0         reg_lcevc_pps_slc_dout_hend_0          // unsigned,   RW, default = 0
+#define P_LCEVC_TOP_PPS_WIN_SLC_DOUT_BEGIN_END_1   (volatile uint32_t *)0xff81b294
+//Bit 31:29        reserved
+//Bit 28:16        reg_lcevc_pps_slc_dout_hbgn_1          // unsigned,   RW, default = 0
+//Bit 15:13        reserved
+//Bit 12:0         reg_lcevc_pps_slc_dout_hend_1          // unsigned,   RW, default = 0
+#define P_LCEVC_TOP_PPS_WIN_SLC_DOUT_BEGIN_END_2   (volatile uint32_t *)0xff81b298
+//Bit 31:29        reserved
+//Bit 28:16        reg_lcevc_pps_slc_dout_hbgn_2          // unsigned,   RW, default = 0
+//Bit 15:13        reserved
+//Bit 12:0         reg_lcevc_pps_slc_dout_hend_2          // unsigned,   RW, default = 0
+#define P_LCEVC_TOP_PPS_WIN_SLC_DOUT_BEGIN_END_3   (volatile uint32_t *)0xff81b29c
+//Bit 31:29        reserved
+//Bit 28:16        reg_lcevc_pps_slc_dout_hbgn_3          // unsigned,   RW, default = 0
+//Bit 15:13        reserved
+//Bit 12:0         reg_lcevc_pps_slc_dout_hend_3          // unsigned,   RW, default = 0
+//`define   LCEVC_TOP_BLD_WIN_SLC_DIN_BEGIN_END_0   8'ha8
+////Bit 31:29        reserved
+////Bit 28:16        reg_lcevc_bld_slc_din_hbgn_0           // unsigned,   RW, default = 0
+////Bit 15:13        reserved
+////Bit 12:0         reg_lcevc_bld_slc_din_hend_0           // unsigned,   RW, default = 0
+//
+//`define   LCEVC_TOP_BLD_WIN_SLC_DIN_BEGIN_END_1   8'ha9
+////Bit 31:29        reserved
+////Bit 28:16        reg_lcevc_bld_slc_din_hbgn_1           // unsigned,   RW, default = 0
+////Bit 15:13        reserved
+////Bit 12:0         reg_lcevc_bld_slc_din_hend_1           // unsigned,   RW, default = 0
+//
+//`define   LCEVC_TOP_BLD_WIN_SLC_DIN_BEGIN_END_2   8'haa
+////Bit 31:29        reserved
+////Bit 28:16        reg_lcevc_bld_slc_din_hbgn_2           // unsigned,   RW, default = 0
+////Bit 15:13        reserved
+////Bit 12:0         reg_lcevc_bld_slc_din_hend_2           // unsigned,   RW, default = 0
+//
+//`define   LCEVC_TOP_BLD_WIN_SLC_DIN_BEGIN_END_3   8'hab
+////Bit 31:29        reserved
+////Bit 28:16        reg_lcevc_bld_slc_din_hbgn_3           // unsigned,   RW, default = 0
+////Bit 15:13        reserved
+////Bit 12:0         reg_lcevc_bld_slc_din_hend_3           // unsigned,   RW, default = 0
+//
+//`define   LCEVC_TOP_BLD_WIN_SLC_DOUT_BEGIN_END_0  8'hac
+////Bit 31:29        reserved
+////Bit 28:16        reg_lcevc_bld_slc_dout_hbgn_0          // unsigned,   RW, default = 0
+////Bit 15:13        reserved
+////Bit 12:0         reg_lcevc_bld_slc_dout_hend_0          // unsigned,   RW, default = 0
+//
+//`define   LCEVC_TOP_BLD_WIN_SLC_DOUT_BEGIN_END_1  8'had
+////Bit 31:29        reserved
+////Bit 28:16        reg_lcevc_bld_slc_dout_hbgn_1          // unsigned,   RW, default = 0
+////Bit 15:13        reserved
+////Bit 12:0         reg_lcevc_bld_slc_dout_hend_1          // unsigned,   RW, default = 0
+//
+//`define   LCEVC_TOP_BLD_WIN_SLC_DOUT_BEGIN_END_2  8'hae
+////Bit 31:29        reserved
+////Bit 28:16        reg_lcevc_bld_slc_dout_hbgn_2          // unsigned,   RW, default = 0
+////Bit 15:13        reserved
+////Bit 12:0         reg_lcevc_bld_slc_dout_hend_2          // unsigned,   RW, default = 0
+//
+//`define   LCEVC_TOP_BLD_WIN_SLC_DOUT_BEGIN_END_3  8'haf
+////Bit 31:29        reserved
+////Bit 28:16        reg_lcevc_bld_slc_dout_hbgn_3          // unsigned,   RW, default = 0
+////Bit 15:13        reserved
+////Bit 12:0         reg_lcevc_bld_slc_dout_hend_3          // unsigned,   RW, default = 0
+//`define   LCEVC_BLEND_MISC_CTRL                   8'hb0
+////Bit 31:28  reserved
+////Bit 27:20  hold_lines                     //unsigned ,RW, default = 4
+////Bit 19:2   reserved
+////Bit 1 :0   gclk_ctrl                      //unsigned ,RW, default = 0
+//
+//`define   LCEVC_BLEND_DUMMY_DATA                  8'hb1
+////Bit 31:24  reserved
+////Bit 23:16  blend0_dummy_data_y            //unsigned ,RW, default = 8'h00
+////Bit 15:8   blend0_dummy_data_cb           //unsigned ,RW, default = 8'h80
+////Bit 7 :0   blend0_dummy_data_cr           //unsigned ,RW, default = 8'h80
+//
+//`define   LCEVC_BLEND_DUMMY_ALPHA       	        8'hb2
+////Bit 31:9   reserved
+////Bit 8 :0   blend0_dummy_alpha             //unsigned ,RW, default = 9'h0
+//
+//`define   LCEVC_BLEND_RO_CURRENT_XY               8'hb3
+////Bit 31:0   ro_blend_current_xy            //unsigned ,RO, default = 32'h0
+//
+//`define   LCEVC_BLEND_OSD_FLAG_CTRL               8'hb4
+////Bit 31:23  reg_osd_flag_thd               //unsigned ,RW, default = 9'h80
+////Bit 22:16  reserved
+////Bit 15:8   reg_osd_flag_premult_mask      //unsigned ,RW, default = 8'h01
+////Bit 7 :5   reserved
+////Bit 4 :0   reg_default_osd_flag           //unsigned ,RW, default = 5'h18
+//`define   LCEVC_TOP_BLD_HSIZE_BGN_END_0           8'hb5
+////Bit 31:29  reserved
+////Bit 28:16  reg_lcevc_bld_hsize_bgn_0     //unsigned ,RW, default = 13'h0
+////Bit 15:13  reserved
+////Bit 12:0   reg_lcevc_bld_hsize_end_0     //unsigned ,RW, default = 13'h3c0
+//
+//`define   LCEVC_TOP_BLD_HSIZE_BGN_END_1           8'hb6
+////Bit 31:29  reserved
+////Bit 28:16  reg_lcevc_bld_hsize_bgn_1     //unsigned ,RW, default = 13'h3c0
+////Bit 15:13  reserved
+////Bit 12:0   reg_lcevc_bld_hsize_end_1     //unsigned ,RW, default = 13'h780
+//
+//`define   LCEVC_TOP_BLD_HSIZE_BGN_END_2           8'hb7
+////Bit 31:29  reserved
+////Bit 28:16  reg_lcevc_bld_hsize_bgn_2     //unsigned ,RW, default = 13'h780
+////Bit 15:13  reserved
+////Bit 12:0   reg_lcevc_bld_hsize_end_2     //unsigned ,RW, default = 13'hb40
+//
+//`define   LCEVC_TOP_BLD_HSIZE_BGN_END_3           8'hb8
+////Bit 31:29  reserved
+////Bit 28:16  reg_lcevc_bld_hsize_bgn_3     //unsigned ,RW, default = 13'hb40
+////Bit 15:13  reserved
+////Bit 12:0   reg_lcevc_bld_hsize_end_3     //unsigned ,RW, default = 13'hf00
+//`define   LCEVC_TOP_BLD_SIZE                      8'hf0
+////Bit 31:29  reserved
+////Bit 28:16  reg_lcevc_bld_vsize          //unsigned ,RW, default = 13'h438
+////Bit 15:13  reserved
+////Bit 12:0   reg_lcevc_bld_hsize          //unsigned ,RW, default = 13'h780
+#define P_LCEVC_TOP_MISC_CTRL                      (volatile uint32_t *)0xff81b3c4
+//Bit 31:20  reserved
+//Bit 19:12  reg_lcevc_gclk_ctrl              //unsigned ,RW, default = 0
+//Bit    11  reserved
+//Bit    10  reg_lcevc_bld_en                 //unsigned ,RW, default = 0
+//Bit    9   reg_lcevc_din1_premult           //unsigned ,RW, default = 0
+//Bit    8   reg_lcevc_din0_premult           //unsigned ,RW, default = 0
+//Bit    7   reserved
+//Bit  6:4   reg_lcevc_slc_num                //unsigned ,RW, default = 4
+//Bit  3:2   reg_lcevc_din1_src_sel           //unsigned ,RW, default = 2
+//Bit  1:0   reg_lcevc_din0_src_sel           //unsigned ,RW, default = 1
+//`define   LCEVC_TOP_VD1_HSCOPE_0		              8'hf2
+////Bit 31:29  reserved
+////Bit 28:16  reg_lcevc_din0_hstart_0              // unsigned,   RW, default = 0
+////Bit 15:13  reserved
+////Bit 12:0   reg_lcevc_din0_hend_0                // unsigned,   RW, default = 0
+//
+//`define   LCEVC_TOP_VD1_HSCOPE_1		              8'hf3
+////Bit 31:29  reserved
+////Bit 28:16  reg_lcevc_din0_hstart_1              // unsigned,   RW, default = 0
+////Bit 15:13  reserved
+////Bit 12:0   reg_lcevc_din0_hend_1                // unsigned,   RW, default = 0
+//
+//`define   LCEVC_TOP_VD1_HSCOPE_2		              8'hf4
+////Bit 31:29  reserved
+////Bit 28:16  reg_lcevc_din0_hstart_2              // unsigned,   RW, default = 0
+////Bit 15:13  reserved
+////Bit 12:0   reg_lcevc_din0_hend_2                // unsigned,   RW, default = 0
+//
+//`define   LCEVC_TOP_VD1_HSCOPE_3		              8'hf5
+////Bit 31:29  reserved
+////Bit 28:16  reg_lcevc_din0_hstart_3              // unsigned,   RW, default = 0
+////Bit 15:13  reserved
+////Bit 12:0   reg_lcevc_din0_hend_3                // unsigned,   RW, default = 0
+//
+//`define   LCEVC_TOP_VD1_VSCOPE_0		              8'hf6
+////Bit 31:29  reserved
+////Bit 28:16  reg_lcevc_din0_vstart_0              // unsigned,   RW, default = 0
+////Bit 15:13  reserved
+////Bit 12:0   reg_lcevc_din0_vend_0                // unsigned,   RW, default = 0
+//
+//`define   LCEVC_TOP_VD2_HSCOPE_0  		            8'hf7
+////Bit 31:29  reserved
+////Bit 28:16  reg_lcevc_din1_hstart_0              // unsigned,   RW, default = 0
+////Bit 15:13  reserved
+////Bit 12:0   reg_lcevc_din1_hend_0                // unsigned,   RW, default = 0
+//
+//`define   LCEVC_TOP_VD2_HSCOPE_1  		            8'hf8
+////Bit 31:29  reserved
+////Bit 28:16  reg_lcevc_din1_hstart_1              // unsigned,   RW, default = 0
+////Bit 15:13  reserved
+////Bit 12:0   reg_lcevc_din1_hend_1                // unsigned,   RW, default = 0
+//
+//`define   LCEVC_TOP_VD2_HSCOPE_2  		            8'hf9
+////Bit 31:29  reserved
+////Bit 28:16  reg_lcevc_din1_hstart_2              // unsigned,   RW, default = 0
+////Bit 15:13  reserved
+////Bit 12:0   reg_lcevc_din1_hend_2                // unsigned,   RW, default = 0
+//
+//`define   LCEVC_TOP_VD2_HSCOPE_3  		            8'hfa
+////Bit 31:29  reserved
+////Bit 28:16  reg_lcevc_din1_hstart_3              // unsigned,   RW, default = 0
+////Bit 15:13  reserved
+////Bit 12:0   reg_lcevc_din1_hend_3                // unsigned,   RW, default = 0
+//
+//`define   LCEVC_TOP_VD2_VSCOPE_0		              8'hfb
+////Bit 31:29  reserved
+////Bit 28:16  reg_lcevc_din1_vstart_0              // unsigned,   RW, default = 0
+////Bit 15:13  reserved
+////Bit 12:0   reg_lcevc_din1_hstart_0              // unsigned,   RW, default = 0
+#define P_LCEVC_TOP_BLD_ALPHA                      (volatile uint32_t *)0xff81b3f0
+//Bit 31:21  reserved
+//Bit 20:12  reg_lcevc_din1_alpha                 // unsigned,   RW, default = 0
+//Bit 11:9   reserved
+//Bit  8:0   reg_lcevc_din0_alpha                 // unsigned,   RW, default = 0
+#define P_LCEVC_TOP_PPS_IN_HSIZE0                  (volatile uint32_t *)0xff81b3f4
+//Bit 31:29  reserved
+//Bit 28:16  reg_lcevc_pps_in_hsize_0             // unsigned,   RW, default = 0
+//Bit 15:13  reserved
+//Bit 12:0   reg_lcevc_pps_in_hsize_1             // unsigned,   RW, default = 0
+#define P_LCEVC_TOP_PPS_IN_HSIZE1                  (volatile uint32_t *)0xff81b3f8
+//Bit 31:29  reserved
+//Bit 28:16  reg_lcevc_pps_in_hsize_2             // unsigned,   RW, default = 0
+//Bit 15:13  reserved
+//Bit 12:0   reg_lcevc_pps_in_hsize_3             // unsigned,   RW, default = 0
+#define P_LCEVC_TOP_PPS_VSIZE0                     (volatile uint32_t *)0xff81b3fc
+//Bit 31:29  reserved
+//Bit 28:16  reg_lcevc_pps_in_vsize_0             // unsigned,   RW, default = 0
+//Bit 15:13  reserved
+//Bit 12:0   reg_lcevc_pps_out_hsize_0            // unsigned,   RW, default = 0
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ././ip_inc/lcevc/lcevc_misc_regs.h
+//
+//===========================================================================
+// -----------------------------------------------
+// REG_BASE:  DPSS_DPE_INTF_TOP_VCBUS_BASE = 0x6d
+// -----------------------------------------------
+//===========================================================================
 //
 // Reading file:  ././vpu_axird_intf_top_reg.h
 //
 // synopsys translate_off
 // synopsys translate_on
-#define P_VPU_AXIRD_SW_RST                         (volatile uint32_t *)0xff81b200
-//Bit 31:12       reserved
-//Bit 11:0        reg_vfcd_sw_rst               // unsigned ,   RW,  default = 0
-#define P_VPU_AXIRD_TOP_CTRL                       (volatile uint32_t *)0xff81b204
+#define P_VPU_AXIRD_MISC_CTRL                      (volatile uint32_t *)0xff81b400
+//Bit 31:16         reserved
+//Bit 15:10        reg_nrdv_rst_num              // unsigned ,   RW,  default = 4
+//Bit  9:4         reg_vd1_dv_rst_num            // unsigned ,   RW,  default = 4
+//Bit  3:1         reg_nr_vfcd_slc_num           // unsigned ,   RW,  default = 4
+//Bit  0           reg_vfcdxn_path_force         // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_TOP_CTRL                       (volatile uint32_t *)0xff81b404
 //Bit 31:16       reg_gclk_ctrl                 // unsigned ,   RW,  default = 0
 //Bit 15:0        reg_secure_dat                // unsigned ,   RW,  default = 0
-#define P_VPU_AXIRD_PATH_CTRL                      (volatile uint32_t *)0xff81b208
+#define P_VPU_AXIRD_PATH_CTRL                      (volatile uint32_t *)0xff81b408
 //Bit 31:10       reserved
 //Bit 9:8         reg_dv_path_mode              // unsigned ,   RW,  default = 0,0:off,1:nr_dv,2:vd1_dv
 //Bit 7:3         reserved
 //Bit 2           reg_di_vpp_link               // unsigned ,   RW,  default = 0
 //Bit 1           reg_nr_vpp_link               // unsigned ,   RW,  default = 0
 //Bit 0           reg_vd1_vpp_link              // unsigned ,   RW,  default = 1
-#define P_VPU_AXIRD_FG_CTRL                        (volatile uint32_t *)0xff81b20c
-//Bit 31: 5       reserved
+#define P_VPU_AXIRD_FG_CTRL                        (volatile uint32_t *)0xff81b40c
+//Bit 31:18      reserved
+//Bit 17:14       reg_fg_ldma_trig_mux          // unsigned ,   RW,  default = 0
+//Bit 13:12       pls_fg_ldma_trig              // unsigned ,   W1T,  default = 0
+//Bit 11: 8       reg_fg_src_idx_1              // unsigned ,   RW,  default = 4'hf
+//Bit  7: 5       reserved
 //Bit     4       reg_irq_flg_sel               // unsigned ,   RW,  default = 0
-//Bit  3: 1       reg_fg_src_idx                // unsigned ,   RW,  default = 4
-//Bit  0: 0       reg_fg_en                     // unsigned ,   RW,  default = 0
-#define P_VPU_AXIRD_IRQ_EN0                        (volatile uint32_t *)0xff81b210
+//Bit  3: 0       reg_fg_src_idx_0              // unsigned ,   RW,  default = 4'hf
+#define P_VPU_AXIRD_IRQ_EN0                        (volatile uint32_t *)0xff81b410
 //Bit 31: 0       reg_irq_en0                   // unsigned ,   RW,  default = 0
-#define P_VPU_AXIRD_IRQ_CLR                        (volatile uint32_t *)0xff81b214
-//Bit 31: 0       pls_irq_clr0                  // unsigned ,   RW,  default = 0
-#define P_VPU_AXIRD_IRQ_EN1                        (volatile uint32_t *)0xff81b218
-//Bit 31:16       pls_irq_clr1                  // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_IRQ_CLR                        (volatile uint32_t *)0xff81b414
+//Bit 31: 0       pls_irq_clr0                  // unsigned ,   W1T,  default = 0
+#define P_VPU_AXIRD_IRQ_EN1                        (volatile uint32_t *)0xff81b418
+//Bit 31:16       pls_irq_clr1                  // unsigned ,   W1T,  default = 0
 //Bit 15: 0       reg_irq_en1                   // unsigned ,   RW,  default = 0
-#define P_VPU_AXIRD_OUT_REMAP                      (volatile uint32_t *)0xff81b240
-//Bit 31:0        reg_vfcdxn_out_map            // unsigned ,   RW,  default = 0
-#define P_VPU_AXIRD_BC_REMAP0                      (volatile uint32_t *)0xff81b244
+#define P_VPU_AXIRD_NR_HOLD_CTRL                   (volatile uint32_t *)0xff81b41c
+//Bit 31:29       reserved
+//Bit 28          reg_nr_pre_hold_en        // unsigned ,   RW,  default = 0
+//Bit 27:22       reg_nr_pre_hold_num       // unsigned ,   RW,  default = 0
+//Bit 21:16       reg_nr_pre_pass_num       // unsigned ,   RW,  default = 0
+//Bit 15:13       reserved
+//Bit 12          reg_nr_cur_hold_en        // unsigned ,   RW,  default = 0
+//Bit 11:6        reg_nr_cur_hold_num       // unsigned ,   RW,  default = 0
+//Bit 5:0         reg_nr_cur_pass_num       // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_LINE_CRTL0                     (volatile uint32_t *)0xff81b428
+//Bit 31:28       reg_line_sync_en               // unsigned ,   RW,  default = 0
+//Bit 27:24       reg_rd_dly_en                  // unsigned ,   RW,  default = 0
+//Bit 23:16       reg_line_clr_reg               // unsigned ,   RW,  default = 0
+//Bit 15:8        reg_line_end_ds                // unsigned ,   RW,  default = 0
+//Bit 7:4         reg_rd_idx_num                 // unsigned ,   RW,  default =15
+//Bit 3           reg_vd1_sync_sel               // unsigned ,   RW,  default = 0
+//Bit 2:1         reserved
+//Bit 0           pls_rd_idx_int_en              // unsigned ,   W1T, default = 0
+#define P_VPU_AXIRD_LINE_CRTL1                     (volatile uint32_t *)0xff81b42c
+//Bit 31:0        reg_line_ini0                   // unsigned ,   RW,  default =0
+#define P_VPU_AXIRD_LINE_CRTL2                     (volatile uint32_t *)0xff81b430
+//Bit 31:8       reserved
+//Bit 7:0        reg_rd_idx_int                  // unsigned ,   RW,  default =0
+#define P_VPU_AXIRD_LINE_CRTL3                     (volatile uint32_t *)0xff81b434
+//Bit 31:0        reg_rd_dly_line0                // unsigned ,   RW,  default =0
+#define P_VPU_AXIRD_LINE_CRTL4                     (volatile uint32_t *)0xff81b438
+//Bit 31:0        reg_rd_dly_line1                // unsigned ,   RW,  default =0
+#define P_VPU_AXIRD_LINE_CRTL5                     (volatile uint32_t *)0xff81b43c
+//Bit 31:0        reg_line_ini1                  // unsigned ,   RW,  default =0
+#define P_VPU_AXIRD_OUT_REMAP                      (volatile uint32_t *)0xff81b440
+//Bit 31:0        reg_vfcdxn_path_sel           // unsigned ,   RW,  default = 32'h64ff3210
+#define P_VPU_AXIRD_BC_REMAP0                      (volatile uint32_t *)0xff81b444
 //Bit 31:28       reg_bc_core_idx7              // unsigned ,   RW,  default = 15
 //Bit 27:24       reg_bc_core_idx6              // unsigned ,   RW,  default = 5
 //Bit 23:20       reg_bc_core_idx5              // unsigned ,   RW,  default = 15
@@ -33705,10 +35193,10 @@
 //Bit 11: 8       reg_bc_core_idx2              // unsigned ,   RW,  default = 6
 //Bit  7: 4       reg_bc_core_idx1              // unsigned ,   RW,  default = 1
 //Bit  3: 0       reg_bc_core_idx0              // unsigned ,   RW,  default = 0
-#define P_VPU_AXIRD_BC_REMAP1                      (volatile uint32_t *)0xff81b248
+#define P_VPU_AXIRD_BC_REMAP1                      (volatile uint32_t *)0xff81b448
 //Bit 31: 4       reserved
 //Bit  3: 0       reg_bc_core_idx8              // unsigned ,   RW,  default = 15
-#define P_VPU_AXIRD_RC_REMAP0                      (volatile uint32_t *)0xff81b24c
+#define P_VPU_AXIRD_RC_REMAP0                      (volatile uint32_t *)0xff81b44c
 //Bit 31:24       reserved
 //Bit 23:20       reg_rc_core_idx5              // unsigned ,   RW,  default = 15
 //Bit 19:16       reg_rc_core_idx4              // unsigned ,   RW,  default = 5
@@ -33716,11 +35204,134 @@
 //Bit 11: 8       reg_rc_core_idx2              // unsigned ,   RW,  default = 6
 //Bit  7: 4       reg_rc_core_idx1              // unsigned ,   RW,  default = 1
 //Bit  3: 0       reg_rc_core_idx0              // unsigned ,   RW,  default = 0
-#define P_VPU_AXIRD_IRQ_RO_0                       (volatile uint32_t *)0xff81b25c
+#define P_VPU_AXIRD_IRQ_RO_0                       (volatile uint32_t *)0xff81b45c
 //Bit 31: 0       ro_irq_status0                // unsigned ,   RW,  default = 0
-#define P_VPU_AXIRD_IRQ_RO_1                       (volatile uint32_t *)0xff81b260
-//Bit 31:17       reserved
+#define P_VPU_AXIRD_IRQ_RO_1                       (volatile uint32_t *)0xff81b460
+//Bit 31:16       reserved
 //Bit 15: 0       ro_irq_status1                // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_SECURE_EN                      (volatile uint32_t *)0xff81b464
+//Bit  31: 13     reserved
+//Bit  12         reg_dv_paral_mode             // unsigned ,   RW,  default = 0
+//Bit  11: 9      reserved
+//Bit  8          reg_lcevc_en                  // unsigned ,   RW,  default = 0
+//Bit  7          reserved
+//Bit  6          reg_mmu_secure_en             // unsigned ,   RW,  default = 0
+//Bit  5: 4       reg_mcx2_secure_en            // unsigned ,   RW,  default = 0
+//Bit  3: 0       reg_nrx4_secure_en            // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_VFCDXN_RST                     (volatile uint32_t *)0xff81b468
+//Bit  31:20     reg_intf_sw_rst               // unsigned ,   RW,  default = 0
+//Bit  19:18     reserved
+//Bit  17:16     reg_fgrain_sw_rst             // unsigned ,   RW,  default = 0
+//Bit  15:12     reserved
+//Bit  11:0      reg_vfcdxn_sw_rst             // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_TUNNEL_CTRL0                   (volatile uint32_t *)0xff81b46c
+//Bit  31:0      reg_tunnel_ctrl0             // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_TUNNEL_CTRL1                   (volatile uint32_t *)0xff81b470
+//Bit  31:0      reg_tunnel_ctrl1             // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_LLM_RO                         (volatile uint32_t *)0xff81b474
+//Bit  31:0      ro_llm_idx                   // unsigned ,   RO,  default = 0
+#define P_VPU_AXIRD_PROB_SIZE                      (volatile uint32_t *)0xff81b480
+//Bit  31:29     reserved
+//Bit  28:16     reg_prob_hsize             // unsigned ,   RW,  default = 0
+//Bit  15:13     reserved
+//Bit  12:0      reg_prob_vsize             // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_PROB_POS                       (volatile uint32_t *)0xff81b484
+//Bit  31:29     reserved
+//Bit  28:16     reg_prob_xpos             // unsigned ,   RW,  default = 0
+//Bit  15:13     reserved
+//Bit  12:0      reg_prob_ypos             // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_PROB_CTRL                      (volatile uint32_t *)0xff81b488
+//Bit  31:10  reserved
+//Bit  9:4    reg_prob_sel             // unsigned ,   RW,  default = 0
+//Bit  3:2    reserved
+//Bit  1      reg_prob_clr             // unsigned ,   RW,  default = 0
+//Bit  0      reg_prob_en              // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_PROB_DAT                       (volatile uint32_t *)0xff81b494
+//Bit  31:0      ro_prob_dat0             // unsigned ,   RO
+#define P_VPU_AXIRD_CRC_CTRL                       (volatile uint32_t *)0xff81b4a0
+//Bit  31:20     reserved
+//Bit  19:16     reg_crc_sel                   // unsigned ,   RW,  default = 0
+//Bit  15:13     reserved
+//Bit  12:0      reg_crc_frm_vsize             // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_CRC_HSIZE0                     (volatile uint32_t *)0xff81b4a4
+//Bit  31:29     reserved
+//Bit  28:16     reg_crc_slc_hsize1             // unsigned ,   RW,  default = 0
+//Bit  15:13     reserved
+//Bit  12:0      reg_crc_slc_hsize0             // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_CRC_HSIZE1                     (volatile uint32_t *)0xff81b4a8
+//Bit  31:29     reserved
+//Bit  28:16     reg_crc_slc_hsize3             // unsigned ,   RW,  default = 0
+//Bit  15:13     reserved
+//Bit  12:0      reg_crc_slc_hsize2             // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_CRC_SLC0_POS                   (volatile uint32_t *)0xff81b4ac
+//Bit  31:29     reserved
+//Bit  28:16     reg_crc_slc0_hbgn            // unsigned ,   RW,  default = 0
+//Bit  15:13     reserved
+//Bit  12:0      reg_crc_slc0_hend            // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_CRC_SLC1_POS                   (volatile uint32_t *)0xff81b4b0
+//Bit  31:29     reserved
+//Bit  28:16     reg_crc_slc1_hbgn            // unsigned ,   RW,  default = 0
+//Bit  15:13     reserved
+//Bit  12:0      reg_crc_slc1_hend            // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_CRC_SLC2_POS                   (volatile uint32_t *)0xff81b4b4
+//Bit  31:29     reserved
+//Bit  28:16     reg_crc_slc2_hbgn            // unsigned ,   RW,  default = 0
+//Bit  15:13     reserved
+//Bit  12:0      reg_crc_slc2_hend            // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_CRC_SLC3_POS                   (volatile uint32_t *)0xff81b4b8
+//Bit  31:29     reserved
+//Bit  28:16     reg_crc_slc3_hbgn            // unsigned ,   RW,  default = 0
+//Bit  15:13     reserved
+//Bit  12:0      reg_crc_slc3_hend            // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_CRC_DAT                        (volatile uint32_t *)0xff81b4bc
+//Bit  31:0      ro_crc_result             // unsigned ,   RO
+#define P_VPU_AXIRD_DOLBY_PATH_CTRL                (volatile uint32_t *)0xff81b4c0
+//Bit  31:4      reserved
+//Bit  3         reg_dv_mode_timsplt           // unsigned ,   RW,  default = 0
+//Bit  2         reg_dv_paral_mode_t           // unsigned ,   RW,  default = 0
+//Bit  1:0       reg_dv_path_mode_t            // unsigned ,   RW,  default = 0,0:off,1:nr_dv,2:vd1_dv
+#define P_VPU_AXIRD_MC_SECURE                      (volatile uint32_t *)0xff81b4c4
+//Bit  31:3      reserved
+//Bit  2         reg_mcx2_sec_timsplt          // unsigned ,   RW,  default = 0
+//Bit  1: 0      reg_mcx2_secure_en_t          // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_MISC0                          (volatile uint32_t *)0xff81b4c8
+//Bit  31:0      reg_vpu_axird_dummy0          // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_MISC1                          (volatile uint32_t *)0xff81b4cc
+//Bit  31:0      reg_vpu_axird_dummy1          // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_MISC2                          (volatile uint32_t *)0xff81b4d0
+//Bit  31:5     reg_vpu_axird_dummy2          // unsigned ,   RW,  default = 0
+//Bit  4        reg_nrx4_swrst_timsplt        // unsigned ,   RW,  default = 0
+//Bit  3:0      reg_nrx4_sw_rst_t             // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_OUT_REMAP1                     (volatile uint32_t *)0xff81b4d4
+//Bit 31:17       reserved
+//Bit 16          reg_vfcdxn_path_timsplt         // unsigned ,   RW,  default = 0
+//Bit 15:0        reg_vfcdxn_path_sel_t0           // unsigned ,   RW,  default = 32'h3210
+#define P_VPU_AXIRD_MISC3                          (volatile uint32_t *)0xff81b4d8
+//Bit  31:0      reg_vpu_axird_dummy3          // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_LCEVC_CTRL                     (volatile uint32_t *)0xff81b4dc
+//Bit 31: 3       reserved
+//Bit  2          reg_lcevc_en_timsplt          // unsigned ,   RW,  default = 0
+//Bit  1          reg_lcevc_en_t                // unsigned ,   RW,  default = 0
+//Bit  0          reg_lcevc_sw_rst_t            // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_MMU_SEC_EN                     (volatile uint32_t *)0xff81b4e0
+//Bit 31: 2       reserved
+//Bit  1          reg_mmu_secure_en_timsplt      // unsigned ,   RW,  default = 0
+//Bit  0          reg_mmu_secure_en_t            // unsigned ,   RW,  default = 0
+#define P_VPU_AXIRD_FG_CTRL_1                      (volatile uint32_t *)0xff81b4e4
+//Bit 31: 9      reserved
+//Bit     8      reg_fg_src_ctrl_1_timsplt      // unsigned ,   RW,  default = 0
+//Bit     7      reg_fg_sw_rst_1_t              // unsigned ,   RW,  default = 0
+//Bit  6: 5      reg_fg_ldma_trig_mux_t         // unsigned ,   RW,  default = 0
+//Bit     4      pls_fg_ldma_trig_t             // unsigned ,   W1T, default = 0
+//Bit  3: 0      reg_fg_src_idx_1_t             // unsigned ,   RW,  default = 4'hf
+#define P_VPU_AXIRD_LLM_DAT0                       (volatile uint32_t *)0xff81b500
+//Bit  31:0      ro_line_sync_0             // unsigned ,   RO
+#define P_VPU_AXIRD_LLM_DAT1                       (volatile uint32_t *)0xff81b504
+//Bit  31:0      ro_line_sync_1             // unsigned ,   RO
+#define P_VPU_AXIRD_LLM_DAT2                       (volatile uint32_t *)0xff81b508
+//Bit  31:0      ro_line_sync_2             // unsigned ,   RO
+#define P_VPU_AXIRD_LLM_DAT3                       (volatile uint32_t *)0xff81b50c
+//Bit  31:0      ro_line_sync_3             // unsigned ,   RO
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -33766,32 +35377,16 @@
 //
 // synopsys translate_off
 // synopsys translate_on
-#define P_FRC_TOP_SW_RESET                         (volatile uint32_t *)0xff870000
-//Bit 31:30         reserved
-//Bit 29:0          reg_top_sw_resets     // unsigned ,   RW, default = 0  ,
-#define P_FRC_REG_TOP_CTRL1                        (volatile uint32_t *)0xff870004
-//Bit 31:29         reserved
-//Bit 28:16         reg_frc_probe_pt_y    // unsigned ,   RW, default = 100  reg_mc_probe_pt_y mc_probe position registers
-//Bit 15:13         reserved
-//Bit 12:0          reg_frc_probe_pt_x    // unsigned ,   RW, default = 100  reg_mc_probe_pt_x mc_probe position registers
 #define P_FRC_INP_HOLD_CTRL                        (volatile uint32_t *)0xff870008
 //Bit 31            pls_inp_frm_start     // unsigned ,   W1T, default = 0,start by write high in pluse start mode
-//Bit 30:29         reserved
-//Bit 28            reg_frc_win_en        // unsigned ,   RW, default = 1,0:auto start mode 1:pluse start mode
-//Bit 27:25         reserved
+//Bit 30:25         reserved
 //Bit 24            reg_inp_frm_start_sel // unsigned ,   RW, default = 0,0:auto start mode 1:pluse start mode
 //Bit 23:20         reserved
 //Bit 19:0          reg_inp_hold_num      // unsigned ,   RW, default = 6,inp start reg_inp_hold_num after go_field in auto start mode
 #define P_FRC_OUT_HOLD_CTRL                        (volatile uint32_t *)0xff87000c
-//Bit 31            reg_mc_frm_ctrl       // unsigned ,   RW, default = 1,1:use mc_frm_rst/en by frc_top 0:generate mc_frm_rst/en before first me out
-//Bit 30:24         reg_mc_hold_regen     // unsigned ,   RW, default = 2,hold_line for  regenerate frm_rst/me
-//Bit 23:16         reg_out_hold_line     // unsigned ,   RW, default = 2,output data reg_out_hold_line lines after go_field
+//Bit 31:16         reserved
 //Bit 15:8          reg_mc_hold_line      // unsigned ,   RW, default = 2,start  work reg_mc_hold_line  lines after frm_mc_rst
 //Bit 7 :0          reg_me_hold_line      // unsigned ,   RW, default = 2,start  work reg_me_hold_line  lines after frm_me_rst
-#define P_FRC_TOP_ASYNC_CTRL                       (volatile uint32_t *)0xff870010
-//Bit 31:24         reserved
-//Bit 23:20         reg_async_mask_num   // unsigned ,   RW, default = 12       ,mask_num
-//Bit 19:0          reg_axi_asyn_ctrl    // unsigned ,   RW, default = 20'h44444,reg_axi_asyn_ctrl
 #define P_FRC_LINE_INT_CTRL0                       (volatile uint32_t *)0xff870014
 //Bit 31:16         reg_me_line_int_num   // unsigned ,   RW, default = 100,get a interrupt when ref_line = reg_me_line_int_num
 //Bit 15:0          reg_inp_line_int_num  // unsigned ,   RW, default = 100,get a interrupt when ref_line = reg_inp_line_int_num
@@ -33802,36 +35397,24 @@
 //Bit 31:28         reg_phs_loop_ini      //unsigned, RW, default=0
 //Bit 27:25         reserved
 //Bit 24            reg_frc_frm_dly       //unsigned, RW, default=0
-//Bit 23:16         reg_dae_ofrm_step     //unsigned, RW, default=8'h80
-//Bit 15:10         reserved
-//Bit 9 :8          reg_dae_step_sel      //unsigned, RW, default=1
-//Bit 7 :0          reg_inp_ofrm_step     //unsigned, RW, default=8'h80
+//Bit 23:22         reserved
+//Bit 21:20         reg_dae_step_sel      //unsigned, RW, default=1
+//Bit 19:0          reg_dae_ofrm_step     //unsigned, RW, default=20'h80000
 #define P_FRC_REG_TOP_CTRL8                        (volatile uint32_t *)0xff870020
-//Bit 31:0          reserved
+//Bit 31:12         reserved
+//Bit 11:0          reg_inp_ofrm_step     //unsigned, RW, default=12'h800
 #define P_FRC_REG_TOP_CTRL9                        (volatile uint32_t *)0xff870024
 //Bit 31            reg_sleep_sel        // unsigned ,    RW, default = 0 ,ddr sleep module enable
 //Bit 30:29         reserved
 //Bit 28            reg_frm_hold         // unsigned ,    RW, default = 0  buffer stop refresh when enable this bit
 //Bit 27:24         reg_out_frm_dly_num  // unsigned ,    RW, default = 3  frm dly number of frc
-//Bit 23:0          reserved
-#define P_FRC_REG_TOP_CTRL11                       (volatile uint32_t *)0xff87002c
-//Bit 31:24         reg_frc_me_loss_slice_num      // unsigned ,    RW, default = 4
-//Bit 23:16         reg_frc_mc_loss_slice_num      // unsigned ,    RW, default = 4
-//Bit 15:4          reserved
-//Bit  3            reg_frc_me_loss_slice_num_bpmd // unsigned ,    RW, default = 1
-//Bit  2            reg_frc_mc_loss_slice_num_bpmd // unsigned ,    RW, default = 1
-//Bit  1            reg_frc_me_loss_en             // unsigned ,    RW, default = 0
-//Bit  0            reg_frc_mc_loss_en             // unsigned ,    RW, default = 0
-#define P_FRC_AUTO_RST_SEL                         (volatile uint32_t *)0xff870030
-//Bit 31:6          reserved
-//Bit 5 :0          reg_auto_rst_sel         // unsigned ,   RW, default = 6'h3c,{lut,mc,mevp,inp,top,ctrl} 1:software reseet 0:auto_reset
+//Bit 23:2          reserved
+//Bit 1             reg_test_film_phs_test   // unsigned ,    RW, default = 0
+//Bit 0             reg_frc_me_ibuf_rdy_mode // unsigned ,    RW, default = 0
 #define P_FRC_REG_TOP_CTRL13                       (volatile uint32_t *)0xff870034
 //Bit 31:7          reserved
 //Bit 6             reg_force_film_end       // unsigned ,    RW, default = 0  force film_end of every phase high
-//Bit 5             reg_mevp_mc_sync_en      // unsigned ,    RW, default = 1  sync enable signal for mevp and mc
-//Bit 4             reg_mevp_mv_force_en     // unsigned ,    RW, default = 0  force module mevp mv
-//Bit 3             reg_mevp_logo_force_en   // unsigned ,    RW, default = 0  force module mevp logo
-//Bit 2:0           reserved
+//Bit 5:0           reserved
 #define P_FRC_REG_TOP_CTRL14                       (volatile uint32_t *)0xff870038
 //Bit 31:16         reg_me_dly_vofst         // unsigned ,    RW, default = 8
 //Bit 15:0          reg_post_dly_vofst       // unsigned ,    RW, default = 0
@@ -33875,16 +35458,9 @@
 //Bit 31:0          ro_frc_stat3             // unsigned ,   RW, default = 0  ro_frc_stat3
 #define P_FRC_RO_TOP_STAT4                         (volatile uint32_t *)0xff870090
 //Bit 31:0          ro_frc_stat4             // unsigned ,   RW, default = 0  ro_frc_stat4
-#define P_FRC_SYNC_SW_RESETS                       (volatile uint32_t *)0xff870094
-//Bit 31:6          reserved
-//Bit 5 :0          pls_frc_sw_rst          // unsigned ,   W1T, default = 0,{lut,mc,mevp,inp,top,ctrl}
 #define P_FRC_REG_TOP_CTRL25                       (volatile uint32_t *)0xff870098
 //Bit 31            reg_inp_padding_en      // unsigned ,   RW, default = 0  reg_inp_padding_en
-//Bit 30:0          reg_padding_value       // unsigned ,   RW, default = 0  reg_padding_value
-#define P_FRC_REG_TOP_CTRL27                       (volatile uint32_t *)0xff8700a0
-//Bit 31:26         reserved
-//Bit 25:13         reg_inp_padding_xofset  // unsigned ,   RW, default = 0  reg_inp_padding_xofset
-//Bit 12:0          reg_inp_padding_yofset  // unsigned ,   RW, default = 0  reg_inp_padding_yofset
+//Bit 30:0          reserved
 #define P_FRC_REG_TOP_CTRL28                       (volatile uint32_t *)0xff8700a4
 //Bit 31:0          reserved
 #define P_FRC_REG_TOP_CTRL29                       (volatile uint32_t *)0xff8700a8
@@ -33910,67 +35486,22 @@
 //Bit 20:16         reg_dae_obuf_num         // unsigned ,   RW, default = 4  reg_dae_obuf_num,buffer number of dae output,both for phase_table_mode&auto_mode
 //Bit 15:5          reserved
 //Bit 4 :0          reg_dpe_obuf_num         // unsigned ,   RW, default = 4  reg_dpe_obuf_num,buffer number of frc output,both for phase_table_mode&auto_mode
-#define P_FRC_REG_INP_INT_MASK                     (volatile uint32_t *)0xff8700c0
-//Bit 31:1          reserved
-//Bit 0             reg_inp_int_mask         // unsigned ,   RW, default = 0  reg_inp_int_mask 1:mask interrupt 0:open interrupt
-#define P_FRC_REG_INP_INT_FLAG                     (volatile uint32_t *)0xff8700c4
+#define P_FRC_LOGO_IIR_BUF_CUR_IDX                 (volatile uint32_t *)0xff8700d4
+//Bit 31:5          reserved
+//Bit    4          ro_logo_iir_buf_cur_idx  // unsigned ,   RO, default = 0
+//Bit 3 :1          reserved
+//Bit    0          ro_logo_iir_buf_pre_idx  // unsigned ,   RO, default = 0
+#define P_FRC_REG_INP_INT_FLAG                     (volatile uint32_t *)0xff8700dc
 //Bit 31:5          reserved
 //Bit 4             ro_out_of_pfth_phs       // unsigned ,   RO, default = 0   memc out of prefetch phase
-//Bit 3 :2          reserved
-//Bit 1             ro_inp_int_24hz          // unsigned ,   RO, default = 0   inpu  interrupt 24hz flag
-//Bit 0             ro_inp_int_flag          // unsigned ,   RO, default = 0   input interrupt flag
-#define P_FRC_REG_INP_INT_CLR                      (volatile uint32_t *)0xff8700c8
-//Bit 31:1          reserved
-//Bit 0             pls_inp_int_clr          // unsigned ,   W1T, default = 0  input interrupt flag clr bit
-#define P_FRC_REG_OUT_INT_SEL                      (volatile uint32_t *)0xff8700cc
-//Bit 31:13         reserved
-//Bit 12            reg_inp_int_sel          // unsigned ,   RW, default = 0   0:frm_en_pre as interrupt 1:out_frm_en as interrupt
-//Bit 11            reserved
-//Bit 10:8          reg_out_frm_int_sel      // unsigned ,   RW, default = 4   0:me_int 1:melogo_int 2:vp_int 3:mc_int 4:disp_int
-//Bit 7 :5          reserved
-//Bit 4 :0          reg_out_int_sel          // unsigned ,   RW, default = 0   0:frm_en as interrupt 1:frm_end as interrupt
-#define P_FRC_REG_OUT_INT_MASK                     (volatile uint32_t *)0xff8700d0
-//Bit 31:9          reserved
-//Bit 8             reg_out_frm_int_mask     // unsigned ,  RW, default = 0   out_frm_int mask bit
-//Bit 7 :5          reserved
-//Bit 4 :0          reg_out_int_mask         // unsigned ,  RW, default = 0   0:me_int mask 1:melogo_int mask 2:vp_int mask 3:mc_int mask
-#define P_FRC_REG_OUT_INT_FLAG                     (volatile uint32_t *)0xff8700d4
-//Bit 31:9          reserved
-//Bit 8             ro_out_frm_int_flag      // unsigned ,   RO, default = 0   out_frm_int flag bit
-//Bit 7 :5          reserved
-//Bit 4 :0          ro_out_int_flag          // unsigned ,   RO, default = 0   0:me_int flag 1:melogo_int flag 2:vp_int flag 3:mc_int flag
-#define P_FRC_REG_OUT_INT_CLR                      (volatile uint32_t *)0xff8700d8
-//Bit 31:9          reserved
-//Bit 8             pls_out_frm_int_clr      // unsigned ,   W1T, default = 0   output     interrupt flag clr bit
-//Bit 7 :5          reserved
-//Bit 4             pls_out_int4_clr         // unsigned ,   W1T, default = 0   out_domain interrupt flag clr bit4
-//Bit 3             pls_out_int3_clr         // unsigned ,   W1T, default = 0   out_domain interrupt flag clr bit3
-//Bit 2             pls_out_int2_clr         // unsigned ,   W1T, default = 0   out_domain interrupt flag clr bit2
-//Bit 1             pls_out_int1_clr         // unsigned ,   W1T, default = 0   out_domain interrupt flag clr bit1
-//Bit 0             pls_out_int0_clr         // unsigned ,   W1T, default = 0   out_domain interrupt flag clr bit0
-#define P_FRC_REG_INT_VCNT_DLY                     (volatile uint32_t *)0xff8700dc
-//Bit 31:29         reserved
-//Bit 28:16         reg_out_int_line_dly     // unsigned ,   RW, default = 0  reg_out_int_line_dly
-//Bit 15:13         reserved
-//Bit 12:0          reg_inp_int_line_dly     // unsigned ,   RW, default = 0  reg_inp_int_line_dly
+//Bit 3 :0          reserved
 #define P_FRC_INP_LINE_SEL                         (volatile uint32_t *)0xff8700e0
 //Bit 31:3          reserved
 //Bit 2 :0          reg_ref_line_sel         // unsigned ,   RW, default = 0   ,bit0:inp_line_int ,bit1:me_line_int ,bit2:mc_line_int 0:use hsync from venc 1:inner counter
-#define P_FRC_REG_LINE_INT_MASK                    (volatile uint32_t *)0xff8700e4
-//Bit 31:3          reserved
-//Bit 2 :0          reg_line_int_mask        // unsigned ,   RW, default = 6   0:inp_line_int 1:me_line_int 2:mc_line_int
-#define P_FRC_REG_LINE_INT_FLAG                    (volatile uint32_t *)0xff8700e8
-//Bit 31:3          reserved
-//Bit 2 :0          ro_line_int_flag         // unsigned ,   RO, default = 0   0:inp_line_int 1:me_line_int 2:mc_line_int
-#define P_FRC_REG_LINE_INT_CLR                     (volatile uint32_t *)0xff8700ec
-//Bit 31:3          reserved
-//Bit 2 :0          pls_line_int_clr         // unsigned ,   W1T, default = 0   0:inp_line_int 1:me_line_int 2:mc_line_int
 #define P_FRC_REG_MODE_OPT                         (volatile uint32_t *)0xff8700f4
 //Bit 31:9          reserved
 //Bit 8             reg_frm_align_sel        // unsigned ,    RW, default = 0   reg_frm_align_sel
-//Bit 7             reg_dbg_path_opt         // unsigned ,    RW, default = 0   reg_dbg_path_opt
-//Bit 6             reg_apb_prot_opt         // unsigned ,    RW, default = 0   reg_out_int_opt
-//Bit 5             reg_out_int_opt          // unsigned ,    RW, default = 0   reg_out_int_opt
+//Bit 7 :5          reserved
 //Bit 4             reg_load_frm_opt         // unsigned ,    RW, default = 0   reg_load_frm_opt
 //Bit 3             reg_para_mux_opt         // unsigned ,    RW, default = 0   reg_para_mux_opt
 //Bit 2             reg_bd_ro_syn_mode       // unsigned ,    RW, default = 0   reg_bd_ro_syn_mode
@@ -34025,22 +35556,6 @@
 //Bit 8             ro_dpe_pre_ofrm_nrmc      // unsigned ,    RO, default = 0 , ro_dpe_pre_ofrm_nrmc  0:frc 1:nr
 //Bit 7: 4          reserved
 //Bit 3: 0          ro_dpe_pre_ofrm_step      // unsigned ,    RO, default = 0 , ro_dpe_pre_ofrm_step out frame nuber for every interrupt
-#define P_FRC_REG_RST_CTRL                         (volatile uint32_t *)0xff870130
-//Bit 31:16         reserved
-//Bit 15:0          reg_frc_rst_ctrl          // unsigned,   RW, default = 16'h5555
-#define P_FRC_RO_DBG0_STAT                         (volatile uint32_t *)0xff870134
-//Bit 31:16         ro_ref_vs_dly_num         // unsigned,   RO, default = 0   the delay from ref_frm_en to vs
-//Bit 15:0          ro_ref_de_dly_num         // unsigned,   RO, default = 0   the delay from ref_frm_en to de
-#define P_FRC_RO_DBG1_STAT                         (volatile uint32_t *)0xff870138
-//Bit 31:16         ro_mevp_dly_num           // unsigned,   RO, default = 0   the delay from me frm en to vp first out data
-//Bit 15:0          ro_mc2out_dly_num         // unsigned,   RO, default = 0   the delay from mc frm en to mc first out data
-#define P_FRC_RO_DBG2_STAT                         (volatile uint32_t *)0xff87013c
-//Bit 31            reserved
-//Bit 30:29         ro_memc_corr_st           // unsigned,   RO, default = 0   1: me_wait_mc_st 2: mc_wait_me_st
-//Bit 28:16         ro_memc_corr_dly_num      // unsigned,   RO, default = 0   wait delay
-//Bit 15:14         reserved
-//Bit 13            ro_out_dly_err            // unsigned,   RO, default = 0   out delay error, the frc output is later than enc DE start
-//Bit 12:0          ro_out_de_dly_num         // unsigned,   RO, default = 0   out delay measure, the dly from mc dout to enc DE
 #define P_FRC_TOP_MISC_CTRL                        (volatile uint32_t *)0xff870140
 //Bit 31:4          reserved
 //Bit 3             reg_be_latch_mode         // unsigned ,  RW, default = 1    1.output  domain ro registers of badedit latch with output interrupt 0:latch with  input interrupt
@@ -34065,12 +35580,8 @@
 //Bit 28:16         ro_out_int_cnt            // unsigned ,   RW, default = 0 output interrupt counter
 //Bit 15:13         reserved
 //Bit 12:0          ro_inp_int_cnt            // unsigned ,   RW, default = 0 input  interrupt counter
-#define P_FRC_DDR_SLEEP_CTRL                       (volatile uint32_t *)0xff870158
-//Bit 31:0          reg_sleep_ctrl_num        // unsigned  ,   RW, default =  32'h80000000 reg_sleep_ctrl_num
 #define P_FRC_TOP_GCLK_CTRL                        (volatile uint32_t *)0xff87015c
-//Bit 31:6          reserved
-//Bit 5 :4          reg_top_gclk_ctrl         // unsigned  ,   RW, default = 0 ,reg_top_gclk_ctrl
-//Bit 3 :2          reg_top_reg_gclk_ctrl     // unsigned  ,   RW, default = 0 ,reg_top_reg_gclk_ctrl
+//Bit 31:2          reserved
 //Bit 1 :0          reg_bd_reg_gclk_ctrl      // unsigned  ,   RW, default = 0 ,badedit reg gclk
 #define P_FRC_RO_INP_PHS                           (volatile uint32_t *)0xff870160
 //Bit 31:8          reserved
@@ -34095,9 +35606,6 @@
 //Bit 16            reg_mc_rd_sec_foc_en      // unsigned ,   RW,default = 0 , bit0:mc_rd
 //Bit 15:2          reserved
 //Bit 1 :0          reg_mc_rd_sec_foc         // unsigned ,   RW,default = 3 , bit0:pre_mc_rd   bit1:cur_mc_rd
-#define P_FRC_TOP_MC_HSC_CTRL                      (volatile uint32_t *)0xff870178
-//Bit 31:2          reserved
-//Bit 1:0           reg_mc_hsc_scale          // unsigned ,  RW, default = 0  downscale mode of x direction for me input data; 0: no downscale; 1:1/2 downscale; 2:1/4 downscale
 #define P_FRC_REG_TOP_RESERVE0                     (volatile uint32_t *)0xff870180
 //Bit 31:0          reg_top_reserve0          // unsigned ,   RW, default = 0 reg_top_reserve0 for fpga test
 #define P_FRC_REG_TOP_RESERVE1                     (volatile uint32_t *)0xff870184
@@ -34136,6 +35644,57 @@
 #define P_DPSS_FRC_INP_FW_DONE                     (volatile uint32_t *)0xff8701c4
 //Bit 31 :1         reserved
 //Bit 0             pls_inp_frm_done         // unsigned ,    W1T,default = 0   reg_dpe_byp_hsize
+#define P_DPSS_FNR_SW_DRV_CTRL0                    (volatile uint32_t *)0xff8701c8
+//Bit 31 :3         reserved
+//Bit 2             pls_fnr_dpe_obuf_free    // unsigned ,    W1T,default = 0
+//Bit 1             pls_fnr_dpe_obuf_rdy     // unsigned ,    W1T,default = 0
+//Bit 0             pls_fnr_dae_ibuf_rdy     // unsigned ,    W1T,default = 0
+#define P_DPSS_FNR_SW_DRV_CTRL1                    (volatile uint32_t *)0xff8701cc
+//Bit 31:16         reg_fnr_dae_ibuf_din_h      // unsigned ,    RW,default = 0
+//Bit 15:8          reg_fnr_dpe_obuf_free_idx   // unsigned ,    RW,default = 0
+//Bit 7:4           reg_fnr_dpe_obuf_wrpt       // unsigned ,    RW,default = 0
+//Bit 3:2           reserved
+//Bit 1:0           reg_fnr_drv_mode            // unsigned ,    RW,default = 0
+#define P_DPSS_FNR_SW_DRV_CTRL2                    (volatile uint32_t *)0xff8701d0
+//Bit 31:0          reg_fnr_dae_ibuf_din_l      // unsigned ,    RW,default = 0
+#define P_DPSS_FNR_SW_DRV_CTRL3                    (volatile uint32_t *)0xff8701d4
+//Bit 31: 2         reserved
+//Bit 1             ro_fnr_dpe_obuf_rdy      // unsigned ,    RO,default = 0
+//Bit 0             ro_fnr_dae_ibuf_rdy      // unsigned ,    RO,default = 0
+#define P_DPSS_SRC_RADDR_SEL                       (volatile uint32_t *)0xff8701d8
+//Bit 31: 6         reserved
+//Bit 5:4           reg_inp_src_sel         // unsigned ,    RW,default = 1
+//Bit 3:2           reg_frc_me_src_sel      // unsigned ,    RW,default = 1
+//Bit 1:0           reg_frc_mc_src_sel      // unsigned ,    RW,default = 0
+#define P_DPSS_FRC_TIM_SIZE                        (volatile uint32_t *)0xff8701dc
+//Bit 31:16         reg_frc_tim_vsize      // unsigned ,    RW,default = 2
+//Bit 15:0          reg_frc_tim_hsize      // unsigned ,    RW,default = 1024
+#define P_INP_SRC_SIZE                             (volatile uint32_t *)0xff8701e0
+//Bit 31:29         reserved
+//Bit 28:16         reg_inp_src_vsize       // unsigned ,   RW, default = 1080
+//Bit 15:13         reserved
+//Bit 12:0          reg_inp_src_hsize       // unsigned ,   RW, default = 1920
+#define P_INP_FRM_SIZE                             (volatile uint32_t *)0xff8701e4
+//Bit 31:29         reserved
+//Bit 28:16         reg_inp_frm_vsize       // unsigned ,   RW, default = 1080
+//Bit 15:13         reserved
+//Bit 12:0          reg_inp_frm_hsize       // unsigned ,   RW, default = 1920
+#define P_INP_SIZE_CTRL                            (volatile uint32_t *)0xff8701e8
+//Bit 31:6          reserved
+//Bit 5:4           reg_inp_dsy_scale       // unsigned ,   RW, default = 0
+//Bit 3:2           reserved
+//Bit 1:0           reg_inp_dsx_scale       // unsigned ,   RW, default = 0
+#define P_REG_DAE_BUF_CFG_IDX1                     (volatile uint32_t *)0xff8701ec
+//Bit 31:0          reg_dae_buf_cfg_idx1    // unsigned ,   RW, default = 0
+#define P_DPSS_FRC_ME_FRM_ST_CTRL                  (volatile uint32_t *)0xff8701f0
+//Bit 31:25         reserved
+//Bit 24            pls_frc_me_frm_start     //unsigned,W1T, default=0
+//Bit 23:21         reserved
+//Bit 20            reg_frc_me_frm_start_sel //unsigned, RW, default = 0
+//Bit 19:0          reg_frc_me_hold_num      //unsigned, RW, default = 5
+#define P_FRC_FRC_DAE_STATUS                       (volatile uint32_t *)0xff870200
+//Bit 31: 8         reserved
+//Bit 7 : 0         ro_me_film_mode           //  unsigned ,   RW, default = 0
 #define P_DPSS_FRC_PROC_STATUS                     (volatile uint32_t *)0xff870214
 //Bit 31:19         reserved
 //Bit 18:16         ro_frc_inp_proc_st        // unsigned ,   RO, default = 3'h0    0:IDLE; 1:REQ; 2:INIT; 3:PROC; 4:IRDY; 5:ORDY; 6:SYNC
@@ -34153,8 +35712,9 @@
 //Bit  7: 4         reserved
 //Bit  3: 0         ro_frc_inp_obuf_fid        // unsigned ,   RO, default = 0 ro_frc_inp_obuf_wrpt   ,output phase latest frame id in the memory
 #define P_DPSS_FRC_INP_BUF_STATUS                  (volatile uint32_t *)0xff870228
-//Bit 31:21         reserved
-//Bit 20:16         ro_frc_inp_obuf_free_level // unsigned ,   RO, default = 0 ro_frc_inp_obuf_free_level ,number for buffers need free   data
+//Bit 31:23         ro_frc_inp_obuf_dout       // unsigned,    RO, default = 0
+//Bit 22:21         reserved
+//Bit 20:16         ro_frc_inp_ibuf_free_level // unsigned ,   RO, default = 0 ro_frc_inp_ibuf_free_level ,number for buffers need free   data
 //Bit 15:13         reserved
 //Bit 12:8          ro_frc_inp_obuf_cnt        // unsigned ,   RO, default = 4 ro_frc_inp_obuf_cnt    ,number for buffers need written data
 //Bit 7 :5          reserved
@@ -34231,15 +35791,15 @@
 //Bit 2             ro_dae_frm_idle           //  unsigned ,   RO, default = 0  ro_dae_frm_idle
 //Bit 1             ro_inp_frm_idle           //  unsigned ,   RO, default = 0  ro_inp_frm_idle
 //Bit 0             ro_frc_dpss_ctrl_idle     //  unsigned ,   RO, default = 0  ro_frc_dpss_ctrl_idle
-#define P_FRC_DPSS_DPE_IBUF_FREE_CNT               (volatile uint32_t *)0xff8702a0
+#define P_FRC_DPSS_DPE_IBUF_FREE_CNT               (volatile uint32_t *)0xff87029c
 //Bit 31:23         reserved
 //Bit 22:16         ro_dpe_ibuf_free_cnt1      // unsigned ,   RO, default = 0  ro_dpe_ibuf_free_cnt1
 //Bit 15: 7         reserved
 //Bit 6 : 0         ro_dpe_ibuf_free_cnt0      // unsigned ,   RO, default = 0  ro_dpe_ibuf_free_cnt0
-#define P_FRC_DPSS_INP_IBUF_CFG_CTRL               (volatile uint32_t *)0xff8702a4
+#define P_FRC_DPSS_INP_IBUF_CFG_CTRL               (volatile uint32_t *)0xff8702a0
 //Bit 31:1          reserved
 //Bit 0             reg_inp_ibuf_cfg_en        // unsigned ,  RW, default = 1
-#define P_FRC_AUTO_MODE_ENABLE                     (volatile uint32_t *)0xff8702c0
+#define P_FRC_AUTO_MODE_ENABLE                     (volatile uint32_t *)0xff8702a4
 //Bit 31:13         reserved
 //Bit    12         reg_inp_ofrm_wren_sel      // unsigned ,    RW, default = 0 reg_inp_ofrm_wren_sel
 //Bit 11:9          reserved
@@ -34248,56 +35808,86 @@
 //Bit    4          reg_inp_ofrm_idx_sel       // unsigned ,    RW, default = 0 0:film_phase       1:loop count
 //Bit 3 :1          reserved
 //Bit    0          reg_frc_fbuf_ctrl_mode     // unsigned ,    RW, default = 0 0:phase_table_mode 1:hand_shake_mode
-#define P_FRC_AUTO_MODE_PHS_INIT                   (volatile uint32_t *)0xff8702c4
-//Bit 31:12         reserved
-//Bit 11:4          reg_dae_frm_phs_init       // unsigned ,    RW , default = 0
+#define P_FRC_AUTO_MODE_PHS_INIT                   (volatile uint32_t *)0xff8702a8
+//Bit 31:27         reserved
+//Bit 26:4          reg_dae_frm_phs_init       // unsigned ,    RW , default = 0
 //Bit 3 :1          reserved
 //Bit 0             pls_dae_loop_init_en       // unsigned ,    W1T, default = 0
-#define P_FRC_AUTO_MODE_BUFF_NUM                   (volatile uint32_t *)0xff8702c8
+#define P_FRC_AUTO_MODE_BUFF_NUM                   (volatile uint32_t *)0xff8702ac
 //Bit 31:21         reserved
 //Bit 20:16         reg_dae_ibuf_num           // unsigned ,    RW, default = 5  reg_dae_ibuf_num
 //Bit 15:13         reserved
 //Bit 12:8          reg_inp_obuf_num           // unsigned ,    RW, default = 5  reg_inp_obuf_num
 //Bit 7 :5          reserved
 //Bit 4 :0          reg_inp_ibuf_num           // unsigned ,    RW, default = 16 reg_inp_ibuf_num
-#define P_FRC_AUTO_MODE_LOOP_CTRL                  (volatile uint32_t *)0xff8702cc
+#define P_FRC_AUTO_MODE_LOOP_CTRL                  (volatile uint32_t *)0xff8702b0
 //Bit 31:16         reserved
 //Bit 15:8          reg_inp_ofrm_loop_num      // unsigned ,    RW, default = 1  reg_inp_ofrm_loop_num
-//Bit 7 :5          reserved
-//Bit 4 :0          reg_dae_loop_step_num      // unsigned ,    RW, default = 2  reg_dae_loop_step_num
-#define P_FRC_AUTO_MODE_LOOP_TAB                   (volatile uint32_t *)0xff8702d0
+//Bit 7 :6          reserved
+//Bit 5 :0          reg_dae_loop_step_num      // unsigned ,    RW, default = 2  reg_dae_loop_step_num
+#define P_FRC_AUTO_MODE_LOOP_TAB                   (volatile uint32_t *)0xff8702b4
 //Bit 31:0          reg_inp_ofrm_loop_tab      // unsigned ,    RW, default = 1  reg_inp_ofrm_loop_tab
-#define P_FRC_AUTO_MODE_INP_NR_LINK                (volatile uint32_t *)0xff8702d8
+#define P_FRC_AUTO_MODE_INP_NR_LINK                (volatile uint32_t *)0xff8702b8
 //Bit 31:1          reserved
 //Bit    0          reg_inp_nr_link_mode       // unsigned ,    RW, default = 0  reg_inp_nr_link_mode
-#define P_FRC_AUTO_MODE_INP_OFRM_WREN              (volatile uint32_t *)0xff8702dc
+#define P_FRC_AUTO_MODE_INP_OFRM_WREN              (volatile uint32_t *)0xff8702bc
 //Bit 31:1          reserved
 //Bit    0          reg_inp_ofrm_wren_vld      // unsigned ,    RW, default = 0  reg_inp_ofrm_wren_vld
-#define P_FRC_AUTO_MODE_STEP_TAB0                  (volatile uint32_t *)0xff8702e0
+#define P_FRC_AUTO_MODE_STEP_TAB0                  (volatile uint32_t *)0xff8702c0
 //Bit 31:0          reg_dae_loop_step_tab0     // unsigned ,    RW, default = 32'h4040
-#define P_FRC_AUTO_MODE_STEP_TAB1                  (volatile uint32_t *)0xff8702e4
+#define P_FRC_AUTO_MODE_STEP_TAB1                  (volatile uint32_t *)0xff8702c4
 //Bit 31:0          reg_dae_loop_step_tab1     // unsigned ,    RW, default = 0
-#define P_FRC_AUTO_MODE_STEP_TAB2                  (volatile uint32_t *)0xff8702e8
+#define P_FRC_AUTO_MODE_STEP_TAB2                  (volatile uint32_t *)0xff8702c8
 //Bit 31:0          reg_dae_loop_step_tab2     // unsigned ,    RW, default = 0
-#define P_FRC_AUTO_MODE_STEP_TAB3                  (volatile uint32_t *)0xff8702ec
+#define P_FRC_AUTO_MODE_STEP_TAB3                  (volatile uint32_t *)0xff8702cc
 //Bit 31:0          reg_dae_loop_step_tab3     // unsigned ,    RW, default = 0
-#define P_FRC_AUTO_MODE_STEP_TAB4                  (volatile uint32_t *)0xff8702f0
+#define P_FRC_AUTO_MODE_STEP_TAB4                  (volatile uint32_t *)0xff8702d0
 //Bit 31:0          reg_dae_loop_step_tab4     // unsigned ,    RW, default = 32'h4040
-#define P_FRC_AUTO_MODE_STEP_TAB5                  (volatile uint32_t *)0xff8702f4
+#define P_FRC_AUTO_MODE_STEP_TAB5                  (volatile uint32_t *)0xff8702d4
 //Bit 31:0          reg_dae_loop_step_tab5     // unsigned ,    RW, default = 0
-#define P_FRC_AUTO_MODE_STEP_TAB6                  (volatile uint32_t *)0xff8702f8
+#define P_FRC_AUTO_MODE_STEP_TAB6                  (volatile uint32_t *)0xff8702d8
 //Bit 31:0          reg_dae_loop_step_tab6     // unsigned ,    RW, default = 0
-#define P_FRC_AUTO_MODE_STEP_TAB7                  (volatile uint32_t *)0xff8702fc
+#define P_FRC_AUTO_MODE_STEP_TAB7                  (volatile uint32_t *)0xff8702dc
 //Bit 31:0          reg_dae_loop_step_tab7     // unsigned ,    RW, default = 0
+#define P_FRC_AUTO_MODE_STEP_TAB8                  (volatile uint32_t *)0xff8702e0
+//Bit 31:0          reg_dae_loop_step_tab8     // unsigned ,    RW, default = 32'h4040
+#define P_FRC_AUTO_MODE_STEP_TAB9                  (volatile uint32_t *)0xff8702e4
+//Bit 31:0          reg_dae_loop_step_tab9     // unsigned ,    RW, default = 0
+#define P_FRC_AUTO_MODE_STEP_TAB10                 (volatile uint32_t *)0xff8702e8
+//Bit 31:0          reg_dae_loop_step_tab10     // unsigned ,    RW, default = 0
+#define P_FRC_AUTO_MODE_STEP_TAB11                 (volatile uint32_t *)0xff8702ec
+//Bit 31:0          reg_dae_loop_step_tab11     // unsigned ,    RW, default = 0
+#define P_FRC_AUTO_MODE_STEP_TAB12                 (volatile uint32_t *)0xff8702f0
+//Bit 31:0          reg_dae_loop_step_tab12     // unsigned ,    RW, default = 32'h4040
+#define P_FRC_AUTO_MODE_STEP_TAB13                 (volatile uint32_t *)0xff8702f4
+//Bit 31:0          reg_dae_loop_step_tab13     // unsigned ,    RW, default = 0
+#define P_FRC_AUTO_MODE_STEP_TAB14                 (volatile uint32_t *)0xff8702f8
+//Bit 31:0          reg_dae_loop_step_tab14     // unsigned ,    RW, default = 0
+#define P_FRC_AUTO_MODE_STEP_TAB15                 (volatile uint32_t *)0xff8702fc
+//Bit 31:0          reg_dae_loop_step_tab15     // unsigned ,    RW, default = 0
 #define P_DPSS_FRC_INP_BYP_SIZE                    (volatile uint32_t *)0xff870300
 //Bit 31:16         reg_inp_byp_vsize         // unsigned ,   RW, default = 5   reg_inp_byp_vsize for inp bypass frame
 //Bit 15:0          reg_inp_byp_hsize         // unsigned ,   RW, default = 320 reg_inp_byp_hsize for inp bypass frame
 #define P_DPSS_FRC_INP_RLS_SIZE                    (volatile uint32_t *)0xff870304
 //Bit 31:16         reg_inp_rls_vsize         // unsigned ,   RW, default = 5   reg_inp_rls_vsize for inp buffer rls block
 //Bit 15:0          reg_inp_rls_hsize         // unsigned ,   RW, default = 320 reg_inp_rls_hsize for inp buffer rls block
+#define P_FRC_DPSS_NR_OBUF_FREE_MODE               (volatile uint32_t *)0xff870308
+//Bit 31: 1         reserved
+//Bit     0         reg_nr_obuf_free_mode          //  unsigned ,   RW, default = 1
+#define P_DPSS_FRC_STEP_LOOP_CNT                   (volatile uint32_t *)0xff87030c
+//Bit 31: 6         reserved
+//Bit 5 : 0         reg_step_loop_cnt         // unsigned ,   RW, default = 0
+#define P_DPSS_REG_LOOP_PHASE_ADJ_TH               (volatile uint32_t *)0xff870310
+//Bit 31:8          reserved
+//Bit 7 :0          reg_zero_phase_th         // unsigned ,   RW, default = 1  reg_zero_phase_th
 #define P_DPSS_REG_LOOP_PHASE_ADJ                  (volatile uint32_t *)0xff870314
-//Bit 31:1          reserved
-//Bit    0          reg_loop_phase_adj_en    // unsigned ,   RW, default = 0   reg_dbg_path_mode
+//Bit 31:6          reserved
+//Bit 5 :4          reg_dae_loop_fst_en    // unsigned ,   RW, default = 0   reg_dae_loop_fst_en
+//Bit 3 :1          reserved
+//Bit    0          reg_dae_loop_lst_en    // unsigned ,   RW, default = 0   reg_dae_loop_lst_en
+#define P_DPSS_REG_DAE_WRPT_FULL_NUM               (volatile uint32_t *)0xff870318
+//Bit 31:4          reserved
+//Bit 3 :0          reg_dae_wrpt_full_num         // unsigned ,   RW, default = 3
 #define P_DPSS_REG_DBG_CLR_STATUS                  (volatile uint32_t *)0xff87031c
 //Bit 31:5          reserved
 //Bit 4             pls_clr_dpe_ibuf_err            //unsigned,W1T, default=0,pls_clr_dpe_ibuf_err
@@ -34955,7 +36545,8 @@
 //Bit  1           reg_bbd_debug_edge_line1_en // unsigned ,    RW, default = 0  debug edge line1 en
 //Bit  0           reg_bbd_debug_edge_line2_en // unsigned ,    RW, default = 0  debug edge line2 en
 #define P_FRC_FRAME_BUFFER_NUM                     (volatile uint32_t *)0xff870528
-//Bit 31:16        reserved
+//Bit 31:21        reserved
+//Bit 20:16        reg_mero_fb_num           // unsigned ,    RW, default = 8  mero frame buffer number
 //Bit 15:13        reserved
 //Bit 12: 8        reg_logo_fb_num           // unsigned ,    RW, default = 10  logo frame buffer number
 //Bit  7: 5        reserved
@@ -34966,6 +36557,51 @@
 //Bit  2           reg_mc_debug_oct1_en      // unsigned ,    RW, default = 0  show oct1 flag
 //Bit  1            reserved
 //Bit  0           reg_mc_debug_disp_pht1_en // unsigned ,    RW, default = 0  show pht mvx1 mvy1
+#define P_FRC_INP_SW_CTRL0                         (volatile uint32_t *)0xff870780
+//Bit  31:30       reg_inp_drv_mode         //unsigned, RW, default=0
+//Bit  29:28       reserved
+//Bit  27          pls_inp_ibuf_rdy_en      //unsigned, W1T, default=0
+//Bit  26          pls_inp_obuf_rdy_en      //unsigned, W1T, default=0
+//Bit  25          pls_inp_obuf_free        //unsigned, W1T, default=0
+//Bit  24          reserved
+//Bit  23:16       reg_inp_obuf_free_idx    //unsigned, RW, default=0
+//Bit  15:0        reg_inp_ibuf_din         //unsigned, RW, default=0
+#define P_FRC_DAE_SW_CTRL0                         (volatile uint32_t *)0xff870784
+//Bit 31:30        reg_me_drv_mode          //unsigned, RW, default=0
+//Bit 29:28        reserved
+//Bit 27           pls_dae_ibuf_rdy_en      //unsigned, W1T, default=0
+//Bit 26           pls_dpe_obuf_free        //unsigned, W1T, default=0
+//Bit 25           pls_dae_obuf_rdy_en      //unsigned, W1T, default=0
+//Bit 24           reserved                 //unsigned, RW, default=0
+//Bit 23:8         reserved                 //unsigned, RW, default=0
+//Bit 7:0          reg_dpe_obuf_free_idx    //unsigned, RW, default=0
+#define P_FRC_DAE_SW_CTRL1                         (volatile uint32_t *)0xff870788
+//Bit 31:0          reg_dae_ibuf_din0        //unsigned, RW, default=0
+#define P_FRC_DAE_SW_CTRL2                         (volatile uint32_t *)0xff87078c
+//Bit 31:16         reserved
+//Bit 15:0          reg_dae_ibuf_din1        //unsigned, RW, default=0
+#define P_FRC_SW_CTRL_RO_0                         (volatile uint32_t *)0xff8707c0
+//Bit 31           ro_inp_ibuf_rdy          //unsigned, RO, default=0
+//Bit 30           ro_inp_obuf_rdy          //unsigned, RO, default=0
+//Bit 29           ro_dae_ibuf_rdy          //unsigned, RO, default=0
+//Bit 28           ro_dae_obuf_rdy          //unsigned, RO, default=0
+//Bit 27:21        reserved
+//Bit 20:16        ro_dae_obuf_level        //unsigned, RO, default=0
+//Bit 15:0         ro_dae_obuf_dout1        //unsigned, RO, default=0
+//
+//
+#define P_FRC_SW_CTRL_RO_1                         (volatile uint32_t *)0xff8707c4
+//Bit 31:0         ro_dae_obuf_dout0        //unsiged, RO, default=0
+#define P_FRC_OBUF_SW_CTRL0                        (volatile uint32_t *)0xff8707c8
+//Bit 31:30         reg_dst_drv_mode        //unsigned,RW, default=0
+//Bit 29:1          reserved
+//Bit 0             pls_dst_ibuf_rdy_en     //unsigned,W1T, default=0
+#define P_FRC_OBUF_SW_CTRL1                        (volatile uint32_t *)0xff8707cc
+//Bit 31:0          reg_dst_ibuf_din0       //unsigned, RW, default=0
+#define P_FRC_OBUF_SW_CTRL2                        (volatile uint32_t *)0xff8707d0
+//Bit 31:17         reserved
+//Bit 16            reg_dst_ibuf_wrdy_mode  //unsigned, RW, default=0
+//Bit 15:0          reg_dst_ibuf_din1       //unsigned, RW, default=0
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -35419,220 +37055,64 @@
 // REG_BASE:  DPSS_FRC_BUFF_APB_BASE = 0x82
 // -----------------------------------------------
 //
-// Reading file:  ./dpss_inc/./dpss_src0_buff_regs.h
+// Reading file:  ./dpss_inc/./dpss_frc_buff_regs.h
 //
 // synopsys translate_off
 // synopsys translate_on
-#define P_DPSS_SRC0_IDW_YBUF_ADDR                  (volatile uint32_t *)0xff870800
-//Bit 31:0 reg_src0_idw_ybuf_addr          // unsigned ,  RW, default = 32'h4000000 mif_addr
-#define P_DPSS_SRC0_IDW_CBUF_ADDR                  (volatile uint32_t *)0xff870804
-//Bit 31:0 reg_src0_idw_cbuf_addr          // unsigned ,  RW, default = 32'h4100000 mif_addr
-#define P_DPSS_SRC0_MIX_PBUF_ADDR                  (volatile uint32_t *)0xff870810
-//Bit 31:0 reg_src0_mix_pbuf_addr          // unsigned ,  RW, default = 32'h4200000 mif_addr
-#define P_DPSS_SRC0_MIX_CBUF_ADDR                  (volatile uint32_t *)0xff870814
-//Bit 31:0 reg_src0_mix_cbuf_addr          // unsigned ,  RW, default = 32'h4280000 mif_addr
-#define P_DPSS_SRC0_ME_NC_UNI_MV_ADDR              (volatile uint32_t *)0xff870840
+#define P_DPSS_INP_MBUF_ADDR0                      (volatile uint32_t *)0xff870814
+//Bit 31:0 reg_inp_mix_buf_addr0           // unsigned ,  RW, default = 32'h4200000 mif_addr
+#define P_DPSS_INP_MBUF_ADDR1                      (volatile uint32_t *)0xff870818
+//Bit 31:0 reg_inp_mix_buf_addr1           // unsigned ,  RW, default = 32'h4240000 mif_addr
+#define P_DPSS_FRC_ME_MBUF_ADDR                    (volatile uint32_t *)0xff87081c
+//Bit 31:0 reg_frc_me_mbuf_addr            // unsigned ,  RW, default = 32'hA2A0000 mif_addr
+#define P_DPSS_SRC0_ME_NC_UNI_MV_ADDR              (volatile uint32_t *)0xff870820
 //Bit 31:0 reg_src0_me_nc_uni_mv_addr      // unsigned ,  RW, default = 32'h4300000  mif_addr
-#define P_DPSS_SRC0_ME_CN_UNI_MV_ADDR              (volatile uint32_t *)0xff870844
+#define P_DPSS_SRC0_ME_CN_UNI_MV_ADDR              (volatile uint32_t *)0xff870824
 //Bit 31:0 reg_src0_me_cn_uni_mv_addr      // unsigned ,  RW, default = 32'h4340000  mif_addr
-#define P_DPSS_SRC0_ME_PC_PHS_MV_ADDR              (volatile uint32_t *)0xff870848
+#define P_DPSS_SRC0_ME_PC_PHS_MV_ADDR              (volatile uint32_t *)0xff870840
 //Bit 31:0 reg_src0_me_pc_phs_mv_addr      // unsigned ,  RW, default = 32'h4350000  mif_addr
-#define P_DPSS_SRC0_LOGO_IIR_BUF_ADDR              (volatile uint32_t *)0xff870860
+#define P_DPSS_SRC0_LOGO_IIR_BUF_ADDR              (volatile uint32_t *)0xff870844
 //Bit 31:0 reg_src0_logo_iir_buf_addr      // unsigned ,  RW, default = 32'h4358000  mif_addr
-#define P_DPSS_SRC0_LOGO_SCC_BUF_ADDR              (volatile uint32_t *)0xff870864
+#define P_DPSS_SRC0_LOGO_SCC_BUF_ADDR              (volatile uint32_t *)0xff870848
 //Bit 31:0 reg_src0_logo_scc_buf_addr      // unsigned ,  RW, default = 32'h4368000  mif_addr
-#define P_DPSS_SRC0_BLK_LOGO_ADDR                  (volatile uint32_t *)0xff870868
+#define P_DPSS_SRC0_BLK_LOGO_ADDR                  (volatile uint32_t *)0xff87084c
 //Bit 31:0 reg_src0_blk_logo_addr          // unsigned ,  RW, default = 32'h4378000 mif_addr
-#define P_DPSS_SRC0_PIX_LOGO_ADDR                  (volatile uint32_t *)0xff87086c
+#define P_DPSS_SRC0_PIX_LOGO_ADDR                  (volatile uint32_t *)0xff870850
 //Bit 31:0 reg_src0_pix_logo_addr          // unsigned ,  RW, default = 32'h43B8000 mif_addr
-#define P_DPSS_SRC0_VP_MC_MV_ADDR                  (volatile uint32_t *)0xff870870
-//Bit 31:0 reg_src0_vp_mc_mv_addr          // unsigned ,  RW, default = 32'h43F8000 reg_src0_vp_mc_mv_addr,must be burst4 align
-#define P_DPSS_SRC0_VP_MC_LOGO_ADDR                (volatile uint32_t *)0xff870874
-//Bit 31:0 reg_src0_vp_mc_logo_addr        // unsigned ,  RW, default = 32'h4438000 reg_src0_vp_mc_logo_addr,must be burst4 align
-#define P_DPSS_SRC0_MCOUT_YBUF_ADDR                (volatile uint32_t *)0xff870880
-//Bit 31:0 reg_src0_mcout_ybuf_addr        // unsigned ,  RW, default = 32'h4478000 reg_src0_mcout_ybuf_addr
-#define P_DPSS_SRC0_MCOUT_CBUF_ADDR                (volatile uint32_t *)0xff870884
-//Bit 31:0 reg_src0_mcout_cbuf_addr        // unsigned ,  RW, default = 32'h4C78000 reg_src0_mcout_cbuf_addr
-#define P_DPSS_SRC0_MCODW_YBUF_ADDR                (volatile uint32_t *)0xff870888
-//Bit 31:0 reg_src0_mcodw_ybuf_addr        // unsigned ,  RW, default = 32'h5478000 reg_src0_mcodw_ybuf_addr
-#define P_DPSS_SRC0_MCODW_CBUF_ADDR                (volatile uint32_t *)0xff87088c
-//Bit 31:0 reg_src0_mcodw_cbuf_addr        // unsigned ,  RW, default = 32'h54F8000 reg_src0_mcodw_cbuf_addr
-#define P_DPSS_SRC0_ME_INFO_ADDR                   (volatile uint32_t *)0xff8708c0
-//Bit 31:0 reg_src0_me_info_addr           // unsigned ,  RW, default = 32'h7000000 reg_src0_me_info_addr,must be burst4 align
-#define P_DPSS_SRC0_ME_MTN_ADDR                    (volatile uint32_t *)0xff8708c4
-//Bit 31:0 reg_src0_me_mtn_addr            // unsigned ,  RW, default = 32'h7040000 reg_src0_me_mtn_addr,must be burst4 align
-#define P_DPSS_SRC0_ME_ALP_ADDR                    (volatile uint32_t *)0xff8708c8
-//Bit 31:0 reg_src0_me_alp_addr            // unsigned ,  RW, default = 32'h7040000 reg_src0_me_alp_addr,must be burst4 align
-#define P_DPSS_SRC0_ME_TFBF_ADDR                   (volatile uint32_t *)0xff8708cc
-//Bit 31:0 reg_src0_me_tfbf_addr           // unsigned ,  RW, default = 32'h7040000 reg_src0_me_tfbf_addr,must be burst4 align
-#define P_DPSS_SRC0_NRDI_MV_ADDR                   (volatile uint32_t *)0xff8708d0
-//Bit 31:0 reg_src0_nrdi_mv_addr           // unsigned ,  RW, default = 32'h7040000 reg_src0_nrdi_mv_addr,must be burst4 align
-#define P_DPSS_SRC0_DCG_HIST_ADDR                  (volatile uint32_t *)0xff870900
-//Bit 31:0 reg_src0_dcg_hist_addr          // unsigned ,  RW, default = 32'h7080000 reg_src0_dcg_hist_addr
-#define P_DPSS_SRC0_DCG_YDS_ADDR                   (volatile uint32_t *)0xff870904
-//Bit 31:0 reg_src0_dcg_yds_addr           // unsigned ,  RW, default = 32'h70C0000 reg_src0_dcg_yds_addr
-#define P_DPSS_SRC0_DCG_CDS_ADDR                   (volatile uint32_t *)0xff870908
-//Bit 31:0 reg_src0_dcg_cds_addr           // unsigned ,  RW, default = 32'h7100000 reg_src0_dcg_cds_addr
-#define P_DPSS_SRC0_DV_PYMD_ADDR                   (volatile uint32_t *)0xff870920
-//Bit 31:0 reg_src0_dv_pymd_addr           // unsigned ,  RW, default = 32'h7140000 reg_src0_dv_pymd_addr,must be burst4 align
-#define P_DPSS_SRC0_DV_HIST_ADDR                   (volatile uint32_t *)0xff870924
-//Bit 31:0 reg_src0_dv_hist_addr           // unsigned ,  RW, default = 32'h7180000 reg_src0_dv_hist_addr,must be burst4 align
-#define P_DPSS_SRC0_DV_INTP_ADDR                   (volatile uint32_t *)0xff870928
-//Bit 31:0 reg_src0_dv_intp_addr           // unsigned ,  RW, default = 32'h71C0000 reg_src0_dv_intp_addr,must be burst4 align
-#define P_DPSS_SRC0_INP_YBUF_ADDR                  (volatile uint32_t *)0xff870940
-//Bit 31:0 reg_src0_inp_ybuf_addr          // unsigned ,  RW, default = 32'h7200000 mif_addr
-#define P_DPSS_SRC0_INP_CBUF_ADDR                  (volatile uint32_t *)0xff870944
-//Bit 31:0 reg_src0_inp_cbuf_addr          // unsigned ,  RW, default = 32'h8200000 mif_addr
-#define P_DPSS_SRC0_NR_HDBLK_ADDR                  (volatile uint32_t *)0xff870950
-//Bit 31:0 reg_src0_nr_hdblk_addr          // unsigned ,  RW, default = 32'h9200000 reg_src0_nr_hdblk_addr
-#define P_DPSS_SRC0_NR_VDBLK_ADDR                  (volatile uint32_t *)0xff870954
-//Bit 31:0 reg_src0_nr_vdblk_addr          // unsigned ,  RW, default = 32'h9240000 reg_src0_nr_vdblk_addr
-#define P_DPSS_SRC0_NR_DMSQ_ADDR                   (volatile uint32_t *)0xff870958
-//Bit 31:0 reg_src0_nr_dmsq_addr           // unsigned ,  RW, default = 32'h9280000 reg_src0_nr_dmsq_addr
-#define P_DPSS_SRC0_NROUT_YBUF_ADDR                (volatile uint32_t *)0xff870960
-//Bit 31:0 reg_src0_nrout_ybuf_addr        // unsigned ,  RW, default = 32'h92A0000 reg_src0_nrout_ybuf_addr
-#define P_DPSS_SRC0_NROUT_CBUF_ADDR                (volatile uint32_t *)0xff870964
-//Bit 31:0 reg_src0_nrout_cbuf_addr        // unsigned ,  RW, default = 32'h9AA0000 reg_src0_nrout_cbuf_addr
-#define P_DPSS_SRC0_NRODW_MBUF_ADDR                (volatile uint32_t *)0xff870968
-//Bit 31:0 reg_src0_nrodw_mbuf_addr        // unsigned ,  RW, default = 32'hA2A0000 reg_src0_nrodw_mbuf_addr,must be burst4 align
-#define P_DPSS_SRC0_NRODW_YBUF_ADDR                (volatile uint32_t *)0xff87096c
-//Bit 31:0 reg_src0_nrodw_ybuf_addr        // unsigned ,  RW, default = 32'hA2E0000 reg_src0_nrodw_ybuf_addr
-#define P_DPSS_SRC0_NRODW_CBUF_ADDR                (volatile uint32_t *)0xff870970
-//Bit 31:0 reg_src0_nrodw_cbuf_addr        // unsigned ,  RW, default = 32'hA360000 reg_src0_nrodw_cbuf_addr
-#define P_DPSS_SRC0_DIOUT_YBUF_ADDR                (volatile uint32_t *)0xff870974
-//Bit 31:0 reg_src0_diout_ybuf_addr        // unsigned ,  RW, default = 32'hA3E0000 reg_src0_diout_ybuf_addr
-#define P_DPSS_SRC0_DIOUT_CBUF_ADDR                (volatile uint32_t *)0xff870978
-//Bit 31:0 reg_src0_diout_cbuf_addr        // unsigned ,  RW, default = 32'hA7E0000 reg_src0_diout_cbuf_addr
-#define P_DPSS_SRC0_MCOUT_YHEAD_ADDR               (volatile uint32_t *)0xff87097c
-//Bit 31:0 reg_src0_mcout_yhead_addr       // unsigned ,  RW, default = 32'hA3E0000 reg_src0_mcout_yhead_addr
-#define P_DPSS_SRC0_MCOUT_CHEAD_ADDR               (volatile uint32_t *)0xff870980
-//Bit 31:0 reg_src0_mcout_chead_addr       // unsigned ,  RW, default = 32'hA400000 reg_src0_mcout_chead_addr
-#define P_DPSS_SRC0_INP_YHEAD_ADDR                 (volatile uint32_t *)0xff870984
-//Bit 31:0 reg_src0_inp_yhead_addr         // unsigned ,  RW, default = 32'hA420000 reg_src0_inp_yhead_addr
-#define P_DPSS_SRC0_INP_CHEAD_ADDR                 (volatile uint32_t *)0xff870988
-//Bit 31:0 reg_src0_inp_chead_addr         // unsigned ,  RW, default = 32'hA460000 reg_src0_inp_chead_addr
-#define P_DPSS_SRC0_NROUT_YHEAD_ADDR               (volatile uint32_t *)0xff87098c
-//Bit 31:0 reg_src0_nrout_yhead_addr       // unsigned ,  RW, default = 32'hA4A0000 reg_src0_nrout_yhead_addr
-#define P_DPSS_SRC0_NROUT_CHEAD_ADDR               (volatile uint32_t *)0xff870990
-//Bit 31:0 reg_src0_nrout_chead_addr       // unsigned ,  RW, default = 32'hA4C0000 reg_src0_nrout_chead_addr
-#define P_DPSS_SRC0_DIOUT_YHEAD_ADDR               (volatile uint32_t *)0xff870994
-//Bit 31:0 reg_src0_diout_yhead_addr       // unsigned ,  RW, default = 32'hA4E0000 reg_src0_diout_yhead_addr
-#define P_DPSS_SRC0_DIOUT_CHEAD_ADDR               (volatile uint32_t *)0xff870998
-//Bit 31:0 reg_src0_diout_chead_addr       // unsigned ,  RW, default = 32'hA4E0000 reg_src0_diout_chead_addr
-#define P_DPSS_SRC0_FRC_MERO_ADDR                  (volatile uint32_t *)0xff87099c
-//Bit 31:0 reg_src0_frc_mero_addr          // unsigned ,  RW, default = 32'hA500000 reg_src0_frc_mero_addr
-#define P_DPSS_SRC0_NR_MERO_ADDR                   (volatile uint32_t *)0xff8709a0
-//Bit 31:0 reg_src0_nr_mero_addr           // unsigned ,  RW, default = 32'hA900000 reg_src0_nr_mero_addr
-#define P_DPSS_SRC0_DIODW_YBUF_ADDR                (volatile uint32_t *)0xff8709a4
-//Bit 31:0 reg_src0_diodw_ybuf_addr        // unsigned ,  RW, default = 32'hABE0000 reg_src0_diodw_ybuf_addr
-#define P_DPSS_SRC0_DIODW_CBUF_ADDR                (volatile uint32_t *)0xff8709a8
-//Bit 31:0 reg_src0_diodw_cbuf_addr        // unsigned ,  RW, default = 32'hAC20000 reg_src0_diodw_cbuf_addr
-#define P_DPSS_SRC0_IDW_YBUF_STEP                  (volatile uint32_t *)0xff870a00
-//Bit 31:0 reg_src0_idw_ybuf_step          // unsigned ,  RW, default = 32'h10000
-#define P_DPSS_SRC0_IDW_CBUF_STEP                  (volatile uint32_t *)0xff870a04
-//Bit 31:0 reg_src0_idw_cbuf_step          // unsigned ,  RW, default = 32'h10000
-#define P_DPSS_SRC0_MIX_PBUF_STEP                  (volatile uint32_t *)0xff870a10
-//Bit 31:0 reg_src0_mix_pbuf_step          // unsigned ,  RW, default = 32'h8000
-#define P_DPSS_SRC0_MIX_CBUF_STEP                  (volatile uint32_t *)0xff870a14
-//Bit 31:0 reg_src0_mix_cbuf_step          // unsigned ,  RW, default = 32'h8000
-#define P_DPSS_SRC0_ME_NC_UNI_MV_STEP              (volatile uint32_t *)0xff870a40
-//Bit 31:0 reg_src0_me_nc_uni_mv_step      // unsigned ,  RW, default = 32'h8000
-#define P_DPSS_SRC0_ME_CN_UNI_MV_STEP              (volatile uint32_t *)0xff870a44
+#define P_DPSS_SRC0_VP_MC_MV_ADDR                  (volatile uint32_t *)0xff870854
+//Bit 31:0 reg_src0_vp_mc_mv_addr          // unsigned ,  RW, default = 32'h43F8000 reg_SRC0_vp_mc_mv_addr,must be burst4 align
+#define P_DPSS_SRC0_VP_MC_LOGO_ADDR                (volatile uint32_t *)0xff870858
+//Bit 31:0 reg_SRC0_vp_mc_logo_addr        // unsigned ,  RW, default = 32'h4438000 reg_src0_vp_mc_logo_addr,must be burst4 align
+#define P_DPSS_SRC0_FRC_MERO_ADDR                  (volatile uint32_t *)0xff87085c
+//Bit 31:0 reg_src0_frc_mero_addr          // unsigned ,  RW, default = 32'hA500000 reg_src0_src0_mero_addr
+#define P_DPSS_INP_MBUF_STEP                       (volatile uint32_t *)0xff870918
+//Bit 31:0 reg_inp_mbuf_step             // unsigned ,  RW, default = 32'h8000
+#define P_DPSS_FRC_ME_MBUF_STEP                    (volatile uint32_t *)0xff87091c
+//Bit 31:0 reg_frc_me_mbuf_step           // unsigned ,  RW, default = 32'h8000
+#define P_DPSS_SRC0_ME_NC_UNI_MV_STEP              (volatile uint32_t *)0xff870920
+//Bit 31:0 reg_SRC0_me_nc_uni_mv_step      // unsigned ,  RW, default = 32'h8000
+#define P_DPSS_SRC0_ME_CN_UNI_MV_STEP              (volatile uint32_t *)0xff870924
 //Bit 31:0 reg_src0_me_cn_uni_mv_step      // unsigned ,  RW, default = 32'h8000
-#define P_DPSS_SRC0_ME_PC_PHS_MV_STEP              (volatile uint32_t *)0xff870a48
+#define P_DPSS_SRC0_ME_PC_PHS_MV_STEP              (volatile uint32_t *)0xff870940
 //Bit 31:0 reg_src0_me_pc_phs_mv_step      // unsigned ,  RW, default = 32'h8000
-#define P_DPSS_SRC0_LOGO_IIR_BUF_STEP              (volatile uint32_t *)0xff870a60
+#define P_DPSS_SRC0_LOGO_IIR_BUF_STEP              (volatile uint32_t *)0xff870944
 //Bit 31:0 reg_src0_logo_iir_buf_step      // unsigned ,  RW, default = 32'h8000
-#define P_DPSS_SRC0_LOGO_SCC_BUF_STEP              (volatile uint32_t *)0xff870a64
+#define P_DPSS_SRC0_LOGO_SCC_BUF_STEP              (volatile uint32_t *)0xff870948
 //Bit 31:0 reg_src0_logo_scc_buf_step      // unsigned ,  RW, default = 32'h8000
-#define P_DPSS_SRC0_BLK_LOGO_STEP                  (volatile uint32_t *)0xff870a68
+#define P_DPSS_SRC0_BLK_LOGO_STEP                  (volatile uint32_t *)0xff87094c
 //Bit 31:0 reg_src0_blk_logo_step          // unsigned ,  RW, default = 32'h8000
-#define P_DPSS_SRC0_PIX_LOGO_STEP                  (volatile uint32_t *)0xff870a6c
+#define P_DPSS_SRC0_PIX_LOGO_STEP                  (volatile uint32_t *)0xff870950
 //Bit 31:0 reg_src0_pix_logo_step          // unsigned ,  RW, default = 32'h8000
-#define P_DPSS_SRC0_VP_MC_MV_STEP                  (volatile uint32_t *)0xff870a70
+#define P_DPSS_SRC0_VP_MC_MV_STEP                  (volatile uint32_t *)0xff870954
 //Bit 31:0 reg_src0_vp_mc_mv_step          // unsigned ,  RW, default = 32'h8000 reg_src0_vp_mc_mv_step,must be burst4 align
-#define P_DPSS_SRC0_VP_MC_LOGO_STEP                (volatile uint32_t *)0xff870a74
+#define P_DPSS_SRC0_VP_MC_LOGO_STEP                (volatile uint32_t *)0xff870958
 //Bit 31:0 reg_src0_vp_mc_logo_step        // unsigned ,  RW, default = 32'h8000 reg_src0_vp_mc_logo_step,must be burst4 align
-#define P_DPSS_SRC0_MCOUT_YBUF_STEP                (volatile uint32_t *)0xff870a80
-//Bit 31:0 reg_src0_mcout_ybuf_step        // unsigned ,  RW, default = 32'h100000 reg_src0_mcout_ybuf_step
-#define P_DPSS_SRC0_MCOUT_CBUF_STEP                (volatile uint32_t *)0xff870a84
-//Bit 31:0 reg_src0_mcout_cbuf_step        // unsigned ,  RW, default = 32'h100000 reg_src0_mcout_cbuf_step
-#define P_DPSS_SRC0_MCODW_YBUF_STEP                (volatile uint32_t *)0xff870a88
-//Bit 31:0 reg_src0_mcodw_ybuf_step        // unsigned ,  RW, default = 32'h10000 reg_src0_mcodw_ybuf_step
-#define P_DPSS_SRC0_MCODW_CBUF_STEP                (volatile uint32_t *)0xff870a8c
-//Bit 31:0 reg_src0_mcodw_cbuf_step        // unsigned ,  RW, default = 32'h10000 reg_src0_mcodw_cbuf_step
-#define P_DPSS_SRC0_ME_INFO_STEP                   (volatile uint32_t *)0xff870ac0
-//Bit 31:0 reg_src0_me_info_step           // unsigned ,  RW, default = 32'h8000 reg_src0_me_info_step,must be burst4 align
-#define P_DPSS_SRC0_ME_MTN_STEP                    (volatile uint32_t *)0xff870ac4
-//Bit 31:0 reg_src0_me_mtn_step            // unsigned ,  RW, default = 32'h8000 reg_src0_me_mtn_step,must be burst4 align
-#define P_DPSS_SRC0_ME_ALP_STEP                    (volatile uint32_t *)0xff870ac8
-//Bit 31:0 reg_src0_me_alp_step            // unsigned ,  RW, default = 32'h8000 reg_src0_me_alp_step,must be burst4 align
-#define P_DPSS_SRC0_ME_TFBF_STEP                   (volatile uint32_t *)0xff870acc
-//Bit 31:0 reg_src0_me_tfbf_step           // unsigned ,  RW, default = 32'h8000 reg_src0_me_tfbf_step,must be burst4 align
-#define P_DPSS_SRC0_NRDI_MV_STEP                   (volatile uint32_t *)0xff870ad0
-//Bit 31:0 reg_src0_nrdi_mv_step           // unsigned ,  RW, default = 32'h8000 reg_src0_nrdi_mv_step,must be burst4 align
-#define P_DPSS_SRC0_DCG_HIST_STEP                  (volatile uint32_t *)0xff870b00
-//Bit 31:0 reg_src0_dcg_hist_step          // unsigned ,  RW, default = 32'h8000 reg_src0_dcg_hist_step
-#define P_DPSS_SRC0_DCG_YDS_STEP                   (volatile uint32_t *)0xff870b04
-//Bit 31:0 reg_src0_dcg_yds_step           // unsigned ,  RW, default = 32'h8000 reg_src0_dcg_yds_step
-#define P_DPSS_SRC0_DCG_CDS_STEP                   (volatile uint32_t *)0xff870b08
-//Bit 31:0 reg_src0_dcg_cds_step           // unsigned ,  RW, default = 32'h8000 reg_src0_dcg_cds_step
-#define P_DPSS_SRC0_DV_PYMD_STEP                   (volatile uint32_t *)0xff870b20
-//Bit 31:0 reg_src0_dv_pymd_step           // unsigned ,  RW, default = 32'h8000 reg_src0_dv_pymd_step,must be burst4 align
-#define P_DPSS_SRC0_DV_HIST_STEP                   (volatile uint32_t *)0xff870b24
-//Bit 31:0 reg_src0_dv_hist_step           // unsigned ,  RW, default = 32'h8000 reg_src0_dv_hist_step,must be burst4 align
-#define P_DPSS_SRC0_DV_INTP_STEP                   (volatile uint32_t *)0xff870b28
-//Bit 31:0 reg_src0_dv_intp_step           // unsigned ,  RW, default = 32'h8000 reg_src0_dv_intp_step,must be burst4 align
-#define P_DPSS_SRC0_INP_YBUF_STEP                  (volatile uint32_t *)0xff870b40
-//Bit 31:0 reg_src0_inp_ybuf_step          // unsigned ,  RW, default = 32'h100000 reg_src0_inp_ybuf_step
-#define P_DPSS_SRC0_INP_CBUF_STEP                  (volatile uint32_t *)0xff870b44
-//Bit 31:0 reg_src0_inp_cbuf_step          // unsigned ,  RW, default = 32'h100000 reg_src0_inp_cbuf_step
-#define P_DPSS_SRC0_NR_HDBLK_STEP                  (volatile uint32_t *)0xff870b50
-//Bit 31:0 reg_src0_nr_hdblk_step          // unsigned ,  RW, default = 32'h8000  reg_src0_nr_hdblk_step
-#define P_DPSS_SRC0_NR_VDBLK_STEP                  (volatile uint32_t *)0xff870b54
-//Bit 31:0 reg_src0_nr_vdblk_step          // unsigned ,  RW, default = 32'h8000  reg_src0_nr_vdblk_step
-#define P_DPSS_SRC0_NR_DMSQ_STEP                   (volatile uint32_t *)0xff870b58
-//Bit 31:0 reg_src0_nr_dmsq_step           // unsigned ,  RW, default = 32'h10000 reg_src0_nr_dmsq_step
-#define P_DPSS_SRC0_NROUT_YBUF_STEP                (volatile uint32_t *)0xff870b60
-//Bit 31:0 reg_src0_nrout_ybuf_step        // unsigned ,  RW, default = 32'h100000 reg_src0_nrout_ybuf_step
-#define P_DPSS_SRC0_NROUT_CBUF_STEP                (volatile uint32_t *)0xff870b64
-//Bit 31:0 reg_src0_nrout_cbuf_step        // unsigned ,  RW, default = 32'h100000 reg_src0_nrout_cbuf_step
-#define P_DPSS_SRC0_NRODW_MBUF_STEP                (volatile uint32_t *)0xff870b68
-//Bit 31:0 reg_src0_nrodw_mbuf_step        // unsigned ,  RW, default = 32'h8000 reg_src0_nrodw_mbuf_step
-#define P_DPSS_SRC0_NRODW_YBUF_STEP                (volatile uint32_t *)0xff870b6c
-//Bit 31:0 reg_src0_nrodw_ybuf_step        // unsigned ,  RW, default = 32'h10000 reg_src0_nrodw_ybuf_step
-#define P_DPSS_SRC0_NRODW_CBUF_STEP                (volatile uint32_t *)0xff870b70
-//Bit 31:0 reg_src0_nrodw_cbuf_step        // unsigned ,  RW, default = 32'h10000 reg_src0_nrodw_cbuf_step
-#define P_DPSS_SRC0_DIOUT_YBUF_STEP                (volatile uint32_t *)0xff870b74
-//Bit 31:0 reg_src0_diout_ybuf_step        // unsigned ,  RW, default = 32'h100000 reg_src0_diout_ybuf_step
-#define P_DPSS_SRC0_DIOUT_CBUF_STEP                (volatile uint32_t *)0xff870b78
-//Bit 31:0 reg_src0_diout_cbuf_step        // unsigned ,  RW, default = 32'h100000 reg_src0_diout_cbuf_step
-#define P_DPSS_SRC0_MCOUT_YHEAD_STEP               (volatile uint32_t *)0xff870b7c
-//Bit 31:0 reg_src0_mcout_yhead_step       // unsigned ,  RW, default = 32'h4000 reg_src0_mcout_yhead_step
-#define P_DPSS_SRC0_MCOUT_CHEAD_STEP               (volatile uint32_t *)0xff870b80
-//Bit 31:0 reg_src0_mcout_chead_step       // unsigned ,  RW, default = 32'h4000 reg_src0_mcout_chead_step
-#define P_DPSS_SRC0_INP_YHEAD_STEP                 (volatile uint32_t *)0xff870b84
-//Bit 31:0 reg_src0_inp_yhead_step         // unsigned ,  RW, default = 32'h4000 reg_src0_inp_yhead_step
-#define P_DPSS_SRC0_INP_CHEAD_STEP                 (volatile uint32_t *)0xff870b88
-//Bit 31:0 reg_src0_inp_chead_step         // unsigned ,  RW, default = 32'h4000 reg_src0_inp_chead_step
-#define P_DPSS_SRC0_NROUT_YHEAD_STEP               (volatile uint32_t *)0xff870b8c
-//Bit 31:0 reg_src0_nrout_yhead_step       // unsigned ,  RW, default = 32'h4000 reg_src0_nrout_yhead_step
-#define P_DPSS_SRC0_NROUT_CHEAD_STEP               (volatile uint32_t *)0xff870b90
-//Bit 31:0 reg_src0_nrout_chead_step       // unsigned ,  RW, default = 32'h4000 reg_src0_nrout_chead_step
-#define P_DPSS_SRC0_DIOUT_YHEAD_STEP               (volatile uint32_t *)0xff870b94
-//Bit 31:0 reg_src0_diout_yhead_step       // unsigned ,  RW, default = 32'h4000 reg_src0_diout_yhead_step
-#define P_DPSS_SRC0_DIOUT_CHEAD_STEP               (volatile uint32_t *)0xff870b98
-//Bit 31:0 reg_src0_diout_chead_step       // unsigned ,  RW, default = 32'h4000 reg_src0_diout_chead_step
-#define P_DPSS_SRC0_MERO_STEP                      (volatile uint32_t *)0xff870b9c
-//Bit 31:0 reg_src0_mero_step              // unsigned ,  RW, default = 32'h1000 reg_src0_mero_step
-#define P_DPSS_SRC0_DIODW_YBUF_STEP                (volatile uint32_t *)0xff870ba0
-//Bit 31:0 reg_src0_diodw_ybuf_step        // unsigned ,  RW, default = 32'h40000 reg_src0_diodw_ybuf_step
-#define P_DPSS_SRC0_DIODW_CBUF_STEP                (volatile uint32_t *)0xff870ba4
-//Bit 31:0 reg_src0_diodw_cbuf_step        // unsigned ,  RW, default = 32'h40000 reg_src0_diodw_cbuf_step
+#define P_DPSS_FRC_MERO_STEP                       (volatile uint32_t *)0xff87095c
+//Bit 31:0 reg_frc_mero_step              // unsigned ,  RW, default = 32'h100 reg_src0_mero_step
 // synopsys translate_off
 // synopsys translate_on
 //
-// Closing file:  ./dpss_inc/./dpss_src0_buff_regs.h
+// Closing file:  ./dpss_inc/./dpss_frc_buff_regs.h
 //
 // -----------------------------------------------
 // REG_BASE:  DPSS_FNR_TOP_APB_BASE = 0x83
@@ -35642,14 +37122,78 @@
 //
 // synopsys translate_off
 // synopsys translate_on
+#define P_DPSS_FBUF_RADDR_CTRL                     (volatile uint32_t *)0xff870c00
+//Bit 31:3          reserved
+//Bit 2             reg_dcntr_src_sel            //unsigned, RW, default = 1,
+//Bit 1             reg_nrme_src_sel             //unsigned, RW, default = 1,0:full,1:dw
+//Bit 0             reg_nrdi_src_sel             //unsigned, RW, default = 0,0:full,1:dw
+#define P_DPSS_DAE_TIM_SIZE                        (volatile uint32_t *)0xff870c04
+//Bit 31:16         reg_dae_tim_vsize                //unsigned, RW, default = 2
+//Bit 15:0          reg_dae_tim_hsize                //unsigned, RW, default = 1024
+#define P_DPSS_DPE_TIM_SIZE                        (volatile uint32_t *)0xff870c08
+//Bit 31:16         reg_dpe_tim_vsize                //unsigned, RW, default = 2
+//Bit 15:0          reg_dpe_tim_hsize                //unsigned, RW, default = 1024
+#define P_DPSS_NR_SW_DRV_CTRL0                     (volatile uint32_t *)0xff870c0c
+//Bit 31:2          reserved
+//Bit 1 :0          reg_dpe_sw_drv_mode             //unsigned, RW, default = 0
+#define P_DPSS_NR_SW_DRV_CTRL1                     (volatile uint32_t *)0xff870c10
+//Bit 31:2          reserved
+//Bit 1             pls_dae_obuf_rden             //unsigned,W1T, default=0
+//Bit 0             pls_dpe_ibuf_wren             //unsigned,W1T, default=0
+#define P_DPSS_NR_BUF_LEVEL                        (volatile uint32_t *)0xff870c14
+//Bit 31:13         reserved
+//Bit 12:8          ro_dpe_ibuf_level             //unsigned, RO, default = 0
+//Bit 7:5           reserved
+//Bit 4:0           ro_dae_obuf_level             //unsigned, RO, default = 0
+#define P_DPSS_DPE_IBUF_DIN0                       (volatile uint32_t *)0xff870c18
+//Bit 31:0          reg_dpe_ibuf_din_l            //unsigned, RW, default = 0
+#define P_DPSS_DPE_IBUF_DIN1                       (volatile uint32_t *)0xff870c1c
+//Bit 31:16         reserved
+//Bit 15:0          reg_dpe_ibuf_din_h            //unsigned, RW, default = 0
+#define P_DPSS_DAE_OBUF_DIN0                       (volatile uint32_t *)0xff870c20
+//Bit 31:0          ro_dae_obuf_din_l             //unsigned, RO, default = 0
+#define P_DPSS_DAE_OBUF_DIN1                       (volatile uint32_t *)0xff870c24
+//Bit 31:16         reserved
+//Bit 15:0          ro_dae_obuf_din_h             //unsigned, RO, default = 0
+#define P_DPSS_DPE_OBUF_DOUT0                      (volatile uint32_t *)0xff870c28
+//Bit 31:0          ro_dpe_obuf_dout_l           //unsigned, RO, default = 0
+#define P_DPSS_DPE_OBUF_DOUT1                      (volatile uint32_t *)0xff870c2c
+//Bit 31:16         reserved
+//Bit 15:0          ro_dpe_obuf_dout_h           //unsigned, RO, default = 0
+#define P_DPSS_DPE_BYP_SIZE                        (volatile uint32_t *)0xff870c30
+//Bit 31:16         reg_dpe_byp_vsize            //unsigned, RW, default = 5
+//Bit 15:0          reg_dpe_byp_hsize            //unsigned, RW, default = 320
+#define P_DPSS_DAE_BYP_SIZE                        (volatile uint32_t *)0xff870c34
+//Bit 31:16         reg_dae_byp_vsize            //unsigned, RW, default = 5
+//Bit 15:0          reg_dae_byp_hsize            //unsigned, RW, default = 320
+#define P_DPSS_DAE_FRM_ST_CTRL                     (volatile uint32_t *)0xff870c38
+//Bit 31:21         reserved
+//Bit 20            reg_dae_frm_start_sel       //unsigned, RW, default = 0
+//Bit 19:0          reg_dae_hold_num            //unsigned, RW, default = 128
+#define P_DPSS_DPE_FRM_ST_CTRL                     (volatile uint32_t *)0xff870c3c
+//Bit 31:21         reserved
+//Bit 20            reg_dpe_frm_start_sel       //unsigned, RW, default = 0
+//Bit 19:0          reg_dpe_hold_num            //unsigned, RW, default = 5
+#define P_DPSS_FBUF_FRM_ST_CTRL                    (volatile uint32_t *)0xff870c40
+//Bit 31:2          reserved
+//Bit 1             pls_dpe_frm_start             //unsigned,W1T, default=0
+//Bit 0             pls_dae_frm_start             //unsigned,W1T, default=0
+#define P_DPSS_FBUF_GCLK_CTRL                      (volatile uint32_t *)0xff870c48
+//Bit 31:4          reserved
+//Bit 3:2           reg_fbuf_ctrl_gclk_ctrl         //unsigned, RW, default = 0 clk gating ctrl signal
+//Bit 1:0           reg_src_buff_gclk_ctrl          //unsigned, RW, default = 0 clk gating ctrl signal
+#define P_DPSS_DV_ARB_MASK                         (volatile uint32_t *)0xff870c80
+//Bit 31:1          reserved
+//Bit 0             reg_dv_arb_mask                 // unsigned ,    RW, default = 1,1: mask di/frc arbition when dv open
 #define P_DPSS_FBUF_TOP_CTRL                       (volatile uint32_t *)0xff870f40
 //Bit 31:13         reserved
 //Bit 12            reg_dcg_ds_sel                  //unsigned, RW, default=0,0:read from dae 1:use org source
 //Bit 11:10         reserved
 //Bit 9:8           reg_dbg_info_ctrl               //unsigned, RW, default=0,0:ro show baddr 1:ro show dbg info 2/3:reserved
-//Bit 7:6           reserved
+//Bit 7             reserved
+//Bit 6             reg_dpe_bbd_only                //unsigned, RW, default=0
 //Bit 5:4           reg_size_align_mode             //unsigned, RW, default=0
-//Bit 3             reserved
+//Bit 3             reg_dpe_pps_en                  //unsigned, RW, default=0
 //Bit 2             reg_fbuf_enable                 //unsigned, RW, default=0
 //Bit 1             reg_auto_align_en               //unsigned, RW, default=0
 //Bit 0             reg_inp_padding_en              //unsigned, RW, default=0
@@ -35676,19 +37220,19 @@
 //Bit 5:4           reg_me_dsy_scale                //unsigned, RW, default=1,src data to dae pre/cur mixer data dsy_rat
 //Bit 3:2           reserved
 //Bit 1:0           reg_me_dsx_scale                //unsigned, RW, default=1,src data to dae pre/cur mixer data dsx_rat
-#define P_DPSS_FBUF_MV_DIV_MODE                    (volatile uint32_t *)0xff870c18
+#define P_DPSS_FBUF_MV_DIV_MODE                    (volatile uint32_t *)0xff870f58
 //Bit 31:16         reserved
 //Bit 15:14         reg_me_mvx_div_mode             // unsigned ,    RW, default = 2  0: MVx has 2bits decimal; 1: 3bits decimal; 2: 4bits decimal @ME resolution.
 //Bit 13:12         reg_me_mvy_div_mode             // unsigned ,    RW, default = 2  0: MVy has 2bits decimal; 1: 3bits decimal; 2: 4bits decimal @ME resolution.
 //Bit 11: 0         reserved
-#define P_DPSS_FBUF_MV_DIV_SECRT                   (volatile uint32_t *)0xff870c1c
+#define P_DPSS_FBUF_MV_DIV_SECRT                   (volatile uint32_t *)0xff870f5c
 //Bit 31:6          reserved
 //Bit 5             reg_vdi_isec_foc                // unsigned ,    RW, default = 0
 //Bit 4             reg_vdi_isec_foc_en             // unsigned ,    RW, default = 0
 //Bit 3:2           reserved
 //Bit 1             reg_vdi_idw_din_sec             // unsigned ,    RW, default = 1
 //Bit 0             reg_vdi_src_din_sec             // unsigned ,    RW, default = 1
-#define P_DPSS_FBUF_MV_DIV_LOSS                    (volatile uint32_t *)0xff870c20
+#define P_DPSS_FBUF_MV_DIV_LOSS                    (volatile uint32_t *)0xff870f60
 //Bit 31:12         reserved
 //Bit 11:10         reg_fnr_dout_odw_loss           // unsigned ,    RW, default = 0
 //Bit 9:8           reg_fnr_dout_src_loss           // unsigned ,    RW, default = 0
@@ -35696,27 +37240,30 @@
 //Bit 5:4           reg_vdi_dout_src_loss           // unsigned ,    RW, default = 0
 //Bit 3:2           reg_vdi_din_idw_loss            // unsigned ,    RW, default = 0
 //Bit 1:0           reg_vdi_din_src_loss            // unsigned ,    RW, default = 0
-#define P_DPSS_FBUF_OUT_RLS_MODE                   (volatile uint32_t *)0xff870c28
+#define P_DPSS_FBUF_OUT_RLS_MODE                   (volatile uint32_t *)0xff870f68
 //Bit 31:1          reserved
 //Bit 0             reg_obuf_free_mode              // unsigned ,    RW, default = 0
-#define P_DPSS_FBUF_CLR_STATUS                     (volatile uint32_t *)0xff870c2c
+#define P_DPSS_FBUF_CLR_STATUS                     (volatile uint32_t *)0xff870f6c
 //Bit 31:5          reserved
 //Bit 4             pls_clr_dae_ibuf_err            //unsigned,W1T, default=0,pls_clr_dae_obuf_err
 //Bit 3:1           reserved
 //Bit 0             pls_clr_dpe_obuf_err            //unsigned,W1T, default=0,pls_clr_dpe_obuf_err
-#define P_DPSS_FBUF_INP_SCALE                      (volatile uint32_t *)0xff870c30
+#define P_DPSS_FBUF_INP_SCALE                      (volatile uint32_t *)0xff870f70
 //Bit 31:6          reserved
 //Bit 5:4           reg_inp_dsy_scale                //unsigned, RW, default=1,src data to dae nxt input yuv data dsy_rat
 //Bit 3:2           reserved
 //Bit 1:0           reg_inp_dsx_scale                //unsigned, RW, default=1,src data to dae nxt input yuv data dsx_rat
-#define P_DPSS_FBUF_LOW_LATENCY_MODE               (volatile uint32_t *)0xff870c3c
+#define P_DPSS_FBUF_DPE_NUM_CTRL                   (volatile uint32_t *)0xff870f74
+//Bit 31:13         reserved
+//Bit 12:8          reg_dpe_dblk_num                // unsigned ,    RW, default = 5'h5
+//Bit 7:5           reserved
+//Bit 4:0           reg_dpe_wrbk_num                // unsigned ,    RW, default = 5'h5
+#define P_DPSS_FBUF_LOW_LATENCY_MODE               (volatile uint32_t *)0xff870f7c
 //Bit 31:1          reserved
 //Bit 0             reg_low_latency_mode             //unsigned, RW, default = 1
-#define P_DPSS_DV_ARB_MASK                         (volatile uint32_t *)0xff870c80
-//Bit 31:1          reserved
-//Bit 0             reg_dv_arb_mask                 // unsigned ,    RW, default = 1,1: mask di/frc arbition when dv open
 #define P_DPSS_FBUF_DAE_INIT                       (volatile uint32_t *)0xff870f80
-//Bit 31:24         reserved
+//Bit 31:28         reserved
+//Bit 27:24         reg_dae_mero_num                //unsigned, RW, default=8
 //Bit 23:21         reserved
 //Bit 20:16         reg_dae_mask_num                //unsigned, RW, default=0
 //Bit 15:13         reserved
@@ -35763,13 +37310,14 @@
 //Bit    8         ro_dpe_free_err                 //unsigned, RO, default=0  dpe free buffer overflow
 //Bit  7:5         reserved
 //Bit    4         ro_dae_ibuf_err                 //unsigned, RO, default=0  dae input  buffer overflow
-//Bit  3:1         reserved
-//Bit    0         ro_dpe_obuf_err                 //unsigned, RO, default=0  dpe output buffer overflow
+//Bit  3:0         reserved
 #define P_DPSS_FBUF_BUF_CNT                        (volatile uint32_t *)0xff870f9c
 //Bit 31:21         reserved
-//Bit 20:16         ro_dae_ibuf_cnt                 //unsigned, RO, default=5'h4
-//Bit 15:5          reserved
-//Bit 4:0           ro_dpe_obuf_level               //unsigned, RO, default=5'h0
+//Bit 20:16         ro_dae_ibuf_level              //unsigned, RO, default=5'h0
+//Bit 15:13         reserved
+//Bit 12:8          ro_dpe_obuf_free_level         //unsigned, RO, default=5'h0
+//Bit 7:5           reserved
+//Bit 4:0           ro_dpe_obuf_level              //unsigned, RO, default=5'h0
 #define P_DPSS_FBUF_DAE_FRM_IDX                    (volatile uint32_t *)0xff870fa0
 //Bit 31:0          ro_dae_frm_idx                  //unsigned, RO, default=32'h0
 #define P_DPSS_FBUF_DPE_FRM_IDX                    (volatile uint32_t *)0xff870fa4
@@ -35780,11 +37328,17 @@
 //Bit 15: 3         reserved
 //Bit  2: 0         ro_dpe_proc_st                  //unsigned, RO, default=3'h0    0:IDLE; 1:REQ; 2:INIT; 3:PROC; 4:IRDY; 5:ORDY
 #define P_DPSS_FBUF_IBUF_WRDY                      (volatile uint32_t *)0xff870fac
-//Bit 31:1         reserved
-//Bit 0 :0         ro_fbuf_ibuf_wrdy                //unsigned, RO, default=5'h0,ro_fbuf_ibuf_wrdy
-#define P_DPSS_FBUF_CTRL_IDLE                      (volatile uint32_t *)0xff870fb0
 //Bit 31:1          reserved
-//Bit 0             ro_fbuf_ctrl_idle               // unsigned ,   RO, default = 0  ro_fbuf_ctrl_idle
+//Bit 0 :0          ro_fbuf_ibuf_wrdy               //unsigned, RO, default=5'h0,ro_fbuf_ibuf_wrdy
+#define P_DPSS_FBUF_CTRL_IDLE                      (volatile uint32_t *)0xff870fb0
+//Bit 31:2          reserved
+//Bit 1:0           ro_fbuf_ctrl_idle               // unsigned ,   RO, default = 0  ro_fbuf_ctrl_idle
+#define P_DPSS_FBUF_DPE_RDMA_INFO                  (volatile uint32_t *)0xff870fb4
+//Bit 31:20         reserved
+//Bit 19:16         reg_dpe_rdma_wr_idx               //unsigned ,RW, default=4'h0
+//Bit 15:4          reserved
+//Bit 3 :0          reg_dpe_rdma_num                   //unsigned, RW, default=8
+//
 #define P_DPSS_FBUF_DAE_LOOP_IDX                   (volatile uint32_t *)0xff870fc0
 //Bit 31:24         reserved
 //Bit 23:20         ro_dae_cur0_rd_idx              //unsigned ,RO, default=4'h0
@@ -35794,7 +37348,7 @@
 //Bit  7: 4         ro_dae_info_wr_idx              //unsigned ,RO, default=4'h0
 //Bit  3: 0         ro_dae_info_rd_idx              //unsigned ,RO, default=4'h0
 #define P_DPSS_FBUF_DPE_LOOP_IDX                   (volatile uint32_t *)0xff870fc4
-//Bit 31:28         reserved
+//Bit 31:28         ro_dpe_dblk_wr_idx              //unsigned ,RO, default=4'h0
 //Bit 27:24         ro_dpe_cur0_rd_idx              //unsigned ,RO, default=4'h0
 //Bit 23:20         ro_dpe_pre1_rd_idx              //unsigned ,RO, default=4'h0
 //Bit 19:16         ro_dpe_pre2_rd_idx              //unsigned ,RO, default=4'h0
@@ -35821,12 +37375,610 @@
 #define P_DPSS_NR_VPP_LINK                         (volatile uint32_t *)0xff870ff4
 //Bit 31:1          reserved
 //Bit 0             reg_nr_vpp_link                //unsigned, RW, default=0
+#define P_DPSS_REG_NRDI_WRPT_FULL_NUM              (volatile uint32_t *)0xff870ff8
+//Bit 31:4          reserved
+//Bit 3 :0          reg_nrdi_wrpt_full_num         //unsigned, RW, default = 3
+#define P_DPSS_REG_DPE_LOSS_OUT_EN                 (volatile uint32_t *)0xff870ffc
+//Bit 31:1          reserved
+//Bit    0          reg_dpe_loss_out_en            //unsigned, RW, default = 0
 // synopsys translate_off
 // synopsys translate_on
 //
 // Closing file:  ./dpss_inc/./dpss_fbuf_ctrl_regs.h
 //
-//`include "./dpss_src1_buff_regs.h"           //8'h00-8'hff
+// -----------------------------------------------
+// REG_BASE:  DPSS_FNR_BUFF_APB_BASE = 0x84
+// -----------------------------------------------
+//
+// Reading file:  ./dpss_inc/./dpss_src0_buff_regs.h
+//
+// synopsys translate_off
+// synopsys translate_on
+#define P_DPSS_SRC0_MIX_PBUF_ADDR                  (volatile uint32_t *)0xff871000
+//Bit 31:0 reg_src0_mix_pbuf_addr          // unsigned ,  RW, default = 32'h4200000 mif_addr
+#define P_DPSS_SRC0_MIX_CBUF_ADDR                  (volatile uint32_t *)0xff871004
+//Bit 31:0 reg_src0_mix_cbuf_addr          // unsigned ,  RW, default = 32'h4280000 mif_addr
+#define P_DPSS_SRC0_ME_INFO_ADDR                   (volatile uint32_t *)0xff871008
+//Bit 31:0 reg_src0_me_info_addr           // unsigned ,  RW, default = 32'h7000000 reg_src0_me_info_addr,must be burst4 align
+#define P_DPSS_SRC0_ME_MTN_ADDR                    (volatile uint32_t *)0xff87100c
+//Bit 31:0 reg_src0_me_mtn_addr            // unsigned ,  RW, default = 32'h7040000 reg_src0_me_mtn_addr,must be burst4 align
+#define P_DPSS_SRC0_ME_ALP_ADDR                    (volatile uint32_t *)0xff871010
+//Bit 31:0 reg_src0_me_alp_addr            // unsigned ,  RW, default = 32'h7080000 reg_src0_me_alp_addr,must be burst4 align
+#define P_DPSS_SRC0_ME_TFBF_ADDR                   (volatile uint32_t *)0xff871014
+//Bit 31:0 reg_src0_me_tfbf_addr           // unsigned ,  RW, default = 32'h70C0000 reg_src0_me_tfbf_addr,must be burst4 align
+#define P_DPSS_SRC0_NRDI_MV_ADDR                   (volatile uint32_t *)0xff871018
+//Bit 31:0 reg_src0_nrdi_mv_addr           // unsigned ,  RW, default = 32'h7100000 reg_src0_nrdi_mv_addr,must be burst4 align
+#define P_DPSS_SRC0_DCG_HIST_ADDR                  (volatile uint32_t *)0xff87101c
+//Bit 31:0 reg_src0_dcg_hist_addr          // unsigned ,  RW, default = 32'h7140000 reg_src0_dcg_hist_addr
+#define P_DPSS_SRC0_DCG_YDS_ADDR                   (volatile uint32_t *)0xff871020
+//Bit 31:0 reg_src0_dcg_yds_addr           // unsigned ,  RW, default = 32'h7180000 reg_src0_dcg_yds_addr
+#define P_DPSS_SRC0_DCG_CDS_ADDR                   (volatile uint32_t *)0xff871024
+//Bit 31:0 reg_src0_dcg_cds_addr           // unsigned ,  RW, default = 32'h71C0000 reg_src0_dcg_cds_addr
+#define P_DPSS_SRC0_DV_PYMD_ADDR                   (volatile uint32_t *)0xff871028
+//Bit 31:0 reg_src0_dv_pymd_addr           // unsigned ,  RW, default = 32'h7140000 reg_src0_dv_pymd_addr,must be burst4 align
+#define P_DPSS_SRC0_DV_HIST_ADDR                   (volatile uint32_t *)0xff87102c
+//Bit 31:0 reg_src0_dv_hist_addr           // unsigned ,  RW, default = 32'h7180000 reg_src0_dv_hist_addr,must be burst4 align
+#define P_DPSS_SRC0_DV_INTP_ADDR                   (volatile uint32_t *)0xff871030
+//Bit 31:0 reg_src0_dv_intp_addr           // unsigned ,  RW, default = 32'h71C0000 reg_src0_dv_intp_addr,must be burst4 align
+#define P_DPSS_SRC0_NR_HDBLK_ADDR                  (volatile uint32_t *)0xff871034
+//Bit 31:0 reg_src0_nr_hdblk_addr          // unsigned ,  RW, default = 32'h9200000 reg_src0_nr_hdblk_addr
+#define P_DPSS_SRC0_NR_VDBLK_ADDR                  (volatile uint32_t *)0xff871038
+//Bit 31:0 reg_src0_nr_vdblk_addr          // unsigned ,  RW, default = 32'h9240000 reg_src0_nr_vdblk_addr
+#define P_DPSS_SRC0_NR_DMSQ_ADDR                   (volatile uint32_t *)0xff87103c
+//Bit 31:0 reg_src0_nr_dmsq_addr           // unsigned ,  RW, default = 32'h9280000 reg_src0_nr_dmsq_addr
+#define P_DPSS_SRC0_NRODW_MBUF_ADDR                (volatile uint32_t *)0xff871040
+//Bit 31:0 reg_src0_nrodw_mbuf_addr        // unsigned ,  RW, default = 32'hA2A0000 reg_src0_nrodw_mbuf_addr,must be burst4 align
+#define P_DPSS_SRC0_INP_YHEAD_ADDR                 (volatile uint32_t *)0xff871044
+//Bit 31:0 reg_src0_inp_yhead_addr         // unsigned ,  RW, default = 32'hA420000 reg_src0_inp_yhead_addr
+#define P_DPSS_SRC0_INP_CHEAD_ADDR                 (volatile uint32_t *)0xff871048
+//Bit 31:0 reg_src0_inp_chead_addr         // unsigned ,  RW, default = 32'hA460000 reg_src0_inp_chead_addr
+#define P_DPSS_SRC0_NROUT_YHEAD_ADDR               (volatile uint32_t *)0xff87104c
+//Bit 31:0 reg_src0_nrout_yhead_addr       // unsigned ,  RW, default = 32'hA4A0000 reg_src0_nrout_yhead_addr
+#define P_DPSS_SRC0_NROUT_CHEAD_ADDR               (volatile uint32_t *)0xff871050
+//Bit 31:0 reg_src0_nrout_chead_addr       // unsigned ,  RW, default = 32'hA4C0000 reg_src0_nrout_chead_addr
+#define P_DPSS_SRC0_DIOUT_YHEAD_ADDR               (volatile uint32_t *)0xff871054
+//Bit 31:0 reg_src0_diout_yhead_addr       // unsigned ,  RW, default = 32'hA4E0000 reg_src0_diout_yhead_addr
+#define P_DPSS_SRC0_DIOUT_CHEAD_ADDR               (volatile uint32_t *)0xff871058
+//Bit 31:0 reg_src0_diout_chead_addr       // unsigned ,  RW, default = 32'hA4E0000 reg_src0_diout_chead_addr
+#define P_DPSS_SRC0_NR_MERO_ADDR                   (volatile uint32_t *)0xff87105c
+//Bit 31:0 reg_src0_nr_mero_addr           // unsigned ,  RW, default = 32'hA900000 reg_src0_nr_mero_addr
+#define P_DPSS_SRC0_DPE_RDMA_ADDR                  (volatile uint32_t *)0xff871060
+//Bit 31:0 reg_src0_dpe_rdma_addr            // unsigned ,  RW, default = 32'hA920000 reg_src0_dpe_rdma_addr
+#define P_DPSS_SRC0_MIX_PBUF_STEP                  (volatile uint32_t *)0xff871080
+//Bit 31:0 reg_src0_mix_pbuf_step          // unsigned ,  RW, default = 32'h8000
+#define P_DPSS_SRC0_MIX_CBUF_STEP                  (volatile uint32_t *)0xff871084
+//Bit 31:0 reg_src0_mix_cbuf_step          // unsigned ,  RW, default = 32'h8000
+#define P_DPSS_SRC0_ME_INFO_STEP                   (volatile uint32_t *)0xff871088
+//Bit 31:0 reg_src0_me_info_step           // unsigned ,  RW, default = 32'h8000 reg_src0_me_info_step,must be burst4 align
+#define P_DPSS_SRC0_ME_MTN_STEP                    (volatile uint32_t *)0xff87108c
+//Bit 31:0 reg_src0_me_mtn_step            // unsigned ,  RW, default = 32'h8000 reg_src0_me_mtn_step,must be burst4 align
+#define P_DPSS_SRC0_ME_ALP_STEP                    (volatile uint32_t *)0xff871090
+//Bit 31:0 reg_src0_me_alp_step            // unsigned ,  RW, default = 32'h8000 reg_src0_me_alp_step,must be burst4 align
+#define P_DPSS_SRC0_ME_TFBF_STEP                   (volatile uint32_t *)0xff871094
+//Bit 31:0 reg_src0_me_tfbf_step           // unsigned ,  RW, default = 32'h8000 reg_src0_me_tfbf_step,must be burst4 align
+#define P_DPSS_SRC0_NRDI_MV_STEP                   (volatile uint32_t *)0xff871098
+//Bit 31:0 reg_src0_nrdi_mv_step           // unsigned ,  RW, default = 32'h8000 reg_src0_nrdi_mv_step,must be burst4 align
+#define P_DPSS_SRC0_DCG_HIST_STEP                  (volatile uint32_t *)0xff87109c
+//Bit 31:0 reg_src0_dcg_hist_step          // unsigned ,  RW, default = 32'h8000 reg_src0_dcg_hist_step
+#define P_DPSS_SRC0_DCG_YDS_STEP                   (volatile uint32_t *)0xff8710a0
+//Bit 31:0 reg_src0_dcg_yds_step           // unsigned ,  RW, default = 32'h8000 reg_src0_dcg_yds_step
+#define P_DPSS_SRC0_DCG_CDS_STEP                   (volatile uint32_t *)0xff8710a4
+//Bit 31:0 reg_src0_dcg_cds_step           // unsigned ,  RW, default = 32'h8000 reg_src0_dcg_cds_step
+#define P_DPSS_SRC0_DV_PYMD_STEP                   (volatile uint32_t *)0xff8710a8
+//Bit 31:0 reg_src0_dv_pymd_step           // unsigned ,  RW, default = 32'h8000 reg_src0_dv_pymd_step,must be burst4 align
+#define P_DPSS_SRC0_DV_HIST_STEP                   (volatile uint32_t *)0xff8710ac
+//Bit 31:0 reg_src0_dv_hist_step           // unsigned ,  RW, default = 32'h8000 reg_src0_dv_hist_step,must be burst4 align
+#define P_DPSS_SRC0_DV_INTP_STEP                   (volatile uint32_t *)0xff8710b0
+//Bit 31:0 reg_src0_dv_intp_step           // unsigned ,  RW, default = 32'h8000 reg_src0_dv_intp_step,must be burst4 align
+#define P_DPSS_SRC0_NR_HDBLK_STEP                  (volatile uint32_t *)0xff8710b4
+//Bit 31:0 reg_src0_nr_hdblk_step          // unsigned ,  RW, default = 32'h8000  reg_src0_nr_hdblk_step
+#define P_DPSS_SRC0_NR_VDBLK_STEP                  (volatile uint32_t *)0xff8710b8
+//Bit 31:0 reg_src0_nr_vdblk_step          // unsigned ,  RW, default = 32'h8000  reg_src0_nr_vdblk_step
+#define P_DPSS_SRC0_NR_DMSQ_STEP                   (volatile uint32_t *)0xff8710bc
+//Bit 31:0 reg_src0_nr_dmsq_step           // unsigned ,  RW, default = 32'h10000 reg_src0_nr_dmsq_step
+#define P_DPSS_SRC0_NRODW_MBUF_STEP                (volatile uint32_t *)0xff8710c0
+//Bit 31:0 reg_src0_nrodw_mbuf_step        // unsigned ,  RW, default = 32'h8000 reg_src0_nrodw_mbuf_step
+#define P_DPSS_SRC0_INP_YHEAD_STEP                 (volatile uint32_t *)0xff8710c4
+//Bit 31:0 reg_src0_inp_yhead_step         // unsigned ,  RW, default = 32'h4000 reg_src0_inp_yhead_step
+#define P_DPSS_SRC0_INP_CHEAD_STEP                 (volatile uint32_t *)0xff8710c8
+//Bit 31:0 reg_src0_inp_chead_step         // unsigned ,  RW, default = 32'h4000 reg_src0_inp_chead_step
+#define P_DPSS_SRC0_NROUT_YHEAD_STEP               (volatile uint32_t *)0xff8710cc
+//Bit 31:0 reg_src0_nrout_yhead_step       // unsigned ,  RW, default = 32'h4000 reg_src0_nrout_yhead_step
+#define P_DPSS_SRC0_NROUT_CHEAD_STEP               (volatile uint32_t *)0xff8710d0
+//Bit 31:0 reg_src0_nrout_chead_step       // unsigned ,  RW, default = 32'h4000 reg_src0_nrout_chead_step
+#define P_DPSS_SRC0_DIOUT_YHEAD_STEP               (volatile uint32_t *)0xff8710d4
+//Bit 31:0 reg_src0_diout_yhead_step       // unsigned ,  RW, default = 32'h4000 reg_src0_diout_yhead_step
+#define P_DPSS_SRC0_DIOUT_CHEAD_STEP               (volatile uint32_t *)0xff8710d8
+//Bit 31:0 reg_src0_diout_chead_step       // unsigned ,  RW, default = 32'h4000 reg_src0_diout_chead_step
+#define P_DPSS_SRC0_MERO_STEP                      (volatile uint32_t *)0xff8710dc
+//Bit 31:0 reg_src0_mero_step              // unsigned ,  RW, default = 32'h1000 reg_src0_mero_step
+#define P_DPSS_SRC0_DPE_RDMA_STEP                  (volatile uint32_t *)0xff8710e0
+//Bit 31:0 reg_src0_dpe_rdma_step            // unsigned ,  RW, default = 32'h500  reg_src0_dpe_rdma_step
+#define P_DPSS_SRC0_FBUF_YADDR0                    (volatile uint32_t *)0xff871180
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_yaddr0          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_YADDR1                    (volatile uint32_t *)0xff871184
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_yaddr1          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_YADDR2                    (volatile uint32_t *)0xff871188
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_yaddr2          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_YADDR3                    (volatile uint32_t *)0xff87118c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_yaddr3          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_YADDR4                    (volatile uint32_t *)0xff871190
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_yaddr4          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_YADDR5                    (volatile uint32_t *)0xff871194
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_yaddr5          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_YADDR6                    (volatile uint32_t *)0xff871198
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_yaddr6          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_YADDR7                    (volatile uint32_t *)0xff87119c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_yaddr7          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_YADDR8                    (volatile uint32_t *)0xff8711a0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_yaddr8          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_YADDR9                    (volatile uint32_t *)0xff8711a4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_yaddr9          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_YADDR10                   (volatile uint32_t *)0xff8711a8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_yaddr10         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_YADDR11                   (volatile uint32_t *)0xff8711ac
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_yaddr11         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_YADDR12                   (volatile uint32_t *)0xff8711b0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_yaddr12         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_YADDR13                   (volatile uint32_t *)0xff8711b4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_yaddr13         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_YADDR14                   (volatile uint32_t *)0xff8711b8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_yaddr14         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_YADDR15                   (volatile uint32_t *)0xff8711bc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_yaddr15         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_CADDR0                    (volatile uint32_t *)0xff8711c0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_caddr0          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_CADDR1                    (volatile uint32_t *)0xff8711c4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_caddr1          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_CADDR2                    (volatile uint32_t *)0xff8711c8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_caddr2          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_CADDR3                    (volatile uint32_t *)0xff8711cc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_caddr3          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_CADDR4                    (volatile uint32_t *)0xff8711d0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_caddr4          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_CADDR5                    (volatile uint32_t *)0xff8711d4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_caddr5          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_CADDR6                    (volatile uint32_t *)0xff8711d8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_caddr6          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_CADDR7                    (volatile uint32_t *)0xff8711dc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_caddr7          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_CADDR8                    (volatile uint32_t *)0xff8711e0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_caddr8          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_CADDR9                    (volatile uint32_t *)0xff8711e4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_caddr9          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_CADDR10                   (volatile uint32_t *)0xff8711e8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_caddr10         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_CADDR11                   (volatile uint32_t *)0xff8711ec
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_caddr11         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_CADDR12                   (volatile uint32_t *)0xff8711f0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_caddr12         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_CADDR13                   (volatile uint32_t *)0xff8711f4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_caddr13         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_CADDR14                   (volatile uint32_t *)0xff8711f8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_caddr14         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_FBUF_CADDR15                   (volatile uint32_t *)0xff8711fc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_fbuf_caddr15         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC0_DWBUF_YADDR0                   (volatile uint32_t *)0xff871200
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_yaddr0          // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC0_DWBUF_YADDR1                   (volatile uint32_t *)0xff871204
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_yaddr1          // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC0_DWBUF_YADDR2                   (volatile uint32_t *)0xff871208
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_yaddr2          // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC0_DWBUF_YADDR3                   (volatile uint32_t *)0xff87120c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_yaddr3          // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC0_DWBUF_YADDR4                   (volatile uint32_t *)0xff871210
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_yaddr4          // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC0_DWBUF_YADDR5                   (volatile uint32_t *)0xff871214
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_yaddr5          // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC0_DWBUF_YADDR6                   (volatile uint32_t *)0xff871218
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_yaddr6          // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC0_DWBUF_YADDR7                   (volatile uint32_t *)0xff87121c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_yaddr7          // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC0_DWBUF_YADDR8                   (volatile uint32_t *)0xff871220
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_yaddr8          // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC0_DWBUF_YADDR9                   (volatile uint32_t *)0xff871224
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_yaddr9          // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC0_DWBUF_YADDR10                  (volatile uint32_t *)0xff871228
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_yaddr10         // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC0_DWBUF_YADDR11                  (volatile uint32_t *)0xff87122c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_yaddr11         // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC0_DWBUF_YADDR12                  (volatile uint32_t *)0xff871230
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_yaddr12         // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC0_DWBUF_YADDR13                  (volatile uint32_t *)0xff871234
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_yaddr13         // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC0_DWBUF_YADDR14                  (volatile uint32_t *)0xff871238
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_yaddr14         // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC0_DWBUF_YADDR15                  (volatile uint32_t *)0xff87123c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_yaddr15         // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC0_DWBUF_CADDR0                   (volatile uint32_t *)0xff871240
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_caddr0          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DWBUF_CADDR1                   (volatile uint32_t *)0xff871244
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_caddr1          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DWBUF_CADDR2                   (volatile uint32_t *)0xff871248
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_caddr2          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DWBUF_CADDR3                   (volatile uint32_t *)0xff87124c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_caddr3          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DWBUF_CADDR4                   (volatile uint32_t *)0xff871250
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_caddr4          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DWBUF_CADDR5                   (volatile uint32_t *)0xff871254
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_caddr5          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DWBUF_CADDR6                   (volatile uint32_t *)0xff871258
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_caddr6          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DWBUF_CADDR7                   (volatile uint32_t *)0xff87125c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_caddr7          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DWBUF_CADDR8                   (volatile uint32_t *)0xff871260
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_caddr8          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DWBUF_CADDR9                   (volatile uint32_t *)0xff871264
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_caddr9          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DWBUF_CADDR10                  (volatile uint32_t *)0xff871268
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_caddr10         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DWBUF_CADDR11                  (volatile uint32_t *)0xff87126c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_caddr11         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DWBUF_CADDR12                  (volatile uint32_t *)0xff871270
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_caddr12         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DWBUF_CADDR13                  (volatile uint32_t *)0xff871274
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_caddr13         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DWBUF_CADDR14                  (volatile uint32_t *)0xff871278
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_caddr14         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DWBUF_CADDR15                  (volatile uint32_t *)0xff87127c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dwbuf_caddr15         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_YADDR0                (volatile uint32_t *)0xff871280
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_yaddr0          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_YADDR1                (volatile uint32_t *)0xff871284
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_yaddr1          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_YADDR2                (volatile uint32_t *)0xff871288
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_yaddr2          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_YADDR3                (volatile uint32_t *)0xff87128c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_yaddr3          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_YADDR4                (volatile uint32_t *)0xff871290
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_yaddr4          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_YADDR5                (volatile uint32_t *)0xff871294
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_yaddr5          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_YADDR6                (volatile uint32_t *)0xff871298
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_yaddr6          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_YADDR7                (volatile uint32_t *)0xff87129c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_yaddr7          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_YADDR8                (volatile uint32_t *)0xff8712a0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_yaddr8          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_YADDR9                (volatile uint32_t *)0xff8712a4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_yaddr9          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_YADDR10               (volatile uint32_t *)0xff8712a8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_yaddr10         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_YADDR11               (volatile uint32_t *)0xff8712ac
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_yaddr11         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_YADDR12               (volatile uint32_t *)0xff8712b0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_yaddr12         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_YADDR13               (volatile uint32_t *)0xff8712b4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_yaddr13         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_YADDR14               (volatile uint32_t *)0xff8712b8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_yaddr14         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_YADDR15               (volatile uint32_t *)0xff8712bc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_yaddr15         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_YADDR0                (volatile uint32_t *)0xff8712c0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_yaddr0         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_YADDR1                (volatile uint32_t *)0xff8712c4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_yaddr1         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_YADDR2                (volatile uint32_t *)0xff8712c8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_yaddr2         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_YADDR3                (volatile uint32_t *)0xff8712cc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_yaddr3         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_YADDR4                (volatile uint32_t *)0xff8712d0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_yaddr4         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_YADDR5                (volatile uint32_t *)0xff8712d4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_yaddr5         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_YADDR6                (volatile uint32_t *)0xff8712d8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_yaddr6         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_YADDR7                (volatile uint32_t *)0xff8712dc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_yaddr7         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_YADDR8                (volatile uint32_t *)0xff8712e0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_yaddr8         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_YADDR9                (volatile uint32_t *)0xff8712e4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_yaddr9         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_YADDR10               (volatile uint32_t *)0xff8712e8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_yaddr10        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_YADDR11               (volatile uint32_t *)0xff8712ec
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_yaddr11        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_YADDR12               (volatile uint32_t *)0xff8712f0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_yaddr12        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_YADDR13               (volatile uint32_t *)0xff8712f4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_yaddr13        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_YADDR14               (volatile uint32_t *)0xff8712f8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_yaddr14        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_YADDR15               (volatile uint32_t *)0xff8712fc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_yaddr15        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_CADDR0                (volatile uint32_t *)0xff871300
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_caddr0        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_CADDR1                (volatile uint32_t *)0xff871304
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_caddr1        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_CADDR2                (volatile uint32_t *)0xff871308
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_caddr2        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_CADDR3                (volatile uint32_t *)0xff87130c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_caddr3        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_CADDR4                (volatile uint32_t *)0xff871310
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_caddr4        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_CADDR5                (volatile uint32_t *)0xff871314
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_caddr5        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_CADDR6                (volatile uint32_t *)0xff871318
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_caddr6        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_CADDR7                (volatile uint32_t *)0xff87131c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_caddr7        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_CADDR8                (volatile uint32_t *)0xff871320
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_caddr8        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_CADDR9                (volatile uint32_t *)0xff871324
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_caddr9        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_CADDR10               (volatile uint32_t *)0xff871328
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_caddr10       // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_CADDR11               (volatile uint32_t *)0xff87132c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_caddr11       // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_CADDR12               (volatile uint32_t *)0xff871330
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_caddr12       // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_CADDR13               (volatile uint32_t *)0xff871334
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_caddr13       // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_CADDR14               (volatile uint32_t *)0xff871338
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_caddr14       // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_NRO_FBUF_CADDR15               (volatile uint32_t *)0xff87133c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_nro_fbuf_caddr15       // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_CADDR0                (volatile uint32_t *)0xff871340
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_caddr0        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_CADDR1                (volatile uint32_t *)0xff871344
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_caddr1        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_CADDR2                (volatile uint32_t *)0xff871348
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_caddr2        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_CADDR3                (volatile uint32_t *)0xff87134c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_caddr3        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_CADDR4                (volatile uint32_t *)0xff871350
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_caddr4        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_CADDR5                (volatile uint32_t *)0xff871354
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_caddr5        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_CADDR6                (volatile uint32_t *)0xff871358
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_caddr6        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_CADDR7                (volatile uint32_t *)0xff87135c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_caddr7        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_CADDR8                (volatile uint32_t *)0xff871360
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_caddr8        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_CADDR9                (volatile uint32_t *)0xff871364
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_caddr9        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_CADDR10               (volatile uint32_t *)0xff871368
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_caddr10       // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_CADDR11               (volatile uint32_t *)0xff87136c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_caddr11       // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_CADDR12               (volatile uint32_t *)0xff871370
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_caddr12       // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_CADDR13               (volatile uint32_t *)0xff871374
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_caddr13       // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_CADDR14               (volatile uint32_t *)0xff871378
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_caddr14       // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DIO_FBUF_CADDR15               (volatile uint32_t *)0xff87137c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dio_fbuf_caddr15       // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_YADDR0              (volatile uint32_t *)0xff871380
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_yaddr0     // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_YADDR1              (volatile uint32_t *)0xff871384
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_yaddr1     // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_YADDR2              (volatile uint32_t *)0xff871388
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_yaddr2     // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_YADDR3              (volatile uint32_t *)0xff87138c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_yaddr3     // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_YADDR4              (volatile uint32_t *)0xff871390
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_yaddr4     // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_YADDR5              (volatile uint32_t *)0xff871394
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_yaddr5     // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_YADDR6              (volatile uint32_t *)0xff871398
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_yaddr6     // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_YADDR7              (volatile uint32_t *)0xff87139c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_yaddr7     // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_YADDR8              (volatile uint32_t *)0xff8713a0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_yaddr8     // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_YADDR9              (volatile uint32_t *)0xff8713a4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_yaddr9     // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_YADDR10             (volatile uint32_t *)0xff8713a8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_yaddr10    // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_YADDR11             (volatile uint32_t *)0xff8713ac
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_yaddr11    // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_YADDR12             (volatile uint32_t *)0xff8713b0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_yaddr12    // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_YADDR13             (volatile uint32_t *)0xff8713b4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_yaddr13    // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_YADDR14             (volatile uint32_t *)0xff8713b8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_yaddr14    // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_YADDR15             (volatile uint32_t *)0xff8713bc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_yaddr15    // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_CADDR0              (volatile uint32_t *)0xff8713c0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_caddr0          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_CADDR1              (volatile uint32_t *)0xff8713c4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_caddr1          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_CADDR2              (volatile uint32_t *)0xff8713c8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_caddr2          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_CADDR3              (volatile uint32_t *)0xff8713cc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_caddr3          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_CADDR4              (volatile uint32_t *)0xff8713d0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_caddr4          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_CADDR5              (volatile uint32_t *)0xff8713d4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_caddr5          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_CADDR6              (volatile uint32_t *)0xff8713d8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_caddr6          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_CADDR7              (volatile uint32_t *)0xff8713dc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_caddr7          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_CADDR8              (volatile uint32_t *)0xff8713e0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_caddr8          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_CADDR9              (volatile uint32_t *)0xff8713e4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_caddr9          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_CADDR10             (volatile uint32_t *)0xff8713e8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_caddr10         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_CADDR11             (volatile uint32_t *)0xff8713ec
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_caddr11         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_CADDR12             (volatile uint32_t *)0xff8713f0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_caddr12         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_CADDR13             (volatile uint32_t *)0xff8713f4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_caddr13         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_CADDR14             (volatile uint32_t *)0xff8713f8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_caddr14         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC0_DPEO_DWBUF_CADDR15             (volatile uint32_t *)0xff8713fc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src0_dpeo_dwbuf_caddr15         // unsigned ,  RW, default = 27'h0000000 mif_addr
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./dpss_inc/./dpss_src0_buff_regs.h
+//
 // -----------------------------------------------
 // REG_BASE:  DPSS_VDI_TOP_APB_BASE = 0x86
 // -----------------------------------------------
@@ -35839,142 +37991,578 @@
 //
 // synopsys translate_off
 // synopsys translate_on
-#define P_DPSS_SRC1_IDW_YBUF_ADDR                  (volatile uint32_t *)0xff871c00
-//Bit 31:0 reg_src1_idw_ybuf_addr             // unsigned ,  RW, default = 32'hC000000 mif_addr
-#define P_DPSS_SRC1_IDW_CBUF_ADDR                  (volatile uint32_t *)0xff871c04
-//Bit 31:0 reg_src1_idw_cbuf_addr             // unsigned ,  RW, default = 32'hC100000 mif_addr
-#define P_DPSS_SRC1_ME_INFO_ADDR                   (volatile uint32_t *)0xff871cc0
+#define P_DPSS_SRC1_ME_INFO_ADDR                   (volatile uint32_t *)0xff871c00
 //Bit 31:0 reg_src1_me_info_addr              // unsigned ,  RW, default = 32'hC280000 reg_src1_me_info_addr,must be burst4 align
-#define P_DPSS_SRC1_ME_MTN_ADDR                    (volatile uint32_t *)0xff871cc4
+#define P_DPSS_SRC1_ME_MTN_ADDR                    (volatile uint32_t *)0xff871c04
 //Bit 31:0 reg_src1_me_mtn_addr               // unsigned ,  RW, default = 32'hC2C0000 reg_src1_me_mtn_addr,must be burst4 align
-#define P_DPSS_SRC1_ME_ALP_ADDR                    (volatile uint32_t *)0xff871cc8
+#define P_DPSS_SRC1_ME_ALP_ADDR                    (volatile uint32_t *)0xff871c08
 //Bit 31:0 reg_src1_me_alp_addr               // unsigned ,  RW, default = 32'hC300000 reg_src1_me_alp_addr,must be burst4 align
-#define P_DPSS_SRC1_ME_TFBF_ADDR                   (volatile uint32_t *)0xff871ccc
+#define P_DPSS_SRC1_ME_TFBF_ADDR                   (volatile uint32_t *)0xff871c0c
 //Bit 31:0 reg_src1_me_tfbf_addr              // unsigned ,  RW, default = 32'hC340000 reg_src1_me_tfbf_addr,must be burst4 align
-#define P_DPSS_SRC1_NRDI_MV_ADDR                   (volatile uint32_t *)0xff871cd0
+#define P_DPSS_SRC1_NRDI_MV_ADDR                   (volatile uint32_t *)0xff871c10
 //Bit 31:0 reg_src1_nrdi_mv_addr              // unsigned ,  RW, default = 32'hC380000 reg_src1_nrdi_mv_addr,must be burst4 align
-#define P_DPSS_SRC1_DCG_HIST_ADDR                  (volatile uint32_t *)0xff871d00
+#define P_DPSS_SRC1_DCG_HIST_ADDR                  (volatile uint32_t *)0xff871c14
 //Bit 31:0 reg_src1_dcg_hist_addr             // unsigned ,  RW, default = 32'hC3C0000 reg_src1_dcg_hist_addr
-#define P_DPSS_SRC1_DCG_YDS_ADDR                   (volatile uint32_t *)0xff871d04
+#define P_DPSS_SRC1_DCG_YDS_ADDR                   (volatile uint32_t *)0xff871c18
 //Bit 31:0 reg_src1_dcg_yds_addr              // unsigned ,  RW, default = 32'hC400000 reg_src1_dcg_yds_addr
-#define P_DPSS_SRC1_DCG_CDS_ADDR                   (volatile uint32_t *)0xff871d08
+#define P_DPSS_SRC1_DCG_CDS_ADDR                   (volatile uint32_t *)0xff871c1c
 //Bit 31:0 reg_src1_dcg_cds_addr              // unsigned ,  RW, default = 32'hC440000 reg_src1_dcg_cds_addr
-#define P_DPSS_SRC1_DV_PYMD_ADDR                   (volatile uint32_t *)0xff871d20
+#define P_DPSS_SRC1_DV_PYMD_ADDR                   (volatile uint32_t *)0xff871c20
 //Bit 31:0 reg_src1_dv_pymd_addr              // unsigned ,  RW, default = 32'hC480000 reg_src1_dv_pymd_addr,must be burst4 align
-#define P_DPSS_SRC1_DV_HIST_ADDR                   (volatile uint32_t *)0xff871d24
+#define P_DPSS_SRC1_DV_HIST_ADDR                   (volatile uint32_t *)0xff871c24
 //Bit 31:0 reg_src1_dv_hist_addr              // unsigned ,  RW, default = 32'hC4C0000 reg_src1_dv_hist_addr,must be burst4 align
-#define P_DPSS_SRC1_DV_INTP_ADDR                   (volatile uint32_t *)0xff871d28
+#define P_DPSS_SRC1_DV_INTP_ADDR                   (volatile uint32_t *)0xff871c28
 //Bit 31:0 reg_src1_dv_intp_addr              // unsigned ,  RW, default = 32'hC500000 reg_src1_dv_intp_addr,must be burst4 align
-#define P_DPSS_SRC1_INP_YBUF_ADDR                  (volatile uint32_t *)0xff871d40
-//Bit 31:0 reg_src1_inp_ybuf_addr             // unsigned ,  RW, default = 32'hC540000 mif_addr
-#define P_DPSS_SRC1_INP_CBUF_ADDR                  (volatile uint32_t *)0xff871d44
-//Bit 31:0 reg_src1_inp_cbuf_addr             // unsigned ,  RW, default = 32'hC740000 mif_addr
-#define P_DPSS_SRC1_NR_DMSQ_ADDR                   (volatile uint32_t *)0xff871d50
+#define P_DPSS_SRC1_NR_DMSQ_ADDR                   (volatile uint32_t *)0xff871c2c
 //Bit 31:0 reg_src1_nr_dmsq_addr              // unsigned ,  RW, default = 32'hC940000 reg_src1_nr_dmsq_addr
-#define P_DPSS_SRC1_NR_HDBLK_ADDR                  (volatile uint32_t *)0xff871d54
+#define P_DPSS_SRC1_NR_HDBLK_ADDR                  (volatile uint32_t *)0xff871c30
 //Bit 31:0 reg_src1_nr_hdblk_addr             // unsigned ,  RW, default = 32'hC980000 reg_src1_nr_hdblk_addr
-#define P_DPSS_SRC1_NR_VDBLK_ADDR                  (volatile uint32_t *)0xff871d58
+#define P_DPSS_SRC1_NR_VDBLK_ADDR                  (volatile uint32_t *)0xff871c34
 //Bit 31:0 reg_src1_nr_vdblk_addr             // unsigned ,  RW, default = 32'hC990000 reg_src1_nr_vdblk_addr
-#define P_DPSS_SRC1_NROUT_YBUF_ADDR                (volatile uint32_t *)0xff871d5c
-//Bit 31:0 reg_src1_nrout_ybuf_addr           // unsigned ,  RW, default = 32'hC9A0000 reg_src1_nrout_ybuf_addr
-#define P_DPSS_SRC1_NROUT_CBUF_ADDR                (volatile uint32_t *)0xff871d60
-//Bit 31:0 reg_src1_nrout_cbuf_addr           // unsigned ,  RW, default = 32'hCBA0000 reg_src1_nrout_cbuf_addr
-#define P_DPSS_SRC1_NRODW_MBUF_ADDR                (volatile uint32_t *)0xff871d64
+#define P_DPSS_SRC1_NRODW_MBUF_ADDR                (volatile uint32_t *)0xff871c38
 //Bit 31:0 reg_src1_nrodw_mbuf_addr           // unsigned ,  RW, default = 32'hCDA0000 reg_src1_nrodw_mbuf_addr
-#define P_DPSS_SRC1_NRODW_YBUF_ADDR                (volatile uint32_t *)0xff871d68
-//Bit 31:0 reg_src1_nrodw_ybuf_addr           // unsigned ,  RW, default = 32'hCFA0000 reg_src1_nrodw_ybuf_addr
-#define P_DPSS_SRC1_NRODW_CBUF_ADDR                (volatile uint32_t *)0xff871d6c
-//Bit 31:0 reg_src1_nrodw_cbuf_addr           // unsigned ,  RW, default = 32'hD1A0000 reg_src1_nrodw_cbuf_addr
-#define P_DPSS_SRC1_DIOUT_YBUF_ADDR                (volatile uint32_t *)0xff871d70
-//Bit 31:0 reg_src1_diout_ybuf_addr           // unsigned ,  RW, default = 32'hD1A0000 reg_src1_diout_ybuf_addr
-#define P_DPSS_SRC1_DIOUT_CBUF_ADDR                (volatile uint32_t *)0xff871d74
-//Bit 31:0 reg_src1_diout_cbuf_addr           // unsigned ,  RW, default = 32'hD5A0000 reg_src1_diout_cbuf_addr
-#define P_DPSS_SRC1_DIODW_YBUF_ADDR                (volatile uint32_t *)0xff871d78
-//Bit 31:0 reg_src1_diodw_ybuf_addr           // unsigned ,  RW, default = 32'hD9A0000 reg_src1_diodw_ybuf_addr
-#define P_DPSS_SRC1_DIODW_CBUF_ADDR                (volatile uint32_t *)0xff871d7c
-//Bit 31:0 reg_src1_diodw_cbuf_addr           // unsigned ,  RW, default = 32'hDDA0000 reg_src1_diodw_cbuf_addr
-#define P_DPSS_SRC1_INP_YHEAD_ADDR                 (volatile uint32_t *)0xff871d80
+#define P_DPSS_SRC1_INP_YHEAD_ADDR                 (volatile uint32_t *)0xff871c3c
 //Bit 31:0 reg_src1_inp_yhead_addr            // unsigned ,  RW, default = 32'hE1A0000 reg_src1_inp_yhead_addr
-#define P_DPSS_SRC1_INP_CHEAD_ADDR                 (volatile uint32_t *)0xff871d84
+#define P_DPSS_SRC1_INP_CHEAD_ADDR                 (volatile uint32_t *)0xff871c40
 //Bit 31:0 reg_src1_inp_chead_addr            // unsigned ,  RW, default = 32'hE1E0000 reg_src1_inp_chead_addr
-#define P_DPSS_SRC1_NROUT_YHEAD_ADDR               (volatile uint32_t *)0xff871d88
+#define P_DPSS_SRC1_NROUT_YHEAD_ADDR               (volatile uint32_t *)0xff871c44
 //Bit 31:0 reg_src1_nrout_yhead_addr          // unsigned ,  RW, default = 32'hE220000 reg_src1_nrout_yhead_addr
-#define P_DPSS_SRC1_NROUT_CHEAD_ADDR               (volatile uint32_t *)0xff871d8c
+#define P_DPSS_SRC1_NROUT_CHEAD_ADDR               (volatile uint32_t *)0xff871c48
 //Bit 31:0 reg_src1_nrout_chead_addr          // unsigned ,  RW, default = 32'hE260000 reg_src1_nrout_chead_addr
-#define P_DPSS_SRC1_DIOUT_YHEAD_ADDR               (volatile uint32_t *)0xff871d90
+#define P_DPSS_SRC1_DIOUT_YHEAD_ADDR               (volatile uint32_t *)0xff871c4c
 //Bit 31:0 reg_src1_diout_yhead_addr          // unsigned ,  RW, default = 32'hE2A0000 reg_src1_diout_yhead_addr
-#define P_DPSS_SRC1_DIOUT_CHEAD_ADDR               (volatile uint32_t *)0xff871d94
+#define P_DPSS_SRC1_DIOUT_CHEAD_ADDR               (volatile uint32_t *)0xff871c50
 //Bit 31:0 reg_src1_diout_chead_addr          // unsigned ,  RW, default = 32'hE2E0000 reg_src1_diout_chead_addr
-#define P_DPSS_SRC1_DI_MERO_ADDR                   (volatile uint32_t *)0xff871d98
+#define P_DPSS_SRC1_DI_MERO_ADDR                   (volatile uint32_t *)0xff871c54
 //Bit 31:0 reg_src1_di_mero_addr              // unsigned ,  RW, default = 32'hE320000 reg_src1_di_mero_addr
-#define P_DPSS_SRC1_IDW_YBUF_STEP                  (volatile uint32_t *)0xff871e00
-//Bit 31:0 reg_src1_idw_ybuf_step             // unsigned ,  RW, default = 32'h10000
-#define P_DPSS_SRC1_IDW_CBUF_STEP                  (volatile uint32_t *)0xff871e04
-//Bit 31:0 reg_src1_idw_cbuf_step             // unsigned ,  RW, default = 32'h10000
-#define P_DPSS_SRC1_ME_INFO_STEP                   (volatile uint32_t *)0xff871ec0
+#define P_DPSS_SRC1_DPE_RDMA_ADDR                  (volatile uint32_t *)0xff871c58
+//Bit 31:0 reg_src1_dpe_rdma_addr               // unsigned ,  RW, default = 32'hE380000 reg_src1_dpe_rdma_addr
+#define P_DPSS_SRC1_ME_INFO_STEP                   (volatile uint32_t *)0xff871c80
 //Bit 31:0 reg_src1_me_info_step              // unsigned ,  RW, default = 32'h8000 reg_src1_me_info_step,must be burst4 align
-#define P_DPSS_SRC1_ME_MTN_STEP                    (volatile uint32_t *)0xff871ec4
+#define P_DPSS_SRC1_ME_MTN_STEP                    (volatile uint32_t *)0xff871c84
 //Bit 31:0 reg_src1_me_mtn_step               // unsigned ,  RW, default = 32'h8000 reg_src1_me_mtn_step,must be burst4 align
-#define P_DPSS_SRC1_ME_ALP_STEP                    (volatile uint32_t *)0xff871ec8
+#define P_DPSS_SRC1_ME_ALP_STEP                    (volatile uint32_t *)0xff871c88
 //Bit 31:0 reg_src1_me_alp_step               // unsigned ,  RW, default = 32'h8000 reg_src1_me_alp_step,must be burst4 align
-#define P_DPSS_SRC1_ME_TFBF_STEP                   (volatile uint32_t *)0xff871ecc
+#define P_DPSS_SRC1_ME_TFBF_STEP                   (volatile uint32_t *)0xff871c8c
 //Bit 31:0 reg_src1_me_tfbf_step              // unsigned ,  RW, default = 32'h8000 reg_src1_me_tfbf_step,must be burst4 align
-#define P_DPSS_SRC1_NRDI_MV_STEP                   (volatile uint32_t *)0xff871ed0
+#define P_DPSS_SRC1_NRDI_MV_STEP                   (volatile uint32_t *)0xff871c90
 //Bit 31:0 reg_src1_nrdi_mv_step              // unsigned ,  RW, default = 32'h8000 reg_src1_nrdi_mv_step,must be burst4 align
-#define P_DPSS_SRC1_DCG_HIST_STEP                  (volatile uint32_t *)0xff871f00
+#define P_DPSS_SRC1_DCG_HIST_STEP                  (volatile uint32_t *)0xff871c94
 //Bit 31:0 reg_src1_dcg_hist_step             // unsigned ,  RW, default = 32'h8000 reg_src1_dcg_hist_step
-#define P_DPSS_SRC1_DCG_YDS_STEP                   (volatile uint32_t *)0xff871f04
+#define P_DPSS_SRC1_DCG_YDS_STEP                   (volatile uint32_t *)0xff871c98
 //Bit 31:0 reg_src1_dcg_yds_step              // unsigned ,  RW, default = 32'h8000 reg_src1_dcg_yds_step
-#define P_DPSS_SRC1_DCG_CDS_STEP                   (volatile uint32_t *)0xff871f08
+#define P_DPSS_SRC1_DCG_CDS_STEP                   (volatile uint32_t *)0xff871c9c
 //Bit 31:0 reg_src1_dcg_cds_step              // unsigned ,  RW, default = 32'h8000 reg_src1_dcg_cds_step
-#define P_DPSS_SRC1_DV_PYMD_STEP                   (volatile uint32_t *)0xff871f20
+#define P_DPSS_SRC1_DV_PYMD_STEP                   (volatile uint32_t *)0xff871ca0
 //Bit 31:0 reg_src1_dv_pymd_step              // unsigned ,  RW, default = 32'h8000 reg_src1_dv_pymd_step,must be burst4 align
-#define P_DPSS_SRC1_DV_HIST_STEP                   (volatile uint32_t *)0xff871f24
+#define P_DPSS_SRC1_DV_HIST_STEP                   (volatile uint32_t *)0xff871ca4
 //Bit 31:0 reg_src1_dv_hist_step              // unsigned ,  RW, default = 32'h8000 reg_src1_dv_hist_step,must be burst4 align
-#define P_DPSS_SRC1_DV_INTP_STEP                   (volatile uint32_t *)0xff871f28
+#define P_DPSS_SRC1_DV_INTP_STEP                   (volatile uint32_t *)0xff871ca8
 //Bit 31:0 reg_src1_dv_intp_step              // unsigned ,  RW, default = 32'h8000 reg_src1_dv_intp_step,must be burst4 align
-#define P_DPSS_SRC1_INP_YBUF_STEP                  (volatile uint32_t *)0xff871f40
-//Bit 31:0 reg_src1_inp_ybuf_step             // unsigned ,  RW, default = 32'h20000
-#define P_DPSS_SRC1_INP_CBUF_STEP                  (volatile uint32_t *)0xff871f44
-//Bit 31:0 reg_src1_inp_cbuf_step             // unsigned ,  RW, default = 32'h20000
-#define P_DPSS_SRC1_NR_DMSQ_STEP                   (volatile uint32_t *)0xff871f50
+#define P_DPSS_SRC1_NR_DMSQ_STEP                   (volatile uint32_t *)0xff871cac
 //Bit 31:0 reg_src1_nr_dmsq_step              // unsigned ,  RW, default = 32'h20000 reg_src1_nr_dmsq_step
-#define P_DPSS_SRC1_NR_HDBLK_STEP                  (volatile uint32_t *)0xff871f54
+#define P_DPSS_SRC1_NR_HDBLK_STEP                  (volatile uint32_t *)0xff871cb0
 //Bit 31:0 reg_src1_nr_hdblk_step             // unsigned ,  RW, default = 32'h1000  reg_src1_nr_hdblk_step
-#define P_DPSS_SRC1_NR_VDBLK_STEP                  (volatile uint32_t *)0xff871f58
+#define P_DPSS_SRC1_NR_VDBLK_STEP                  (volatile uint32_t *)0xff871cb4
 //Bit 31:0 reg_src1_nr_vdblk_step             // unsigned ,  RW, default = 32'h1000  reg_src1_nr_vdblk_step
-#define P_DPSS_SRC1_NROUT_YBUF_STEP                (volatile uint32_t *)0xff871f5c
-//Bit 31:0 reg_src1_nrout_ybuf_step           // unsigned ,  RW, default = 32'h20000 reg_src1_nrout_ybuf_step
-#define P_DPSS_SRC1_NROUT_CBUF_STEP                (volatile uint32_t *)0xff871f60
-//Bit 31:0 reg_src1_nrout_cbuf_step           // unsigned ,  RW, default = 32'h20000 reg_src1_nrout_cbuf_step
-#define P_DPSS_SRC1_NRODW_MBUF_STEP                (volatile uint32_t *)0xff871f64
+#define P_DPSS_SRC1_NRODW_MBUF_STEP                (volatile uint32_t *)0xff871cb8
 //Bit 31:0 reg_src1_nrodw_mbuf_step           // unsigned ,  RW, default = 32'h20000 reg_src1_nrodw_mbuf_step
-#define P_DPSS_SRC1_NRODW_YBUF_STEP                (volatile uint32_t *)0xff871f68
-//Bit 31:0 reg_src1_nrodw_ybuf_step           // unsigned ,  RW, default = 32'h20000 reg_src1_nrodw_ybuf_step
-#define P_DPSS_SRC1_NRODW_CBUF_STEP                (volatile uint32_t *)0xff871f6c
-//Bit 31:0 reg_src1_nrodw_cbuf_step           // unsigned ,  RW, default = 32'h1000  reg_src1_nrodw_cbuf_step
-#define P_DPSS_SRC1_DIOUT_YBUF_STEP                (volatile uint32_t *)0xff871f70
-//Bit 31:0 reg_src1_diout_ybuf_step           // unsigned ,  RW, default = 32'h40000 reg_src1_diout_ybuf_step
-#define P_DPSS_SRC1_DIOUT_CBUF_STEP                (volatile uint32_t *)0xff871f74
-//Bit 31:0 reg_src1_diout_cbuf_step           // unsigned ,  RW, default = 32'h40000 reg_src1_diout_cbuf_step
-#define P_DPSS_SRC1_DIODW_YBUF_STEP                (volatile uint32_t *)0xff871f78
-//Bit 31:0 reg_src1_diodw_ybuf_step           // unsigned ,  RW, default = 32'h40000 reg_src1_diodw_ybuf_step
-#define P_DPSS_SRC1_DIODW_CBUF_STEP                (volatile uint32_t *)0xff871f7c
-//Bit 31:0 reg_src1_diodw_cbuf_step           // unsigned ,  RW, default = 32'h40000 reg_src1_diodw_cbuf_step
-#define P_DPSS_SRC1_INP_YHEAD_STEP                 (volatile uint32_t *)0xff871f80
+#define P_DPSS_SRC1_INP_YHEAD_STEP                 (volatile uint32_t *)0xff871cbc
 //Bit 31:0 reg_src1_inp_yhead_step            // unsigned ,  RW, default = 32'h4000 reg_src1_inp_yhead_step
-#define P_DPSS_SRC1_INP_CHEAD_STEP                 (volatile uint32_t *)0xff871f84
+#define P_DPSS_SRC1_INP_CHEAD_STEP                 (volatile uint32_t *)0xff871cc0
 //Bit 31:0 reg_src1_inp_chead_step            // unsigned ,  RW, default = 32'h4000 reg_src1_inp_chead_step
-#define P_DPSS_SRC1_NROUT_YHEAD_STEP               (volatile uint32_t *)0xff871f88
+#define P_DPSS_SRC1_NROUT_YHEAD_STEP               (volatile uint32_t *)0xff871cc4
 //Bit 31:0 reg_src1_nrout_yhead_step          // unsigned ,  RW, default = 32'h4000 reg_src1_nrout_yhead_step
-#define P_DPSS_SRC1_NROUT_CHEAD_STEP               (volatile uint32_t *)0xff871f8c
+#define P_DPSS_SRC1_NROUT_CHEAD_STEP               (volatile uint32_t *)0xff871cc8
 //Bit 31:0 reg_src1_nrout_chead_step          // unsigned ,  RW, default = 32'h4000 reg_src1_nrout_chead_step
-#define P_DPSS_SRC1_DIOUT_YHEAD_STEP               (volatile uint32_t *)0xff871f90
+#define P_DPSS_SRC1_DIOUT_YHEAD_STEP               (volatile uint32_t *)0xff871ccc
 //Bit 31:0 reg_src1_diout_yhead_step          // unsigned ,  RW, default = 32'h4000 reg_src1_diout_yhead_step
-#define P_DPSS_SRC1_DIOUT_CHEAD_STEP               (volatile uint32_t *)0xff871f94
+#define P_DPSS_SRC1_DIOUT_CHEAD_STEP               (volatile uint32_t *)0xff871cd0
 //Bit 31:0 reg_src1_diout_chead_step          // unsigned ,  RW, default = 32'h4000 reg_src1_diout_chead_step
-#define P_DPSS_SRC1_MERO_STEP                      (volatile uint32_t *)0xff871f98
-//Bit 31:0 reg_src1_mero_step                 // unsigned ,  RW, default = 32'h1000 reg_src1_mero_step
+#define P_DPSS_SRC1_MERO_STEP                      (volatile uint32_t *)0xff871cd4
+//Bit 31:0 reg_src1_mero_step                 // unsigned ,  RW, default = 32'h100 reg_src1_mero_step
+#define P_DPSS_SRC1_DPE_RDMA_STEP                  (volatile uint32_t *)0xff871cd8
+//Bit 31:0 reg_src1_dpe_rdma_step               // unsigned ,  RW, default = 32'h500 reg_src1_dpe_rdma_step
+#define P_DPSS_SRC1_FBUF_YADDR0                    (volatile uint32_t *)0xff871d80
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_yaddr0          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_YADDR1                    (volatile uint32_t *)0xff871d84
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_yaddr1          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_YADDR2                    (volatile uint32_t *)0xff871d88
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_yaddr2          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_YADDR3                    (volatile uint32_t *)0xff871d8c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_yaddr3          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_YADDR4                    (volatile uint32_t *)0xff871d90
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_yaddr4          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_YADDR5                    (volatile uint32_t *)0xff871d94
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_yaddr5          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_YADDR6                    (volatile uint32_t *)0xff871d98
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_yaddr6          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_YADDR7                    (volatile uint32_t *)0xff871d9c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_yaddr7          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_YADDR8                    (volatile uint32_t *)0xff871da0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_yaddr8          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_YADDR9                    (volatile uint32_t *)0xff871da4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_yaddr9          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_YADDR10                   (volatile uint32_t *)0xff871da8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_yaddr10         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_YADDR11                   (volatile uint32_t *)0xff871dac
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_yaddr11         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_YADDR12                   (volatile uint32_t *)0xff871db0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_yaddr12         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_YADDR13                   (volatile uint32_t *)0xff871db4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_yaddr13         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_YADDR14                   (volatile uint32_t *)0xff871db8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_yaddr14         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_YADDR15                   (volatile uint32_t *)0xff871dbc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_yaddr15         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_CADDR0                    (volatile uint32_t *)0xff871dc0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_caddr0          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_CADDR1                    (volatile uint32_t *)0xff871dc4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_caddr1          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_CADDR2                    (volatile uint32_t *)0xff871dc8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_caddr2          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_CADDR3                    (volatile uint32_t *)0xff871dcc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_caddr3          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_CADDR4                    (volatile uint32_t *)0xff871dd0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_caddr4          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_CADDR5                    (volatile uint32_t *)0xff871dd4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_caddr5          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_CADDR6                    (volatile uint32_t *)0xff871dd8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_caddr6          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_CADDR7                    (volatile uint32_t *)0xff871ddc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_caddr7          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_CADDR8                    (volatile uint32_t *)0xff871de0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_caddr8          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_CADDR9                    (volatile uint32_t *)0xff871de4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_caddr9          // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_CADDR10                   (volatile uint32_t *)0xff871de8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_caddr10         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_CADDR11                   (volatile uint32_t *)0xff871dec
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_caddr11         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_CADDR12                   (volatile uint32_t *)0xff871df0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_caddr12         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_CADDR13                   (volatile uint32_t *)0xff871df4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_caddr13         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_CADDR14                   (volatile uint32_t *)0xff871df8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_caddr14         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_FBUF_CADDR15                   (volatile uint32_t *)0xff871dfc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_fbuf_caddr15         // unsigned ,  RW, default = 27'h000000 mif_addr
+#define P_DPSS_SRC1_DWBUF_YADDR0                   (volatile uint32_t *)0xff871e00
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_yaddr0          // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC1_DWBUF_YADDR1                   (volatile uint32_t *)0xff871e04
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_yaddr1          // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC1_DWBUF_YADDR2                   (volatile uint32_t *)0xff871e08
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_yaddr2          // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC1_DWBUF_YADDR3                   (volatile uint32_t *)0xff871e0c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_yaddr3          // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC1_DWBUF_YADDR4                   (volatile uint32_t *)0xff871e10
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_yaddr4          // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC1_DWBUF_YADDR5                   (volatile uint32_t *)0xff871e14
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_yaddr5          // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC1_DWBUF_YADDR6                   (volatile uint32_t *)0xff871e18
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_yaddr6          // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC1_DWBUF_YADDR7                   (volatile uint32_t *)0xff871e1c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_yaddr7          // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC1_DWBUF_YADDR8                   (volatile uint32_t *)0xff871e20
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_yaddr8          // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC1_DWBUF_YADDR9                   (volatile uint32_t *)0xff871e24
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_yaddr9          // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC1_DWBUF_YADDR10                  (volatile uint32_t *)0xff871e28
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_yaddr10         // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC1_DWBUF_YADDR11                  (volatile uint32_t *)0xff871e2c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_yaddr11         // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC1_DWBUF_YADDR12                  (volatile uint32_t *)0xff871e30
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_yaddr12         // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC1_DWBUF_YADDR13                  (volatile uint32_t *)0xff871e34
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_yaddr13         // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC1_DWBUF_YADDR14                  (volatile uint32_t *)0xff871e38
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_yaddr14         // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC1_DWBUF_YADDR15                  (volatile uint32_t *)0xff871e3c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_yaddr15         // unsigned ,  RW, default = 27'h00000 mif_addr
+#define P_DPSS_SRC1_DWBUF_CADDR0                   (volatile uint32_t *)0xff871e40
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_caddr0          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DWBUF_CADDR1                   (volatile uint32_t *)0xff871e44
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_caddr1          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DWBUF_CADDR2                   (volatile uint32_t *)0xff871e48
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_caddr2          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DWBUF_CADDR3                   (volatile uint32_t *)0xff871e4c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_caddr3          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DWBUF_CADDR4                   (volatile uint32_t *)0xff871e50
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_caddr4          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DWBUF_CADDR5                   (volatile uint32_t *)0xff871e54
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_caddr5          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DWBUF_CADDR6                   (volatile uint32_t *)0xff871e58
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_caddr6          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DWBUF_CADDR7                   (volatile uint32_t *)0xff871e5c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_caddr7          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DWBUF_CADDR8                   (volatile uint32_t *)0xff871e60
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_caddr8          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DWBUF_CADDR9                   (volatile uint32_t *)0xff871e64
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_caddr9          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DWBUF_CADDR10                  (volatile uint32_t *)0xff871e68
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_caddr10         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DWBUF_CADDR11                  (volatile uint32_t *)0xff871e6c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_caddr11         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DWBUF_CADDR12                  (volatile uint32_t *)0xff871e70
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_caddr12         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DWBUF_CADDR13                  (volatile uint32_t *)0xff871e74
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_caddr13         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DWBUF_CADDR14                  (volatile uint32_t *)0xff871e78
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_caddr14         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DWBUF_CADDR15                  (volatile uint32_t *)0xff871e7c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dwbuf_caddr15         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_YADDR0                (volatile uint32_t *)0xff871e80
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_yaddr0          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_YADDR1                (volatile uint32_t *)0xff871e84
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_yaddr1          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_YADDR2                (volatile uint32_t *)0xff871e88
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_yaddr2          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_YADDR3                (volatile uint32_t *)0xff871e8c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_yaddr3          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_YADDR4                (volatile uint32_t *)0xff871e90
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_yaddr4          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_YADDR5                (volatile uint32_t *)0xff871e94
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_yaddr5          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_YADDR6                (volatile uint32_t *)0xff871e98
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_yaddr6          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_YADDR7                (volatile uint32_t *)0xff871e9c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_yaddr7          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_YADDR8                (volatile uint32_t *)0xff871ea0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_yaddr8          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_YADDR9                (volatile uint32_t *)0xff871ea4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_yaddr9          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_YADDR10               (volatile uint32_t *)0xff871ea8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_yaddr10         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_YADDR11               (volatile uint32_t *)0xff871eac
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_yaddr11         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_YADDR12               (volatile uint32_t *)0xff871eb0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_yaddr12         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_YADDR13               (volatile uint32_t *)0xff871eb4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_yaddr13         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_YADDR14               (volatile uint32_t *)0xff871eb8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_yaddr14         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_YADDR15               (volatile uint32_t *)0xff871ebc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_yaddr15         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_YADDR0                (volatile uint32_t *)0xff871ec0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_yaddr0         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_YADDR1                (volatile uint32_t *)0xff871ec4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_yaddr1         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_YADDR2                (volatile uint32_t *)0xff871ec8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_yaddr2         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_YADDR3                (volatile uint32_t *)0xff871ecc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_yaddr3         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_YADDR4                (volatile uint32_t *)0xff871ed0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_yaddr4         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_YADDR5                (volatile uint32_t *)0xff871ed4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_yaddr5         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_YADDR6                (volatile uint32_t *)0xff871ed8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_yaddr6         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_YADDR7                (volatile uint32_t *)0xff871edc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_yaddr7         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_YADDR8                (volatile uint32_t *)0xff871ee0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_yaddr8         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_YADDR9                (volatile uint32_t *)0xff871ee4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_yaddr9         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_YADDR10               (volatile uint32_t *)0xff871ee8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_yaddr10        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_YADDR11               (volatile uint32_t *)0xff871eec
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_yaddr11        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_YADDR12               (volatile uint32_t *)0xff871ef0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_yaddr12        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_YADDR13               (volatile uint32_t *)0xff871ef4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_yaddr13        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_YADDR14               (volatile uint32_t *)0xff871ef8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_yaddr14        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_YADDR15               (volatile uint32_t *)0xff871efc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_yaddr15        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_CADDR0                (volatile uint32_t *)0xff871f00
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_caddr0        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_CADDR1                (volatile uint32_t *)0xff871f04
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_caddr1        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_CADDR2                (volatile uint32_t *)0xff871f08
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_caddr2        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_CADDR3                (volatile uint32_t *)0xff871f0c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_caddr3        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_CADDR4                (volatile uint32_t *)0xff871f10
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_caddr4        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_CADDR5                (volatile uint32_t *)0xff871f14
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_caddr5        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_CADDR6                (volatile uint32_t *)0xff871f18
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_caddr6        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_CADDR7                (volatile uint32_t *)0xff871f1c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_caddr7        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_CADDR8                (volatile uint32_t *)0xff871f20
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_caddr8        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_CADDR9                (volatile uint32_t *)0xff871f24
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_caddr9        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_CADDR10               (volatile uint32_t *)0xff871f28
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_caddr10       // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_CADDR11               (volatile uint32_t *)0xff871f2c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_caddr11       // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_CADDR12               (volatile uint32_t *)0xff871f30
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_caddr12       // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_CADDR13               (volatile uint32_t *)0xff871f34
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_caddr13       // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_CADDR14               (volatile uint32_t *)0xff871f38
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_caddr14      // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_NRO_FBUF_CADDR15               (volatile uint32_t *)0xff871f3c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_nro_fbuf_caddr15      // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_CADDR0                (volatile uint32_t *)0xff871f40
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_caddr0        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_CADDR1                (volatile uint32_t *)0xff871f44
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_caddr1        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_CADDR2                (volatile uint32_t *)0xff871f48
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_caddr2        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_CADDR3                (volatile uint32_t *)0xff871f4c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_caddr3        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_CADDR4                (volatile uint32_t *)0xff871f50
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_caddr4        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_CADDR5                (volatile uint32_t *)0xff871f54
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_caddr5        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_CADDR6                (volatile uint32_t *)0xff871f58
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_caddr6        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_CADDR7                (volatile uint32_t *)0xff871f5c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_caddr7        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_CADDR8                (volatile uint32_t *)0xff871f60
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_caddr8        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_CADDR9                (volatile uint32_t *)0xff871f64
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_caddr9        // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_CADDR10               (volatile uint32_t *)0xff871f68
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_caddr10       // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_CADDR11               (volatile uint32_t *)0xff871f6c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_caddr11       // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_CADDR12               (volatile uint32_t *)0xff871f70
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_caddr12       // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_CADDR13               (volatile uint32_t *)0xff871f74
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_caddr13       // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_CADDR14               (volatile uint32_t *)0xff871f78
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_caddr14      // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DIO_FBUF_CADDR15               (volatile uint32_t *)0xff871f7c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dio_fbuf_caddr15      // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_YADDR0              (volatile uint32_t *)0xff871f80
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_yaddr0     // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_YADDR1              (volatile uint32_t *)0xff871f84
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_yaddr1     // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_YADDR2              (volatile uint32_t *)0xff871f88
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_yaddr2     // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_YADDR3              (volatile uint32_t *)0xff871f8c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_yaddr3     // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_YADDR4              (volatile uint32_t *)0xff871f90
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_yaddr4     // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_YADDR5              (volatile uint32_t *)0xff871f94
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_yaddr5     // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_YADDR6              (volatile uint32_t *)0xff871f98
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_yaddr6     // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_YADDR7              (volatile uint32_t *)0xff871f9c
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_yaddr7     // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_YADDR8              (volatile uint32_t *)0xff871fa0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_yaddr8     // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_YADDR9              (volatile uint32_t *)0xff871fa4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_yaddr9     // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_YADDR10             (volatile uint32_t *)0xff871fa8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_yaddr10    // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_YADDR11             (volatile uint32_t *)0xff871fac
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_yaddr11    // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_YADDR12             (volatile uint32_t *)0xff871fb0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_yaddr12    // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_YADDR13             (volatile uint32_t *)0xff871fb4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_yaddr13    // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_YADDR14             (volatile uint32_t *)0xff871fb8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_yaddr14    // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_YADDR15             (volatile uint32_t *)0xff871fbc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_yaddr15    // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_CADDR0              (volatile uint32_t *)0xff871fc0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_caddr0          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_CADDR1              (volatile uint32_t *)0xff871fc4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_caddr1          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_CADDR2              (volatile uint32_t *)0xff871fc8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_caddr2          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_CADDR3              (volatile uint32_t *)0xff871fcc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_caddr3          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_CADDR4              (volatile uint32_t *)0xff871fd0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_caddr4          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_CADDR5              (volatile uint32_t *)0xff871fd4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_caddr5          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_CADDR6              (volatile uint32_t *)0xff871fd8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_caddr6          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_CADDR7              (volatile uint32_t *)0xff871fdc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_caddr7          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_CADDR8              (volatile uint32_t *)0xff871fe0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_caddr8          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_CADDR9              (volatile uint32_t *)0xff871fe4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_caddr9          // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_CADDR10             (volatile uint32_t *)0xff871fe8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_caddr10         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_CADDR11             (volatile uint32_t *)0xff871fec
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_caddr11         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_CADDR12             (volatile uint32_t *)0xff871ff0
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_caddr12         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_CADDR13             (volatile uint32_t *)0xff871ff4
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_caddr13         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_CADDR14             (volatile uint32_t *)0xff871ff8
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_caddr14         // unsigned ,  RW, default = 27'h0000000 mif_addr
+#define P_DPSS_SRC1_DPEO_DWBUF_CADDR15             (volatile uint32_t *)0xff871ffc
+//Bit 31:27  reserved
+//Bit 26:0   reg_src1_dpeo_dwbuf_caddr15         // unsigned ,  RW, default = 27'h0000000 mif_addr
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -36008,42 +38596,103 @@
 // REG_BASE:  DPSS_TOP_APB_BASE = 0x89
 // -----------------------------------------------
 //
+// Reading file:  ./dpss_inc/./dpss_int_regs.h
+//
+// synopsys translate_off
+// synopsys translate_on
+#define P_DPSS_BUF_RLS0_INT_CNT                    (volatile uint32_t *)0xff872600
+//Bit 31: 0         ro_buf_rls0_int_cnt           //unsigned, RO, default=0
+#define P_DPSS_BUF_RLS1_INT_CNT                    (volatile uint32_t *)0xff872604
+//Bit 31: 0         ro_buf_rls1_int_cnt           //unsigned, RO, default=0
+#define P_DPSS_INP_FRM_INT_CNT                     (volatile uint32_t *)0xff872608
+//Bit 31: 0         ro_inp_frm_int_cnt            //unsigned, RO, default=0
+#define P_DPSS_DAE0_FRM_INT_CNT                    (volatile uint32_t *)0xff87260c
+//Bit 31: 0         ro_dae0_frm_int_cnt           //unsigned, RO, default=0
+#define P_DPSS_DAE1_FRM_INT_CNT                    (volatile uint32_t *)0xff872610
+//Bit 31: 0         ro_dae1_frm_int_cnt           //unsigned, RO, default=0
+#define P_DPSS_DAE2_FRM_INT_CNT                    (volatile uint32_t *)0xff872614
+//Bit 31: 0         ro_dae2_frm_int_cnt           //unsigned, RO, default=0
+#define P_DPSS_DPE0_FRM_INT_CNT                    (volatile uint32_t *)0xff872618
+//Bit 31: 0         ro_dpe0_frm_int_cnt           //unsigned, RO, default=0
+#define P_DPSS_DPE1_FRM_INT_CNT                    (volatile uint32_t *)0xff87261c
+//Bit 31: 0         ro_dpe1_frm_int_cnt           //unsigned, RO, default=0
+#define P_DPSS_DPE2_FRM_INT_CNT                    (volatile uint32_t *)0xff872620
+//Bit 31: 0         ro_dpe2_frm_int_cnt           //unsigned, RO, default=0
+#define P_DPSS_RDMA_DONE_CNT                       (volatile uint32_t *)0xff872624
+//Bit 31: 0         ro_dpss_rdma_done_cnt         //unsigned, RO, default=0
+#define P_DPSS_CRASH_INT_CNT                       (volatile uint32_t *)0xff872628
+//Bit 31: 0         ro_dpss_crash_int_cnt         //unsigned, RO, default=0
+#define P_DPSS_DISP_GO_FIELD_CNT                   (volatile uint32_t *)0xff87262c
+//Bit 31: 0         ro_disp_go_field_cnt          //unsigned, RO, default=0
+#define P_DPSS_DPE_PRE_VSYNC_CNT                   (volatile uint32_t *)0xff872630
+//Bit 31: 0         ro_dpe_pre_vsync_cnt          //unsigned, RO, default=0
+#define P_DPSS_TOP_INT_RDMA_MODE_CTRL              (volatile uint32_t *)0xff872634
+//Bit 31: 0         reg_int_rdma_mode             //unsigned, RW, default=32'h66660000,use int_frm_done when reg_int_rdma_mode==1
+#define P_DPSS_TOP_INT_MODE_CTRL                   (volatile uint32_t *)0xff872638
+//Bit 31:22         reserved
+//Bit 21:16         reg_int_out_mode              //unsigned, RW, default=0,active 1bit interrupt when reg_int_out_mode==1
+//Bit 15: 0         reg_int_in_mode               //unsigned, RW, default=0,use int_frm_done when reg_int_in_mode==1
+#define P_DPSS_TOP_INT_MASK_CTRL                   (volatile uint32_t *)0xff87263c
+//Bit 31:29         reg_crash_int_clr             //unsigned, RW, default=0
+//Bit 28            reg_rdma_done_clr             //unsigned, RW, default=0
+//Bit 27            reg_dpe_pre_vsync_int_clr     //unsigned, RW, default=0
+//Bit 26:24         reg_dpe_frm_int_clr           //unsigned, RW, default=0
+//Bit 23            reserved
+//Bit 22:20         reg_dae_frm_int_clr           //unsigned, RW, default=0
+//Bit 19            reserved
+//Bit 18            reg_inp_frm_int_clr           //unsigned, RW, default=0
+//Bit 17:16         reg_buf_rls_int_clr           //unsigned, RW, default=0
+//Bit 15:13         reg_crash_int_mask            //unsigned, RW, default=0
+//Bit 12            reg_rdma_done_mask            //unsigned, RW, default=0
+//Bit 11            reg_dpe_pre_vsync_int_mask    //unsigned, RW, default=0
+//Bit 10: 8         reg_dpe_frm_int_mask          //unsigned, RW, default=0
+//Bit 7             reserved
+//Bit 6 : 4         reg_dae_frm_int_mask          //unsigned, RW, default=0
+//Bit 3             reserved
+//Bit 2             reg_inp_frm_int_mask          //unsigned, RW, default=0
+//Bit 1 : 0         reg_buf_rls_int_mask          //unsigned, RW, default=0
+#define P_DPSS_TOP_INT_FLAG                        (volatile uint32_t *)0xff872640
+//Bit 31:16         reserved
+//Bit 15:13         ro_crash_int_flag             //unsigned, RO, default=0
+//Bit 12            ro_rdma_done_flag             //unsigned, RO, default=0
+//Bit 11            ro_dpe_pre_vsync_int_flag     //unsigned, RO, default=0
+//Bit 10: 8         ro_dpe_frm_int_flag           //unsigned, RO, default=0
+//Bit 7             reserved
+//Bit 6 : 4         ro_dae_frm_int_flag           //unsigned, RO, default=0
+//Bit 3             reserved
+//Bit 2             ro_inp_frm_int_flag           //unsigned, RO, default=0
+//Bit 1 : 0         ro_buf_rls_int_flag           //unsigned, RO, default=0
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./dpss_inc/./dpss_int_regs.h
+//
+//
+// Reading file:  ./dpss_inc/./dpss_top_sec_regs.h
+//
+// synopsys translate_off
+// synopsys translate_on
+#define P_DPSS_CTRL_SEC_MODE                       (volatile uint32_t *)0xff872648
+//Bit 31:10         reserved
+//Bit 9 :0          reg_ctrl_sec_mode          //unsigned, RW, default = 0 , security registers
+#define P_DPSS_INP_WR_SEC_SEL                      (volatile uint32_t *)0xff87264c
+//Bit 31:1          reserved
+//Bit 0             reg_inp_wr_sec_sel         //unsigned, RW, default = 0 , security registers
+#define P_DPSS_DPE_SECURE_SEL                      (volatile uint32_t *)0xff872650
+//Bit 31:1          reserved
+//Bit 0             reg_dpe_secure_sel         //unsigned, RW, default = 0 , security registers
+#define P_DPSS_DPE_SECURE_REG                      (volatile uint32_t *)0xff872654
+//Bit 31:0          reg_dpe_secure_reg         //unsigned, RW, default = 0 , security registers
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./dpss_inc/./dpss_top_sec_regs.h
+//
+//
 // Reading file:  ./dpss_inc/./dpss_top_regs.h
 //
 // synopsys translate_off
 // synopsys translate_on
-#define P_DPSS_BUF_RLS_INT_CNT                     (volatile uint32_t *)0xff872640
-//Bit 31: 0         ro_buf_rls_int_cnt        //unsigned, RO, default=0
-#define P_DPSS_BUF_RLS0_INT_CNT                    (volatile uint32_t *)0xff872644
-//Bit 31: 0         ro_buf_rls0_int_cnt       //unsigned, RO, default=0
-#define P_DPSS_BUF_RLS1_INT_CNT                    (volatile uint32_t *)0xff872648
-//Bit 31: 0         ro_buf_rls1_int_cnt       //unsigned, RO, default=0
-#define P_DPSS_INP_FRM_INT_CNT                     (volatile uint32_t *)0xff87264c
-//Bit 31: 0         ro_inp_frm_int_cnt        //unsigned, RO, default=0
-#define P_DPSS_DAE_FRM_INT_CNT                     (volatile uint32_t *)0xff872650
-//Bit 31: 0         ro_dae_frm_int_cnt        //unsigned, RO, default=0
-#define P_DPSS_DAE0_FRM_INT_CNT                    (volatile uint32_t *)0xff872654
-//Bit 31: 0         ro_dae0_frm_int_cnt       //unsigned, RO, default=0
-#define P_DPSS_DAE1_FRM_INT_CNT                    (volatile uint32_t *)0xff872658
-//Bit 31: 0         ro_dae1_frm_int_cnt       //unsigned, RO, default=0
-#define P_DPSS_DAE2_FRM_INT_CNT                    (volatile uint32_t *)0xff87265c
-//Bit 31: 0         ro_dae2_frm_int_cnt       //unsigned, RO, default=0
-#define P_DPSS_DPE_FRM_INT_CNT                     (volatile uint32_t *)0xff872660
-//Bit 31: 0         ro_dpe_frm_int_cnt        //unsigned, RO, default=0
-#define P_DPSS_DPE0_FRM_INT_CNT                    (volatile uint32_t *)0xff872664
-//Bit 31: 0         ro_dpe0_frm_int_cnt       //unsigned, RO, default=0
-#define P_DPSS_DPE1_FRM_INT_CNT                    (volatile uint32_t *)0xff872668
-//Bit 31: 0         ro_dpe1_frm_int_cnt       //unsigned, RO, default=0
-#define P_DPSS_DPE2_FRM_INT_CNT                    (volatile uint32_t *)0xff87266c
-//Bit 31: 0         ro_dpe2_frm_int_cnt       //unsigned, RO, default=0
-#define P_DPSS_RDMA_DONE_CNT                       (volatile uint32_t *)0xff872670
-//Bit 31: 0         ro_dpss_rdma_done_cnt     //unsigned, RO, default=0
-#define P_DPSS_CRASH_INT_CNT                       (volatile uint32_t *)0xff872674
-//Bit 31: 0         ro_dpss_crash_int_cnt     //unsigned, RO, default=0
-#define P_DPSS_DISP_GO_FIELD_CNT                   (volatile uint32_t *)0xff872678
-//Bit 31: 0         ro_disp_go_field_cnt      //unsigned, RO, default=0
-#define P_DPSS_DPE_PRE_VSYNC_CNT                   (volatile uint32_t *)0xff87267c
-//Bit 31: 0         ro_dpe_pre_vsync_cnt      //unsigned, RO, default=0
 #define P_DPSS_TOP_SYNC_RST                        (volatile uint32_t *)0xff872680
 //Bit 31:9          reserved
 //Bit 8             pls_src1_syn_rst            //unsigned, W1T, default=0,pls_src1_syn_rst
@@ -36055,39 +38704,14 @@
 //Bit 2             pls_dae_syn_rst             //unsigned, W1T, default=0,pls_dae_syn_rst
 //Bit 1             pls_inp_syn_rst             //unsigned, W1T, default=0,pls_inp_syn_rst
 //Bit 0             pls_top_syn_rst             //unsigned, W1T, default=0,pls_top_syn_rst
-#define P_DPSS_TOP_INT_MODE_CTRL                   (volatile uint32_t *)0xff8726a8
-//Bit 31:29         reg_crash_int_clr           //unsigned, RW, default=0
-//Bit 28            reg_rdma_done_clr           //unsigned, RW, default=0
-//Bit 27            reserved
-//Bit 26:24         reg_dpe_frm_int_clr         //unsigned, RW, default=0
-//Bit 23            reserved
-//Bit 22:20         reg_dae_frm_int_clr         //unsigned, RW, default=0
-//Bit 19            reserved
-//Bit 18            reg_inp_frm_int_clr         //unsigned, RW, default=0
-//Bit 17:16         reg_buf_rls_int_clr         //unsigned, RW, default=0
-//Bit 15:13         reg_crash_int_mask          //unsigned, RW, default=0
-//Bit 12            reg_rdma_done_mask          //unsigned, RW, default=0
-//Bit 11            reserved
-//Bit 10:8          reg_dpe_frm_int_mask        //unsigned, RW, default=0
-//Bit 7             reserved
-//Bit 6 :4          reg_dae_frm_int_mask        //unsigned, RW, default=0
-//Bit 3             reserved
-//Bit 2             reg_inp_frm_int_mask        //unsigned, RW, default=0
-//Bit 1 :0          reg_buf_rls_int_mask        //unsigned, RW, default=0
-#define P_DPSS_TOP_INT_MODE_CTRL1                  (volatile uint32_t *)0xff8726ac
-//Bit 31:29         ro_crash_int_flag           //unsigned, RO, default=0
-//Bit 28            ro_rdma_done_flag           //unsigned, RO, default=0
-//Bit 27            reserved
-//Bit 26:24         ro_dpe_frm_int_flag         //unsigned, RO, default=0
-//Bit 23            reserved
-//Bit 22:20         ro_dae_frm_int_flag         //unsigned, RO, default=0
-//Bit 19            reserved
-//Bit 18            ro_inp_frm_int_flag         //unsigned, RO, default=0
-//Bit 17:16         ro_buf_rls_int_flag         //unsigned, RO, default=0
-//Bit 15:11         reserved
-//Bit 10:8          reg_int_in_mode             //unsigned, RW, default=0,use int_frm_done when reg_int_in_mode==1
-//Bit 7 :6          reserved
-//Bit 5 :0          reg_int_out_mode            //unsigned, RW, default=0,active 1bit interrupt when reg_int_out_mode==1
+#define P_DPSS_TOP_SOFT_RST                        (volatile uint32_t *)0xff872688
+//Bit 31:13         reserved
+//Bit 12:0          reg_top_soft_rst            //unsigned, RW, default=0,pls_top_syn_rst
+#define P_DPSS_TOP_GCLK_CTRL                       (volatile uint32_t *)0xff8726a8
+//Bit 31:28         reserved
+//Bit 27:26         reg_top_reg_gclk_ctrl       //unsigned, RW, default = 0 clk gating ctrl signal
+//Bit 25:24         reg_sec_reg_gclk_ctrl       //unsigned, RW, default = 0 clk gating ctrl signal
+//Bit 23: 0         reserved
 #define P_DPSS_TOP_FUNC_BYP_CTRL                   (volatile uint32_t *)0xff8726b0
 //Bit 31:16         reserved
 //Bit 15:13         reserved
@@ -36098,6 +38722,9 @@
 //Bit 4             reg_fnr_byp_mode            //unsigned, RW, default=0,reg_fnr_byp_mode,open fnr_byp_mode
 //Bit 3 :1          reserved
 //Bit 0             reg_inp_byp_mode            //unsigned, RW, default=0,reg_inp_byp_mode,open inp_byp_mode
+#define P_DPSS_TOP_APB_TBC_SEL_CTRL                (volatile uint32_t *)0xff8726b4
+//Bit 31:2         reserved
+//Bit 1 :0         reg_apb_mc_nr_sel            //unsigned, RW, default=2, bit1:nr bit0:mc, default: nr use port regs / mc use cfg regs
 #define P_DPSS_TOP_FUNC_CTRL                       (volatile uint32_t *)0xff8726b8
 //Bit 31:29         reserved
 //Bit 28            reg_src0_nrdi_frc_en        //unsigned, RW, default=0, =1 src0 nrdi->frc
@@ -36106,7 +38733,8 @@
 //Bit 19:16         reg_frc_src_idx             //unsigned, RW, default=1,reg_frc_src_idx,0,1,2,3,4,...................
 //Bit 15:7          reserved
 //Bit 6 :4          reg_frc_nr_en               //unsigned, RW, default=0,bit[0]:nr_en in frc_nr path bit[1]:frc_en in frc_nr path
-//Bit 3 :0          reserved
+//Bit 3 :1          reserved
+//Bit 0             reg_src_idx_sel            //unsigned, RW, default=0, =0 sel vdin =1 sel tbc
 #define P_DPSS_TOP_FUNC_CTRL1                      (volatile uint32_t *)0xff8726bc
 //Bit 31:20         reserved
 //Bit 19:16         reg_vdi_src_idx             //unsigned, RW, default=8,reg_vdi_dae_src_idx,0,1,2,3,4,....................
@@ -36149,6 +38777,14 @@
 //Bit 27:26         reserved
 //Bit 25:16         ro_apb_prot_stat            //unsigned, RO, default=0
 //Bit 15: 0         ro_apb_crash_addr           //unsigned, RO, default=0
+#define P_DPSS_RDMA_DONE_SYNC_EN                   (volatile uint32_t *)0xff8726e8
+//Bit 31:8          reserved
+//Bit 7 :0          reg_rdma_done_sync_en        //unsigned, RW, default=0
+#define P_DPSS_RDMA_DONE_VCT_SEL                   (volatile uint32_t *)0xff8726ec
+//Bit 31:0          reg_rdma_done_vct_sel        //unsigned, RW, default=32'h07654321
+#define P_DPSS_FRC_SRC_FREE_INT_VLD                (volatile uint32_t *)0xff8726f0
+//Bit 31:1          reserved
+//Bit 0             ro_frc_src_free_int_vld      //unsigned, RO, default=0
 #define P_DPSS_TOP_DISP_TIMMING                    (volatile uint32_t *)0xff872704
 //Bit 31:16         reg_frm_htotal              //unsigned, RW, default=1920
 //Bit 15:0          reg_frm_vtotal              //unsigned, RW, default=1080
@@ -36190,9 +38826,6 @@
 #define P_DPSS_DPE_NR_FRM_EN_SEL                   (volatile uint32_t *)0xff872744
 //Bit 31:2          reserved
 //Bit 1:0           reg_dpe_nr_frm_en_sel       //unsigned, RW, default=0 , 0 use tbc fpe_frm_en 1 use disp_go_field 2 use disp_pre_vsync
-#define P_DPSS_INP_GCLK_CTRL                       (volatile uint32_t *)0xff872748
-//Bit 31:2          reserved
-//Bit 1:0           reg_inp_gclk_ctrl           //unsigned, RW, default=0
 #define P_DPSS_DPE_BBD_CTRL                        (volatile uint32_t *)0xff87274c
 //Bit 31:2          reserved
 //Bit 1:0           reg_bbd_sel                 //unsigned, RW, default=0
@@ -36224,9 +38857,35 @@
 #define P_DPSS_DI_DST_FRM_DONE                     (volatile uint32_t *)0xff872768
 //Bit 31:1          reserved
 //Bit 0             pls_vdi_dst_frm_done        //unsigned, W1T, default=0,pls_vdi_dst_frm_done
+#define P_DPSS_TOP_INTR_CTRL                       (volatile uint32_t *)0xff87276c
+//Bit 31:0          reg_dpss_intr_ctrl          //unsigned, RW, default=0, sel dpss intr, use frm_en or frm_end
+#define P_DPSS_DI_OBUF_FIFO_CNT                    (volatile uint32_t *)0xff872770
+//Bit 31:5          reserved
+//Bit 4 :0          ro_di_obuf_fifo_cnt         //unsigned, RO, default=0
 #define P_DPSS_DAE_TOP_ARB_MODE                    (volatile uint32_t *)0xff872778
-//Bit 31:1          reserved
-//Bit 0             reg_dae_top_arb_mode        //unsigned, RW , default=0,reg_dae_top_arb_mode 0:priority arbiter 1: round arbiter
+//Bit 31:5          reserved
+//Bit 4             reg_mex2_mode_en            //unsigned, RW , default=0,reg_mex2_mode_en
+//Bit 3:2           reserved
+//Bit 1:0           reg_dae_top_arb_mode        //unsigned, RW , default=0,reg_dae_top_arb_mode 0:priority arbiter 1: round arbiter
+#define P_DPSS_DEFAULT_RW_BADDR                    (volatile uint32_t *)0xff87277c
+//Bit 31:0          reg_default_rw_baddr        //unsigned, RW, default=32'haaaaaaa
+#define P_DPSS_VDI_SW_DRV_CTRL0                    (volatile uint32_t *)0xff872780
+//Bit 31 :3         reserved
+//Bit 2             pls_vdi_dpe_obuf_free       // unsigned ,    W1T,default = 0
+//Bit 1             pls_vdi_dpe_obuf_rdy        // unsigned ,    W1T,default = 0
+//Bit 0             pls_vdi_dae_ibuf_rdy        // unsigned ,    W1T,default = 0
+#define P_DPSS_VDI_SW_DRV_CTRL1                    (volatile uint32_t *)0xff872784
+//Bit 31:16         reg_vdi_dae_ibuf_din_h         // unsigned ,    RW,default = 0
+//Bit 15:8          reg_vdi_dpe_obuf_free_idx      // unsigned ,    RW,default = 0
+//Bit 7:4           reg_vdi_dpe_obuf_wrpt          // unsigned ,    RW,default = 0
+//Bit 3:2           reserved
+//Bit 1:0           reg_vdi_drv_mode               // unsigned ,    RW,default = 0
+#define P_DPSS_VDI_SW_DRV_CTRL2                    (volatile uint32_t *)0xff872788
+//Bit 31:0          reg_vdi_dae_ibuf_din_l         // unsigned ,    RW,default = 0
+#define P_DPSS_VDI_SW_DRV_CTRL3                    (volatile uint32_t *)0xff87278c
+//Bit 31: 2         reserved
+//Bit 1             ro_vdi_dpe_obuf_rdy         // unsigned ,    RO,default = 0
+//Bit 0             ro_vdi_dae_ibuf_rdy         // unsigned ,    RO,default = 0
 #define P_DPSS_TEST_MODE_CTRL                      (volatile uint32_t *)0xff8727c0
 //Bit 31            pls_frc_test_en             //unsigned, W1T, default=0
 //Bit 30:1          reserved
@@ -36387,21 +39046,21 @@
 #define P_FRC_REG_MIF_INT_FLAG_DBG                 (volatile uint32_t *)0xff872954
 //Bit 31:0          ro_mif_int_flag_dbg        // unsigned ,   RO, default = 0 inp mif interrupt flag pack
 #define P_FRC_REG_INP_GCLK_CTRL                    (volatile uint32_t *)0xff872960
-//Bit 31:30         reg_inp_pre_gclk_ctrl      // unsigned,   RW, default = 0 clk gating ctrl signal
-//Bit 29:28         reg_inp_cur_gclk_ctrl      // unsigned,   RW, default = 0 clk gating ctrl signal
+//Bit 31:30         reg_inp_top_gclk_ctrl      // unsigned,   RW, default = 0 clk gating ctrl signal
+//Bit 29:28         reg_inp_hw_reg_gclk_ctrl   // unsigned,   RW, default = 0 clk gating ctrl signal
 //Bit 27:26         reserved
-//Bit 25:24         reg_inp_arb_gclk_ctrl      // unsigned,   RW, default = 0 clk gating ctrl signal
-//Bit 23:22         reg_inp_padding_gclk_ctrl  // unsigned,   RW, default = 0 clk gating ctrl signal
-//Bit 21:20         reserved
-//Bit 19:18         reg_inp_hw_reg_gclk_ctrl   // unsigned,   RW, default = 0 clk gating ctrl signal
-//Bit 17:16         reg_inp_top_reg_gclk_ctrl  // unsigned,   RW, default = 0 clk gating ctrl signal
-//Bit 15:14         reserved
-//Bit 13:12         reg_blend_gclk_ctrl        // unsigned,   RW, default = 0 clk gating ctrl signal
-//Bit 11:10         reg_menr_gclk_ctrl         // unsigned,   RW, default = 0 clk gating ctrl signal
-//Bit 9:8           reg_inp_reg_gclk_ctrl      // unsigned,   RW, default = 0 clk gating ctrl signal
-//Bit 7:6           reserved
+//Bit 25:24         reg_inp_pix_gclk_ctrl      // unsigned,   RW, default = 0 clk gating ctrl signal
+//Bit 23:22         reg_inp_pre_gclk_ctrl      // unsigned,   RW, default = 0 clk gating ctrl signal
+//Bit 21:20         reg_inp_cur_gclk_ctrl      // unsigned,   RW, default = 0 clk gating ctrl signal
+//Bit 19:18         reg_inp_arb_gclk_ctrl      // unsigned,   RW, default = 0 clk gating ctrl signal
+//Bit 17:16         reserved
+//Bit 15:14         reg_inp_top_reg_gclk_ctrl  // unsigned,   RW, default = 0 clk gating ctrl signal
+//Bit 13:12         reg_inp_padding_gclk_ctrl  // unsigned,   RW, default = 0 clk gating ctrl signal
+//Bit 11:10         reg_blend_gclk_ctrl        // unsigned,   RW, default = 0 clk gating ctrl signal
+//Bit 9:6           reg_hscale_gclk_ctrl       // unsigned,   RW, default = 0 clk gating ctrl signal
 //Bit 5:4           reg_me_dsc_gclk_ctrl       // unsigned,   RW, default = 0 clk gating ctrl signal
-//Bit 3:0           reserved
+//Bit 3:2           reg_menr_gclk_ctrl         // unsigned,   RW, default = 0 clk gating ctrl signal
+//Bit 1:0           reserved
 #define P_FRC_REG_INP_MODULE_EN                    (volatile uint32_t *)0xff872964
 //Bit 31:10         reserved
 //Bit 9             reg_mc_nr_en               // unsigned,   RW, default = 0 mc nr enable signal,active high
@@ -36409,8 +39068,19 @@
 //Bit 5             reg_menr_en                // unsigned,   RW, default = 1 me nr enable signal,active high
 //Bit 4             reg_me_vds_en              // unsigned,   RW, default = 0 vertical dowmsample of blend for me enable signal,active high
 //Bit 3             reg_me_hds_en              // unsigned,   RW, default = 0 horizontal dowmsample of blend for me enable signal,active high
-//Bit 2:1           reserved
+//Bit 2             reg_hscale_en              // unsigned,   RW, default = 0 horizontal scale of blend for me enable signal,active high
+//Bit 1             reg_din_pad_en             // unsigned,   RW, default = 1 padding of pixel din enable signal,active high
 //Bit 0             reg_inp_bld_fmt422_mode    // unsigned,   RW, default = 0 input fmt of blend,0-yuv444,1-yuv422
+#define P_FRC_REG_INP_ASYNC_CTRL                   (volatile uint32_t *)0xff872968
+//Bit 31: 4         reserved
+//Bit  3: 0         reg_async_mask_num         // unsigned,   RW, default = 15
+#define P_FRC_REG_INP_FRM_RST_CTRL                 (volatile uint32_t *)0xff87296c
+//Bit 31:21         reserved
+//Bit 20:16         ro_frm_buf_level           // unsigned,   RO, default = 0
+//Bit 15: 5         reserved
+//Bit  4            pls_frm_rst_auto           // unsigned,   W1T, default = 0
+//Bit  3: 1         reserved
+//Bit  0            reg_frm_rst_mode           // unsigned,   RW, default = 0
 #define P_FRC_REG_INP_SW_RESETS                    (volatile uint32_t *)0xff872980
 //Bit 31:16         reserved
 //Bit 15: 0         pls_top_sw_resets          // unsigned,   W1T, default = 0
@@ -36428,11 +39098,16 @@
 //Bit     4         reg_inp_start_sel          // unsigned ,  RW, default = 0  0:auto; 1:manual
 //Bit  3: 1         reserved
 //Bit     0         pls_inp_frm_start          // unsigned ,  W1T, default = 0
-#define P_FRC_INP_SW_FRM_ORIGINAL_SIZE             (volatile uint32_t *)0xff872990
+#define P_FRC_INP_SW_FRM_ORIGINAL_SIZE             (volatile uint32_t *)0xff87298c
 //Bit 31:29         reserved
 //Bit 28:16         reg_frm_org_hsize          // unsigned ,  RW, default = 960  sw cfg inp original input frame size horizontal
 //Bit 15:13         reserved
 //Bit 12: 0         reg_frm_org_vsize          // unsigned ,  RW, default = 540  sw cfg inp original input frame size vertical
+#define P_FRC_INP_SW_FRM_SKIP_SIZE                 (volatile uint32_t *)0xff872990
+//Bit 31:29         reserved
+//Bit 28:16         reg_frm_skp_hsize          // unsigned ,  RW, default = 960  sw cfg inp mif skip frame size horizontal
+//Bit 15:13         reserved
+//Bit 12: 0         reg_frm_skp_vsize          // unsigned ,  RW, default = 540  sw cfg inp mif skip frame size vertical
 #define P_FRC_INP_SW_FRM_ALIGNED_SIZE              (volatile uint32_t *)0xff872994
 //Bit 31:29         reserved
 //Bit 28:16         reg_frm_hsize              // unsigned ,  RW, default = 960  sw cfg inp aligned input frame size horizontal
@@ -36464,15 +39139,15 @@
 //Bit 15: 2         reserved
 //Bit  1: 0         reg_me_vds_scale           // unsigned ,  RW, default = 1  downscale mode of y direction for me input data; 0: no downscale; 1:1/2 downscale; 2:1/4 downscale
 #define P_FRC_INP_ME_HDS_CFG                       (volatile uint32_t *)0xff8729ac
-//Bit 31: 0         reg_me_hds_cfg             // unsigned ,  RW, default = 1919  ds lft rit posi, dft{0, xsize-1}
+//Bit 31: 0         reg_me_hds_cfg             // unsigned ,  RW, default = 2  ds lft rit posi, dft{0, xsize-1}
 #define P_FRC_INP_ME_VDS_CFG                       (volatile uint32_t *)0xff8729b0
-//Bit 31: 0         reg_me_vds_cfg             // unsigned ,  RW, default = 1079  ds top bot posi, dft{0, ysize-1}
+//Bit 31: 0         reg_me_vds_cfg             // unsigned ,  RW, default = 2  ds top bot posi, dft{0, ysize-1}
 #define P_FRC_INP_MIF_SCOPE_CTRL                   (volatile uint32_t *)0xff8729b4
 //Bit 31:5          reserved
 //Bit 4             reg_inp_mif_scp_mode       // unsigned ,  RW, default = 0  0: port_scope set by frc_inp_wrap; 1:cntl_scope set by vd_mif
 //Bit 3:2           reserved
 //Bit 1:0           reg_inp_mif_fmt_mode       // unsigned ,  RW, default = 3  inp vd_mif format, 0:420; 1:422; 3:444; 2 is forbidden
-#define P_FRC_INP_DIN_SW_ENABLE                    (volatile uint32_t *)0xff8729c0
+#define P_FRC_INP_DIN_SW_SEL                       (volatile uint32_t *)0xff8729c0
 //Bit 31:0          reg_din_sw_en              // unsigned , RW, default = 0  0: din from tbc; 1: din from sw cfg
 #define P_FRC_INP_SW_FRM_CTRL                      (volatile uint32_t *)0xff8729c4
 //Bit 31:17         reserved
@@ -36510,6 +39185,9 @@
 //Bit 31:16         reserved
 //Bit 15: 8         reg_fdet_mod_dout          // unsigned , RW, default = 0      sw cfg regs, film mode  to tbc
 //Bit  7: 0         reg_fdet_phs_dout          // unsigned , RW, default = 0      sw cfg regs, film_phase to tbc
+#define P_FRC_INP_FRM_FST                          (volatile uint32_t *)0xff8729ec
+//Bit 31:1          reserved
+//Bit    0          reg_inp_frm_fst            // unsigned , RW, default = 0
 #define P_FRC_INP_PATH_OPT                         (volatile uint32_t *)0xff8729f0
 //Bit 31:1          reserved
 //Bit    0          reg_inp_path_opt           // unsigned , RW, default = 0
@@ -36543,6 +39221,10 @@
 #define P_FRC_INP_FRM_CNT                          (volatile uint32_t *)0xff872a14
 //Bit 31:16         reserved
 //Bit 15:0          ro_inp_frm_cnt             // unsigned ,    RO, default = 0 inp cur out crc value
+#define P_FRC_INP_FILM_INFO_LATCH                  (volatile uint32_t *)0xff872a18
+//Bit 31:8          reserved
+//Bit 7:4           ro_film_mode_latch         //unsigned, RO, default=0
+//Bit 3:0           ro_film_phs_latch          //unsigned, RO, default=0
 #define P_DPSS_CLR_INP_FLAG                        (volatile uint32_t *)0xff872a1c
 //Bit 31:1          reserved
 //Bit  0            pls_clr_inp_flag           //unsigned, W1T, default=0
@@ -36563,15 +39245,15 @@
 #define P_FRC_FDET_GLB_MOT_AVG8                    (volatile uint32_t *)0xff872a34
 //Bit 31: 0         ro_fdet_glb_mot_avg8       //unsigned, RO, default=0
 #define P_FRC_FDET_PHASE_ERR_FLG_FILM              (volatile uint32_t *)0xff872a38
-//Bit 31:1          reserved
+//Bit 31: 1         reserved
 //Bit  0            ro_fdet_phase_err_flg_film //unsigned, RO, default=0
 #define P_FRC_FDET_INFO_CTRL                       (volatile uint32_t *)0xff872a3c
-//Bit 31:2          reserved
+//Bit 31: 2         reserved
 //Bit  1            pls_inp_dae_info_rden      //unsigned, W1T, default=0
 //Bit  0            pls_inp_dae_info_wren      //unsigned, W1T, default=0
-#define P_FRC_DIN_PAD_EN                           (volatile uint32_t *)0xff872a44
-//Bit 31:1          reserved
-//Bit  0            reg_din_pad_en             //unsigned, RW, default=1
+#define P_FRC_FDET_GLB_MOT_FIFO_CNT                (volatile uint32_t *)0xff872a40
+//Bit 31: 4         reserved
+//Bit  3: 0         ro_fdet_glb_mot_fifo_cnt   //unsigned, RO, default=0
 #define P_FRC_INP_GAME_MODE                        (volatile uint32_t *)0xff872a48
 //Bit 31:1          reserved
 //Bit  0            reg_inp_game_mode          //unsigned, RW, default=0
@@ -36591,8 +39273,33 @@
 //Bit 15:13         reserved
 //Bit 12:0          reg_rd_dly_cline           //unsigned, RW, default=0
 #define P_FRC_INP_RD_LINE_INITIAL                  (volatile uint32_t *)0xff872a54
-//Bit 31:16         reserved
-//Bit 15:0          reg_line_ini               //unsigned, RW, default=0
+//Bit 31:0          reg_line_ini               //unsigned, RW, default=0
+#define P_FRC_INP_RD_YLINE_CNT                     (volatile uint32_t *)0xff872a58
+//Bit 31:0          ro_yline_sync              //unsigned, RO, default=0
+#define P_FRC_INP_RD_CLINE_CNT                     (volatile uint32_t *)0xff872a5c
+//Bit 31:0          ro_cline_sync              //unsigned, RO, default=0
+#define P_FRC_INP_RO_SEC                           (volatile uint32_t *)0xff872a60
+//Bit 31:9          reserved
+//Bit 8             ro_inp_cur_wr_sec          //unsigned, RO, default = 0
+//Bit 7 :5          reserved
+//Bit 4             ro_inp_pre_rd_sec          //unsigned, RO, default = 0
+//Bit 3 :1          reserved
+//Bit 0             ro_inp_cur_rd_sec          //unsigned, RO, default = 0
+#define P_FRC_INP_HSCALE_CFG                       (volatile uint32_t *)0xff872a68
+//Bit 31:29         reserved
+//Bit 28:16         reg_scale_hsize            //unsigned, RW, default = 1024
+//Bit 15:12         reserved
+//Bit 11:8          reg_flt_sft                //unsigned, RW, default = 9
+//Bit 7 :4          reserved
+//Bit 3 :0          reg_hsc_tap_num            //unsigned, RW, default = 8
+#define P_FRC_INP_HSCALE_PHS                       (volatile uint32_t *)0xff872a6c
+//Bit 31:29         reserved
+//Bit 28:0          reg_hsc_ini_phs            //unsigned, RW, default = 0
+#define P_FRC_INP_HSCALE_STEP                      (volatile uint32_t *)0xff872a70
+//Bit 31:28         reserved
+//Bit 27:0          reg_pre_hsc_step           //unsigned, RW, default = 17895697 , //u4.24(insize/outsize*2^24)
+#define P_FRC_INP_HSCALE_COEF_IDX                  (volatile uint32_t *)0xff872a74
+#define P_FRC_INP_HSCALE_COEF                      (volatile uint32_t *)0xff872a78
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -38081,7 +40788,7 @@
 //
 #define P_INP_RMIF_TOP_CTRL                        (volatile uint32_t *)0xff876000
 //Bit 31    reg_luma_only     // unsigned , RW ,default = 0
-//Bit 30    reg_psel_en       // unsigned , RW ,default = 0
+//Bit 30    reserved
 //Bit 29    reg_last_line_end // unsigned , RW ,default = 1
 //Bit 28    reg_last_line_mode// unsigned , RW ,default = 0
 //Bit 27:15 reg_luma_last_line_cnt // unsigned , RW ,default = 0
@@ -38098,8 +40805,13 @@
 //Bit 1     reg_y_rev         // unsigned , RW, default = 0, vertical reverse enable
 //Bit 0     reg_x_rev         // unsigned , RW, default = 0, horizontal reverse enable
 #define P_INP_MIF0_RMIF_CTRL1                      (volatile uint32_t *)0xff876004
-//Bit 31:27 reserved
-//Bit 26:23 reg_mif0_shift_pat     // unsigned , RW, default = 0,
+//Bit 31    reserved
+//Bit 30    reg_field_sel          // unsigned , RW, default = 0
+//Bit 29    reg_field_rev          // unsigned , RW, default = 0
+//Bit 28:27 reg_mode_sel           // unsigned , RW ,default = 0
+//Bit 26:25 reserved
+//Bit 24    reg_cav_rst            // unsigned , RW, default = 0
+//Bit 23    reg_arb_rst            // unsigned , RW, default = 0
 //Bit 22    reg_mif0_32b_align     // unsigned , RW, default = 0, 1: stride32aligned
 //Bit 21:20 reg_mif0_block_mode    // unsigned , RW, default = 0, 0: linear 1:32x32burst2  2:64x32 burst4
 //Bit 19    reg_mif0_en            // unsigned , RW, default = 0,
@@ -38112,7 +40824,8 @@
 //Bit 31:30 reg_mif0_sw_rst        // unsigned , RW, default = 0,
 //Bit 29:28 reserved
 //Bit 27:26 reg_mif0_gclk_ctrl1    // unsigned , RW, default = 0,
-//Bit 25:22 reserved
+//Bit 25:24 reg_f0_field_mode_y    // unsigned , RW, default = 0,
+//Bit 23:22 reg_f0_field_mode_c    // unsigned , RW, default = 0,
 //Bit 21:20 reg_mif0_int_clr       // unsigned , RW, default = 0
 //Bit 19:18 reg_mif0_gclk_ctrl0    // unsigned , RW, default = 0,
 //Bit 17    reserved
@@ -38122,7 +40835,8 @@
 //Bit 30    reg_mif0_hold_en       // unsigned , RW, default = 0
 //Bit 29:24 reg_mif0_pass_num      // unsigned , RW, default = 1
 //Bit 23:18 reg_mif0_hold_num      // unsigned , RW, default = 0
-//Bit 17:13 reserved
+//Bit 17    reserved
+//Bit 16:13 reg_luma_vstep0       // unsigned , RW, default = 1
 //Bit 12:0  reg_mif0_f0_stride     // unsigned , RW, default = 4096,
 #define P_INP_MIF0_RMIF_CTRL4                      (volatile uint32_t *)0xff876010
 //Bit 31:0  reg_mif0_f0_baddr      // unsigned , RW, default = 0,
@@ -38135,7 +40849,7 @@
 //Bit 2:0    reg_mif0_out_pack_mode    //unsigned, RW, default=0, 0:1x 1:2x 2:4x 3:8x 4:16x 5:32x 6:64x
 #define P_INP_MIF1_RMIF_CTRL1                      (volatile uint32_t *)0xff876018
 //Bit 31:27 reserved
-//Bit 26:23 reg_mif1_shift_pat     // unsigned , RW, default = 0,
+//Bit 26:23 reg_chrm_vstep0        // unsigned , RW, default = 1
 //Bit 22    reg_mif1_32b_align     // unsigned , RW, default = 0, 1: stride32aligned
 //Bit 21:20 reg_mif1_block_mode    // unsigned , RW, default = 0, 0: linear 1:32x32burst2  2:64x32 burst4
 //Bit 19    reg_mif1_en            // unsigned , RW, default = 0,
@@ -38190,8 +40904,8 @@
 //Bit 15:13 reserved
 //Bit 12: 0 reg_f0_chrm_y_start       // unsigned , RW, default = 0, the canvas ver start pixel position
 #define P_INP_RMIF_RO_STAT                         (volatile uint32_t *)0xff87603c
-//Bit 31:30 reserved
-//Bit 29:0  ro_status        // unsigned , RO, default = 0 ,
+//Bit 31    reserved
+//Bit 30:0  ro_status        // unsigned , RO, default = 0 ,
 #define P_INP_RMIF_DUMMY_PIXEL                     (volatile uint32_t *)0xff876040
 //Bit 31:0     reg_dummy_pixel_val                   //unsigned, RW, default = 8421376
 #define P_INP_RMIF_RPT_LOOP                        (volatile uint32_t *)0xff876044
@@ -38200,9 +40914,9 @@
 //Bit 15:8      reg_f0_chrm_rpt_loop                     //unsigned, RW, default =0
 //Bit  7:0      reg_f0_luma_rpt_loop                     //unsigned, RW, default =0
 #define P_INP_RMIF_F0_LUMA_RPT_PAT                 (volatile uint32_t *)0xff876048
-//Bit 31:0     reg_f0_luma_rpt_pat                      //unsigned, RW, default = 8
+//Bit 31:0     reg_f0_luma_rpt_pat                      //unsigned, RW, default = 0
 #define P_INP_RMIF_F0_CHRM_RPT_PAT                 (volatile uint32_t *)0xff87604c
-//Bit 31:0     reg_f0_chrm_rpt_pat                    //unsigned, RW, default = 8
+//Bit 31:0     reg_f0_chrm_rpt_pat                    //unsigned, RW, default = 0
 #define P_INP_RMIF_FIFO_SIZE                       (volatile uint32_t *)0xff876050
 //Bit 31:29 reserved
 //Bit 28:16 reg_chrm_fifo_size         // unsigned , RW, default = 32,
@@ -38846,6 +41560,7 @@
 //Bit 31:0         reg_me_gclk_ctrl2       // unsigned ,    RW , default = 0 clk gate ctrl
 #define P_FRC_ME_TOP_CTRL2                         (volatile uint32_t *)0xff878610
 //Bit 31:17        reserved
+//Bit 17           reg_me_force_clr_vbuf     // unsigned ,    RW , default = 0
 //Bit 16           reg_me_pd_p_src_en        // unsigned ,    RW , default = 0
 //Bit 15:14        reserved
 //Bit 13:12        reg_me_dma_byps           // unsigned ,    RW , default = 0  //dma_mode
@@ -43028,8 +45743,9 @@
 #define P_VPU_DAE_WRAP_GCLK_CTRL1                  (volatile uint32_t *)0xff87b804
 //Bit 31:0   reg_gclk_ctrl1                // unsigned ,    RW, default = 0
 #define P_VPU_DAE_WRAP_ASYNC                       (volatile uint32_t *)0xff87b808
-//Bit 31     pls_arb_sw_rst                  W1T, default = 0
-//Bit 30:25  reserved
+//Bit 31     pls_arb_sw_rst               // unsigned , W1T, default = 0
+//Bit 30:27  pls_dae_sw                   // unsigned , W1T, default = 0 ;bit0 frc phs ;bit1 nr phs :bit2 di phs; bit3 pre_idx
+//Bit 26:25  reg_ctrl_rst_sel             // unsigned ,    RW, default = 0
 //Bit 24     reg_arb_sw_sel               // unsigned ,    RW, default = 1
 //Bit 23:20  reg_async_mask_num           // unsigned ,    RW, default = 12
 //Bit 19:0   reg_axi_asyn_ctrl            // unsigned ,    RW, default = 20'h44444
@@ -43038,18 +45754,13 @@
 //Bit 15:0   reg_mevp_wrmif_en            // unsigned ,    RW, default = 0
 #define P_VPU_DAE_WRAP_MIF_MASK                    (volatile uint32_t *)0xff87b810
 //Bit 31:16  reg_mevp_rdmif_end_mask      // unsigned ,    RW, default = 16'h0
-//Bit 15:0   reg_mevp_wrmif_end_mask      // unsigned ,    RW, default = 0
+//Bit 15:0   reg_mevp_wrmif_end_mask      // unsigned ,    RW, default = 16'h3800
 #define P_VPU_DAE_WRAP_MEVP_CTRL                   (volatile uint32_t *)0xff87b814
-//Bit 31     reserved
+//Bit 31     reg_irr_sec_rd          // unsigned ,    RW, default = 0
 //Bit 30:29  reg_wrmif_all_sel       // unsigned ,    RW, default = 0
 //Bit 28     reg_vpmc_mvwr_sel       // unsigned ,    RW, default = 1
 //Bit 27:24  reg_mevp_dbg_mvsel      // unsigned ,    RW, default = 0
 //Bit 23:0   reg_mevp_sw_resets      // unsigned ,    RW, default = 0
-#define P_VPU_DAE_WRAP_ME_SEC                      (volatile uint32_t *)0xff87b818
-//Bit 31:5   reserved
-//Bit 4      reg_wr_sec_sel          // unsigned ,    RW, default = 0
-//Bit 3 :1   reserved
-//Bit 0      reg_wr_sec_en           // unsigned ,    RW, default = 0
 #define P_VPU_DAE_WRAP_TFTB_EN                     (volatile uint32_t *)0xff87b81c
 //Bit 31     reg_tfbf_en            // unsigned ,    RW, default = 0
 //Bit 30:29  reserved
@@ -43061,7 +45772,8 @@
 //Bit 30     reg_iplogo_en             // unsigned ,    RW, default = 0
 //Bit 29     reg_bbd_en                // unsigned ,    RW, default = 0
 //Bit 28     reg_dae_uv_swap           // unsigned ,    RW, default = 0
-//Bit 27:25  reserved
+//Bit 27:26  reserved
+//Bit 25     reg_mix_dis               // unsigned ,    RW, default = 0
 //Bit 24     reg_inp_done_en           // unsigned ,    RW, default = 0
 //Bit 23:21  reserved
 //Bit 20     pls_dae_frm_start         // unsigned ,    W1T, default = 0
@@ -43115,7 +45827,8 @@
 #define P_VPU_DAE_WRAP_MIX_DS                      (volatile uint32_t *)0xff87b83c
 //Bit 31:20   reg_vds_sel                    // unsigned ,    RW, default = 2
 //Bit 19:8    reg_hds_sel                    // unsigned ,    RW, default = 2 ;[3*4-1:0]
-//Bit 7 :6    reserved
+//Bit 7       reserved
+//Bit 6       reg_tfbf_pre_ds                // unsigned ,    RW, default = 1 ;0 no ds ; 1 ds
 //Bit 5       reg_mix_vds_mode               // unsigned ,    RW, default = 0 ;0 avg ; 1 skip
 //Bit 4       reg_mix_hds_mode               // unsigned ,    RW, default = 0 ;0 avg ; 1 skip
 //Bit 3:2     reg_mix_vds_en                 // unsigned ,    RW, default = 0 ;bit0 1/2 ;bit1 1/4
@@ -43132,11 +45845,9 @@
 //Bit 28:16   reg_vp_probe_pt_y       // unsigned ,    RW, default = 0
 //Bit 15:13   reserved
 //Bit 12:0    reg_vp_probe_pt_x       // unsigned ,    RW, default = 0
-#define P_VPU_DAE_WRAP_MERO                        (volatile uint32_t *)0xff87b84c
-//Bit 31:29   reserved
-//Bit 28:16   reg_mero_hsize        // unsigned ,    RW, default = 413
-//Bit 15:1    reserved
-//Bit 0       reg_mero_sw_sel       // unsigned ,    RW, default = 0
+#define P_VPU_DAE_WRAP_RODMA_SIZE                  (volatile uint32_t *)0xff87b84c
+//Bit 31:13   reserved
+//Bit 12:0    reg_mero_hsize         // unsigned ,    RW, default = 579
 #define P_VPU_DAE_WRAP_GMAE_MODE                   (volatile uint32_t *)0xff87b850
 //Bit 31:24   reg_game_mode_ini_phs            // unsigned ,    RW, default = 8'h40
 //Bit 23      reg_game_mode_bys_en             // unsigned ,    RW, default = 1
@@ -43149,16 +45860,32 @@
 #define P_VPU_DAE_WRAP_GMAE_MODE1                  (volatile uint32_t *)0xff87b854
 //Bit 31:21   reserved
 //Bit 20:8    reg_rd_dly_cline                 // unsigned ,    RW, default = 0
-//Bit 7:4     reserved
+//Bit 7:5     reserved
+//Bit 4       reg_llm_en                       // unsigned ,    RW, default = 0
 //Bit 3 :2    reg_line_end_cds                 // unsigned ,    RW, default = 0
 //Bit 1       reg_rd_dly_cen                   // unsigned ,    RW, default = 0
-//Bit 0       reg_src_idx_sel                  // unsigned ,    RW, default = 0
+//Bit 0       reg_mcmv_clr_sel                 // unsigned ,    RW, default = 0
 #define P_VPU_DAE_WRAP_GMAE_MODE2                  (volatile uint32_t *)0xff87b858
-//Bit 31:16   reserved
-//Bit 15:0    reg_line_ini                     // unsigned ,    RW, default = 0
+//Bit 31:0    reg_line_ini                     // unsigned ,    RW, default = 0
+#define P_VPU_DAE_WRAP_RODMA_EN                    (volatile uint32_t *)0xff87b85c
+//Bit 31:28   reserved
+//Bit 27:8    reg_ro_reodr                     // unsigned ,    RW, default = 20'h43210
+//Bit 7:5     reserved
+//Bit 4:0     reg_ro_dma_en                    // unsigned ,    RW, default = 5'h1f
 #define P_VPU_DAE_SCAN_REG                         (volatile uint32_t *)0xff87b860
 //Bit 31:1  reserved
 //Bit 0     reg_dae_scan_reg         // unsigned ,    RW, default = 0
+#define P_VPU_DAE_DMA_REG                          (volatile uint32_t *)0xff87b864
+//Bit 31    pls_sw_buf_wr                     // unsigned ,    W1T, default = 0
+//Bit 30:17 reserved
+//Bit 16    reg_frm_rst_sel                   // unsigned ,    RW, default = 0
+//Bit 15:14 reserved
+//Bit 13:12 reg_sw_buf_clr                    // unsigned ,    RW, default = 0
+//Bit 11:8  reg_dae_buf_num                   // unsigned ,    RW, default = 8
+//Bit 7 :5  reserved
+//Bit 4 :0  ro_buf_level                      // unsigned ,    RO, default = 0
+#define P_VPU_DAE_MIF_ALIGN                        (volatile uint32_t *)0xff87b868
+//Bit 31 :0  reg_mif_align_mode              // unsigned ,    RW, default = 0
 #define P_VPU_DAE_WRAP_CRC_SEL                     (volatile uint32_t *)0xff87b880
 //Bit 31:16 reserved
 //Bit 15:0  reg_data_crc_sel        // unsigned ,    RW, default = 0
@@ -43184,7 +45911,8 @@
 //Bit 21           reg_dae_frc_en            // unsigned ,    RW, default = 0
 //Bit 20           reg_dae_src_mode          // unsigned ,    RW, default = 0
 //Bit 19:16        reg_dae_src_idx           // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
+//Bit 15:14        reserved
+//Bit 13           reg_dae_rd_phs            // unsigned ,    RW, default = 0
 //Bit 12           reg_dae_frm_phs           // unsigned ,    RW, default = 0
 //Bit 11:4         reg_frm_phase             // unsigned ,    RW, default = 0
 //Bit 3            reserved
@@ -43309,6 +46037,40 @@
 //Bit 0      ro_clear_vbuffer2_en               // unsigned ,    RO, default = 0
 #define P_VPU_DAE_WRAP_SEC_RO                      (volatile uint32_t *)0xff87b984
 //Bit 31:0   ro_mif_sec                         // unsigned ,    RO, default = 0
+#define P_VPU_DAE_WRAP_LLM_RO                      (volatile uint32_t *)0xff87b988
+//Bit 31:0   ro_yline_sync                         // unsigned ,    RO, default = 0
+#define P_VPU_DAE_WRAP_LLM_R1                      (volatile uint32_t *)0xff87b98c
+//Bit 31:0   ro_cline_sync                         // unsigned ,    RO, default = 0
+#define P_VPU_DAE_WRAP_SW_TFBF                     (volatile uint32_t *)0xff87b990
+//Bit 31:29  reserved
+//Bit 28:16  reg_tfbf_sw_vsize                  // unsigned ,    RO, default = 0
+//Bit 15:13  reserved
+//Bit 12:0   reg_tfbf_sw_hsize                  // unsigned ,    RO, default = 0
+#define P_VPU_DAE_WRAP_SW_PAD0                     (volatile uint32_t *)0xff87b994
+//Bit 31:29  reserved
+//Bit 28:16  reg_pad_sw_vsize                  // unsigned ,    RO, default = 0
+//Bit 15:13  reserved
+//Bit 12:0   reg_pad_sw_hsize                  // unsigned ,    RO, default = 0
+#define P_VPU_DAE_WRAP_SW_PAD1                     (volatile uint32_t *)0xff87b998
+//Bit 31:29  reserved
+//Bit 28:16  reg_pad_sw_ovsize                  // unsigned ,    RO, default = 0
+//Bit 15:13  reserved
+//Bit 12:0   reg_pad_sw_ohsize                  // unsigned ,    RO, default = 0
+#define P_VPU_DAE_WRAP_SW_HSCL                     (volatile uint32_t *)0xff87b99c
+//Bit 31:29  reserved
+//Bit 28:16  reg_hscl_sw_vsize                  // unsigned ,    RO, default = 0
+//Bit 15:13  reserved
+//Bit 12:0   reg_hscl_sw_hsize                  // unsigned ,    RO, default = 0
+#define P_VPU_DAE_WRAP_SIZE_SEL                    (volatile uint32_t *)0xff87b9a0
+//Bit 31:28  reg_mix_size_sel                   // unsigned ,    RO, default = 0
+//Bit 27:0   reg_dae_dbg0                       // unsigned ,    RO, default = 0
+#define P_VPU_DAE_WRAP_DBG1                        (volatile uint32_t *)0xff87b9a4
+//Bit 31:0   reg_dae_dbg1                        // unsigned ,    RO, default = 0
+#define P_VPU_DAE_WRAP_SEC_MODE                    (volatile uint32_t *)0xff87b9bc
+//Bit 31:13  reserved
+//Bit 12:8   reg_wr_sec_sel                      // unsigned ,    RW, default = 0 //sec regs
+//Bit 7:5    reserved
+//Bit 4:0    reg_mif_sec_en                      // unsigned ,    RW, default = 0 //sec regs
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -44342,7 +47104,7 @@
 //
 #define P_DAE_RMIF_TOP_CTRL                        (volatile uint32_t *)0xff87d300
 //Bit 31    reg_luma_only     // unsigned , RW ,default = 0
-//Bit 30    reg_psel_en       // unsigned , RW ,default = 0
+//Bit 30    reserved
 //Bit 29    reg_last_line_end // unsigned , RW ,default = 1
 //Bit 28    reg_last_line_mode// unsigned , RW ,default = 0
 //Bit 27:15 reg_luma_last_line_cnt // unsigned , RW ,default = 0
@@ -44359,8 +47121,13 @@
 //Bit 1     reg_y_rev         // unsigned , RW, default = 0, vertical reverse enable
 //Bit 0     reg_x_rev         // unsigned , RW, default = 0, horizontal reverse enable
 #define P_DAE_MIF0_RMIF_CTRL1                      (volatile uint32_t *)0xff87d304
-//Bit 31:27 reserved
-//Bit 26:23 reg_mif0_shift_pat     // unsigned , RW, default = 0,
+//Bit 31    reserved
+//Bit 30    reg_field_sel          // unsigned , RW, default = 0
+//Bit 29    reg_field_rev          // unsigned , RW, default = 0
+//Bit 28:27 reg_mode_sel           // unsigned , RW ,default = 0
+//Bit 26:25 reserved
+//Bit 24    reg_cav_rst            // unsigned , RW, default = 0
+//Bit 23    reg_arb_rst            // unsigned , RW, default = 0
 //Bit 22    reg_mif0_32b_align     // unsigned , RW, default = 0, 1: stride32aligned
 //Bit 21:20 reg_mif0_block_mode    // unsigned , RW, default = 0, 0: linear 1:32x32burst2  2:64x32 burst4
 //Bit 19    reg_mif0_en            // unsigned , RW, default = 0,
@@ -44373,7 +47140,8 @@
 //Bit 31:30 reg_mif0_sw_rst        // unsigned , RW, default = 0,
 //Bit 29:28 reserved
 //Bit 27:26 reg_mif0_gclk_ctrl1    // unsigned , RW, default = 0,
-//Bit 25:22 reserved
+//Bit 25:24 reg_f0_field_mode_y    // unsigned , RW, default = 0,
+//Bit 23:22 reg_f0_field_mode_c    // unsigned , RW, default = 0,
 //Bit 21:20 reg_mif0_int_clr       // unsigned , RW, default = 0
 //Bit 19:18 reg_mif0_gclk_ctrl0    // unsigned , RW, default = 0,
 //Bit 17    reserved
@@ -44383,7 +47151,8 @@
 //Bit 30    reg_mif0_hold_en       // unsigned , RW, default = 0
 //Bit 29:24 reg_mif0_pass_num      // unsigned , RW, default = 1
 //Bit 23:18 reg_mif0_hold_num      // unsigned , RW, default = 0
-//Bit 17:13 reserved
+//Bit 17    reserved
+//Bit 16:13 reg_luma_vstep0       // unsigned , RW, default = 1
 //Bit 12:0  reg_mif0_f0_stride     // unsigned , RW, default = 4096,
 #define P_DAE_MIF0_RMIF_CTRL4                      (volatile uint32_t *)0xff87d310
 //Bit 31:0  reg_mif0_f0_baddr      // unsigned , RW, default = 0,
@@ -44396,7 +47165,7 @@
 //Bit 2:0    reg_mif0_out_pack_mode    //unsigned, RW, default=0, 0:1x 1:2x 2:4x 3:8x 4:16x 5:32x 6:64x
 #define P_DAE_MIF1_RMIF_CTRL1                      (volatile uint32_t *)0xff87d318
 //Bit 31:27 reserved
-//Bit 26:23 reg_mif1_shift_pat     // unsigned , RW, default = 0,
+//Bit 26:23 reg_chrm_vstep0        // unsigned , RW, default = 1
 //Bit 22    reg_mif1_32b_align     // unsigned , RW, default = 0, 1: stride32aligned
 //Bit 21:20 reg_mif1_block_mode    // unsigned , RW, default = 0, 0: linear 1:32x32burst2  2:64x32 burst4
 //Bit 19    reg_mif1_en            // unsigned , RW, default = 0,
@@ -44451,8 +47220,8 @@
 //Bit 15:13 reserved
 //Bit 12: 0 reg_f0_chrm_y_start       // unsigned , RW, default = 0, the canvas ver start pixel position
 #define P_DAE_RMIF_RO_STAT                         (volatile uint32_t *)0xff87d33c
-//Bit 31:30 reserved
-//Bit 29:0  ro_status        // unsigned , RO, default = 0 ,
+//Bit 31    reserved
+//Bit 30:0  ro_status        // unsigned , RO, default = 0 ,
 #define P_DAE_RMIF_DUMMY_PIXEL                     (volatile uint32_t *)0xff87d340
 //Bit 31:0     reg_dummy_pixel_val                   //unsigned, RW, default = 8421376
 #define P_DAE_RMIF_RPT_LOOP                        (volatile uint32_t *)0xff87d344
@@ -44461,9 +47230,9 @@
 //Bit 15:8      reg_f0_chrm_rpt_loop                     //unsigned, RW, default =0
 //Bit  7:0      reg_f0_luma_rpt_loop                     //unsigned, RW, default =0
 #define P_DAE_RMIF_F0_LUMA_RPT_PAT                 (volatile uint32_t *)0xff87d348
-//Bit 31:0     reg_f0_luma_rpt_pat                      //unsigned, RW, default = 8
+//Bit 31:0     reg_f0_luma_rpt_pat                      //unsigned, RW, default = 0
 #define P_DAE_RMIF_F0_CHRM_RPT_PAT                 (volatile uint32_t *)0xff87d34c
-//Bit 31:0     reg_f0_chrm_rpt_pat                    //unsigned, RW, default = 8
+//Bit 31:0     reg_f0_chrm_rpt_pat                    //unsigned, RW, default = 0
 #define P_DAE_RMIF_FIFO_SIZE                       (volatile uint32_t *)0xff87d350
 //Bit 31:29 reserved
 //Bit 28:16 reg_chrm_fifo_size         // unsigned , RW, default = 32,
@@ -45069,7 +47838,7 @@
 //Bit 15:0     reg_intf_force_en     //unsigned, RW, default=0
 #define P_DPSS_DPE_INTF_AFBCD0                     (volatile uint32_t *)0xff880304
 //Bit 31:30    reserved
-//Bit 29:12    reg_afbcd_6mux6_sel   //unsigned, RW, default=181896
+//Bit 29:12    reg_afbcd_6mux6_sel   //unsigned, RW, default=18'h3C688
 //Bit 11:10    reserved
 //Bit 9:4      reg_afbcd_secure_en   //unsigned, RW, default=0
 //Bit 3:1      reserved
@@ -45130,16 +47899,24 @@
 #define P_DPSS_DPE_HSC_STEP                        (volatile uint32_t *)0xff880338
 //Bit 31:28   reserved
 //Bit 27:0    reg_hsc_step       //unsigned, RW, default=0
+#define P_DPSS_DPE_PATH_CTRL                       (volatile uint32_t *)0xff88033c
+//Bit 31:20   reserved
+//Bit 19:16   reg_vfcd_enable     //unsigned, RW, default=0
+//Bit 15:0    reg_din_selx4       //unsigned, RW, default=0
 #define P_DPSS_DPE_RO_IRQ_STATUS                   (volatile uint32_t *)0xff880340
 //Bit 31:0     ro_irq_status //unsigned, RO, default=0
-#define P_DPSS_DPE_RO_WCMD                         (volatile uint32_t *)0xff880344
-//Bit 31:0     ro_axi_wcmd_cnt  //unsigned, RO, default=0
-#define P_DPSS_DPE_RO_WDAT                         (volatile uint32_t *)0xff880348
-//Bit 31:0     ro_axi_wdat_cnt  //unsigned, RO, default=0
-#define P_DPSS_DPE_RO_RCMD                         (volatile uint32_t *)0xff88034c
-//Bit 31:0     ro_axi_rcmd_cnt  //unsigned, RO, default=0
-#define P_DPSS_DPE_RO_RDAT                         (volatile uint32_t *)0xff880350
-//Bit 31:0     ro_axi_rdat_cnt  //unsigned, RO, default=0
+#define P_DPSS_DPE_CAPTURE_CTRL                    (volatile uint32_t *)0xff880344
+//Bit  31:7  reserved
+//Bit  6:4   reg_cap_en           //unsigned, RW, default=0,
+//Bit  3     reserved
+//Bit  2:0   reg_pat_en           //unsigned, RW, default=0,
+#define P_DPSS_DPE_CAPTURE_DV                      (volatile uint32_t *)0xff880348
+//Bit  31:16     reg_capture_dv_x //unsigned, RW, default=0,
+//Bit  15:0      reg_capture_dv_y //unsigned, RW, default=0,
+#define P_DPSS_DPE_CAPTURE_DV_RO                   (volatile uint32_t *)0xff88034c
+//Bit 31:0    ro_capture_dv       //unsigned, RO, default=0
+#define P_DPSS_DPE_RO_SEC_STATUS                   (volatile uint32_t *)0xff880350
+//Bit 31:0     ro_sec_status      //unsigned, RO, default=0
 #define P_DPSS_DBG_DPE_CRC_SEL                     (volatile uint32_t *)0xff880354
 //Bit 31:4    reserved
 //Bit 3:0     reg_dbg_dpe_crc_sel                //unsigned, RW, default=0
@@ -45200,16 +47977,16 @@
 //Bit   7       reserved
 //Bit  6:4      reg_chn0_mif1_pack_mode  //unsigned, RW, default=2,
 //Bit  3:0      reg_chn0_mif1_bits_mode  //unsigned, RW, default=7,
-#define P_DPSS_DPE_CAPTURE_MC                      (volatile uint32_t *)0xff880380
-//Bit  31:16     reg_capture_mc_x  //unsigned, RW, default=0,
-//Bit  15:0      reg_capture_mc_y  //unsigned, RW, default=0,
-#define P_DPSS_DPE_CAPTURE_NR                      (volatile uint32_t *)0xff880384
+#define P_DPSS_DPE_CAPTURE_NR                      (volatile uint32_t *)0xff880380
 //Bit  31:16     reg_capture_nr_x  //unsigned, RW, default=0,
 //Bit  15:0      reg_capture_nr_y  //unsigned, RW, default=0,
-#define P_DPSS_DPE_CAPTURE_MC_RO                   (volatile uint32_t *)0xff880388
-//Bit 31:0    ro_capture_mc               //unsigned, RO, default=0
-#define P_DPSS_DPE_CAPTURE_NR_RO                   (volatile uint32_t *)0xff88038c
+#define P_DPSS_DPE_CAPTURE_DI                      (volatile uint32_t *)0xff880384
+//Bit  31:16     reg_capture_di_x  //unsigned, RW, default=0,
+//Bit  15:0      reg_capture_di_y  //unsigned, RW, default=0,
+#define P_DPSS_DPE_CAPTURE_NR_RO                   (volatile uint32_t *)0xff880388
 //Bit 31:0    ro_capture_nr               //unsigned, RO, default=0
+#define P_DPSS_DPE_CAPTURE_DI_RO                   (volatile uint32_t *)0xff88038c
+//Bit 31:0    ro_capture_di               //unsigned, RO, default=0
 #define P_DPSS_DPE_RDMIF_RAM_OFST0                 (volatile uint32_t *)0xff880390
 //Bit 31:0    reg_rdmif_ram_ofst0   //unsigned, RW, default=32'h1483_1040
 #define P_DPSS_DPE_RDMIF_RAM_OFST1                 (volatile uint32_t *)0xff880394
@@ -45237,6 +48014,16 @@
 //Bit 31:0      reg_wr2_ctrl    //unsigned, RW, default=32'h14e5, 1:0 dsx 3:2 dsy 5:4 fmt 7:6 bit 9:8 ds_fmt 11:10 ds_bit 12:sep 13:ds_se
 #define P_DPSS_DPE_SCALE_COEF_IDX                  (volatile uint32_t *)0xff8803a8
 #define P_DPSS_DPE_SCALE_COEF                      (volatile uint32_t *)0xff8803ac
+#define P_DPSS_DPE_NR_WIN_CUT_H                    (volatile uint32_t *)0xff8803b0
+//Bit 31:29  reserved
+//Bit 28:16  reg_nr_out_win_hend            //unsigned, RW, default=0
+//Bit 15:13  reserved
+//Bit 12:0   reg_nr_out_win_hbgn            //unsigned, RW, default=0
+#define P_DPSS_DPE_NR_WIN_CUT_V                    (volatile uint32_t *)0xff8803b4
+//Bit 31:29  reserved
+//Bit 28:16  reg_nr_out_win_vend            //unsigned, RW, default=0
+//Bit 15:13  reserved
+//Bit 12:0   reg_nr_out_win_vbgn            //unsigned, RW, default=0
 #define P_DPSS_DPE_INTF_WRARB_BADDR                (volatile uint32_t *)0xff880180
 #define P_DPSS_DPE_INTF_RDARB0_BADDR               (volatile uint32_t *)0xff8801c0
 #define P_DPSS_DPE_INTF_RDARB1_BADDR               (volatile uint32_t *)0xff880200
@@ -45535,7 +48322,7 @@
 //
 // synopsys translate_off
 // synopsys translate_on
-#define P_FRC_AA_DS_CTRL                           (volatile uint32_t *)0xff882800
+#define P_FRC_AA_PPS_CTRL                          (volatile uint32_t *)0xff882800
 //Bit 31:21        reserved
 //Bit 20           reg_aa_ds_ue_clr             // unsigned,   RW, default = 0  clr undone status
 //Bit 19:18        reserved
@@ -45547,32 +48334,33 @@
 //Bit 3 :2         reserved
 //Bit 1            reg_aa_ds_hdsc_en            // unsigned,   RW, default = 1  downscale of x direction enable
 //Bit 0            reg_aa_ds_vdsc_en            // unsigned,   RW, default = 1  downscale of y direction enable
-#define P_FRC_AA_DS_COEF_0                         (volatile uint32_t *)0xff882804
+#define P_FRC_AA_PPS_COEF_0                        (volatile uint32_t *)0xff882804
 //Bit 31:16        reserved
 //Bit 15: 8        reg_aa_ds_dsx_coef_0         // signed ,    RW, default = 24  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
 //Bit  7: 0        reg_aa_ds_dsy_coef_0         // signed ,    RW, default = 24  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
-#define P_FRC_AA_DS_COEF_1                         (volatile uint32_t *)0xff882808
+#define P_FRC_AA_PPS_COEF_1                        (volatile uint32_t *)0xff882808
 //Bit 31:16        reserved
 //Bit 15: 8        reg_aa_ds_dsx_coef_1         // signed ,    RW, default = 20  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
 //Bit  7: 0        reg_aa_ds_dsy_coef_1         // signed ,    RW, default = 20  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
-#define P_FRC_AA_DS_COEF_2                         (volatile uint32_t *)0xff88280c
+#define P_FRC_AA_PPS_COEF_2                        (volatile uint32_t *)0xff88280c
 //Bit 31:16        reserved
 //Bit 15: 8        reg_aa_ds_dsx_coef_2         // signed ,    RW, default = 16  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
 //Bit  7: 0        reg_aa_ds_dsy_coef_2         // signed ,    RW, default = 16  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
-#define P_FRC_AA_DS_COEF_3                         (volatile uint32_t *)0xff882810
+#define P_FRC_AA_PPS_COEF_3                        (volatile uint32_t *)0xff882810
 //Bit 31:16        reserved
 //Bit 15: 8        reg_aa_ds_dsx_coef_3         // signed ,    RW, default = 16  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
 //Bit  7: 0        reg_aa_ds_dsy_coef_3         // signed ,    RW, default = 16  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
-#define P_FRC_AA_DS_BB_SCP_H                       (volatile uint32_t *)0xff882814
+#define P_FRC_AA_PPS_BB_SCP_H                      (volatile uint32_t *)0xff882814
 //Bit 31:16        reg_aa_ds_bb_hscp0           // unsigned ,  RW, default = 0     ds lft posi, dft0
 //Bit 15: 0        reg_aa_ds_bb_hscp1           // unsigned ,  RW, default = 1919  ds rit posi, dft0
-#define P_FRC_AA_DS_BB_SCP_V                       (volatile uint32_t *)0xff882818
+#define P_FRC_AA_PPS_BB_SCP_V                      (volatile uint32_t *)0xff882818
 //Bit 31:16        reg_aa_ds_bb_vscp0           // unsigned ,  RW, default = 0     ds top posi, dft xsize-1
 //Bit 15: 0        reg_aa_ds_bb_vscp1           // unsigned ,  RW, default = 2159  ds bot posi, dft ysize-1
-#define P_FRC_AA_DS_RO_DBG                         (volatile uint32_t *)0xff88281c
-//Bit 31:1         reserved
-//Bit 0            ro_undone_err                // unsigned ,  RO, default = 0
-#define P_FRC_AA_DS_C42C44_MODE                    (volatile uint32_t *)0xff882820
+#define P_FRC_AA_PPS_RO_DBG                        (volatile uint32_t *)0xff88281c
+//Bit 31:2         reserved
+//Bit 1            ro_undone_err1                // unsigned ,  RO, default = 0
+//Bit 0            ro_undone_err0                // unsigned ,  RO, default = 0
+#define P_FRC_AA_PPS_C42C44_MODE                   (volatile uint32_t *)0xff882820
 //Bit 31: 8        reserved
 //Bit  7           reserved
 //Bit  6           reg_422to444_en           // unsigned ,    RW, default = 1
@@ -45580,50 +48368,57 @@
 //Bit  3           reserved
 //Bit  2           reg_444to422_en           // unsigned ,    RW, default = 1
 //Bit  1: 0        reg_444to422_mode         // unsigned ,    RW, default = 0
-#define P_FRC_AA_DS_HSC_START_PHASE_STEP           (volatile uint32_t *)0xff882824
+#define P_FRC_AA_PPS_HSC_START_PHASE_STEP          (volatile uint32_t *)0xff882824
 //Bit 31:28        reserved
 //Bit 27:24        reg_hsc_integer_part        // unsigned ,   RW, default = 1 integer	part	of	step
 //Bit 23: 0        reg_hsc_fraction_part       // unsigned ,   RW, default = 0 fraction	part	of	step
-#define P_FRC_AA_DS_VSC_START_PHASE_STEP           (volatile uint32_t *)0xff882828
+#define P_FRC_AA_PPS_VSC_START_PHASE_STEP          (volatile uint32_t *)0xff882828
 //Bit 31:30        reserved
 //Bit 29           reg_post_sc_mux_sel         // unsigned ,   RW, default = 1 sel hscaler first
 //Bit 28           reg_vf_sep_coef_en          // unsigned ,   RW, default = 0
 //Bit 27:24        reg_vsc_integer_part        // unsigned ,   RW, default = 1 integer	part	of	step
 //Bit 23: 0        reg_vsc_fraction_part       // unsigned ,   RW, default = 0 fraction	part	of	step
-#define P_FRC_AA_DS_VSC_INIT                       (volatile uint32_t *)0xff88282c
+#define P_FRC_AA_PPS_VSC_INIT                      (volatile uint32_t *)0xff88282c
 //Bit 31:29        reserved
 //Bit 28:24        reg_vsc_ini_integer         // signed ,     RW, default = 0
 //Bit 23: 0        reg_vsc_ini_phase           // unsigned ,   RW, default = 0
-#define P_FRC_AA_DS_PPS_COMP                       (volatile uint32_t *)0xff882830
-//Bit 31:18       reserved
+#define P_FRC_AA_PPS_COMP                          (volatile uint32_t *)0xff882830
+//Bit 31:28       reg_hold_num                 // unsigned ,   RW, default = 0
+//Bit 27          reg_act_phs_mask             // unsigned ,   RW, default = 0
+//Bit 26          reg_hold_phs_mask            // unsigned ,   RW, default = 0
+//Bit 25          reg_frm_en_sel               // unsigned ,   RW, default = 0
+//Bit 24:23       reg_hds_sel                  // unsigned ,   RW, default = 1
+//Bit 22:21       reg_vds_sel                  // unsigned ,   RW, default = 1
+//Bit 20          reg_hvds_sel                 // unsigned ,   RW, default = 0
+//Bit 19:18       reserved
 //Bit 17:14       reg_vsc_nor_rs_bits          // unsigned ,   RW, default = 7
 //Bit 13:10       reg_hsc_nor_rs_bits          // unsigned ,   RW, default = 7
 //Bit  9:8        reserved
-//Bit  7:4        reg_hsc_tap_num              // unsigned ,   RW, default = 4
-//Bit  3:0        reg_vsc_tap_num              // unsigned ,   RW, default = 4
-#define P_FRC_AA_DS_HSC_PHASE_CTRL_0               (volatile uint32_t *)0xff882834
+//Bit  7:4        reg_hds_tap_num              // unsigned ,   RW, default = 4
+//Bit  3:0        reg_vds_tap_num              // unsigned ,   RW, default = 4
+#define P_FRC_AA_PPS_HSC_PHASE_CTRL_0              (volatile uint32_t *)0xff882834
 //Bit 31:29       reserved
 //Bit 28:24       reg_hsc_ini_integer0         // signed ,     RW, default = 0
 //Bit 23:0        reg_hsc_ini_phase0           // unsigned ,   RW, default = 0
-#define P_FRC_AA_DS_HSC_PHASE_CTRL_1               (volatile uint32_t *)0xff882838
+#define P_FRC_AA_PPS_HSC_PHASE_CTRL_1              (volatile uint32_t *)0xff882838
 //Bit 31:29       reserved
 //Bit 28:24       reg_hsc_ini_integer1         // signed ,     RW, default = 0
 //Bit 23:0        reg_hsc_ini_phase1           // unsigned ,   RW, default = 0
-#define P_FRC_AA_DS_HSC_PHASE_CTRL_2               (volatile uint32_t *)0xff88283c
+#define P_FRC_AA_PPS_HSC_PHASE_CTRL_2              (volatile uint32_t *)0xff88283c
 //Bit 31:29       reserved
 //Bit 28:24       reg_hsc_ini_integer2         // signed ,     RW, default = 0
 //Bit 23:0        reg_hsc_ini_phase2           // unsigned ,   RW, default = 0
-#define P_FRC_AA_DS_HSC_PHASE_CTRL_3               (volatile uint32_t *)0xff882840
+#define P_FRC_AA_PPS_HSC_PHASE_CTRL_3              (volatile uint32_t *)0xff882840
 //Bit 31:29       reserved
 //Bit 28:24       reg_hsc_ini_integer3         // signed ,     RW, default = 0
 //Bit 23:0        reg_hsc_ini_phase3           // unsigned ,   RW, default = 0
-#define P_FRC_AA_DS_OUT_HSIZE_1                    (volatile uint32_t *)0xff882844
+#define P_FRC_AA_PPS_OUT_HSIZE_1                   (volatile uint32_t *)0xff882844
 //Bit 31:16        reg_out_hsize_3           // unsigned ,    RW, default = 3840
 //Bit 15:0         reg_out_hsize_2           // unsigned ,    RW, default = 3840
-#define P_FRC_AA_DS_OUT_HSIZE_0                    (volatile uint32_t *)0xff882848
+#define P_FRC_AA_PPS_OUT_HSIZE_0                   (volatile uint32_t *)0xff882848
 //Bit 31:16        reg_out_hsize_1           // unsigned ,    RW, default = 3840
 //Bit 15:0         reg_out_hsize_0           // unsigned ,    RW, default = 3840
-#define P_FRC_AA_DS_OUT_VSIZE_0                    (volatile uint32_t *)0xff88284c
+#define P_FRC_AA_PPS_OUT_VSIZE_0                   (volatile uint32_t *)0xff88284c
 //Bit 31:16        reserved
 //Bit 15:0         reg_out_vsize             // unsigned ,    RW, default = 2160
 #define P_FRC_AA_PPS_COEF_IDX                      (volatile uint32_t *)0xff882850
@@ -45634,8 +48429,8 @@
 //Bit 7            reg_apb_rd_coef_en        //unsigned, RW, default = 0
 //Bit 6:0          reg_index                 //unsigned, RW, default = 0
 #define P_FRC_AA_PPS_COEF                          (volatile uint32_t *)0xff882854
-//bit 31:16        reg_coef_data_1           //unsigned, RW, default = 0
-//bit 15:0         reg_coef_data_0           //unsigned, RW, default = 0
+//Bit 31:16        reg_coef_data_1           //unsigned, RW, default = 0
+//Bit 15:0         reg_coef_data_0           //unsigned, RW, default = 0
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -46968,8 +49763,7 @@
 //Bit  7: 5        reserved
 //Bit  4: 0        reg_mcdi_tc_mv_y_th       // unsigned ,    RW, default = 3  threshold of mv diff in tc mode
 #define P_VPU_DI_BLEND_EI_POST_EN_MODE             (volatile uint32_t *)0xff885040
-//Bit 31: 9        reserved
-//Bit  8           reg_di_debug_motion_mode  // unsigned ,    RW, default = 0  debug 0:luma motion, 1:chroma motion
+//Bit 31: 8        reserved
 //Bit  7: 4        reg_di_debug_mode         // unsigned ,    RW, default = 0  debug 0:normal di, 1:ei  2:madi  3:mcdi 4:ma_mot  5:mcdi_alpha  6:meta_data_di  7:tmv_flag
 //Bit  3           reg_di_blend_en           // unsigned ,    RW, default = 1  enable of blend result, 0: ei  1:blend
 //Bit  2           reg_di_ei_en              // unsigned ,    RW, default = 1
@@ -47521,6 +50315,21 @@
 //Bit 28:16        reg_win_end_v          // unsigned ,    RW, default = 2159
 //Bit 15:13        reserved
 //Bit 12:0         reg_win_bgn_v          // unsigned ,    RW, default = 0
+#define P_VPU_POST_NR_SLC_HBEGIN_0                 (volatile uint32_t *)0xff8854dc
+//Bit 31:29        reserved
+//Bit 28:16        reg_slc2_h_bgn          // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12:0         reg_slc1_h_bgn          // unsigned ,    RW, default = 0
+#define P_VPU_POST_NR_SLC_HBEGIN_1                 (volatile uint32_t *)0xff8854e0
+//Bit 31:29        reserved
+//Bit 28:16        reg_post_slc1_h_bgn     // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12:0         reg_slc3_h_bgn          // unsigned ,    RW, default = 0
+#define P_VPU_POST_NR_SLC_HBEGIN_2                 (volatile uint32_t *)0xff8854e4
+//Bit 31:29        reserved
+//Bit 28:16        reg_post_slc3_h_bgn     // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12:0         reg_post_slc2_h_bgn     // unsigned ,    RW, default = 0
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -47545,34 +50354,39 @@
 #define P_DPSS_DPE_TOP_FSIZE                       (volatile uint32_t *)0xff885808
 //Bit 31:16 reg_frm_hsize               //unsigned, RW, default=1920
 //Bit 15:0  reg_frm_vsize               //unsigned, RW, default=1080
-#define P_DPSS_DPE_OFRM_IDX                        (volatile uint32_t *)0xff88580c
-//Bit 31:0  reg_ofrm_ini_idx            //unsigned, RW, default=0
 #define P_DPSS_DPE_SECURE                          (volatile uint32_t *)0xff885810
 //Bit 31:0  reg_dpe_secure              //unsigned, RW, default=0
 #define P_DPSS_DPE_TOP_CTRL0                       (volatile uint32_t *)0xff885814
-//Bit 31:20 reserved
+//Bit 31:28 reserved
+//Bit 27:24 reg_frm_rst_sel             //unsigned, RW, default=0
+//Bit 23    reg_src1_nr_di_loop         //unsigned, RW, default=0
+//Bit 22:20 reg_dv_slc_num              //unsigned, RW, default=1
 //Bit 19    reg_slc_mode                //unsigned, RW, default=0
 //Bit 18:16 reg_slc_num                 //unsigned, RW, default=1
 //Bit 15:8  reg_rdmif_enable            //unsigned, RW, default=8'hff
 //Bit 7:4   reg_wrmif_enable            //unsigned, RW, default=4'hf
-//Bit 3:1   reserved
-//Bit 0     reg_vbe_nrdi_sel            //unsigned, RW, default=0, nr=0 di=1
+//Bit 3:0   reserved
 #define P_DPSS_DPE_HW_DBG                          (volatile uint32_t *)0xff885818
 //Bit 31:0  reg_hw_dbg_ctrl             //unsigned, RW, default=32'h3000
 #define P_DPSS_DPE_PAD                             (volatile uint32_t *)0xff88581c
 //Bit 31:24 reg_vbe_pad                 //unsigned, RW, default=64
 //Bit 23:16 reg_vbe_dmsq_pad            //unsigned, RW, default=32
-//Bit 15:8  reg_mc_pad                  //unsigned, RW, default=32
-//Bit 7:0   reg_pc_pad                  //unsigned, RW, default=160
+//Bit 15:8  reg_dv_pad1                 //unsigned, RW, default=32
+//Bit 7:0   reg_dcntr_pad               //unsigned, RW, default=8
 #define P_DPSS_DPE_DMSQ_SIZE                       (volatile uint32_t *)0xff885820
 //Bit 31:29 reg_dmsq_xsft               //unsigned, RW, default=1
 //Bit 28:16 reg_dmsq_hsize              //unsigned, RW, default=960
 //Bit 15:13 reserved
 //Bit 12:0  reg_dmsq_vsize              //unsigned, RW, default=540
 #define P_DPSS_DPE_MIF_CTRL0                       (volatile uint32_t *)0xff885824
-//Bit 31:26 reserved
-//Bit 25    reg_mif_win_y_mode          //unsigned, RW, default=0
-//Bit 24    reg_mif_win_x_mode          //unsigned, RW, default=0
+//Bit 31    reg_mif3_win_y_mode         //unsigned, RW, default=0
+//Bit 30    reg_mif3_win_x_mode         //unsigned, RW, default=0
+//Bit 29    reg_mif2_win_y_mode         //unsigned, RW, default=0
+//Bit 28    reg_mif2_win_x_mode         //unsigned, RW, default=0
+//Bit 27    reg_mif1_win_y_mode         //unsigned, RW, default=0
+//Bit 26    reg_mif1_win_x_mode         //unsigned, RW, default=0
+//Bit 25    reg_mif0_win_y_mode         //unsigned, RW, default=0
+//Bit 24    reg_mif0_win_x_mode         //unsigned, RW, default=0
 //Bit 23:22 reg_vbe_me_ysft             //unsigned, RW, default=2
 //Bit 21:20 reg_vbe_me_xsft             //unsigned, RW, default=2
 //Bit 19:0  reg_mif_mode                //unsigned, RW, default=0 //0:use port reg 1:use apb reg
@@ -47584,7 +50398,7 @@
 //Bit 3 :1  reserved
 //Bit 0     reg_dpe_start_sel          //unsigned, RW , default=0,reg_dpe_start_sel
 #define P_DPSS_DPE_INTF_FMT_CTRL0                  (volatile uint32_t *)0xff88582c
-//Bit 31:24 reg_dv_pad                 //unsigned, RW, default=0 //when dolby on, dv_pad at least should be 32 in 422 mode / 16 in 444 mode
+//Bit 31:24 reg_dv_pad0                //unsigned, RW, default=0 //when dolby on, dv_pad at least should be 32 in 422 mode / 16 in 444 mode
 //Bit 23:16 reg_nrdi_pad               //unsigned, RW, default=64
 //Bit 15:8  reg_aa_pad                 //unsigned, RW, default=32
 //Bit 7:6   reserved
@@ -47613,6 +50427,12 @@
 //Bit 31:0  pls_dpe_irq_clr          //unsigned, W1T, default=0
 #define P_DPSS_DPE_IRQ_STATUS                      (volatile uint32_t *)0xff885848
 //Bit 31:0  ro_dpe_irq_status       //unsigned, RO, default=0
+#define P_DPSS_DPE_MIF_CTRL1                       (volatile uint32_t *)0xff88584c
+//Bit 31:0  reg_top_mode            //unsigned, RW, default=0 //0:use port reg 1:use apb reg
+#define P_DPSS_DPE_NR_ID_INFO                      (volatile uint32_t *)0xff885850
+//Bit 31:8 reserved
+//Bit 7:4  reg_dpe_nrmv_id              //unsigned, RW, default=0
+//Bit 3:0  reg_dpe_nr_cur_id            //unsigned, RW, default=0
 #define P_DPSS_DPE_PATH_LUMA_X_SLC0                (volatile uint32_t *)0xff885880
 //Bit 31:29 reserved
 //Bit 28:16 reg_luma_slc0_xend              //unsigned, RW, default=0
@@ -47842,10 +50662,177 @@
 #define P_DPSS_DPE_VFCD_MIF0_VSIZE                 (volatile uint32_t *)0xff885934
 //Bit 31:13 reserved
 //Bit 12:0  reg_vfcd_mif0_vsize                  //unsigned, RW, default=0
+#define P_DPSS_DPE_NRDI_OUT_X_SLC0                 (volatile uint32_t *)0xff885940
+//Bit 31:29 reserved
+//Bit 28:16 reg_nrdi_out_slc0_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_nrdi_out_slc0_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_NRDI_OUT_X_SLC1                 (volatile uint32_t *)0xff885944
+//Bit 31:29 reserved
+//Bit 28:16 reg_nrdi_out_slc1_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_nrdi_out_slc1_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_NRDI_OUT_X_SLC2                 (volatile uint32_t *)0xff885948
+//Bit 31:29 reserved
+//Bit 28:16 reg_nrdi_out_slc2_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_nrdi_out_slc2_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_NRDI_OUT_X_SLC3                 (volatile uint32_t *)0xff88594c
+//Bit 31:29 reserved
+//Bit 28:16 reg_nrdi_out_slc3_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_nrdi_out_slc3_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_DS_IN_X_SLC0                    (volatile uint32_t *)0xff885950
+//Bit 31:29 reserved
+//Bit 28:16 reg_ds_in_slc0_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_ds_in_slc0_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_DS_IN_X_SLC1                    (volatile uint32_t *)0xff885954
+//Bit 31:29 reserved
+//Bit 28:16 reg_ds_in_slc1_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_ds_in_slc1_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_DS_IN_X_SLC2                    (volatile uint32_t *)0xff885958
+//Bit 31:29 reserved
+//Bit 28:16 reg_ds_in_slc2_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_ds_in_slc2_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_DS_IN_X_SLC3                    (volatile uint32_t *)0xff88595c
+//Bit 31:29 reserved
+//Bit 28:16 reg_ds_in_slc3_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_ds_in_slc3_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_VFCD_MIF1_X_SLC0                (volatile uint32_t *)0xff885960
+//Bit 31:29 reserved
+//Bit 28:16 reg_vfcd_mif1_slc0_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_vfcd_mif1_slc0_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_VFCD_MIF1_X_SLC1                (volatile uint32_t *)0xff885964
+//Bit 31:29 reserved
+//Bit 28:16 reg_vfcd_mif1_slc1_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_vfcd_mif1_slc1_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_VFCD_MIF1_X_SLC2                (volatile uint32_t *)0xff885968
+//Bit 31:29 reserved
+//Bit 28:16 reg_vfcd_mif1_slc2_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_vfcd_mif1_slc2_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_VFCD_MIF1_X_SLC3                (volatile uint32_t *)0xff88596c
+//Bit 31:29 reserved
+//Bit 28:16 reg_vfcd_mif1_slc3_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_vfcd_mif1_slc3_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_VFCD_MIF1_VSIZE                 (volatile uint32_t *)0xff885970
+//Bit 31:13 reserved
+//Bit 12:0  reg_vfcd_mif1_vsize                  //unsigned, RW, default=0
+#define P_DPSS_DPE_VFCD_MIF2_X_SLC0                (volatile uint32_t *)0xff885974
+//Bit 31:29 reserved
+//Bit 28:16 reg_vfcd_mif2_slc0_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_vfcd_mif2_slc0_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_VFCD_MIF2_X_SLC1                (volatile uint32_t *)0xff885978
+//Bit 31:29 reserved
+//Bit 28:16 reg_vfcd_mif2_slc1_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_vfcd_mif2_slc1_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_VFCD_MIF2_X_SLC2                (volatile uint32_t *)0xff88597c
+//Bit 31:29 reserved
+//Bit 28:16 reg_vfcd_mif2_slc2_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_vfcd_mif2_slc2_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_VFCD_MIF2_X_SLC3                (volatile uint32_t *)0xff885980
+//Bit 31:29 reserved
+//Bit 28:16 reg_vfcd_mif2_slc3_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_vfcd_mif2_slc3_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_VFCD_MIF2_VSIZE                 (volatile uint32_t *)0xff885984
+//Bit 31:13 reserved
+//Bit 12:0  reg_vfcd_mif2_vsize                  //unsigned, RW, default=0
+#define P_DPSS_DPE_VFCD_MIF3_X_SLC0                (volatile uint32_t *)0xff885988
+//Bit 31:29 reserved
+//Bit 28:16 reg_vfcd_mif3_slc0_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_vfcd_mif3_slc0_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_VFCD_MIF3_X_SLC1                (volatile uint32_t *)0xff88598c
+//Bit 31:29 reserved
+//Bit 28:16 reg_vfcd_mif3_slc1_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_vfcd_mif3_slc1_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_VFCD_MIF3_X_SLC2                (volatile uint32_t *)0xff885990
+//Bit 31:29 reserved
+//Bit 28:16 reg_vfcd_mif3_slc2_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_vfcd_mif3_slc2_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_VFCD_MIF3_X_SLC3                (volatile uint32_t *)0xff885994
+//Bit 31:29 reserved
+//Bit 28:16 reg_vfcd_mif3_slc3_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_vfcd_mif3_slc3_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_VFCD_MIF3_VSIZE                 (volatile uint32_t *)0xff885998
+//Bit 31:13 reserved
+//Bit 12:0  reg_vfcd_mif3_vsize                  //unsigned, RW, default=0
+#define P_DPSS_DPE_PATH_PPS_OUT2_X_SLC0            (volatile uint32_t *)0xff88599c
+//Bit 31:29 reserved
+//Bit 28:16 reg_pps_out2_slc0_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_pps_out2_slc0_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_PATH_PPS_OUT2_X_SLC1            (volatile uint32_t *)0xff8859a0
+//Bit 31:29 reserved
+//Bit 28:16 reg_pps_out2_slc1_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_pps_out2_slc1_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_PATH_PPS_OUT2_X_SLC2            (volatile uint32_t *)0xff8859a4
+//Bit 31:29 reserved
+//Bit 28:16 reg_pps_out2_slc2_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_pps_out2_slc2_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_PATH_PPS_OUT2_X_SLC3            (volatile uint32_t *)0xff8859a8
+//Bit 31:29 reserved
+//Bit 28:16 reg_pps_out2_slc3_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_pps_out2_slc3_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_PATH_PPS_OUT3_X_SLC0            (volatile uint32_t *)0xff8859ac
+//Bit 31:29 reserved
+//Bit 28:16 reg_pps_out3_slc0_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_pps_out3_slc0_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_PATH_PPS_OUT3_X_SLC1            (volatile uint32_t *)0xff8859b0
+//Bit 31:29 reserved
+//Bit 28:16 reg_pps_out3_slc1_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_pps_out3_slc1_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_PATH_PPS_OUT3_X_SLC2            (volatile uint32_t *)0xff8859b4
+//Bit 31:29 reserved
+//Bit 28:16 reg_pps_out3_slc2_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_pps_out3_slc2_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_PATH_PPS_OUT3_X_SLC3            (volatile uint32_t *)0xff8859b8
+//Bit 31:29 reserved
+//Bit 28:16 reg_pps_out3_slc3_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_pps_out3_slc3_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_PATH_PPS_OUT2_SIZE              (volatile uint32_t *)0xff8859bc
+//Bit 31:29 reserved
+//Bit 28:16 reg_pps_out2_hsize                  //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_pps_out2_vsize                  //unsigned, RW, default=0
 #define P_DPSS_BBD_ONLY_CTRL                       (volatile uint32_t *)0xff8859c0
-//Bit 31:2         reserved
+//Bit 31:9         reserved
+//Bit 8            reg_bbd_enable               //unsigned, RW, default=1
+//Bit 7:4          reg_bbd_src_idx              //unsigned, RW, default=0
+//Bit 3:2          reserved
 //Bit 1            reg_cur_only                 //unsigned, RW, default=0
 //Bit 0            reg_bbd_only                 //unsigned, RW, default=0
+#define P_DPSS_DPE_RDMA_WR_SIZE                    (volatile uint32_t *)0xff8859c4
+//Bit 31:17        reserved
+//Bit 16           reg_dpe_rdma_wr_hsize_sel      //unsigned, RW, default=0
+//Bit 15:13        reserved
+//Bit 12:0         reg_dpe_rdma_wr_hsize          //unsigned, RW, default=273
+#define P_DPSS_DPE_RDMA_INFO0                      (volatile uint32_t *)0xff8859c8
+//Bit 31:0  reg_dpe_rdma_reorder                   //unsigned, RW, default=32'h76543210
+#define P_DPSS_DPE_RDMA_INFO1                      (volatile uint32_t *)0xff8859cc
+//Bit 31:8 reserved
+//Bit 7:0  reg_dpe_rdma_en                         //unsigned, RW, default=0
 #define P_DPSS_DPE_DIN_SEL_CTRL0                   (volatile uint32_t *)0xff885ac0
 //Bit 31    pls_frm_phs_rst                     //unsigned, W1T, default=0
 //Bit 30    pls_frm_phs_hsync                   //unsigned, W1T, default=0
@@ -48036,6 +51023,8 @@
 //Bit 31:0  reg_pps_wrmif_baddr2        //unsigned, RW, default=0
 #define P_DPSS_DPE_PPS_WR_BADDR3                   (volatile uint32_t *)0xff885bf0
 //Bit 31:0  reg_pps_wrmif_baddr3        //unsigned, RW, default=0
+#define P_DPSS_DPE_RDMA_WR_BADDR                   (volatile uint32_t *)0xff885bf4
+//Bit 31:0  reg_dpe_rdma_wr_baddr         //unsigned, RW, default=0
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -48123,6 +51112,9 @@
 //Bit   2: 2      reg_di_frmidx_ien          // unsigned ,    RW, default = 1
 //Bit   1: 1      reg_nr_frmidx_ien          // unsigned ,    RW, default = 1
 //Bit   0: 0      reg_slc_en                 // unsigned ,    RW, default = 0
+#define P_VPU_VBE_TOP_HDR_CTRL                     (volatile uint32_t *)0xff885a34
+//Bit  31: 2      reserved
+//Bit   1: 0      reg_vbe_hdr_path_sel       // unsigned ,    RW, default = 3  //=0 dcntr2hdr, =1 nr2hdr, =2 di2hdr, =3 no hdr
 #define P_VPU_NR_HIST_LUT_ADDR                     (volatile uint32_t *)0xff885a40
 //Bit  31: 5      reserved
 //Bit   4: 0      reg_nr_hist_addr            // unsigned ,    RW, default = 0
@@ -48947,7 +51939,7 @@
 //
 #define P_DCT_YCFLT_RMIF_TOP_CTRL                  (volatile uint32_t *)0xff885f00
 //Bit 31    reg_luma_only     // unsigned , RW ,default = 0
-//Bit 30    reg_psel_en       // unsigned , RW ,default = 0
+//Bit 30    reserved
 //Bit 29    reg_last_line_end // unsigned , RW ,default = 1
 //Bit 28    reg_last_line_mode// unsigned , RW ,default = 0
 //Bit 27:15 reg_luma_last_line_cnt // unsigned , RW ,default = 0
@@ -48964,8 +51956,13 @@
 //Bit 1     reg_y_rev         // unsigned , RW, default = 0, vertical reverse enable
 //Bit 0     reg_x_rev         // unsigned , RW, default = 0, horizontal reverse enable
 #define P_DCT_YCFLT_MIF0_RMIF_CTRL1                (volatile uint32_t *)0xff885f04
-//Bit 31:27 reserved
-//Bit 26:23 reg_mif0_shift_pat     // unsigned , RW, default = 0,
+//Bit 31    reserved
+//Bit 30    reg_field_sel          // unsigned , RW, default = 0
+//Bit 29    reg_field_rev          // unsigned , RW, default = 0
+//Bit 28:27 reg_mode_sel           // unsigned , RW ,default = 0
+//Bit 26:25 reserved
+//Bit 24    reg_cav_rst            // unsigned , RW, default = 0
+//Bit 23    reg_arb_rst            // unsigned , RW, default = 0
 //Bit 22    reg_mif0_32b_align     // unsigned , RW, default = 0, 1: stride32aligned
 //Bit 21:20 reg_mif0_block_mode    // unsigned , RW, default = 0, 0: linear 1:32x32burst2  2:64x32 burst4
 //Bit 19    reg_mif0_en            // unsigned , RW, default = 0,
@@ -48978,7 +51975,8 @@
 //Bit 31:30 reg_mif0_sw_rst        // unsigned , RW, default = 0,
 //Bit 29:28 reserved
 //Bit 27:26 reg_mif0_gclk_ctrl1    // unsigned , RW, default = 0,
-//Bit 25:22 reserved
+//Bit 25:24 reg_f0_field_mode_y    // unsigned , RW, default = 0,
+//Bit 23:22 reg_f0_field_mode_c    // unsigned , RW, default = 0,
 //Bit 21:20 reg_mif0_int_clr       // unsigned , RW, default = 0
 //Bit 19:18 reg_mif0_gclk_ctrl0    // unsigned , RW, default = 0,
 //Bit 17    reserved
@@ -48988,7 +51986,8 @@
 //Bit 30    reg_mif0_hold_en       // unsigned , RW, default = 0
 //Bit 29:24 reg_mif0_pass_num      // unsigned , RW, default = 1
 //Bit 23:18 reg_mif0_hold_num      // unsigned , RW, default = 0
-//Bit 17:13 reserved
+//Bit 17    reserved
+//Bit 16:13 reg_luma_vstep0       // unsigned , RW, default = 1
 //Bit 12:0  reg_mif0_f0_stride     // unsigned , RW, default = 4096,
 #define P_DCT_YCFLT_MIF0_RMIF_CTRL4                (volatile uint32_t *)0xff885f10
 //Bit 31:0  reg_mif0_f0_baddr      // unsigned , RW, default = 0,
@@ -49001,7 +52000,7 @@
 //Bit 2:0    reg_mif0_out_pack_mode    //unsigned, RW, default=0, 0:1x 1:2x 2:4x 3:8x 4:16x 5:32x 6:64x
 #define P_DCT_YCFLT_MIF1_RMIF_CTRL1                (volatile uint32_t *)0xff885f18
 //Bit 31:27 reserved
-//Bit 26:23 reg_mif1_shift_pat     // unsigned , RW, default = 0,
+//Bit 26:23 reg_chrm_vstep0        // unsigned , RW, default = 1
 //Bit 22    reg_mif1_32b_align     // unsigned , RW, default = 0, 1: stride32aligned
 //Bit 21:20 reg_mif1_block_mode    // unsigned , RW, default = 0, 0: linear 1:32x32burst2  2:64x32 burst4
 //Bit 19    reg_mif1_en            // unsigned , RW, default = 0,
@@ -49056,8 +52055,8 @@
 //Bit 15:13 reserved
 //Bit 12: 0 reg_f0_chrm_y_start       // unsigned , RW, default = 0, the canvas ver start pixel position
 #define P_DCT_YCFLT_RMIF_RO_STAT                   (volatile uint32_t *)0xff885f3c
-//Bit 31:30 reserved
-//Bit 29:0  ro_status        // unsigned , RO, default = 0 ,
+//Bit 31    reserved
+//Bit 30:0  ro_status        // unsigned , RO, default = 0 ,
 #define P_DCT_YCFLT_RMIF_DUMMY_PIXEL               (volatile uint32_t *)0xff885f40
 //Bit 31:0     reg_dummy_pixel_val                   //unsigned, RW, default = 8421376
 #define P_DCT_YCFLT_RMIF_RPT_LOOP                  (volatile uint32_t *)0xff885f44
@@ -49066,9 +52065,9 @@
 //Bit 15:8      reg_f0_chrm_rpt_loop                     //unsigned, RW, default =0
 //Bit  7:0      reg_f0_luma_rpt_loop                     //unsigned, RW, default =0
 #define P_DCT_YCFLT_RMIF_F0_LUMA_RPT_PAT           (volatile uint32_t *)0xff885f48
-//Bit 31:0     reg_f0_luma_rpt_pat                      //unsigned, RW, default = 8
+//Bit 31:0     reg_f0_luma_rpt_pat                      //unsigned, RW, default = 0
 #define P_DCT_YCFLT_RMIF_F0_CHRM_RPT_PAT           (volatile uint32_t *)0xff885f4c
-//Bit 31:0     reg_f0_chrm_rpt_pat                    //unsigned, RW, default = 8
+//Bit 31:0     reg_f0_chrm_rpt_pat                    //unsigned, RW, default = 0
 #define P_DCT_YCFLT_RMIF_FIFO_SIZE                 (volatile uint32_t *)0xff885f50
 //Bit 31:29 reserved
 //Bit 28:16 reg_chrm_fifo_size         // unsigned , RW, default = 32,
@@ -49415,7 +52414,8 @@
 #define P_DPSS_DPE_MC_INTF_CTRL                    (volatile uint32_t *)0xff888300
 //Bit 31:30    reg_nrdi_fmt          //unsigned, RW, default=0, bit0 0:nr444 1:nr422 bit1:0:di444 1:di422
 //Bit 29:28    reg_mc_uv_swap        //unsigned, RW, default=1
-//Bit 27:20    reserved
+//Bit 27:21    reserved
+//Bit 20       reg_bbd_enable        //unsigned, RW, default=1
 //Bit 19:17    reg_hsize_align_sel   //unsigned, RW, default=0, 0:align 4, 1:align 16 2:align 32 3:align 64 4:align 128
 //Bit 16       reg_use_latch_en      //unsigned, RW, default=0
 //Bit 15:0     reg_intf_force_en     //unsigned, RW, default=0
@@ -49461,9 +52461,9 @@
 #define P_DPSS_DPE_MC_DBG_DPE_CRC_VALUE            (volatile uint32_t *)0xff888358
 //Bit 31:0    ro_dbg_dpe_crc_value               //unsigned, RO, default=0
 #define P_DPSS_DPE_MC_INTF_CTRL0                   (volatile uint32_t *)0xff88835c
-//Bit 31:0      reg_wr0_ctrl    //unsigned, RW, default=32'h14e5, 1:0 dsx 3:2 dsy 5:4 fmt 7:6 bit 9:8 ds_fmt 11:10 ds_bit 12:sep 13:ds_sep
+//Bit 31:0      reg_wr0_ctrl    //unsigned, RW, default=0
 #define P_DPSS_DPE_MC_INTF_CTRL1                   (volatile uint32_t *)0xff888360
-//Bit 31:0      reg_wr1_ctrl    //unsigned, RW, default=32'h14e5, 1:0 dsx 3:2 dsy 5:4 fmt 7:6 bit 9:8 ds_fmt 11:10 ds_bit 12:sep 13:ds_se
+//Bit 31:0      reg_wr1_ctrl    //unsigned, RW, default=0
 #define P_DPSS_DPE_MC_INTF_CTRL2                   (volatile uint32_t *)0xff888364
 //Bit 31:2      reserved
 //Bit 1:0       reg_wr_axi_mux  //unsigned, RW, default=0, //0:wrmif 1:vfce
@@ -49520,11 +52520,11 @@
 #define P_DPSS_DPE_MC_CAPTURE_NR_RO                (volatile uint32_t *)0xff88838c
 //Bit 31:0    ro_capture_nr               //unsigned, RO, default=0
 #define P_DPSS_DPE_MC_RDMIF_RAM_OFST0              (volatile uint32_t *)0xff888390
-//Bit 31:0    reg_rdmif_ram_ofst0   //unsigned, RW, default=32'h1483_1040
+//Bit 31:0    reg_rdmif_ram_ofst0   //unsigned, RW, default=0
 #define P_DPSS_DPE_MC_RDMIF_RAM_OFST1              (volatile uint32_t *)0xff888394
-//Bit 31:0    reg_rdmif_ram_ofst1   //unsigned, RW, default=32'h18_8203
+//Bit 31:0    reg_rdmif_ram_ofst1   //unsigned, RW, default=0
 #define P_DPSS_DPE_MC_WRMIF_RAM_OFST               (volatile uint32_t *)0xff888398
-//Bit 31:0    reg_wrmif_ram_ofst    //unsigned, RW, default=32'h31040
+//Bit 31:0    reg_wrmif_ram_ofst    //unsigned, RW, default=0
 //
 #define P_DPSS_DPE_MC_SUBMIF_MAP                   (volatile uint32_t *)0xff88839c
 //Bit 31:20  reserved
@@ -52916,9 +55916,21 @@
 //Bit 31:0  pls_dpe_irq_clr          //unsigned, W1T, default=0
 #define P_DPSS_DPE_MC_IRQ_STATUS                   (volatile uint32_t *)0xff88a030
 //Bit 31:0  ro_dpe_irq_status       //unsigned, RO, default=0
+#define P_DPSS_DPE_MC_PHASE                        (volatile uint32_t *)0xff88a034
+//Bit 31:8  reserved
+//Bit 7:0   reg_mc_phase            //unsigned, RW, default=0
+#define P_DPSS_DPE_MC_WIN_CUT_H                    (volatile uint32_t *)0xff88a038
+//Bit 31:29  reserved
+//Bit 28:16  reg_mc_out_win_hend            //unsigned, RW, default=0
+//Bit 15:13  reserved
+//Bit 12:0   reg_mc_out_win_hbgn            //unsigned, RW, default=0
+#define P_DPSS_DPE_MC_WIN_CUT_V                    (volatile uint32_t *)0xff88a03c
+//Bit 31:29  reserved
+//Bit 28:16  reg_mc_out_win_vend            //unsigned, RW, default=0
+//Bit 15:13  reserved
+//Bit 12:0   reg_mc_out_win_vbgn            //unsigned, RW, default=0
 #define P_DPSS_DPE_MC_OFRM_IDX                     (volatile uint32_t *)0xff88a040
 //Bit 31:0  ro_frc_ofrm_idx         //unsigned, RO, default=0
-//
 #define P_DPSS_DPE_MC_DEMO_WIN1_X                  (volatile uint32_t *)0xff88a044
 //Bit 31:16 reg_demowindow1_xyxy_2  //unsigned, RW, default=0
 //Bit 15:0  reg_demowindow1_xyxy_0  //unsigned, RW, default=0
@@ -52984,7 +55996,7 @@
 //Bit 0      reg_cursor_mcdisp_en   //unsigned, RW, default=0
 #define P_DPSS_DPE_MC_CURSOR_2                     (volatile uint32_t *)0xff88a07c
 //Bit 31:30  reserved
-//Bit 29:0   ro_cursor_mc           //unsigned, RW, default=0
+//Bit 29:0   ro_cursor_mc           //unsigned, RO, default=0
 //
 #define P_DPSS_DPE_MC_ME_DBG0                      (volatile uint32_t *)0xff88a080
 //Bit 31:0   reg_me_dbg0        //unsigned, RW, default=0
@@ -53051,13 +56063,43 @@
 #define P_DPSS_DPE_MC_DIN_MV_BADDR1                (volatile uint32_t *)0xff88a0ec
 //Bit 31:0  reg_mv_baddr                   //unsigned, RW, default=0
 #define P_DPSS_DPE_MC_DIN_FRM_IDX0                 (volatile uint32_t *)0xff88a0f0
-//Bit 31:8  reserved
+//Bit 31:12  reserved
+//Bit 11:8  reg_image_pre_frm_idx                   //unsigned, RW, default=0
 //Bit 7:4   reg_image_cur_frm_idx                   //unsigned, RW, default=0
 //Bit 3:0   reg_mv_cur_frm_idx                   //unsigned, RW, default=0
 #define P_DPSS_DPE_MC_DIN_FRM_IDX1                 (volatile uint32_t *)0xff88a0f4
 //Bit 31:8  reserved
 //Bit 7:4   reg_vdin_cur_frm_idx                   //unsigned, RW, default=0
 //Bit 3:0   reg_dae_cur_frm_idx                   //unsigned, RW, default=0
+#define P_DPSS_DPE_MC_LLM_FRM_STATUS               (volatile uint32_t *)0xff88a0fc
+//Bit 31:24 reserved
+//Bit 23:20 ro_llm_mc_image_cur_frm_idx                   //unsigned, RO, default=0
+//Bit 19:16 ro_llm_mc_mv_cur_frm_idx                   //unsigned, RO, default=0
+//Bit 15:8  reserved
+//Bit 7:4   ro_llm_vdin_frm_idx                   //unsigned, RO, default=0
+//Bit 3:0   ro_llm_dae_frm_idx                   //unsigned, RO, default=0
+#define P_DPSS_DPE_MC_LLM_CUR_LUMA_STATUS          (volatile uint32_t *)0xff88a100
+//Bit 31:16 ro_llm_cur_luma_wr_line_cnt                //unsigned, RO, default=0
+//Bit 15:0  ro_llm_cur_luma_rd_line_cnt                //unsigned, RO, default=0
+#define P_DPSS_DPE_MC_LLM_CUR_CHRM_STATUS          (volatile uint32_t *)0xff88a104
+//Bit 31:16 ro_llm_cur_chrm_wr_line_cnt                //unsigned, RO, default=0
+//Bit 15:0  ro_llm_cur_chrm_rd_line_cnt                //unsigned, RO, default=0
+#define P_DPSS_DPE_MC_LLM_MELOGO_STATUS            (volatile uint32_t *)0xff88a108
+//Bit 31:16 ro_llm_melogo_wr_line_cnt                //unsigned, RO, default=0
+//Bit 15:0  ro_llm_melogo_rd_line_cnt                //unsigned, RO, default=0
+#define P_DPSS_DPE_MC_LLM_MV_STATUS                (volatile uint32_t *)0xff88a10c
+//Bit 31:16 ro_llm_mv_wr_line_cnt                //unsigned, RO, default=0
+//Bit 15:0  ro_llm_mv_rd_line_cnt                //unsigned, RO, default=0
+#define P_DPSS_DPE_MC_LLM_CUR_IPLOGO_STATUS        (volatile uint32_t *)0xff88a110
+//Bit 31:16 ro_llm_cur_iplogo_wr_line_cnt                //unsigned, RO, default=0
+//Bit 15:0  ro_llm_cur_iplogo_rd_line_cnt                //unsigned, RO, default=0
+#define P_DPSS_DPE_MC_LLM_PRE_IPLOGO_STATUS        (volatile uint32_t *)0xff88a114
+//Bit 31:16 ro_llm_pre_iplogo_wr_line_cnt                //unsigned, RO, default=0
+//Bit 15:0  ro_llm_pre_iplogo_rd_line_cnt                //unsigned, RO, default=0
+#define P_DPSS_DPE_MC_LUMA_CHRM_SWTH_STATUS        (volatile uint32_t *)0xff88a118
+//Bit 31:2  reserved
+//Bit 1     ro_mc_chrm_switch                              //unsigned, RO, default=0
+//Bit 0     ro_mc_luma_switch                              //unsigned, RO, default=0
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -53183,19 +56225,18 @@
 //DPSS_RDMA
 //###########################################################################################################################################
 // -----------------------------------------------
-// REG_BASE:  DPSS_RDMA_APB_BASE = 0xf0
+// REG_BASE:  DPSS_RDMA_APB_BASE = 0xf1
 // -----------------------------------------------
 //
 // Reading file:  ./dpss_inc/./dpss_rdma_regs.h
 //
 //===========================================================================
-// DPSS_RDMA registers 0x00 - 0xff
+// DPSS_RDMA registers 0x00 - 0xbf
 //===========================================================================
 //==========================================ctrl regs==========================================
-#define P_DPSS_RDMA_CTRL                           (volatile uint32_t *)0xff88c000
-//Bit 31:24     ctrl_clr_rdma_done_int                  //unsigned, WO, default = 0, clear int. Write 1 to reset rdma_int level to 0. No need to clear this bit.
-//Bit 23        ctrl_clr_err                            //unsigned, WO, default = 0, clear DPSS_RDMA err
-//Bit 22:12     reserved
+#define P_DPSS_RDMA_CTRL                           (volatile uint32_t *)0xff88c400
+//Bit 31:16     ctrl_clr_rdma_done_int                  //unsigned, WO, default = 0, clear int. Write 1 to reset rdma_int level to 0. No need to clear this bit.
+//Bit 15        ctrl_clr_err                            //unsigned, WO, default = 0, clear rdma err
 //Bit 11:10     ctrl_ram_wr_burst_size                  //unsigned, RW, default = 0
 //Bit 9:8       ctrl_ram_rd_burst_size                  //unsigned, RW, default = 0
 //Bit 7         ctrl_ddr_wr_urgent                      //unsigned, RW, default = 0
@@ -53204,30 +56245,33 @@
 //Bit 3:2       ctrl_ahb_rd_burst_size                  //unsigned, RW, default = 0, ABH read request burst size, 0:16 1:24: 2:32 3:48
 //Bit 1         ctrl_sw_reset                           //unsigned, RW, default = 0, 1=Reset DPSS_RDMA logic except register
 //Bit 0         ctrl_free_clk_enable                    //unsigned, RW, default = 0, Enable clock gating. 1=No clock gating, enable free clock
-#define P_DPSS_RDMA_SRAM_CNTL                      (volatile uint32_t *)0xff88c004
+#define P_DPSS_RDMA_SRAM_CNTL                      (volatile uint32_t *)0xff88c404
 //Bit 31:18     reserved
 //Bit 17        ram_incr_mode                           //unsigned, RW, default = 0, increase mode, 0=SRAM address increment after DPSS_RDMA_SRAM_REGDATA; 1=SRAM address increment after DPSS_RDMA_SRAM_REGADDR
 //Bit 16        ram_wr_int                              //unsigned, RW, default = 0, rd/wr mode, 0=Write; 1=Read
 //Bit 15:10     reserved
 //Bit 9:0       ram_addr_int                            //unsigned, RW, default = 0, init sram addr
-#define P_DPSS_RDMA_SRAM_REGADDR                   (volatile uint32_t *)0xff88c008
+#define P_DPSS_RDMA_SRAM_REGADDR                   (volatile uint32_t *)0xff88c408
 //Bit 31:16     reserved
 //Bit 15:0      ram_regaddr                             //unsigned, RW, default = 0, reg addr which write to sram or read from sram
-#define P_DPSS_RDMA_SRAM_REGDATA                   (volatile uint32_t *)0xff88c00c
+#define P_DPSS_RDMA_SRAM_REGDATA                   (volatile uint32_t *)0xff88c40c
 //Bit 31:0      ram_regdata                             //unsigned, RW, default = 0, reg data which write to sram or read from sram
-#define P_DPSS_RDMA_STATUS                         (volatile uint32_t *)0xff88c010
-//Bit 31:24     rdma_done_flag                          //unsigned, RO, default = 0
-//Bit 23        reserved
-//Bit 22        err_axi_wrfifo_undflow                  //unsigned, RO, default = 0
-//Bit 21        err_axi_wrfifo_ovrflow                  //unsigned, RO, default = 0
-//Bit 20        err_axi_rdfifo_ovrflow                  //unsigned, RO, default = 0
-//Bit 19:28     axi_w_st                                //unsigned, RO, default = 0
-//Bit 17:16     axi_aw_st                               //unsigned, RO, default = 0
-//Bit 15:14     axi_ar_st                               //unsigned, RO, default = 0
-//Bit 13:11     rdma_id_axi                             //unsigned, RO, default = 0, axi DPSS_RDMA channel id
-//Bit 10:8      rdma_id_pipe                            //unsigned, RO, default = 0, sram DPSS_RDMA channel id
-//Bit 7 :0      req_latch                               //unsigned, RO, default = 0, req_latch. Requests that are yet to be serviced. E.g. 0000=No request; 0001=Req 0 waiting; 1100=Req 2 and 3 waiting.
-#define P_DPSS_RDMA_STATUS2                        (volatile uint32_t *)0xff88c018
+#define P_DPSS_RDMA_STATUS                         (volatile uint32_t *)0xff88c410
+//Bit 31:30     reserved
+//Bit 29:28     axi_w_st                                //unsigned, RO, default = 0
+//Bit 27:26     axi_aw_st                               //unsigned, RO, default = 0
+//Bit 25:24     axi_ar_st                               //unsigned, RO, default = 0
+//Bit 23:20     rdma_id_axi                             //unsigned, RO, default = 0, axi rdma channel id
+//Bit 19:16     rdma_id_pipe                            //unsigned, RO, default = 0, sram rdma channel id
+//Bit 15:0      req_latch                               //unsigned, RO, default = 0, req_latch. Requests that are yet to be serviced. E.g. 0000=No request; 0001=Req 0 waiting; 1100=Req 2 and 3 waiting.
+#define P_DPSS_RDMA_STATUS1                        (volatile uint32_t *)0xff88c414
+//Bit 31:20     reserved
+//Bit 19:4      rdma_done_flag                          //unsigned, RO, default = 0
+//Bit 3         reserved
+//Bit 2         err_axi_wrfifo_underflow                //unsigned, RO, default = 0
+//Bit 1         err_axi_wrfifo_ovrflow                  //unsigned, RO, default = 0
+//Bit 0         err_axi_rdfifo_ovrflow                  //unsigned, RO, default = 0
+#define P_DPSS_RDMA_STATUS2                        (volatile uint32_t *)0xff88c418
 //Bit 31:30     reserved
 //Bit 29:24     shr_wrfifo_cnt                          //unsigned, RO, default = 0
 //Bit 23:22     reserved
@@ -53236,31 +56280,31 @@
 //Bit 13:8      axi_wrfifo_room                         //unsigned, RO, default = 0
 //Bit 7:6       reserved
 //Bit 5:0       axi_rdfifo_room                         //unsigned, RO, default = 0
-#define P_DPSS_RDMA_STATUS3                        (volatile uint32_t *)0xff88c01c
-//Bit 31:29     reserved
-//Bit 28:27     ram_req_st                              //unsigned, RO, default = 0
-//Bit 26:24     rdma_id_ram                             //unsigned, RO, default = 0
+#define P_DPSS_RDMA_STATUS3                        (volatile uint32_t *)0xff88c41c
+//Bit 31:30     reserved
+//Bit 29:28     ram_req_st                              //unsigned, RO, default = 0
+//Bit 27:24     rdma_id_ram                             //unsigned, RO, default = 0
 //Bit 23:8      axi_b_pending                           //unsigned, RO, default = 0
 //Bit 7:0       axi_aw_pending                          //unsigned, RO, default = 0
 //==========================================man regs==========================================
-#define P_DPSS_RDMA_ACCESS_MAN                     (volatile uint32_t *)0xff88c040
+#define P_DPSS_RDMA_ACCESS_MAN                     (volatile uint32_t *)0xff88c440
 //Bit 31:4      reserved
 //Bit 3         ctrl_buf_sel_man                        //unsigned, RW, default = 0, 0:select ddr 1:select sram
 //Bit 2         ctrl_cbus_write_man                     //unsigned, RW, default = 0, Register read/write mode for manual-start. 1=Register write; 0=Register read
 //Bit 1         ctrl_cbus_addr_incr_man                 //unsigned, RW, default = 0, 1=Incremental register access for manual-start; 0=Non-incremental (individual) register access
 //Bit 0         ctrl_start_man                          //unsigned, WO, default = 0, Write 1 to this bit to manual-start DMA. This bit always read back 0
-#define P_DPSS_RDMA_AHB_START_ADDR_MAN_MSB         (volatile uint32_t *)0xff88c044
+#define P_DPSS_RDMA_AHB_START_ADDR_MAN_MSB         (volatile uint32_t *)0xff88c444
 //Bit 31:2      reserved
 //Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for manual start DMA
-#define P_DPSS_RDMA_AHB_START_ADDR_MAN             (volatile uint32_t *)0xff88c048
+#define P_DPSS_RDMA_AHB_START_ADDR_MAN             (volatile uint32_t *)0xff88c448
 //Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for manual start DMA
-#define P_DPSS_RDMA_AHB_END_ADDR_MAN_MSB           (volatile uint32_t *)0xff88c04c
+#define P_DPSS_RDMA_AHB_END_ADDR_MAN_MSB           (volatile uint32_t *)0xff88c44c
 //Bit 31:2      reserved
 //Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for manual start DMA
-#define P_DPSS_RDMA_AHB_END_ADDR_MAN               (volatile uint32_t *)0xff88c050
+#define P_DPSS_RDMA_AHB_END_ADDR_MAN               (volatile uint32_t *)0xff88c450
 //Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for manual start DMA
 //==========================================auto regs==========================================
-#define P_DPSS_RDMA_ACCESS_AUTO                    (volatile uint32_t *)0xff88c080
+#define P_DPSS_RDMA_ACCESS_AUTO                    (volatile uint32_t *)0xff88c480
 //Bit 24:8      reserved
 //Bit    7      ctrl_cbus_write_3                       //unsigned, RW, default = 0, Register read/write mode for auto-start 3. 1=Register write; 0=Register read
 //Bit    6      ctrl_cbus_write_2                       //unsigned, RW, default = 0, Register read/write mode for auto-start 2. 1=Register write; 0=Register read
@@ -53270,7 +56314,7 @@
 //Bit    2      ctrl_cbus_addr_incr_2                   //unsigned, RW, default = 0, 1=Incremental register access for auto-start 2; 0=Non-incremental (individual) register access
 //Bit    1      ctrl_cbus_addr_incr_1                   //unsigned, RW, default = 0, 1=Incremental register access for auto-start 1; 0=Non-incremental (individual) register access
 //Bit    0      reserved
-#define P_DPSS_RDMA_ACCESS_AUTO2                   (volatile uint32_t *)0xff88c084
+#define P_DPSS_RDMA_ACCESS_AUTO2                   (volatile uint32_t *)0xff88c484
 //Bit 31:8      reserved
 //Bit    7      ctrl_cbus_write_7                       //unsigned, RW, default = 0, Register read/write mode for auto-start 7. 1=Register write; 0=Register read
 //Bit    6      ctrl_cbus_write_6                       //unsigned, RW, default = 0, Register read/write mode for auto-start 6. 1=Register write; 0=Register read
@@ -53280,100 +56324,743 @@
 //Bit    2      ctrl_cbus_addr_incr_6                   //unsigned, RW, default = 0, 1=Incremental register access for auto-start 6; 0=Non-incremental (individual) register access
 //Bit    1      ctrl_cbus_addr_incr_5                   //unsigned, RW, default = 0, 1=Incremental register access for auto-start 5; 0=Non-incremental (individual) register access
 //Bit    0      ctrl_cbus_addr_incr_4                   //unsigned, RW, default = 0, 1=Incremental register access for auto-start 4; 0=Non-incremental (individual) register access
-#define P_DPSS_RDMA_ACCESS_AUTO4                   (volatile uint32_t *)0xff88c08c
-//Bit 31:8   reserved
-//Bit 7      ctrl_buf_sel_7                             //unsigned, RW, default = 0
-//Bit 6      ctrl_buf_sel_6                             //unsigned, RW, default = 0
-//Bit 5      ctrl_buf_sel_5                             //unsigned, RW, default = 0
-//Bit 4      ctrl_buf_sel_4                             //unsigned, RW, default = 0
-//Bit 3      ctrl_buf_sel_3                             //unsigned, RW, default = 0
-//Bit 2      ctrl_buf_sel_2                             //unsigned, RW, default = 0
-//Bit 1      ctrl_buf_sel_1                             //unsigned, RW, default = 0
+#define P_DPSS_RDMA_ACCESS_AUTO3                   (volatile uint32_t *)0xff88c488
+//Bit   31:16   reserved
+//Bit   15      ctrl_cbus_write_15                      //unsigned, RW, default = 0, Register read/write mode for auto-start 15. 1=Register write; 0=Register read
+//Bit   14      ctrl_cbus_write_14                      //unsigned, RW, default = 0, Register read/write mode for auto-start 14. 1=Register write; 0=Register read
+//Bit   13      ctrl_cbus_write_13                      //unsigned, RW, default = 0, Register read/write mode for auto-start 13. 1=Register write; 0=Register read
+//Bit   12      ctrl_cbus_write_12                      //unsigned, RW, default = 0, Register read/write mode for auto-start 12. 1=Register write; 0=Register read
+//Bit   11      ctrl_cbus_write_11                      //unsigned, RW, default = 0, Register read/write mode for auto-start 11. 1=Register write; 0=Register read
+//Bit   10      ctrl_cbus_write_10                      //unsigned, RW, default = 0, Register read/write mode for auto-start 10. 1=Register write; 0=Register read
+//Bit    9      ctrl_cbus_write_9                       //unsigned, RW, default = 0, Register read/write mode for auto-start 9. 1=Register write; 0=Register read
+//Bit    8      ctrl_cbus_write_8                       //unsigned, RW, default = 0, Register read/write mode for auto-start 8. 1=Register write; 0=Register read
+//Bit    7      ctrl_cbus_addr_incr_15                  //unsigned, RW, default = 0, 1=Incremental register access for auto-start 15; 0=Non-incremental (individual) register access
+//Bit    6      ctrl_cbus_addr_incr_14                  //unsigned, RW, default = 0, 1=Incremental register access for auto-start 14; 0=Non-incremental (individual) register access
+//Bit    5      ctrl_cbus_addr_incr_13                  //unsigned, RW, default = 0, 1=Incremental register access for auto-start 13; 0=Non-incremental (individual) register access
+//Bit    4      ctrl_cbus_addr_incr_12                  //unsigned, RW, default = 0, 1=Incremental register access for auto-start 12; 0=Non-incremental (individual) register access
+//Bit    3      ctrl_cbus_addr_incr_11                  //unsigned, RW, default = 0, 1=Incremental register access for auto-start 11; 0=Non-incremental (individual) register access
+//Bit    2      ctrl_cbus_addr_incr_10                  //unsigned, RW, default = 0, 1=Incremental register access for auto-start 10; 0=Non-incremental (individual) register access
+//Bit    1      ctrl_cbus_addr_incr_9                   //unsigned, RW, default = 0, 1=Incremental register access for auto-start 9; 0=Non-incremental (individual) register access
+//Bit    0      ctrl_cbus_addr_incr_8                   //unsigned, RW, default = 0, 1=Incremental register access for auto-start 8; 0=Non-incremental (individual) register access
+#define P_DPSS_RDMA_ACCESS_AUTO4                   (volatile uint32_t *)0xff88c48c
+//Bit 31:16  reserved
+//Bit 15     ctrl_buf_sel_15                     //unsigned, RW, default = 0
+//Bit 14     ctrl_buf_sel_14                     //unsigned, RW, default = 0
+//Bit 13     ctrl_buf_sel_13                     //unsigned, RW, default = 0
+//Bit 12     ctrl_buf_sel_12                     //unsigned, RW, default = 0
+//Bit 11     ctrl_buf_sel_11                     //unsigned, RW, default = 0
+//Bit 10     ctrl_buf_sel_10                     //unsigned, RW, default = 0
+//Bit 9      ctrl_buf_sel_9                      //unsigned, RW, default = 0
+//Bit 8      ctrl_buf_sel_8                      //unsigned, RW, default = 0
+//Bit 7      ctrl_buf_sel_7                      //unsigned, RW, default = 0
+//Bit 6      ctrl_buf_sel_6                      //unsigned, RW, default = 0
+//Bit 5      ctrl_buf_sel_5                      //unsigned, RW, default = 0
+//Bit 4      ctrl_buf_sel_4                      //unsigned, RW, default = 0
+//Bit 3      ctrl_buf_sel_3                      //unsigned, RW, default = 0
+//Bit 2      ctrl_buf_sel_2                      //unsigned, RW, default = 0
+//Bit 1      ctrl_buf_sel_1                      //unsigned, RW, default = 0
 //Bit 0      reserved
-#define P_DPSS_RDMA_AUTO_SRC1_SEL                  (volatile uint32_t *)0xff88c090
+#define P_DPSS_RDMA_AUTO_SRC1_SEL                  (volatile uint32_t *)0xff88c490
 //Bit 31:0      ctrl_enable_int_1                       //unsigned, RW, default = 0
-#define P_DPSS_RDMA_AHB_START_ADDR_1_MSB           (volatile uint32_t *)0xff88c094
+#define P_DPSS_RDMA_AHB_START_ADDR_1_MSB           (volatile uint32_t *)0xff88c494
 //Bit 31:2      reserved
 //Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 1
-#define P_DPSS_RDMA_AHB_START_ADDR_1               (volatile uint32_t *)0xff88c098
+#define P_DPSS_RDMA_AHB_START_ADDR_1               (volatile uint32_t *)0xff88c498
 //Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 1
-#define P_DPSS_RDMA_AHB_END_ADDR_1_MSB             (volatile uint32_t *)0xff88c09c
+#define P_DPSS_RDMA_AHB_END_ADDR_1_MSB             (volatile uint32_t *)0xff88c49c
 //Bit 31:2      reserved
 //Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 1
-#define P_DPSS_RDMA_AHB_END_ADDR_1                 (volatile uint32_t *)0xff88c0a0
+#define P_DPSS_RDMA_AHB_END_ADDR_1                 (volatile uint32_t *)0xff88c4a0
 //Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 1
-#define P_DPSS_RDMA_AUTO_SRC2_SEL                  (volatile uint32_t *)0xff88c0a4
+#define P_DPSS_RDMA_AUTO_SRC2_SEL                  (volatile uint32_t *)0xff88c4a4
 //Bit 31:0      ctrl_enable_int_2                       //unsigned, RW, default = 0
-#define P_DPSS_RDMA_AHB_START_ADDR_2_MSB           (volatile uint32_t *)0xff88c0a8
+#define P_DPSS_RDMA_AHB_START_ADDR_2_MSB           (volatile uint32_t *)0xff88c4a8
 //Bit 31:2      reserved
 //Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 2
-#define P_DPSS_RDMA_AHB_START_ADDR_2               (volatile uint32_t *)0xff88c0ac
+#define P_DPSS_RDMA_AHB_START_ADDR_2               (volatile uint32_t *)0xff88c4ac
 //Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 2
-#define P_DPSS_RDMA_AHB_END_ADDR_2_MSB             (volatile uint32_t *)0xff88c0b0
+#define P_DPSS_RDMA_AHB_END_ADDR_2_MSB             (volatile uint32_t *)0xff88c4b0
 //Bit 31:2      reserved
 //Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 2
-#define P_DPSS_RDMA_AHB_END_ADDR_2                 (volatile uint32_t *)0xff88c0b4
+#define P_DPSS_RDMA_AHB_END_ADDR_2                 (volatile uint32_t *)0xff88c4b4
 //Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 2
-#define P_DPSS_RDMA_AUTO_SRC3_SEL                  (volatile uint32_t *)0xff88c0b8
+#define P_DPSS_RDMA_AUTO_SRC3_SEL                  (volatile uint32_t *)0xff88c4b8
 //Bit 31:0      ctrl_enable_int_3                       //unsigned, RW, default = 0
-#define P_DPSS_RDMA_AHB_START_ADDR_3_MSB           (volatile uint32_t *)0xff88c0bc
+#define P_DPSS_RDMA_AHB_START_ADDR_3_MSB           (volatile uint32_t *)0xff88c4bc
 //Bit 31:2      reserved
 //Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 3
-#define P_DPSS_RDMA_AHB_START_ADDR_3               (volatile uint32_t *)0xff88c0c0
+#define P_DPSS_RDMA_AHB_START_ADDR_3               (volatile uint32_t *)0xff88c4c0
 //Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 3
-#define P_DPSS_RDMA_AHB_END_ADDR_3_MSB             (volatile uint32_t *)0xff88c0c4
+#define P_DPSS_RDMA_AHB_END_ADDR_3_MSB             (volatile uint32_t *)0xff88c4c4
 //Bit 31:2      reserved
 //Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 3
-#define P_DPSS_RDMA_AHB_END_ADDR_3                 (volatile uint32_t *)0xff88c0c8
+#define P_DPSS_RDMA_AHB_END_ADDR_3                 (volatile uint32_t *)0xff88c4c8
 //Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 3
-#define P_DPSS_RDMA_AUTO_SRC4_SEL                  (volatile uint32_t *)0xff88c0cc
+#define P_DPSS_RDMA_AUTO_SRC4_SEL                  (volatile uint32_t *)0xff88c4cc
 //Bit 31:0      ctrl_enable_int_4                       //unsigned, RW, default = 0
-#define P_DPSS_RDMA_AHB_START_ADDR_4_MSB           (volatile uint32_t *)0xff88c0d0
+#define P_DPSS_RDMA_AHB_START_ADDR_4_MSB           (volatile uint32_t *)0xff88c4d0
 //Bit 31:2      reserved
 //Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 4
-#define P_DPSS_RDMA_AHB_START_ADDR_4               (volatile uint32_t *)0xff88c0d4
+#define P_DPSS_RDMA_AHB_START_ADDR_4               (volatile uint32_t *)0xff88c4d4
 //Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 4
-#define P_DPSS_RDMA_AHB_END_ADDR_4_MSB             (volatile uint32_t *)0xff88c0d8
+#define P_DPSS_RDMA_AHB_END_ADDR_4_MSB             (volatile uint32_t *)0xff88c4d8
 //Bit 31:2      reserved
 //Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 4
-#define P_DPSS_RDMA_AHB_END_ADDR_4                 (volatile uint32_t *)0xff88c0dc
+#define P_DPSS_RDMA_AHB_END_ADDR_4                 (volatile uint32_t *)0xff88c4dc
 //Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 4
-#define P_DPSS_RDMA_AUTO_SRC5_SEL                  (volatile uint32_t *)0xff88c0e0
+#define P_DPSS_RDMA_AUTO_SRC5_SEL                  (volatile uint32_t *)0xff88c4e0
 //Bit 31:0      ctrl_enable_int_5                       //unsigned, RW, default = 0
-#define P_DPSS_RDMA_AHB_START_ADDR_5_MSB           (volatile uint32_t *)0xff88c0e4
+#define P_DPSS_RDMA_AHB_START_ADDR_5_MSB           (volatile uint32_t *)0xff88c4e4
 //Bit 31:2      reserved
 //Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 5
-#define P_DPSS_RDMA_AHB_START_ADDR_5               (volatile uint32_t *)0xff88c0e8
+#define P_DPSS_RDMA_AHB_START_ADDR_5               (volatile uint32_t *)0xff88c4e8
 //Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 5
-#define P_DPSS_RDMA_AHB_END_ADDR_5_MSB             (volatile uint32_t *)0xff88c0ec
+#define P_DPSS_RDMA_AHB_END_ADDR_5_MSB             (volatile uint32_t *)0xff88c4ec
 //Bit 31:2      reserved
 //Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 5
-#define P_DPSS_RDMA_AHB_END_ADDR_5                 (volatile uint32_t *)0xff88c0f0
+#define P_DPSS_RDMA_AHB_END_ADDR_5                 (volatile uint32_t *)0xff88c4f0
 //Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 5
-#define P_DPSS_RDMA_AUTO_SRC6_SEL                  (volatile uint32_t *)0xff88c0f4
+#define P_DPSS_RDMA_AUTO_SRC6_SEL                  (volatile uint32_t *)0xff88c4f4
 //Bit 31:0      ctrl_enable_int_6                       //unsigned, RW, default = 0
-#define P_DPSS_RDMA_AHB_START_ADDR_6_MSB           (volatile uint32_t *)0xff88c0f8
+#define P_DPSS_RDMA_AHB_START_ADDR_6_MSB           (volatile uint32_t *)0xff88c4f8
 //Bit 31:2      reserved
 //Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 6
-#define P_DPSS_RDMA_AHB_START_ADDR_6               (volatile uint32_t *)0xff88c0fc
+#define P_DPSS_RDMA_AHB_START_ADDR_6               (volatile uint32_t *)0xff88c4fc
 //Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 6
-#define P_DPSS_RDMA_AHB_END_ADDR_6_MSB             (volatile uint32_t *)0xff88c100
+#define P_DPSS_RDMA_AHB_END_ADDR_6_MSB             (volatile uint32_t *)0xff88c500
 //Bit 31:2      reserved
 //Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 6
-#define P_DPSS_RDMA_AHB_END_ADDR_6                 (volatile uint32_t *)0xff88c104
+#define P_DPSS_RDMA_AHB_END_ADDR_6                 (volatile uint32_t *)0xff88c504
 //Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 6
-#define P_DPSS_RDMA_AUTO_SRC7_SEL                  (volatile uint32_t *)0xff88c108
+#define P_DPSS_RDMA_AUTO_SRC7_SEL                  (volatile uint32_t *)0xff88c508
 //Bit 31:0      ctrl_enable_int_7                       //unsigned, RW, default = 0
-#define P_DPSS_RDMA_AHB_START_ADDR_7_MSB           (volatile uint32_t *)0xff88c10c
+#define P_DPSS_RDMA_AHB_START_ADDR_7_MSB           (volatile uint32_t *)0xff88c50c
 //Bit 31:2      reserved
 //Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 7
-#define P_DPSS_RDMA_AHB_START_ADDR_7               (volatile uint32_t *)0xff88c110
+#define P_DPSS_RDMA_AHB_START_ADDR_7               (volatile uint32_t *)0xff88c510
 //Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 7
-#define P_DPSS_RDMA_AHB_END_ADDR_7_MSB             (volatile uint32_t *)0xff88c114
+#define P_DPSS_RDMA_AHB_END_ADDR_7_MSB             (volatile uint32_t *)0xff88c514
 //Bit 31:2      reserved
 //Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 7
-#define P_DPSS_RDMA_AHB_END_ADDR_7                 (volatile uint32_t *)0xff88c118
+#define P_DPSS_RDMA_AHB_END_ADDR_7                 (volatile uint32_t *)0xff88c518
 //Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 7
+#define P_DPSS_RDMA_AUTO_SRC8_SEL                  (volatile uint32_t *)0xff88c51c
+//Bit 31:0      ctrl_enable_int_8                       //unsigned, RW, default = 0
+#define P_DPSS_RDMA_AHB_START_ADDR_8_MSB           (volatile uint32_t *)0xff88c520
+//Bit 31:2      reserved
+//Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 8
+#define P_DPSS_RDMA_AHB_START_ADDR_8               (volatile uint32_t *)0xff88c524
+//Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 8
+#define P_DPSS_RDMA_AHB_END_ADDR_8_MSB             (volatile uint32_t *)0xff88c528
+//Bit 31:2      reserved
+//Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 8
+#define P_DPSS_RDMA_AHB_END_ADDR_8                 (volatile uint32_t *)0xff88c52c
+//Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 8
+#define P_DPSS_RDMA_AUTO_SRC9_SEL                  (volatile uint32_t *)0xff88c530
+//Bit 31:0      ctrl_enable_int_9                       //unsigned, RW, default = 0
+#define P_DPSS_RDMA_AHB_START_ADDR_9_MSB           (volatile uint32_t *)0xff88c534
+//Bit 31:2      reserved
+//Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 9
+#define P_DPSS_RDMA_AHB_START_ADDR_9               (volatile uint32_t *)0xff88c538
+//Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 9
+#define P_DPSS_RDMA_AHB_END_ADDR_9_MSB             (volatile uint32_t *)0xff88c53c
+//Bit 31:2      reserved
+//Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 9
+#define P_DPSS_RDMA_AHB_END_ADDR_9                 (volatile uint32_t *)0xff88c540
+//Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 9
+#define P_DPSS_RDMA_AUTO_SRC10_SEL                 (volatile uint32_t *)0xff88c544
+//Bit 31:0      ctrl_enable_int_10                      //unsigned, RW, default = 0
+#define P_DPSS_RDMA_AHB_START_ADDR_10_MSB          (volatile uint32_t *)0xff88c548
+//Bit 31:2      reserved
+//Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 10
+#define P_DPSS_RDMA_AHB_START_ADDR_10              (volatile uint32_t *)0xff88c54c
+//Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 10
+#define P_DPSS_RDMA_AHB_END_ADDR_10_MSB            (volatile uint32_t *)0xff88c550
+//Bit 31:2      reserved
+//Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 10
+#define P_DPSS_RDMA_AHB_END_ADDR_10                (volatile uint32_t *)0xff88c554
+//Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 10
+#define P_DPSS_RDMA_AUTO_SRC11_SEL                 (volatile uint32_t *)0xff88c558
+//Bit 31:0      ctrl_enable_int_11                      //unsigned, RW, default = 0
+#define P_DPSS_RDMA_AHB_START_ADDR_11_MSB          (volatile uint32_t *)0xff88c55c
+//Bit 31:2      reserved
+//Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 11
+#define P_DPSS_RDMA_AHB_START_ADDR_11              (volatile uint32_t *)0xff88c560
+//Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 11
+#define P_DPSS_RDMA_AHB_END_ADDR_11_MSB            (volatile uint32_t *)0xff88c564
+//Bit 31:2      reserved
+//Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 11
+#define P_DPSS_RDMA_AHB_END_ADDR_11                (volatile uint32_t *)0xff88c568
+//Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 11
+#define P_DPSS_RDMA_AUTO_SRC12_SEL                 (volatile uint32_t *)0xff88c56c
+//Bit 31:0      ctrl_enable_int_12                      //unsigned, RW, default = 0
+#define P_DPSS_RDMA_AHB_START_ADDR_12_MSB          (volatile uint32_t *)0xff88c570
+//Bit 31:2      reserved
+//Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 12
+#define P_DPSS_RDMA_AHB_START_ADDR_12              (volatile uint32_t *)0xff88c574
+//Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 12
+#define P_DPSS_RDMA_AHB_END_ADDR_12_MSB            (volatile uint32_t *)0xff88c578
+//Bit 31:2      reserved
+//Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 12
+#define P_DPSS_RDMA_AHB_END_ADDR_12                (volatile uint32_t *)0xff88c57c
+//Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 12
+#define P_DPSS_RDMA_AUTO_SRC13_SEL                 (volatile uint32_t *)0xff88c580
+//Bit 31:0      ctrl_enable_int_13                      //unsigned, RW, default = 0
+#define P_DPSS_RDMA_AHB_START_ADDR_13_MSB          (volatile uint32_t *)0xff88c584
+//Bit 31:2      reserved
+//Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 13
+#define P_DPSS_RDMA_AHB_START_ADDR_13              (volatile uint32_t *)0xff88c588
+//Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 13
+#define P_DPSS_RDMA_AHB_END_ADDR_13_MSB            (volatile uint32_t *)0xff88c58c
+//Bit 31:2      reserved
+//Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 13
+#define P_DPSS_RDMA_AHB_END_ADDR_13                (volatile uint32_t *)0xff88c590
+//Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 13
+#define P_DPSS_RDMA_AUTO_SRC14_SEL                 (volatile uint32_t *)0xff88c594
+//Bit 31:0      ctrl_enable_int_14                      //unsigned, RW, default = 0
+#define P_DPSS_RDMA_AHB_START_ADDR_14_MSB          (volatile uint32_t *)0xff88c598
+//Bit 31:2      reserved
+//Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 14
+#define P_DPSS_RDMA_AHB_START_ADDR_14              (volatile uint32_t *)0xff88c59c
+//Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 14
+#define P_DPSS_RDMA_AHB_END_ADDR_14_MSB            (volatile uint32_t *)0xff88c5a0
+//Bit 31:2      reserved
+//Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 14
+#define P_DPSS_RDMA_AHB_END_ADDR_14                (volatile uint32_t *)0xff88c5a4
+//Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 14
+#define P_DPSS_RDMA_AUTO_SRC15_SEL                 (volatile uint32_t *)0xff88c5a8
+//Bit 31:0      ctrl_enable_int_15                      //unsigned, RW, default = 0
+#define P_DPSS_RDMA_AHB_START_ADDR_15_MSB          (volatile uint32_t *)0xff88c5ac
+//Bit 31:2      reserved
+//Bit  1:0      AHB start address_high                  //unsigned, RW, default = 0, AHB start address[33:32] for  auto start source 15
+#define P_DPSS_RDMA_AHB_START_ADDR_15              (volatile uint32_t *)0xff88c5b0
+//Bit 31:0      AHB start address_low                   //unsigned, RW, default = 0, AHB start address[31:0] for auto start source 15
+#define P_DPSS_RDMA_AHB_END_ADDR_15_MSB            (volatile uint32_t *)0xff88c5b4
+//Bit 31:2      reserved
+//Bit  1:0      AHB end address_high                    //unsigned, RW, default = 0, AHB end address[33:32] for  auto start source 15
+#define P_DPSS_RDMA_AHB_END_ADDR_15                (volatile uint32_t *)0xff88c5b8
+//Bit 31:0      AHB end address_low                     //unsigned, RW, default = 0, AHB end address[31:0] for auto start source 15
+#define P_DPSS_RDMA_BUF_CTRL_MAN                   (volatile uint32_t *)0xff88c5c0
+//Bit 31:16     reg_buf_step_man    //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_man     //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_man     //unsiged, RW, default = 16
+#define P_DPSS_RDMA_BUF_CTRL_1                     (volatile uint32_t *)0xff88c5c4
+//Bit 31:16     reg_buf_step_1      //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_1       //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_1       //unsiged, RW, default = 16
+#define P_DPSS_RDMA_BUF_CTRL_2                     (volatile uint32_t *)0xff88c5c8
+//Bit 31:16     reg_buf_step_2      //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_2       //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_2       //unsiged, RW, default = 16
+#define P_DPSS_RDMA_BUF_CTRL_3                     (volatile uint32_t *)0xff88c5cc
+//Bit 31:16     reg_buf_step_3      //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_3       //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_3       //unsiged, RW, default = 16
+#define P_DPSS_RDMA_BUF_CTRL_4                     (volatile uint32_t *)0xff88c5d0
+//Bit 31:16     reg_buf_step_4      //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_4       //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_4       //unsiged, RW, default = 16
+#define P_DPSS_RDMA_BUF_CTRL_5                     (volatile uint32_t *)0xff88c5d4
+//Bit 31:16     reg_buf_step_5      //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_5       //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_5       //unsiged, RW, default = 16
+#define P_DPSS_RDMA_BUF_CTRL_6                     (volatile uint32_t *)0xff88c5d8
+//Bit 31:16     reg_buf_step_6      //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_6       //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_6       //unsiged, RW, default = 16
+#define P_DPSS_RDMA_BUF_CTRL_7                     (volatile uint32_t *)0xff88c5dc
+//Bit 31:16     reg_buf_step_7      //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_7       //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_7       //unsiged, RW, default = 16
+#define P_DPSS_RDMA_BUF_CTRL_8                     (volatile uint32_t *)0xff88c5e0
+//Bit 31:16     reg_buf_step_8      //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_8       //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_8       //unsiged, RW, default = 16
+#define P_DPSS_RDMA_BUF_CTRL_9                     (volatile uint32_t *)0xff88c5e4
+//Bit 31:16     reg_buf_step_9      //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_9       //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_9       //unsiged, RW, default = 16
+#define P_DPSS_RDMA_BUF_CTRL_10                    (volatile uint32_t *)0xff88c5e8
+//Bit 31:16     reg_buf_step_10     //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_10      //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_10      //unsiged, RW, default = 16
+#define P_DPSS_RDMA_BUF_CTRL_11                    (volatile uint32_t *)0xff88c5ec
+//Bit 31:16     reg_buf_step_11     //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_11      //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_11      //unsiged, RW, default = 16
+#define P_DPSS_RDMA_BUF_CTRL_12                    (volatile uint32_t *)0xff88c5f0
+//Bit 31:16     reg_buf_step_12     //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_12      //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_12      //unsiged, RW, default = 16
+#define P_DPSS_RDMA_BUF_CTRL_13                    (volatile uint32_t *)0xff88c5f4
+//Bit 31:16     reg_buf_step_13     //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_13      //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_13      //unsiged, RW, default = 16
+#define P_DPSS_RDMA_BUF_CTRL_14                    (volatile uint32_t *)0xff88c5f8
+//Bit 31:16     reg_buf_step_14     //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_14      //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_14      //unsiged, RW, default = 16
+#define P_DPSS_RDMA_BUF_CTRL_15                    (volatile uint32_t *)0xff88c5fc
+//Bit 31:16     reg_buf_step_15     //unsiged, RW, default = 0
+//Bit 15:12     reserved
+//Bit 11:8      reg_sft_bit_15      //unsiged, RW, default = 0
+//Bit  7:5      reserved
+//Bit  4:0      reg_buf_num_15      //unsiged, RW, default = 16
+#define P_DPSS_RDMA_BUF_LENGTH_MAN_0               (volatile uint32_t *)0xff88c600
+//Bit 31:24     reg_buf_length_man_3   //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_man_2   //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_man_1   //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_man_0   //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_MAN_1               (volatile uint32_t *)0xff88c604
+//Bit 31:24     reg_buf_length_man_7   //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_man_6   //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_man_5   //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_man_4   //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_MAN_2               (volatile uint32_t *)0xff88c608
+//Bit 31:24     reg_buf_length_man_11  //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_man_10  //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_man_9   //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_man_8   //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_MAN_3               (volatile uint32_t *)0xff88c60c
+//Bit 31:24     reg_buf_length_man_15  //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_man_14  //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_man_13  //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_man_12  //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_1_0                 (volatile uint32_t *)0xff88c610
+//Bit 31:24     reg_buf_length_1_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_1_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_1_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_1_0     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_1_1                 (volatile uint32_t *)0xff88c614
+//Bit 31:24     reg_buf_length_1_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_1_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_1_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_1_4     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_1_2                 (volatile uint32_t *)0xff88c618
+//Bit 31:24     reg_buf_length_1_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_1_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_1_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_1_8     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_1_3                 (volatile uint32_t *)0xff88c61c
+//Bit 31:24     reg_buf_length_1_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_1_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_1_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_1_12    //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_2_0                 (volatile uint32_t *)0xff88c620
+//Bit 31:24     reg_buf_length_2_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_2_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_2_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_2_0     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_2_1                 (volatile uint32_t *)0xff88c624
+//Bit 31:24     reg_buf_length_2_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_2_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_2_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_2_4     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_2_2                 (volatile uint32_t *)0xff88c628
+//Bit 31:24     reg_buf_length_2_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_2_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_2_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_2_8     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_2_3                 (volatile uint32_t *)0xff88c62c
+//Bit 31:24     reg_buf_length_2_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_2_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_2_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_2_12    //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_3_0                 (volatile uint32_t *)0xff88c630
+//Bit 31:24     reg_buf_length_3_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_3_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_3_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_3_0     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_3_1                 (volatile uint32_t *)0xff88c634
+//Bit 31:24     reg_buf_length_3_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_3_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_3_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_3_4     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_3_2                 (volatile uint32_t *)0xff88c638
+//Bit 31:24     reg_buf_length_3_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_3_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_3_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_3_8     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_3_3                 (volatile uint32_t *)0xff88c63c
+//Bit 31:24     reg_buf_length_3_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_3_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_3_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_3_12    //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_4_0                 (volatile uint32_t *)0xff88c640
+//Bit 31:24     reg_buf_length_4_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_4_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_4_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_4_0     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_4_1                 (volatile uint32_t *)0xff88c644
+//Bit 31:24     reg_buf_length_4_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_4_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_4_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_4_4     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_4_2                 (volatile uint32_t *)0xff88c648
+//Bit 31:24     reg_buf_length_4_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_4_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_4_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_4_8     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_4_3                 (volatile uint32_t *)0xff88c64c
+//Bit 31:24     reg_buf_length_4_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_4_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_4_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_4_12    //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_5_0                 (volatile uint32_t *)0xff88c650
+//Bit 31:24     reg_buf_length_5_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_5_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_5_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_5_0     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_5_1                 (volatile uint32_t *)0xff88c654
+//Bit 31:24     reg_buf_length_5_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_5_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_5_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_5_4     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_5_2                 (volatile uint32_t *)0xff88c658
+//Bit 31:24     reg_buf_length_5_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_5_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_5_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_5_8     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_5_3                 (volatile uint32_t *)0xff88c65c
+//Bit 31:24     reg_buf_length_5_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_5_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_5_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_5_12    //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_6_0                 (volatile uint32_t *)0xff88c660
+//Bit 31:24     reg_buf_length_6_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_6_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_6_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_6_0     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_6_1                 (volatile uint32_t *)0xff88c664
+//Bit 31:24     reg_buf_length_6_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_6_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_6_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_6_4     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_6_2                 (volatile uint32_t *)0xff88c668
+//Bit 31:24     reg_buf_length_6_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_6_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_6_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_6_8     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_6_3                 (volatile uint32_t *)0xff88c66c
+//Bit 31:24     reg_buf_length_6_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_6_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_6_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_6_12    //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_7_0                 (volatile uint32_t *)0xff88c670
+//Bit 31:24     reg_buf_length_7_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_7_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_7_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_7_0     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_7_1                 (volatile uint32_t *)0xff88c674
+//Bit 31:24     reg_buf_length_7_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_7_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_7_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_7_4     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_7_2                 (volatile uint32_t *)0xff88c678
+//Bit 31:24     reg_buf_length_7_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_7_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_7_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_7_8     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_7_3                 (volatile uint32_t *)0xff88c67c
+//Bit 31:24     reg_buf_length_7_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_7_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_7_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_7_12    //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_8_0                 (volatile uint32_t *)0xff88c680
+//Bit 31:24     reg_buf_length_8_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_8_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_8_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_8_0     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_8_1                 (volatile uint32_t *)0xff88c684
+//Bit 31:24     reg_buf_length_8_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_8_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_8_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_8_4     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_8_2                 (volatile uint32_t *)0xff88c688
+//Bit 31:24     reg_buf_length_8_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_8_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_8_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_8_8     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_8_3                 (volatile uint32_t *)0xff88c68c
+//Bit 31:24     reg_buf_length_8_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_8_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_8_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_8_12    //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_9_0                 (volatile uint32_t *)0xff88c690
+//Bit 31:24     reg_buf_length_9_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_9_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_9_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_9_0     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_9_1                 (volatile uint32_t *)0xff88c694
+//Bit 31:24     reg_buf_length_9_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_9_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_9_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_9_4     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_9_2                 (volatile uint32_t *)0xff88c698
+//Bit 31:24     reg_buf_length_9_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_9_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_9_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_9_8     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_9_3                 (volatile uint32_t *)0xff88c69c
+//Bit 31:24     reg_buf_length_9_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_9_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_9_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_9_12    //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_10_0                (volatile uint32_t *)0xff88c6a0
+//Bit 31:24     reg_buf_length_10_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_10_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_10_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_10_0     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_10_1                (volatile uint32_t *)0xff88c6a4
+//Bit 31:24     reg_buf_length_10_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_10_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_10_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_10_4     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_10_2                (volatile uint32_t *)0xff88c6a8
+//Bit 31:24     reg_buf_length_10_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_10_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_10_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_10_8     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_10_3                (volatile uint32_t *)0xff88c6ac
+//Bit 31:24     reg_buf_length_10_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_10_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_10_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_10_12    //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_11_0                (volatile uint32_t *)0xff88c6b0
+//Bit 31:24     reg_buf_length_11_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_11_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_11_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_11_0     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_11_1                (volatile uint32_t *)0xff88c6b4
+//Bit 31:24     reg_buf_length_11_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_11_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_11_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_11_4     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_11_2                (volatile uint32_t *)0xff88c6b8
+//Bit 31:24     reg_buf_length_11_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_11_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_11_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_11_8     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_11_3                (volatile uint32_t *)0xff88c6bc
+//Bit 31:24     reg_buf_length_11_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_11_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_11_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_11_12    //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_12_0                (volatile uint32_t *)0xff88c6c0
+//Bit 31:24     reg_buf_length_12_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_12_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_12_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_12_0     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_12_1                (volatile uint32_t *)0xff88c6c4
+//Bit 31:24     reg_buf_length_12_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_12_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_12_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_12_4     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_12_2                (volatile uint32_t *)0xff88c6c8
+//Bit 31:24     reg_buf_length_12_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_12_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_12_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_12_8     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_12_3                (volatile uint32_t *)0xff88c6cc
+//Bit 31:24     reg_buf_length_12_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_12_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_12_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_12_12    //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_13_0                (volatile uint32_t *)0xff88c6d0
+//Bit 31:24     reg_buf_length_13_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_13_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_13_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_13_0     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_13_1                (volatile uint32_t *)0xff88c6d4
+//Bit 31:24     reg_buf_length_13_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_13_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_13_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_13_4     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_13_2                (volatile uint32_t *)0xff88c6d8
+//Bit 31:24     reg_buf_length_13_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_13_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_13_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_13_8     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_13_3                (volatile uint32_t *)0xff88c6dc
+//Bit 31:24     reg_buf_length_13_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_13_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_13_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_13_12    //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_14_0                (volatile uint32_t *)0xff88c6e0
+//Bit 31:24     reg_buf_length_14_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_14_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_14_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_14_0     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_14_1                (volatile uint32_t *)0xff88c6e4
+//Bit 31:24     reg_buf_length_14_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_14_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_14_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_14_4     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_14_2                (volatile uint32_t *)0xff88c6e8
+//Bit 31:24     reg_buf_length_14_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_14_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_14_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_14_8     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_14_3                (volatile uint32_t *)0xff88c6ec
+//Bit 31:24     reg_buf_length_14_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_14_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_14_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_14_12    //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_15_0                (volatile uint32_t *)0xff88c6f0
+//Bit 31:24     reg_buf_length_15_3     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_15_2     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_15_1     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_15_0     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_15_1                (volatile uint32_t *)0xff88c6f4
+//Bit 31:24     reg_buf_length_15_7     //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_15_6     //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_15_5     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_15_4     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_15_2                (volatile uint32_t *)0xff88c6f8
+//Bit 31:24     reg_buf_length_15_11    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_15_10    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_15_9     //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_15_8     //unsiged, RW, default = 0
+#define P_DPSS_RDMA_BUF_LENGTH_15_3                (volatile uint32_t *)0xff88c6fc
+//Bit 31:24     reg_buf_length_15_15    //unsiged, RW, default = 0
+//Bit 23:16     reg_buf_length_15_14    //unsiged, RW, default = 0
+//Bit 15:8      reg_buf_length_15_13    //unsiged, RW, default = 0
+//Bit  7:0      reg_buf_length_15_12    //unsiged, RW, default = 0
+#define P_DPSS_RDMA_INT_MODEL_SEL                  (volatile uint32_t *)0xff88c73c
+//Bit 31:1      reserved
+//Bit    0      reg_rdma_int_model     //unsigned, RW, default = 0
+#define P_DPSS_RDMA_BUF_CFG_EN_MAN                 (volatile uint32_t *)0xff88c740
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_man   //unsigned, RW, default = 0
+#define P_DPSS_RDMA_BUF_CFG_EN_1                   (volatile uint32_t *)0xff88c744
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_1     //unsigned, RW, default = 0
+#define P_DPSS_RDMA_BUF_CFG_EN_2                   (volatile uint32_t *)0xff88c748
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_2     //unsigned, RW, default = 0
+#define P_DPSS_RDMA_BUF_CFG_EN_3                   (volatile uint32_t *)0xff88c74c
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_3     //unsigned, RW, default = 0
+#define P_DPSS_RDMA_BUF_CFG_EN_4                   (volatile uint32_t *)0xff88c750
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_4     //unsigned, RW, default = 0
+#define P_DPSS_RDMA_BUF_CFG_EN_5                   (volatile uint32_t *)0xff88c754
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_5     //unsigned, RW, default = 0
+#define P_DPSS_RDMA_BUF_CFG_EN_6                   (volatile uint32_t *)0xff88c758
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_6     //unsigned, RW, default = 0
+#define P_DPSS_RDMA_BUF_CFG_EN_7                   (volatile uint32_t *)0xff88c75c
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_7     //unsigned, RW, default = 0
+#define P_DPSS_RDMA_BUF_CFG_EN_8                   (volatile uint32_t *)0xff88c760
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_8     //unsigned, RW, default = 0
+#define P_DPSS_RDMA_BUF_CFG_EN_9                   (volatile uint32_t *)0xff88c764
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_9     //unsigned, RW, default = 0
+#define P_DPSS_RDMA_BUF_CFG_EN_10                  (volatile uint32_t *)0xff88c768
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_10    //unsigned, RW, default = 0
+#define P_DPSS_RDMA_BUF_CFG_EN_11                  (volatile uint32_t *)0xff88c76c
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_11    //unsigned, RW, default = 0
+#define P_DPSS_RDMA_BUF_CFG_EN_12                  (volatile uint32_t *)0xff88c770
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_12    //unsigned, RW, default = 0
+#define P_DPSS_RDMA_BUF_CFG_EN_13                  (volatile uint32_t *)0xff88c774
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_13    //unsigned, RW, default = 0
+#define P_DPSS_RDMA_BUF_CFG_EN_14                  (volatile uint32_t *)0xff88c778
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_14    //unsigned, RW, default = 0
+#define P_DPSS_RDMA_BUF_CFG_EN_15                  (volatile uint32_t *)0xff88c77c
+//Bit 31:1      reserved
+//Bit 0         reg_addr_cfg_en_15    //unsigned, RW, default = 0
+#define P_DPSS_RDMA_BUF_RO_MAN                     (volatile uint32_t *)0xff88c780
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_man         //unsigned, RO, default = 0
+#define P_DPSS_RDMA_BUF_RO_1                       (volatile uint32_t *)0xff88c784
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_1           //unsigned, RO, default = 0
+#define P_DPSS_RDMA_BUF_RO_2                       (volatile uint32_t *)0xff88c788
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_2           //unsigned, RO, default = 0
+#define P_DPSS_RDMA_BUF_RO_3                       (volatile uint32_t *)0xff88c78c
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_3           //unsigned, RO, default = 0
+#define P_DPSS_RDMA_BUF_RO_4                       (volatile uint32_t *)0xff88c790
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_4           //unsigned, RO, default = 0
+#define P_DPSS_RDMA_BUF_RO_5                       (volatile uint32_t *)0xff88c794
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_5           //unsigned, RO, default = 0
+#define P_DPSS_RDMA_BUF_RO_6                       (volatile uint32_t *)0xff88c798
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_6           //unsigned, RO, default = 0
+#define P_DPSS_RDMA_BUF_RO_7                       (volatile uint32_t *)0xff88c79c
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_7           //unsigned, RO, default = 0
+#define P_DPSS_RDMA_BUF_RO_8                       (volatile uint32_t *)0xff88c7a0
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_8           //unsigned, RO, default = 0
+#define P_DPSS_RDMA_BUF_RO_9                       (volatile uint32_t *)0xff88c7a4
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_9           //unsigned, RO, default = 0
+#define P_DPSS_RDMA_BUF_RO_10                      (volatile uint32_t *)0xff88c7a8
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_10          //unsigned, RO, default = 0
+#define P_DPSS_RDMA_BUF_RO_11                      (volatile uint32_t *)0xff88c7ac
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_11          //unsigned, RO, default = 0
+#define P_DPSS_RDMA_BUF_RO_12                      (volatile uint32_t *)0xff88c7b0
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_12          //unsigned, RO, default = 0
+#define P_DPSS_RDMA_BUF_RO_13                      (volatile uint32_t *)0xff88c7b4
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_13          //unsigned, RO, default = 0
+#define P_DPSS_RDMA_BUF_RO_14                      (volatile uint32_t *)0xff88c7b8
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_14          //unsigned, RO, default = 0
+#define P_DPSS_RDMA_BUF_RO_15                      (volatile uint32_t *)0xff88c7bc
+//Bit 31:4      reserved
+//Bit  3:0      ro_buf_idx_15          //unsigned, RO, default = 0
+#define P_DPSS_RDMA_DONE_FLAG_SEL                  (volatile uint32_t *)0xff88c7c0
+//Bit 31:16     reserved
+//Bit 15:0      reg_rdma_done_flag_sel //unsigned, RW, default = 0
+#define P_DPSS_RDMA_BUF_IDX_CLR                    (volatile uint32_t *)0xff88c7c4
+//Bit 31:16     reserved
+//Bit 15: 0     reg_idx_clr            //unsigned, WO, default = 0
 //
 // Closing file:  ./dpss_inc/./dpss_rdma_regs.h
 //

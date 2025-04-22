@@ -565,7 +565,7 @@ uint32_t addr;
 void power_switch_to_wraper(uint32_t pwr_state)
 {
 	if (pwr_state == PWR_OFF) {
-		addr = REG32(CPUCTRL_SYS_CPU_CFG2 + ((0 & 0xff) << 2));
+		//addr = REG32(CPUCTRL_SYS_CPU_CFG2 + ((0 & 0xff) << 2));
 		udelay(500);
 		while (is_domain_power_on(PM_CPU_PWR) != 0) {
 			vTaskDelay(pdMS_TO_TICKS(1000));

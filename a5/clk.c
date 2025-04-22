@@ -210,7 +210,7 @@ void vCLK_resume(uint32_t st_f)
 		set_axi_div_clk(0, 0); // osc_clk
 		vUartChangeBaudrate_resume(921600);
 		udelay(1000);
-		disable_pll(PLL_RTC);
+		//disable_pll(PLL_RTC);
 		power_switch_to_wraper(PWR_ON);
 		/* open mem_pd of srama and sramb */
 		REG32(PWRCTRL_MEM_PD2) = 0x0;

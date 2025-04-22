@@ -565,9 +565,9 @@ uint32_t addr;
 void power_switch_to_wraper(uint32_t pwr_state)
 {
 	if (pwr_state == PWR_OFF) {
-		addr = REG32(CPUCTRL_SYS_CPU_CFG2 + ((0 & 0xff) << 2));
+		//addr = REG32(CPUCTRL_SYS_CPU_CFG2 + ((0 & 0xff) << 2));
 		udelay(500);
-		dump_fsm_status();
+		//dump_fsm_status();
 		power_switch_to_domains(PM_SYS_WRAP, PWR_OFF);
 		udelay(2000);
 	} else {

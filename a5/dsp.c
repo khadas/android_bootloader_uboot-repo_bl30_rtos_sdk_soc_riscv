@@ -25,16 +25,14 @@ static void *xMboxVadWakeup(void *msg)
 
 void vDSPVadWakeupInit(void)
 {
-	int iRet;
-
-	iRet = xInstallRemoteMessageCallbackFeedBack(DSPA2AO_CHANNEL, MBX_CMD_VAD_AWE_WAKEUP,
-									xMboxVadWakeup, 0);
-	if (iRet == MBOX_CALL_MAX)
-		printf("mbox cmd 0x%x register fail\n", MBX_CMD_VAD_AWE_WAKEUP);
+	xInstallRemoteMessageCallbackFeedBack(DSPA2AO_CHANNEL,
+					      MBX_CMD_VAD_AWE_WAKEUP,
+					      xMboxVadWakeup,
+					      0);
 
 	pxClkAO2DSPChan = xMboxRequestChan(AO2DSPA_CLK);
 	if (!pxClkAO2DSPChan)
-		printf("error: AOCPU to DSPA mailbox channel AO2DSPA_CLK request fail!\n");
+		printf("err: AO2DSPA mbx chan req fail!\n");
 
 }
 
@@ -58,7 +56,7 @@ void vDSP_suspend(uint32_t st_f)
 		xMboxSendData.ucTxSize = 4;
 		xMboxSendMsg(pxClkAO2DSPChan, &xMboxSendData);
 		vTaskDelay(pdMS_TO_TICKS(90));
-		printf("[AOCPU]: running at 24MHz, 24MHz osc clk power off.\n");
+		printf("[AO]: running at 24MHz, 24MHz osc clk power off.\n");
 	}
 #endif
 }

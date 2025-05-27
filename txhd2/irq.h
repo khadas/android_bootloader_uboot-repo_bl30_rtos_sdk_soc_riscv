@@ -52,6 +52,7 @@ extern void eclic_irq50_handler(void);
 #define IRQ_NUM_AO_TIMERA 12
 #define IRQ_NUM_AO_TIMERB 13
 #define IRQ_NUM_AO_TIMERC 0
+#define IRQ_NUM_TIMERD 47
 
 #define IRQ_NUM_TIMER IRQ_NUM_AO_TIMERA
 #define IRQ_TIMER_PROI 8

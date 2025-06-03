@@ -17,7 +17,7 @@ static inline void wakeup_ap(void)
 	value &= ~((1 << 17) | (1 << 13) | (0x3 << 2));
 	value |= ((1 << 17) | (0 << 13) | (0x3 << 2));
 	REG32(ISA_TIMER_MUX) = value;
-	vTaskDelay(1);
+	vTaskDelay(3);
 }
 
 static inline void clear_wakeup_trigger(void)

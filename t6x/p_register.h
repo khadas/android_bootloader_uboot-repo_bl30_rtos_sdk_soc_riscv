@@ -7,7 +7,7 @@
 //
 // Project name: t6x
 //
-// Create time: Thu Mar  6 15:11:48 CST 2025 by leilei.ge
+// Create time: Tue Jun 17 19:29:03 CST 2025 by testuser
 //
 // ./REG_LIST_RTL.h
 //
@@ -146,78 +146,78 @@
 //  AML USB PHY A
 //========================================================================
 // -----------------------------------------------
-// REG_BASE:  REGISTER_BASE_ADDR = 0xfe48c000
+// REG_BASE:  REGISTER_BASE_ADDR = 0xfe35c000
 // -----------------------------------------------
-#define P_AMLUSB_A0                                (volatile uint32_t *)0xfe48c000
-#define P_AMLUSB_A1                                (volatile uint32_t *)0xfe48c004
-#define P_AMLUSB_A2                                (volatile uint32_t *)0xfe48c008
-#define P_AMLUSB_A3                                (volatile uint32_t *)0xfe48c00c
-#define P_AMLUSB_A4                                (volatile uint32_t *)0xfe48c010
-#define P_AMLUSB_A5                                (volatile uint32_t *)0xfe48c014
-#define P_AMLUSB_A6                                (volatile uint32_t *)0xfe48c018
-#define P_AMLUSB_A7                                (volatile uint32_t *)0xfe48c01c
-#define P_AMLUSB_A8                                (volatile uint32_t *)0xfe48c020
-#define P_AMLUSB_A9                                (volatile uint32_t *)0xfe48c024
-#define P_AMLUSB_A10                               (volatile uint32_t *)0xfe48c028
-#define P_AMLUSB_A11                               (volatile uint32_t *)0xfe48c02c
-#define P_AMLUSB_A12                               (volatile uint32_t *)0xfe48c030
-#define P_AMLUSB_A13                               (volatile uint32_t *)0xfe48c034
-#define P_AMLUSB_A14                               (volatile uint32_t *)0xfe48c038
-#define P_AMLUSB_A15                               (volatile uint32_t *)0xfe48c03c
-#define P_AMLUSB_A16                               (volatile uint32_t *)0xfe48c040
-#define P_AMLUSB_A17                               (volatile uint32_t *)0xfe48c044
-#define P_AMLUSB_A18                               (volatile uint32_t *)0xfe48c048
-#define P_AMLUSB_A19                               (volatile uint32_t *)0xfe48c04c
-#define P_AMLUSB_A20                               (volatile uint32_t *)0xfe48c050
-#define P_AMLUSB_A21                               (volatile uint32_t *)0xfe48c054
-#define P_AMLUSB_A22                               (volatile uint32_t *)0xfe48c058
-#define P_AMLUSB_A23                               (volatile uint32_t *)0xfe48c05c
-#define P_AMLUSB_A24                               (volatile uint32_t *)0xfe48c060
-#define P_AMLUSB_A25                               (volatile uint32_t *)0xfe48c064
-#define P_AMLUSB_A26                               (volatile uint32_t *)0xfe48c068
-#define P_AMLUSB_A27                               (volatile uint32_t *)0xfe48c06c
-#define P_AMLUSB_A28                               (volatile uint32_t *)0xfe48c070
-#define P_AMLUSB_A29                               (volatile uint32_t *)0xfe48c074
-#define P_AMLUSB_A30                               (volatile uint32_t *)0xfe48c078
-#define P_AMLUSB_A31                               (volatile uint32_t *)0xfe48c07c
+#define P_AMLUSB_A0                                (volatile uint32_t *)0xfe35c000
+#define P_AMLUSB_A1                                (volatile uint32_t *)0xfe35c004
+#define P_AMLUSB_A2                                (volatile uint32_t *)0xfe35c008
+#define P_AMLUSB_A3                                (volatile uint32_t *)0xfe35c00c
+#define P_AMLUSB_A4                                (volatile uint32_t *)0xfe35c010
+#define P_AMLUSB_A5                                (volatile uint32_t *)0xfe35c014
+#define P_AMLUSB_A6                                (volatile uint32_t *)0xfe35c018
+#define P_AMLUSB_A7                                (volatile uint32_t *)0xfe35c01c
+#define P_AMLUSB_A8                                (volatile uint32_t *)0xfe35c020
+#define P_AMLUSB_A9                                (volatile uint32_t *)0xfe35c024
+#define P_AMLUSB_A10                               (volatile uint32_t *)0xfe35c028
+#define P_AMLUSB_A11                               (volatile uint32_t *)0xfe35c02c
+#define P_AMLUSB_A12                               (volatile uint32_t *)0xfe35c030
+#define P_AMLUSB_A13                               (volatile uint32_t *)0xfe35c034
+#define P_AMLUSB_A14                               (volatile uint32_t *)0xfe35c038
+#define P_AMLUSB_A15                               (volatile uint32_t *)0xfe35c03c
+#define P_AMLUSB_A16                               (volatile uint32_t *)0xfe35c040
+#define P_AMLUSB_A17                               (volatile uint32_t *)0xfe35c044
+#define P_AMLUSB_A18                               (volatile uint32_t *)0xfe35c048
+#define P_AMLUSB_A19                               (volatile uint32_t *)0xfe35c04c
+#define P_AMLUSB_A20                               (volatile uint32_t *)0xfe35c050
+#define P_AMLUSB_A21                               (volatile uint32_t *)0xfe35c054
+#define P_AMLUSB_A22                               (volatile uint32_t *)0xfe35c058
+#define P_AMLUSB_A23                               (volatile uint32_t *)0xfe35c05c
+#define P_AMLUSB_A24                               (volatile uint32_t *)0xfe35c060
+#define P_AMLUSB_A25                               (volatile uint32_t *)0xfe35c064
+#define P_AMLUSB_A26                               (volatile uint32_t *)0xfe35c068
+#define P_AMLUSB_A27                               (volatile uint32_t *)0xfe35c06c
+#define P_AMLUSB_A28                               (volatile uint32_t *)0xfe35c070
+#define P_AMLUSB_A29                               (volatile uint32_t *)0xfe35c074
+#define P_AMLUSB_A30                               (volatile uint32_t *)0xfe35c078
+#define P_AMLUSB_A31                               (volatile uint32_t *)0xfe35c07c
 //========================================================================
 //  AML USB PHY B
 //========================================================================
 // -----------------------------------------------
-// REG_BASE:  REGISTER_BASE_ADDR = 0xfe49c000
+// REG_BASE:  REGISTER_BASE_ADDR = 0xfe36c000
 // -----------------------------------------------
-#define P_AMLUSB_B0                                (volatile uint32_t *)0xfe49c000
-#define P_AMLUSB_B1                                (volatile uint32_t *)0xfe49c004
-#define P_AMLUSB_B2                                (volatile uint32_t *)0xfe49c008
-#define P_AMLUSB_B3                                (volatile uint32_t *)0xfe49c00c
-#define P_AMLUSB_B4                                (volatile uint32_t *)0xfe49c010
-#define P_AMLUSB_B5                                (volatile uint32_t *)0xfe49c014
-#define P_AMLUSB_B6                                (volatile uint32_t *)0xfe49c018
-#define P_AMLUSB_B7                                (volatile uint32_t *)0xfe49c01c
-#define P_AMLUSB_B8                                (volatile uint32_t *)0xfe49c020
-#define P_AMLUSB_B9                                (volatile uint32_t *)0xfe49c024
-#define P_AMLUSB_B10                               (volatile uint32_t *)0xfe49c028
-#define P_AMLUSB_B11                               (volatile uint32_t *)0xfe49c02c
-#define P_AMLUSB_B12                               (volatile uint32_t *)0xfe49c030
-#define P_AMLUSB_B13                               (volatile uint32_t *)0xfe49c034
-#define P_AMLUSB_B14                               (volatile uint32_t *)0xfe49c038
-#define P_AMLUSB_B15                               (volatile uint32_t *)0xfe49c03c
-#define P_AMLUSB_B16                               (volatile uint32_t *)0xfe49c040
-#define P_AMLUSB_B17                               (volatile uint32_t *)0xfe49c044
-#define P_AMLUSB_B18                               (volatile uint32_t *)0xfe49c048
-#define P_AMLUSB_B19                               (volatile uint32_t *)0xfe49c04c
-#define P_AMLUSB_B20                               (volatile uint32_t *)0xfe49c050
-#define P_AMLUSB_B21                               (volatile uint32_t *)0xfe49c054
-#define P_AMLUSB_B22                               (volatile uint32_t *)0xfe49c058
-#define P_AMLUSB_B23                               (volatile uint32_t *)0xfe49c05c
-#define P_AMLUSB_B24                               (volatile uint32_t *)0xfe49c060
-#define P_AMLUSB_B25                               (volatile uint32_t *)0xfe49c064
-#define P_AMLUSB_B26                               (volatile uint32_t *)0xfe49c068
-#define P_AMLUSB_B27                               (volatile uint32_t *)0xfe49c06c
-#define P_AMLUSB_B28                               (volatile uint32_t *)0xfe49c070
-#define P_AMLUSB_B29                               (volatile uint32_t *)0xfe49c074
-#define P_AMLUSB_B30                               (volatile uint32_t *)0xfe49c078
-#define P_AMLUSB_B31                               (volatile uint32_t *)0xfe49c07c
+#define P_AMLUSB_B0                                (volatile uint32_t *)0xfe36c000
+#define P_AMLUSB_B1                                (volatile uint32_t *)0xfe36c004
+#define P_AMLUSB_B2                                (volatile uint32_t *)0xfe36c008
+#define P_AMLUSB_B3                                (volatile uint32_t *)0xfe36c00c
+#define P_AMLUSB_B4                                (volatile uint32_t *)0xfe36c010
+#define P_AMLUSB_B5                                (volatile uint32_t *)0xfe36c014
+#define P_AMLUSB_B6                                (volatile uint32_t *)0xfe36c018
+#define P_AMLUSB_B7                                (volatile uint32_t *)0xfe36c01c
+#define P_AMLUSB_B8                                (volatile uint32_t *)0xfe36c020
+#define P_AMLUSB_B9                                (volatile uint32_t *)0xfe36c024
+#define P_AMLUSB_B10                               (volatile uint32_t *)0xfe36c028
+#define P_AMLUSB_B11                               (volatile uint32_t *)0xfe36c02c
+#define P_AMLUSB_B12                               (volatile uint32_t *)0xfe36c030
+#define P_AMLUSB_B13                               (volatile uint32_t *)0xfe36c034
+#define P_AMLUSB_B14                               (volatile uint32_t *)0xfe36c038
+#define P_AMLUSB_B15                               (volatile uint32_t *)0xfe36c03c
+#define P_AMLUSB_B16                               (volatile uint32_t *)0xfe36c040
+#define P_AMLUSB_B17                               (volatile uint32_t *)0xfe36c044
+#define P_AMLUSB_B18                               (volatile uint32_t *)0xfe36c048
+#define P_AMLUSB_B19                               (volatile uint32_t *)0xfe36c04c
+#define P_AMLUSB_B20                               (volatile uint32_t *)0xfe36c050
+#define P_AMLUSB_B21                               (volatile uint32_t *)0xfe36c054
+#define P_AMLUSB_B22                               (volatile uint32_t *)0xfe36c058
+#define P_AMLUSB_B23                               (volatile uint32_t *)0xfe36c05c
+#define P_AMLUSB_B24                               (volatile uint32_t *)0xfe36c060
+#define P_AMLUSB_B25                               (volatile uint32_t *)0xfe36c064
+#define P_AMLUSB_B26                               (volatile uint32_t *)0xfe36c068
+#define P_AMLUSB_B27                               (volatile uint32_t *)0xfe36c06c
+#define P_AMLUSB_B28                               (volatile uint32_t *)0xfe36c070
+#define P_AMLUSB_B29                               (volatile uint32_t *)0xfe36c074
+#define P_AMLUSB_B30                               (volatile uint32_t *)0xfe36c078
+#define P_AMLUSB_B31                               (volatile uint32_t *)0xfe36c07c
 //========================================================================
 //  AML USB PHY C
 //========================================================================
@@ -2706,6 +2706,20 @@
 #define P_ETH_TEST_BUS                             (volatile uint32_t *)0xfe380124
 #define P_ETH_EEE_CTRL                             (volatile uint32_t *)0xfe380140
 #define P_PHY_CLK_CTRL                             (volatile uint32_t *)0xfe380144
+#define P_PHY_BLW_CTRL                             (volatile uint32_t *)0xfe380148
+#define P_TEST_EEE_TIMER                           (volatile uint32_t *)0xfe38014c
+#define P_TEST_IDLE_TIMER                          (volatile uint32_t *)0xfe380150
+#define P_DESC_CTRL                                (volatile uint32_t *)0xfe380154
+#define P_TCTR_CTRL                                (volatile uint32_t *)0xfe380158
+#define P_DSP_ERR_CTRL                             (volatile uint32_t *)0xfe38015c
+#define P_DSP_WAKE_CNT                             (volatile uint32_t *)0xfe380160
+#define P_DSP_ERR_SHIFT1                           (volatile uint32_t *)0xfe380164
+#define P_DSP_ERR_SHIFT2                           (volatile uint32_t *)0xfe380180
+#define P_DSP_ERR_SHIFT3                           (volatile uint32_t *)0xfe380184
+#define P_DSP_ERR_SHIFT4                           (volatile uint32_t *)0xfe380188
+#define P_DSP_DELAY_CFG1                           (volatile uint32_t *)0xfe38018c
+#define P_DSP_DELAY_CFG2                           (volatile uint32_t *)0xfe380190
+#define P_DESC_CTRL2                               (volatile uint32_t *)0xfe380194
 //========================================================================
 //  Ethernet TOP
 //========================================================================
@@ -10120,5689 +10134,6 @@
 // synopsys translate_on
 //===========================================================================
 // -----------------------------------------------
-// REG_BASE:  VDIN_MISC_TOP_VCBUS_BASE = 0x01
-// -----------------------------------------------
-//===========================================================================
-//
-// Reading file:  ./vdin_misc_top_reg.h
-//
-#define P_VDIN_TOP_GCLK_CTRL                       (volatile uint32_t *)0xff800400
-//Bit 31:28        reg_top_gclk_ctrl                    // unsigned ,    RW, default = 0
-//Bit 27:10        reserved
-//Bit  9: 8        reg_intf_gclk_ctrl                   // unsigned ,    RW, default = 0
-//Bit  7: 6        reg_vdin0_gclk_ctrl                  // unsigned ,    RW, default = 0
-//Bit  5: 4        reg_vdin1_gclk_ctrl                  // unsigned ,    RW, default = 0
-//Bit  3: 2        reg_vdin2_gclk_ctrl                  // unsigned ,    RW, default = 0
-//Bit  1: 0        reg_larb_gclk_ctrl                   // unsigned ,    RW, default = 0
-#define P_VDIN_TOP_CTRL                            (volatile uint32_t *)0xff800404
-//Bit 31:26        reg_reset                            // unsigned ,    RW, default = 0
-//Bit 25           reg_vdin0to1_en                      // unsigned ,    RW, default = 0
-//Bit 24:23        reg_hsk_mode                         // unsigned ,    RW, default = 0
-//Bit 22:21        reg_vdin_out_sel                     // unsigned ,    RW, default = 0
-//Bit 20           reg_dvpath_sel                       // unsigned ,    RW, default = 0
-//Bit 19           reg_outpath_sel                      // unsigned ,    RW, default = 0
-//Bit 18:13        reg_meas0_pol_ctrl                   // unsigned ,    RW, default = 0
-//Bit 12: 7        reg_meas1_pol_ctrl                   // unsigned ,    RW, default = 0
-//Bit  6: 2        reserved
-//Bit  1: 0        reg_line_int_sel                     // unsigned ,    RW, default = 0
-#define P_VDIN_TOP_SECURE0_COMP0                   (volatile uint32_t *)0xff800408
-//Bit 31:12        reserved
-//Bit 11: 0        reg_vdin0_secure_comp0               // unsigned ,    RW, default = 0
-#define P_VDIN_TOP_SECURE0_COMP1                   (volatile uint32_t *)0xff80040c
-//Bit 31:12        reserved
-//Bit 11: 0        reg_vdin0_secure_comp1               // unsigned ,    RW, default = 0
-#define P_VDIN_TOP_SECURE0_COMP2                   (volatile uint32_t *)0xff800410
-//Bit 31:12        reserved
-//Bit 11: 0        reg_vdin0_secure_comp2               // unsigned ,    RW, default = 0
-#define P_VDIN_TOP_SECURE0_CTRL                    (volatile uint32_t *)0xff800414
-//Bit 31: 2        reserved
-//Bit  1           reg_vdin0_sec_reg_bk_keep            // unsigned ,    RW, default = 0  secure register, need special access
-//Bit  0           reg_vdin0_sec_reg_keep               // unsigned ,    RW, default = 0  secure register, need special access
-#define P_VDIN_TOP_SECURE0_REG                     (volatile uint32_t *)0xff800418
-//Bit 31: 0        reg_vdin0_secure_reg                 // unsigned ,    RW, default = 32'hffffffff  secure register, need special access
-#define P_VDIN_TOP_SECURE0_MAX_SIZE                (volatile uint32_t *)0xff80041c
-//Bit 31:29        reserved
-//Bit 28:16        reg_vdin0_max_allow_pic_h            // unsigned ,    RW, default = 0  secure register, need special access
-//Bit 15:13        reserved
-//Bit 12: 0        reg_vdin0_max_allow_pic_w            // unsigned ,    RW, default = 0  secure register, need special access
-#define P_VDIN_TOP_SECURE1_COMP0                   (volatile uint32_t *)0xff800420
-//Bit 31:12        reserved
-//Bit 11: 0        reg_vdin1_secure_comp0               // unsigned ,    RW, default = 0
-#define P_VDIN_TOP_SECURE1_COMP1                   (volatile uint32_t *)0xff800424
-//Bit 31:12        reserved
-//Bit 11: 0        reg_vdin1_secure_comp1               // unsigned ,    RW, default = 0
-#define P_VDIN_TOP_SECURE1_COMP2                   (volatile uint32_t *)0xff800428
-//Bit 31:12        reserved
-//Bit 11: 0        reg_vdin1_secure_comp2               // unsigned ,    RW, default = 0
-#define P_VDIN_TOP_SECURE1_CTRL                    (volatile uint32_t *)0xff80042c
-//Bit 31: 2        reserved
-//Bit  1           reg_vdin1_sec_reg_bk_keep            // unsigned ,    RW, default = 0  secure register, need special access
-//Bit  0           reg_vdin1_sec_reg_keep               // unsigned ,    RW, default = 0  secure register, need special access
-#define P_VDIN_TOP_SECURE1_REG                     (volatile uint32_t *)0xff800430
-//Bit 31: 0        reg_vdin1_secure_reg                 // unsigned ,    RW, default = 32'hffffffff  secure register, need special access
-#define P_VDIN_TOP_SECURE1_MAX_SIZE                (volatile uint32_t *)0xff800434
-//Bit 31:29        reserved
-//Bit 28:16        reg_vdin1_max_allow_pic_h            // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_vdin1_max_allow_pic_w            // unsigned ,    RW, default = 0
-#define P_VDIN_TOP_SECURE2_COMP0                   (volatile uint32_t *)0xff800438
-//Bit 31:12        reserved
-//Bit 11: 0        reg_vdin2_secure_comp0               // unsigned ,    RW, default = 0
-#define P_VDIN_TOP_SECURE2_COMP1                   (volatile uint32_t *)0xff80043c
-//Bit 31:12        reserved
-//Bit 11: 0        reg_vdin2_secure_comp1               // unsigned ,    RW, default = 0
-#define P_VDIN_TOP_SECURE2_COMP2                   (volatile uint32_t *)0xff800440
-//Bit 31:12        reserved
-//Bit 11: 0        reg_vdin2_secure_comp2               // unsigned ,    RW, default = 0
-#define P_VDIN_TOP_SECURE2_CTRL                    (volatile uint32_t *)0xff800444
-//Bit 31: 2        reserved
-//Bit  1           reg_vdin2_sec_reg_bk_keep            // unsigned ,    RW, default = 0  secure register, need special access
-//Bit  0           reg_vdin2_sec_reg_keep               // unsigned ,    RW, default = 0  secure register, need special access
-#define P_VDIN_TOP_SECURE2_REG                     (volatile uint32_t *)0xff800448
-//Bit 31: 0        reg_vdin2_secure_reg                 // unsigned ,    RW, default = 32'hffffffff  secure register, need special access
-#define P_VDIN_TOP_SECURE2_MAX_SIZE                (volatile uint32_t *)0xff80044c
-//Bit 31:29        reserved
-//Bit 28:16        reg_vdin2_max_allow_pic_h            // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_vdin2_max_allow_pic_w            // unsigned ,    RW, default = 0
-#define P_VDIN_TOP_MEAS0_LINE                      (volatile uint32_t *)0xff800450
-//Bit 31:16        reg_meas0_vf_lcnt                    // unsigned ,    RO, default = 0
-//Bit 15: 0        reg_meas0_vb_lcnt                    // unsigned ,    RO, default = 0
-#define P_VDIN_TOP_MEAS0_PIXF                      (volatile uint32_t *)0xff800454
-//Bit 31: 0        reg_meas0_vf_pcnt                    // unsigned ,    RO, default = 0
-#define P_VDIN_TOP_MEAS0_PIXB                      (volatile uint32_t *)0xff800458
-//Bit 31: 0        reg_meas0_vb_pcnt                    // unsigned ,    RO, default = 0
-#define P_VDIN_TOP_MEAS1_LINE                      (volatile uint32_t *)0xff80045c
-//Bit 31:16        reg_meas1_vf_lcnt                    // unsigned ,    RO, default = 0
-//Bit 15: 0        reg_meas1_vb_lcnt                    // unsigned ,    RO, default = 0
-#define P_VDIN_TOP_MEAS1_PIXF                      (volatile uint32_t *)0xff800460
-//Bit 31: 0        reg_meas1_vf_pcnt                    // unsigned ,    RO, default = 0
-#define P_VDIN_TOP_MEAS1_PIXB                      (volatile uint32_t *)0xff800464
-//Bit 31: 0        reg_meas1_vb_pcnt                    // unsigned ,    RO, default = 0
-#define P_VDIN_TOP_MISC_CTRL0                      (volatile uint32_t *)0xff800468
-//Bit 31:20        reserved
-//Bit 19:18        reg_vdin0_ext_out_ctrl               // unsigned ,    RW, default = 0
-//Bit 17: 4        reg_vdin0_ext_hsizem1                // unsigned ,    RW, default = 0
-//Bit  3           reserved
-//Bit  2: 0        reg_vdin0_wr_out_ctrl                // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI0_CTRL                      (volatile uint32_t *)0xff800480
-//Bit 31:18        reserved
-//Bit 17: 8        reg_vdi0_decimate                    // unsigned ,    RW, default = 0
-//Bit  7: 0        reg_vdi0_ctrl                        // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI1_CTRL                      (volatile uint32_t *)0xff800484
-//Bit 31:18        reserved
-//Bit 17: 8        reg_vdi1_decimate                    // unsigned ,    RW, default = 0
-//Bit  7: 0        reg_vdi1_ctrl                        // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI2_CTRL                      (volatile uint32_t *)0xff800488
-//Bit 31:18        reserved
-//Bit 17: 8        reg_vdi2_decimate                    // unsigned ,    RW, default = 0
-//Bit  7: 0        reg_vdi2_ctrl                        // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI3_CTRL                      (volatile uint32_t *)0xff80048c
-//Bit 31:18        reserved
-//Bit 17: 8        reg_vdi3_decimate                    // unsigned ,    RW, default = 0
-//Bit  7: 0        reg_vdi3_ctrl                        // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI4A_CTRL                     (volatile uint32_t *)0xff800490
-//Bit 31:18        reserved
-//Bit 17: 8        reg_vdi4a_decimate                   // unsigned ,    RW, default = 0
-//Bit  7: 0        reg_vdi4a_ctrl                       // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI4B_CTRL                     (volatile uint32_t *)0xff800494
-//Bit 31:18        reserved
-//Bit 17: 8        reg_vdi4b_decimate                   // unsigned ,    RW, default = 0
-//Bit  7: 0        reg_vdi4b_ctrl                       // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI5_CTRL                      (volatile uint32_t *)0xff800498
-//Bit 31:18        reserved
-//Bit 17: 8        reg_vdi5_decimate                    // unsigned ,    RW, default = 0
-//Bit  7: 0        reg_vdi5_ctrl                        // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI6_CTRL                      (volatile uint32_t *)0xff80049c
-//Bit 31:18        reserved
-//Bit 17: 8        reg_vdi6_decimate                    // unsigned ,    RW, default = 0
-//Bit  7: 0        reg_vdi6_ctrl                        // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI7_CTRL                      (volatile uint32_t *)0xff8004a0
-//Bit 31:18        reserved
-//Bit 17: 8        reg_vdi7_decimate                    // unsigned ,    RW, default = 0
-//Bit  7: 0        reg_vdi7_ctrl                        // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI8_CTRL                      (volatile uint32_t *)0xff8004a4
-//Bit 31:18        reserved
-//Bit 17: 8        reg_vdi8_decimate                    // unsigned ,    RW, default = 0
-//Bit  7: 0        reg_vdi8_ctrl                        // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI9_CTRL                      (volatile uint32_t *)0xff8004a8
-//Bit 31:18        reserved
-//Bit 17: 8        reg_vdi9_decimate                    // unsigned ,    RW, default = 0
-//Bit  7: 0        reg_vdi9_ctrl                        // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI4A_TUNNEL_CTRL              (volatile uint32_t *)0xff8004ac
-//Bit 31: 0        reg_vdi4a_tunnel_ctrl                // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI4B_TUNNEL_CTRL              (volatile uint32_t *)0xff8004b0
-//Bit 31: 0        reg_vdi4b_tunnel_ctrl                // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI0_SIZE                      (volatile uint32_t *)0xff8004b4
-//Bit 31:29        reserved
-//Bit 28:16        reg_vdi0_hsize                       // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_vdi0_vsize                       // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI1_SIZE                      (volatile uint32_t *)0xff8004b8
-//Bit 31:29        reserved
-//Bit 28:16        reg_vdi1_hsize                       // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_vdi1_vsize                       // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI2_SIZE                      (volatile uint32_t *)0xff8004bc
-//Bit 31:29        reserved
-//Bit 28:16        reg_vdi2_hsize                       // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_vdi2_vsize                       // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI3_SIZE                      (volatile uint32_t *)0xff8004c0
-//Bit 31:29        reserved
-//Bit 28:16        reg_vdi3_hsize                       // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_vdi3_vsize                       // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI4A_SIZE                     (volatile uint32_t *)0xff8004c4
-//Bit 31:29        reserved
-//Bit 28:16        reg_vdi4a_hsize                      // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_vdi4a_vsize                      // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI4B_SIZE                     (volatile uint32_t *)0xff8004c8
-//Bit 31:29        reserved
-//Bit 28:16        reg_vdi4b_hsize                      // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_vdi4b_vsize                      // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI5_SIZE                      (volatile uint32_t *)0xff8004cc
-//Bit 31:29        reserved
-//Bit 28:16        reg_vdi5_hsize                       // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_vdi5_vsize                       // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI6_SIZE                      (volatile uint32_t *)0xff8004d0
-//Bit 31:29        reserved
-//Bit 28:16        reg_vdi6_hsize                       // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_vdi6_vsize                       // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI7_SIZE                      (volatile uint32_t *)0xff8004d4
-//Bit 31:29        reserved
-//Bit 28:16        reg_vdi7_hsize                       // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_vdi7_vsize                       // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI8_SIZE                      (volatile uint32_t *)0xff8004d8
-//Bit 31:29        reserved
-//Bit 28:16        reg_vdi8_hsize                       // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_vdi8_vsize                       // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_VDI9_SIZE                      (volatile uint32_t *)0xff8004dc
-//Bit 31:29        reserved
-//Bit 28:16        reg_vdi9_hsize                       // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_vdi9_vsize                       // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_PTGEN_CTRL                     (volatile uint32_t *)0xff8004e0
-//Bit 31:24        reserved
-//Bit 23: 0        reg_ptgen_ctrl                       // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_MEAS_CTRL                      (volatile uint32_t *)0xff8004e4
-//Bit 31:30        reserved
-//Bit 29           reg_meas_rst                         // unsigned ,    RW, default = 0
-//Bit 28           reg_meas_scan                        // unsigned ,    RW, default = 0
-//Bit 27           reg_meas_vdi0_hsvs_wide_en           // unsigned ,    RW, default = 0
-//Bit 26           reg_meas_vdi1_hsvs_wide_en           // unsigned ,    RW, default = 0
-//Bit 25           reg_meas_vdi2_hsvs_wide_en           // unsigned ,    RW, default = 0
-//Bit 24           reg_meas_vdi3_hsvs_wide_en           // unsigned ,    RW, default = 0
-//Bit 23           reg_meas_vdi4a_hsvs_wide_en          // unsigned ,    RW, default = 0
-//Bit 22           reg_meas_vdi4b_hsvs_wide_en          // unsigned ,    RW, default = 0
-//Bit 21           reg_meas_vdi5_hsvs_wide_en           // unsigned ,    RW, default = 0
-//Bit 20           reg_meas_vdi6_hsvs_wide_en           // unsigned ,    RW, default = 0
-//Bit 19           reg_meas_vdi7_hsvs_wide_en           // unsigned ,    RW, default = 0
-//Bit 18           reg_meas_vdi8_hsvs_wide_en           // unsigned ,    RW, default = 0
-//Bit 17           reg_meas_vdi9_hsvs_wide_en           // unsigned ,    RW, default = 0
-//Bit 16           reg_meas_total_count_accum_en        // unsigned ,    RW, default = 0
-//Bit 15:12        reg_meas_sel                         // unsigned ,    RW, default = 0
-//Bit 11: 4        reg_meas_sync_span                   // unsigned ,    RW, default = 0
-//Bit  3: 0        reserved
-#define P_VDIN_INTF_MEAS_FIRST_RANGE               (volatile uint32_t *)0xff8004e8
-//Bit 31:29        reserved
-//Bit 28:16        reg_meas_first_count_end             // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_meas_first_count_start           // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_MEAS_SCOND_RANGE               (volatile uint32_t *)0xff8004ec
-//Bit 31:29        reserved
-//Bit 28:16        reg_meas_second_count_end            // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_meas_second_count_start          // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_MEAS_THIRD_RANGE               (volatile uint32_t *)0xff8004f0
-//Bit 31:29        reserved
-//Bit 28:16        reg_meas_third_count_end             // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_meas_third_count_start           // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_MEAS_FOUTH_RANGE               (volatile uint32_t *)0xff8004f4
-//Bit 31:29        reserved
-//Bit 28:16        reg_meas_fourth_count_end            // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_meas_fourth_count_start          // unsigned ,    RW, default = 0
-#define P_VDIN_INTF_MEAS_IND_TOTAL_COUNT_N         (volatile uint32_t *)0xff8004f8
-//Bit 31: 4        reserved
-//Bit  3: 0        reg_meas_ind_total_count_n           // unsigned ,    RO, default = 0
-#define P_VDIN_INTF_MEAS_IND_TOTAL_COUNT0          (volatile uint32_t *)0xff8004fc
-//Bit 31:24        reserved
-//Bit 23: 0        reg_meas_ind_total_count0            // unsigned ,    RO, default = 0
-#define P_VDIN_INTF_MEAS_IND_TOTAL_COUNT1          (volatile uint32_t *)0xff800500
-//Bit 31:24        reserved
-//Bit 23: 0        reg_meas_ind_total_count1            // unsigned ,    RO, default = 0
-#define P_VDIN_INTF_MEAS_IND_FIRST_COUNT           (volatile uint32_t *)0xff800504
-//Bit 31:24        reserved
-//Bit 23: 0        reg_meas_ind_first_count             // unsigned ,    RO, default = 0
-#define P_VDIN_INTF_MEAS_IND_SCOND_COUNT           (volatile uint32_t *)0xff800508
-//Bit 31:24        reserved
-//Bit 23: 0        reg_meas_ind_second_count            // unsigned ,    RO, default = 0
-#define P_VDIN_INTF_MEAS_IND_THIRD_COUNT           (volatile uint32_t *)0xff80050c
-//Bit 31:24        reserved
-//Bit 23: 0        reg_meas_ind_third_count             // unsigned ,    RO, default = 0
-#define P_VDIN_INTF_MEAS_IND_FOUTH_COUNT           (volatile uint32_t *)0xff800510
-//Bit 31:24        reserved
-//Bit 23: 0        reg_meas_ind_fourth_count            // unsigned ,    RO, default = 0
-#define P_VDIN_INTF_VDI_INT_STATUS0                (volatile uint32_t *)0xff800514
-//Bit 31           reg_vdi0_overflow                    // unsigned ,    RO, default = 0
-//Bit 30           reserved
-//Bit 29:24        reg_vdi0_asfifo_cnt                  // unsigned ,    RO, default = 0
-//Bit 23           reg_vdi1_overflow                    // unsigned ,    RO, default = 0
-//Bit 22           reserved
-//Bit 21:16        reg_vdi1_asfifo_cnt                  // unsigned ,    RO, default = 0
-//Bit 15           reg_vdi2_overflow                    // unsigned ,    RO, default = 0
-//Bit 14           reserved
-//Bit 13: 8        reg_vdi2_asfifo_cnt                  // unsigned ,    RO, default = 0
-//Bit  7           reg_vdi3_overflow                    // unsigned ,    RO, default = 0
-//Bit  6           reserved
-//Bit  5: 0        reg_vdi3_asfifo_cnt                  // unsigned ,    RO, default = 0
-#define P_VDIN_INTF_VDI_INT_STATUS1                (volatile uint32_t *)0xff800518
-//Bit 31           reg_vdi4a_overflow                   // unsigned ,    RO, default = 0
-//Bit 30           reserved
-//Bit 29:24        reg_vdi4a_asfifo_cnt                 // unsigned ,    RO, default = 0
-//Bit 23           reg_vdi4b_overflow                   // unsigned ,    RO, default = 0
-//Bit 22           reserved
-//Bit 21:16        reg_vdi4b_asfifo_cnt                 // unsigned ,    RO, default = 0
-//Bit 15           reg_vdi5_overflow                    // unsigned ,    RO, default = 0
-//Bit 14           reserved
-//Bit 13: 8        reg_vdi5_asfifo_cnt                  // unsigned ,    RO, default = 0
-//Bit  7           reg_vdi6_overflow                    // unsigned ,    RO, default = 0
-//Bit  6           reserved
-//Bit  5: 0        reg_vdi6_asfifo_cnt                  // unsigned ,    RO, default = 0
-#define P_VDIN_INTF_VDI_INT_STATUS2                (volatile uint32_t *)0xff80051c
-//Bit 31:24        reserved
-//Bit 23           reg_vdi7_overflow                    // unsigned ,    RO, default = 0
-//Bit 22           reserved
-//Bit 21:16        reg_vdi7_asfifo_cnt                  // unsigned ,    RO, default = 0
-//Bit 15           reg_vdi8_overflow                    // unsigned ,    RO, default = 0
-//Bit 14           reserved
-//Bit 13: 8        reg_vdi8_asfifo_cnt                  // unsigned ,    RO, default = 0
-//Bit  7           reg_vdi9_overflow                    // unsigned ,    RO, default = 0
-//Bit  6           reserved
-//Bit  5: 0        reg_vdi9_asfifo_cnt                  // unsigned ,    RO, default = 0
-#define P_VDIN0_SYNC_CONVERT_SECURE_CTRL           (volatile uint32_t *)0xff800540
-//Bit 31: 6        reserved
-//Bit  5           reg_secure_latch_mask                // unsigned ,    RW, default = 0
-//Bit  4           reg_secure_out                       // unsigned ,    RW, default = 0
-//Bit  3: 0        reg_secure_sel                       // unsigned ,    RW, default = 0
-#define P_VDIN0_SYNC_CONVERT_CTRL                  (volatile uint32_t *)0xff800544
-//Bit 31: 1        reserved
-//Bit  0           reg_enable                           // unsigned ,    RW, default = 0
-#define P_VDIN0_SYNC_CONVERT_SYNC_CTRL0            (volatile uint32_t *)0xff800548
-//Bit 31           reg_force_go_field                   // unsigned ,    RW, default = 0
-//Bit 30           reg_force_go_line                    // unsigned ,    RW, default = 0
-//Bit 29:24        reserved
-//Bit 23           reg_dly_go_field_en                  // unsigned ,    RW, default = 0
-//Bit 22:16        reg_dly_go_field_lines               // unsigned ,    RW, default = 0
-//Bit 15:14        reserved
-//Bit 13           reg_clk_cyc_cnt_clr                  // unsigned ,    RW, default = 0
-//Bit 12           reg_clk_cyc_go_line_en               // unsigned ,    RW, default = 0
-//Bit 11           reserved
-//Bit 10: 4        reg_hold_lines                       // unsigned ,    RW, default = 0
-//Bit  3           reserved
-//Bit  2           reg_hsync_mask_en                    // unsigned ,    RW, default = 0
-//Bit  1           reg_vsync_mask_en                    // unsigned ,    RW, default = 0
-//Bit  0           reg_frm_rst_en                       // unsigned ,    RW, default = 1
-#define P_VDIN0_SYNC_CONVERT_SYNC_CTRL1            (volatile uint32_t *)0xff80054c
-//Bit 31:16        reg_clk_cyc_line_widthm1             // unsigned ,    RW, default = 0
-//Bit 15: 8        reg_hsync_mask_num                   // unsigned ,    RW, default = 8'h40
-//Bit  7: 0        reg_vsync_mask_num                   // unsigned ,    RW, default = 8'h40
-#define P_VDIN0_SYNC_CONVERT_LINE_INT_CTRL         (volatile uint32_t *)0xff800550
-//Bit 31:14        reserved
-//Bit 13           reg_line_cnt_clr                     // unsigned ,    RW, default = 0
-//Bit 12: 0        reg_line_cnt_thd                     // unsigned ,    RW, default = 0
-#define P_VDIN0_SYNC_CONVERT_STATUS                (volatile uint32_t *)0xff800554
-//Bit 31: 5        reserved
-//Bit  4           reg_secure_cur_pic0                  // unsigned ,    RO, default = 0
-//Bit  3           reg_secure_cur_pic0_sav              // unsigned ,    RO, default = 0
-//Bit  2           reg_secure_cur_pic1                  // unsigned ,    RO, default = 0
-//Bit  1           reg_secure_cur_pic1_sav              // unsigned ,    RO, default = 0
-//Bit  0           reg_field_in                         // unsigned ,    RO, default = 0
-#define P_VDIN0_SYNC_CONVERT_LINE_CNT_STATUS       (volatile uint32_t *)0xff800558
-//Bit 31:29        reserved
-//Bit 28:16        reg_go_line_cnt                      // unsigned ,    RO, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_active_line_cnt                  // unsigned ,    RO, default = 0
-#define P_VDIN0_SYNC_CONVERT_LINE_CNT_SHADOW_STATUS (volatile uint32_t *)0xff80055c
-//Bit 31:29        reserved
-//Bit 28:16        reg_go_line_cnt_shadow               // unsigned ,    RO, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_active_line_cnt_shadow           // unsigned ,    RO, default = 0
-#define P_VDIN0_SYNC_CONVERT_ACTIVE_MAX_PIX_CNT_STATUS (volatile uint32_t *)0xff800560
-//Bit 31:29        reserved
-//Bit 28:16        reg_active_max_pix_cnt               // unsigned ,    RO, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_active_max_pix_cnt_shadow        // unsigned ,    RO, default = 0
-#define P_VDIN0_SYNC_CONVERT_SECURE_ILLEGAL        (volatile uint32_t *)0xff800564
-//Bit 31: 0        reg_secure_illegal                   // unsigned ,    RO, default = 0
-#define P_VDIN1_SYNC_CONVERT_SECURE_CTRL           (volatile uint32_t *)0xff800580
-//Bit 31: 6        reserved
-//Bit  5           reg_secure_latch_mask                // unsigned ,    RW, default = 0
-//Bit  4           reg_secure_out                       // unsigned ,    RW, default = 0
-//Bit  3: 0        reg_secure_sel                       // unsigned ,    RW, default = 0
-#define P_VDIN1_SYNC_CONVERT_CTRL                  (volatile uint32_t *)0xff800584
-//Bit 31: 1        reserved
-//Bit  0           reg_enable                           // unsigned ,    RW, default = 0
-#define P_VDIN1_SYNC_CONVERT_SYNC_CTRL0            (volatile uint32_t *)0xff800588
-//Bit 31           reg_force_go_field                   // unsigned ,    RW, default = 0
-//Bit 30           reg_force_go_line                    // unsigned ,    RW, default = 0
-//Bit 29:24        reserved
-//Bit 23           reg_dly_go_field_en                  // unsigned ,    RW, default = 0
-//Bit 22:16        reg_dly_go_field_lines               // unsigned ,    RW, default = 0
-//Bit 15:14        reserved
-//Bit 13           reg_clk_cyc_cnt_clr                  // unsigned ,    RW, default = 0
-//Bit 12           reg_clk_cyc_go_line_en               // unsigned ,    RW, default = 0
-//Bit 11           reserved
-//Bit 10: 4        reg_hold_lines                       // unsigned ,    RW, default = 0
-//Bit  3           reserved
-//Bit  2           reg_hsync_mask_en                    // unsigned ,    RW, default = 0
-//Bit  1           reg_vsync_mask_en                    // unsigned ,    RW, default = 0
-//Bit  0           reg_frm_rst_en                       // unsigned ,    RW, default = 1
-#define P_VDIN1_SYNC_CONVERT_SYNC_CTRL1            (volatile uint32_t *)0xff80058c
-//Bit 31:16        reg_clk_cyc_line_widthm1             // unsigned ,    RW, default = 0
-//Bit 15: 8        reg_hsync_mask_num                   // unsigned ,    RW, default = 8'h40
-//Bit  7: 0        reg_vsync_mask_num                   // unsigned ,    RW, default = 8'h40
-#define P_VDIN1_SYNC_CONVERT_LINE_INT_CTRL         (volatile uint32_t *)0xff800590
-//Bit 31:14        reserved
-//Bit 13           reg_line_cnt_clr                     // unsigned ,    RW, default = 0
-//Bit 12: 0        reg_line_cnt_thd                     // unsigned ,    RW, default = 0
-#define P_VDIN1_SYNC_CONVERT_STATUS                (volatile uint32_t *)0xff800594
-//Bit 31: 5        reserved
-//Bit  4           reg_secure_cur_pic0                  // unsigned ,    RO, default = 0
-//Bit  3           reg_secure_cur_pic0_sav              // unsigned ,    RO, default = 0
-//Bit  2           reg_secure_cur_pic1                  // unsigned ,    RO, default = 0
-//Bit  1           reg_secure_cur_pic1_sav              // unsigned ,    RO, default = 0
-//Bit  0           reg_field_in                         // unsigned ,    RO, default = 0
-#define P_VDIN1_SYNC_CONVERT_LINE_CNT_STATUS       (volatile uint32_t *)0xff800598
-//Bit 31:29        reserved
-//Bit 28:16        reg_go_line_cnt                      // unsigned ,    RO, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_active_line_cnt                  // unsigned ,    RO, default = 0
-#define P_VDIN1_SYNC_CONVERT_LINE_CNT_SHADOW_STATUS (volatile uint32_t *)0xff80059c
-//Bit 31:29        reserved
-//Bit 28:16        reg_go_line_cnt_shadow               // unsigned ,    RO, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_active_line_cnt_shadow           // unsigned ,    RO, default = 0
-#define P_VDIN1_SYNC_CONVERT_ACTIVE_MAX_PIX_CNT_STATUS (volatile uint32_t *)0xff8005a0
-//Bit 31:29        reserved
-//Bit 28:16        reg_active_max_pix_cnt               // unsigned ,    RO, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_active_max_pix_cnt_shadow        // unsigned ,    RO, default = 0
-#define P_VDIN1_SYNC_CONVERT_SECURE_ILLEGAL        (volatile uint32_t *)0xff8005a4
-//Bit 31: 0        reg_secure_illegal                   // unsigned ,    RO, default = 0
-#define P_VDIN2_SYNC_CONVERT_SECURE_CTRL           (volatile uint32_t *)0xff8005c0
-//Bit 31: 6        reserved
-//Bit  5           reg_secure_latch_mask                // unsigned ,    RW, default = 0
-//Bit  4           reg_secure_out                       // unsigned ,    RW, default = 0
-//Bit  3: 0        reg_secure_sel                       // unsigned ,    RW, default = 0
-#define P_VDIN2_SYNC_CONVERT_CTRL                  (volatile uint32_t *)0xff8005c4
-//Bit 31: 1        reserved
-//Bit  0           reg_enable                           // unsigned ,    RW, default = 0
-#define P_VDIN2_SYNC_CONVERT_SYNC_CTRL0            (volatile uint32_t *)0xff8005c8
-//Bit 31           reg_force_go_field                   // unsigned ,    RW, default = 0
-//Bit 30           reg_force_go_line                    // unsigned ,    RW, default = 0
-//Bit 29:24        reserved
-//Bit 23           reg_dly_go_field_en                  // unsigned ,    RW, default = 0
-//Bit 22:16        reg_dly_go_field_lines               // unsigned ,    RW, default = 0
-//Bit 15:14        reserved
-//Bit 13           reg_clk_cyc_cnt_clr                  // unsigned ,    RW, default = 0
-//Bit 12           reg_clk_cyc_go_line_en               // unsigned ,    RW, default = 0
-//Bit 11           reserved
-//Bit 10: 4        reg_hold_lines                       // unsigned ,    RW, default = 0
-//Bit  3           reserved
-//Bit  2           reg_hsync_mask_en                    // unsigned ,    RW, default = 0
-//Bit  1           reg_vsync_mask_en                    // unsigned ,    RW, default = 0
-//Bit  0           reg_frm_rst_en                       // unsigned ,    RW, default = 1
-#define P_VDIN2_SYNC_CONVERT_SYNC_CTRL1            (volatile uint32_t *)0xff8005cc
-//Bit 31:16        reg_clk_cyc_line_widthm1             // unsigned ,    RW, default = 0
-//Bit 15: 8        reg_hsync_mask_num                   // unsigned ,    RW, default = 8'h40
-//Bit  7: 0        reg_vsync_mask_num                   // unsigned ,    RW, default = 8'h40
-#define P_VDIN2_SYNC_CONVERT_LINE_INT_CTRL         (volatile uint32_t *)0xff8005d0
-//Bit 31:14        reserved
-//Bit 13           reg_line_cnt_clr                     // unsigned ,    RW, default = 0
-//Bit 12: 0        reg_line_cnt_thd                     // unsigned ,    RW, default = 0
-#define P_VDIN2_SYNC_CONVERT_STATUS                (volatile uint32_t *)0xff8005d4
-//Bit 31: 5        reserved
-//Bit  4           reg_secure_cur_pic0                  // unsigned ,    RO, default = 0
-//Bit  3           reg_secure_cur_pic0_sav              // unsigned ,    RO, default = 0
-//Bit  2           reg_secure_cur_pic1                  // unsigned ,    RO, default = 0
-//Bit  1           reg_secure_cur_pic1_sav              // unsigned ,    RO, default = 0
-//Bit  0           reg_field_in                         // unsigned ,    RO, default = 0
-#define P_VDIN2_SYNC_CONVERT_LINE_CNT_STATUS       (volatile uint32_t *)0xff8005d8
-//Bit 31:29        reserved
-//Bit 28:16        reg_go_line_cnt                      // unsigned ,    RO, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_active_line_cnt                  // unsigned ,    RO, default = 0
-#define P_VDIN2_SYNC_CONVERT_LINE_CNT_SHADOW_STATUS (volatile uint32_t *)0xff8005dc
-//Bit 31:29        reserved
-//Bit 28:16        reg_go_line_cnt_shadow               // unsigned ,    RO, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_active_line_cnt_shadow           // unsigned ,    RO, default = 0
-#define P_VDIN2_SYNC_CONVERT_ACTIVE_MAX_PIX_CNT_STATUS (volatile uint32_t *)0xff8005e0
-//Bit 31:29        reserved
-//Bit 28:16        reg_active_max_pix_cnt               // unsigned ,    RO, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_active_max_pix_cnt_shadow        // unsigned ,    RO, default = 0
-#define P_VDIN2_SYNC_CONVERT_SECURE_ILLEGAL        (volatile uint32_t *)0xff8005e4
-//Bit 31: 0        reg_secure_illegal                   // unsigned ,    RO, default = 0
-#define P_VDIN_RARB_MODE                           (volatile uint32_t *)0xff800600
-//Bit 31:24        reserved
-//Bit 23:16        reg_arb_sel                  // unsigned ,    RW, default = 0
-//Bit 15:10        reserved
-//Bit  9: 8        reg_arb_arb_mode             // unsigned ,    RW, default = 2'd3
-//Bit  7: 4        reserved
-//Bit  3: 0        reg_arb_gclk_ctrl            // unsigned ,    RW, default = 0
-#define P_VDIN_RARB_REQEN_SLV                      (volatile uint32_t *)0xff800604
-//Bit 31:16        reserved
-//Bit 15: 0        reg_arb_dc_req_en            // unsigned ,    RW, default = 16'hffff
-#define P_VDIN_RARB_WEIGH0_SLV                     (volatile uint32_t *)0xff800608
-//Bit 31:24        reserved
-//Bit 23: 0        reg_arb_dc_weigh_sxn[23:0]   // unsigned ,    RW, default = 24'h3cf3cf
-#define P_VDIN_RARB_WEIGH1_SLV                     (volatile uint32_t *)0xff80060c
-//Bit 31:24        reserved
-//Bit 23: 0        reg_arb_dc_weigh_sxn[47:24]  // unsigned ,    RW, default = 24'h3cf3cf
-#define P_VDIN_RARB_UGT                            (volatile uint32_t *)0xff800610
-//Bit 31:16        reserved
-//Bit 15: 0        reg_arb_ugt_basic            // unsigned ,    RW, default = 16'h5555
-#define P_VDIN_RARB_LIMT0                          (volatile uint32_t *)0xff800614
-//Bit 31: 0        reg_arb_req_limt_num         // unsigned ,    RW, default = 32'h3f3f3f3f
-#define P_VDIN_RARB_STATUS                         (volatile uint32_t *)0xff800618
-//Bit 31: 2        reg_arb_det_dbg_stat         // unsigned ,    RO, default = 0
-//Bit  1: 0        reg_arb_arb_busy             // unsigned ,    RO, default = 0
-#define P_VDIN_RARB_DBG_CTRL                       (volatile uint32_t *)0xff80061c
-//Bit 31: 0        reg_arb_det_cmd_ctrl         // unsigned ,    RW, default = 8
-#define P_VDIN_RARB_PROT                           (volatile uint32_t *)0xff800620
-//Bit 31:22        reserved
-//Bit 21: 0        reg_arb_axi_prot_ctrl        // unsigned ,    RW, default = 0
-#define P_VDIN_RARB_PROT_STAT                      (volatile uint32_t *)0xff800624
-//Bit 31:20        reserved
-//Bit 19: 0        reg_arb_axi_prot_stat        // unsigned ,    RO, default = 0
-#define P_VDIN_WARB_MODE                           (volatile uint32_t *)0xff800640
-//Bit 31:24        reserved
-//Bit 23:16        reg_arb_sel                  // unsigned ,    RW, default = 8'd248
-//Bit 15:10        reserved
-//Bit  9: 8        reg_arb_arb_mode             // unsigned ,    RW, default = 2'd3
-//Bit  7: 4        reserved
-//Bit  3: 0        reg_arb_gclk_ctrl            // unsigned ,    RW, default = 0
-#define P_VDIN_WARB_REQEN_SLV                      (volatile uint32_t *)0xff800644
-//Bit 31:16        reserved
-//Bit 15: 0        reg_arb_dc_req_en            // unsigned ,    RW, default = 16'hffff
-#define P_VDIN_WARB_WEIGH0_SLV                     (volatile uint32_t *)0xff800648
-//Bit 31:24        reserved
-//Bit 23: 0        reg_arb_dc_weigh_sxn[23:0]   // unsigned ,    RW, default = 24'h3cf3cf
-#define P_VDIN_WARB_WEIGH1_SLV                     (volatile uint32_t *)0xff80064c
-//Bit 31:24        reserved
-//Bit 23: 0        reg_arb_dc_weigh_sxn[47:24]  // unsigned ,    RW, default = 24'h3cf3cf
-#define P_VDIN_WARB_UGT                            (volatile uint32_t *)0xff800650
-//Bit 31:16        reserved
-//Bit 15: 0        reg_arb_ugt_basic            // unsigned ,    RW, default = 16'h5555
-#define P_VDIN_WARB_LIMT0                          (volatile uint32_t *)0xff800654
-//Bit 31: 0        reg_arb_req_limt_num         // unsigned ,    RW, default = 32'h3f3f3f3f
-#define P_VDIN_WARB_STATUS                         (volatile uint32_t *)0xff800658
-//Bit 31: 2        reg_arb_det_dbg_stat         // unsigned ,    RO, default = 0
-//Bit  1: 0        reg_arb_arb_busy             // unsigned ,    RO, default = 0
-#define P_VDIN_WARB_DBG_CTRL                       (volatile uint32_t *)0xff80065c
-//Bit 31: 0        reg_arb_det_cmd_ctrl         // unsigned ,    RW, default = 8
-#define P_VDIN_WARB_PROT                           (volatile uint32_t *)0xff800660
-//Bit 31:22        reserved
-//Bit 21: 0        reg_arb_axi_prot_ctrl        // unsigned ,    RW, default = 0
-#define P_VDIN_WARB_PROT_STAT                      (volatile uint32_t *)0xff800664
-//Bit 31:20        reserved
-//Bit 19: 0        reg_arb_axi_prot_stat        // unsigned ,    RO, default = 0
-//0xa0~0xbf
-//
-// Reading file:  ./vdin_intf_patg_reg.h
-//
-// synopsys translate_off
-// synopsys translate_on
-#define P_VDIN_IP_PAT_CTRL                         (volatile uint32_t *)0xff800680
-//Bit 31: 9        reserved
-//Bit  8           reg_ip_pat_en             // unsigned ,    RW, default = 0  enable ip pattern generation
-//Bit  7            reserved
-//Bit  6            reserved
-//Bit  5: 4        reg_ip_pat_sel            // unsigned ,    RW, default = 2  selection ip pattern generation, 0: static dot-by-dot check pattern, 1: ramp or purely color, 2or3: moving blocks  with cadences;
-//Bit  3           reg_ip_pat_xrmp_mode      // unsigned ,    RW, default = 0  0: ramp-up; 1: 256 gain for this direction
-//Bit  2           reg_ip_pat_yrmp_mode      // unsigned ,    RW, default = 1  0: ramp-up; 1: 256 gain for this direction
-//Bit  1           reg_ip_pat_xinvt          // unsigned ,    RW, default = 0  enalbe x index invert
-//Bit  0           reg_ip_pat_yinvt          // unsigned ,    RW, default = 0  enable y index invert
-#define P_VDIN_IP_PAT_XY_SCL                       (volatile uint32_t *)0xff800684
-//Bit 31:29        reserved
-//Bit 28           reg_frame_hold            // unsigned ,    RW, default = 0
-//Bit 27:16        reg_ip_pat_xidx_scale     // unsigned ,    RW, default = 34  index scale
-//Bit 15:12        reserved
-//Bit 11: 0        reg_ip_pat_yidx_scale     // unsigned ,    RW, default = 30  index scale
-#define P_VDIN_IP_PAT_XY_OF_SHFT                   (volatile uint32_t *)0xff800688
-//Bit 31:28        reserved
-//Bit 27:16        reg_ip_pat_xidx_ofset     // unsigned ,    RW, default = 0  index offset
-//Bit 15: 4        reg_ip_pat_yidx_ofset     // unsigned ,    RW, default = 0  index offset
-//Bit  3: 2        reg_ip_pat_xidx_rshft     // unsigned ,    RW, default = 0  0~3
-//Bit  1: 0        reg_ip_pat_yidx_rshft     // unsigned ,    RW, default = 0  0~3
-#define P_VDIN_IP_PAT_FG_XRMP_RGB                  (volatile uint32_t *)0xff80068c
-//Bit 31:24        reserved
-//Bit 23:16        reg_ip_pat_fg_xrmp_rgb_0  // unsigned ,    RW, default = 255
-//Bit 15: 8        reg_ip_pat_fg_xrmp_rgb_1  // unsigned ,    RW, default = 255
-//Bit  7: 0        reg_ip_pat_fg_xrmp_rgb_2  // unsigned ,    RW, default = 255  ramp scale
-#define P_VDIN_IP_PAT_BG_YRMP_RGB                  (volatile uint32_t *)0xff800690
-//Bit 31:24        reserved
-//Bit 23:16        reg_ip_pat_bg_yrmp_rgb_0  // unsigned ,    RW, default = 255
-//Bit 15: 8        reg_ip_pat_bg_yrmp_rgb_1  // unsigned ,    RW, default = 255
-//Bit  7: 0        reg_ip_pat_bg_yrmp_rgb_2  // unsigned ,    RW, default = 255  ramp scale
-#define P_VDIN_IP_PAT_RECT_LOCATION                (volatile uint32_t *)0xff800694
-//Bit 31            reserved
-//Bit 30:16        reg_ip_pat_rect_xy_0      // unsigned ,    RW, default = 128  rectangle size x_st;
-//Bit 15            reserved
-//Bit 14: 0        reg_ip_pat_rect_xy_1      // unsigned ,    RW, default = 128  rectangle size y_st;
-#define P_VDIN_IP_PAT_RECT_SIZE                    (volatile uint32_t *)0xff800698
-//Bit 31            reserved
-//Bit 30:16        reg_ip_pat_rect_xsize     // unsigned ,    RW, default = 128  rectangle xsize width;
-//Bit 15            reserved
-//Bit 14: 0        reg_ip_pat_rect_ysize     // unsigned ,    RW, default = 128  rectangle ysize height;
-#define P_VDIN_IP_PAT_RECT_MV                      (volatile uint32_t *)0xff80069c
-//Bit 31:29        reserved
-//Bit 28:16        reg_ip_pat_rect_mvx       // signed ,    RW, default = 10  rectangle mvx;
-//Bit 15:12        reserved
-//Bit 11: 0        reg_ip_pat_rect_mvy       // signed ,    RW, default = 5  rectangle mvy;
-#define P_VDIN_IP_PAT_RECT_CYCLE                   (volatile uint32_t *)0xff8006a0
-//Bit 31: 9        reserved
-//Bit  8           reg_ip_pat_move_mode      // unsigned ,    RW, default = 0  rectangle move mode, 0:beyond rectangle no display; 1:beyond rectangle return
-//Bit  7: 5        reg_ip_pat_mode           // unsigned ,    RW, default = 0  0: video; 1:22; 2:32; 3: 3223; 4: 2224; 5:32322; 6:44; refer to reg_ip_pat_rect_cycle and reg_ip_pat_rect_flg.
-//Bit  4: 0        reg_ip_pat_rect_cycle     // unsigned ,    RW, default = 12  cycle of rectangle, work with rectangle flags, 0 or 1: video, 2: 22, 5: 32, 10: 4222, 12: 32322 ....
-#define P_VDIN_IP_PAT_RECT_FLG                     (volatile uint32_t *)0xff8006a4
-//Bit 31: 0        reg_ip_pat_rect_flg       // unsigned ,    RW, default = 2378  0x3e,0 or 1: video; 0x2: 22; 0x12: 32; 0xa94: 22323; 0x2a8: 2224 ...
-#define P_VDIN_IP_PAT_GCLK_CTRL                    (volatile uint32_t *)0xff8006a8
-//Bit 31: 4        reserved
-//Bit  3: 2        reg_reg_gclk_ctrl         // unsigned ,    RW, default = 0  reg clk gate ctrl;
-//Bit  1: 0        reg_ip_pat_gclk_ctrl      // unsigned ,    RW, default = 0  pat gen clk gate ctrl;
-#define P_VDIN_HW_IP_PAT_TEST_BG                   (volatile uint32_t *)0xff8006ac
-//Bit  31:25       reserved
-//Bit  24          reg_hw_test_pat_en        // unsigned ,    RW, default = 0  reg_test_bg3_mv;
-//Bit  23:16       reg_test_bg3_mv           // unsigned ,    RW, default = 5  reg_test_bg3_mv;
-//Bit  15: 8       reg_test_bg2_mv           // unsigned ,    RW, default = 5  reg_test_bg2_mv;
-//Bit  7 : 0       reg_test_bg1_mv           // unsigned ,    RW, default = 5  reg_test_bg1_mv;
-#define P_VDIN_HW_IP_PAT_TEST_GRID                 (volatile uint32_t *)0xff8006b0
-//Bit  31:24       reg_test_grid_w           // unsigned ,    RW, default = 5   reg_test_grid_w;
-//Bit  23:16       reg_test_grid_r           // unsigned ,    RW, default = 60  reg_test_grid_r;
-//Bit  15:8        reg_test_grid_g           // unsigned ,    RW, default = 70  reg_test_grid_g;
-//Bit  7: 0        reg_test_grid_b           // unsigned ,    RW, default = 80  reg_test_grid_b;
-#define P_VDIN_HW_IP_PAT_TEST_BB0                  (volatile uint32_t *)0xff8006b4
-//Bit  31:26       reserved
-//Bit  25:13       reg_test_bb0              // unsigned ,    RW, default = 0  reg_test_bb0;
-//Bit  12:0        reg_test_bb1              // unsigned ,    RW, default = 0  reg_test_bb1;
-#define P_VDIN_HW_IP_PAT_TEST_BB1                  (volatile uint32_t *)0xff8006b8
-//Bit  31:26       reserved
-//Bit  25:13       reg_test_bb2              // unsigned ,    RW, default = 4095  reg_test_bb2;
-//Bit  12:0        reg_test_bb3              // unsigned ,    RW, default = 4095  reg_test_bb3;
-#define P_VDIN_HW_IP_PAT_TEST_LOGO0                (volatile uint32_t *)0xff8006bc
-//Bit  31:26       reserved
-//Bit  25:13       reg_test_logo0            // unsigned ,    RW, default = 0  reg_test_logo0;
-//Bit  12:0        reg_test_logo1            // unsigned ,    RW, default = 0  reg_test_logo1;
-#define P_VDIN_HW_IP_PAT_TEST_LOGO1                (volatile uint32_t *)0xff8006c0
-//Bit  31:26       reserved
-//Bit  25:13       reg_test_logo2            // unsigned ,    RW, default = 0  reg_test_logo2;
-//Bit  12:0        reg_test_logo3            // unsigned ,    RW, default = 0  reg_test_logo3;
-#define P_VDIN_HW_IP_PAT_START_CTRL                (volatile uint32_t *)0xff8006c4
-//Bit  31:17       reserved
-//Bit  16          reg_patg_start_sel         // unsigned ,    RW, default = 0  reg_inp_start_sel;
-//Bit  15:13       reserved
-//Bit  12:0        reg_patg_hold_num          // unsigned ,    RW, default = 5  reg_inp_hold_num;
-#define P_VDIN_HW_IP_PAT_TRIGGLE                   (volatile uint32_t *)0xff8006c8
-//Bit  31:1        reserved
-//Bit  0           pls_patg_frm_start         // unsigned ,    RW, default = 5  pls_inp_frm_start,need config when reg_inp_start_sel high;
-// synopsys translate_off
-// synopsys translate_on
-//
-// Closing file:  ./vdin_intf_patg_reg.h
-//
-//0xc0~0xcf
-#define P_VDIN_LUMA_HIST_GCLK_CTRL                 (volatile uint32_t *)0xff800700
-//Bit 31: 2        reserved
-//Bit  1: 0        reg_luma_hist_gclk_ctrl     // unsigned , RW, default = 0
-#define P_VDIN_LUMA_HIST_CTRL                      (volatile uint32_t *)0xff800704
-//Bit 31:24        reg_luma_hist_pix_white_th  // unsigned , RW, default = 0    larger than this th is counted as white pixel
-//Bit 23:16        reg_luma_hist_pix_black_th  // unsigned , RW, default = 0    less than this th is counted as black pixel
-//Bit 15:12        reserved
-//Bit 11           reg_luma_hist_only_34bin    // unsigned , RW, default = 0    34 bin only mode, including white/black
-//Bit 10:9         reg_luma_hist_spl_sft       // unsigned , RW, default = 0
-//Bit 8            reserved
-//Bit 7:5          reg_luma_hist_dnlp_low      // unsigned , RW, default = 0    the real pixels in each bins got by VDIN_DNLP_LUMA_HISTXX should multiple with 2^(dnlp_low+3)
-//Bit  4: 2        reserved
-//Bit  1           reg_luma_hist_win_en        // unsigned , RW, default = 0    1'b0: hist used for full picture; 1'b1: hist used for pixels within hist window
-//Bit  0           reserved
-#define P_VDIN_LUMA_HIST_H_START_END               (volatile uint32_t *)0xff800708
-//Bit 31:29        reserved
-//Bit 28:16        reg_luma_hist_hstart        // unsigned , RW, default = 0    horizontal start value to define hist window
-//Bit 15:13        reserved
-//Bit 12:0         reg_luma_hist_hend          // unsigned , RW, default = 0    horizontal end value to define hist window
-#define P_VDIN_LUMA_HIST_V_START_END               (volatile uint32_t *)0xff80070c
-//Bit 31:29        reserved
-//Bit 28:16        reg_luma_hist_vstart        // unsigned , RW, default = 0    vertical start value to define hist window
-//Bit 15:13        reserved
-//Bit 12:0         reg_luma_hist_vend          // unsigned , RW, default = 0    vertical end value to define hist window
-#define P_VDIN_LUMA_HIST_DNLP_IDX                  (volatile uint32_t *)0xff800710
-//Bit 31: 6        reserved
-//Bit  5: 0        reg_luma_hist_dnlp_index    // unsigned , RW, default = 0
-#define P_VDIN_LUMA_HIST_DNLP_GRP                  (volatile uint32_t *)0xff800714
-//Bit 31:0         reg_luma_hist_dnlp_group    // unsigned , RO, default = 0
-#define P_VDIN_LUMA_HIST_MAX_MIN                   (volatile uint32_t *)0xff800718
-//Bit 31:16        reserved
-//Bit 15: 8        reg_luma_hist_max           // unsigned , RO, default = 0        maximum value
-//Bit  7: 0        reg_luma_hist_min           // unsigned , RO, default = 8'hff    minimum value
-#define P_VDIN_LUMA_HIST_SPL_VAL                   (volatile uint32_t *)0xff80071c
-//Bit 31:0         reg_luma_hist_spl_val       // unsigned , RO, default = 0    counts for the total luma value
-#define P_VDIN_LUMA_HIST_SPL_CNT                   (volatile uint32_t *)0xff800720
-//Bit 31:24        reserved
-//Bit 23:0         reg_luma_hist_spl_cnt       // unsigned , RO, default = 0    counts for the total calculated pixels
-#define P_VDIN_LUMA_HIST_CHROMA_SUM                (volatile uint32_t *)0xff800724
-//Bit 31:0         reg_luma_hist_chroma_sum    // unsigned , RO, default = 0    counts for the total chroma value
-//
-// Closing file:  ./vdin_misc_top_reg.h
-//
-//===========================================================================
-// -----------------------------------------------
-// REG_BASE:  VDIN0_CORE_TOP_P0_VCBUS_BASE = 0x02
-// -----------------------------------------------
-//===========================================================================
-//
-// Reading file:  ./vdin0_core_top_p0_reg.h
-//
-#define P_VDIN0_CORE_CTRL                          (volatile uint32_t *)0xff800800
-//Bit 31:30        reg_top_gclk_ctrl            // unsigned ,    RW, default = 0
-//Bit 29:28        reg_pp_gclk_ctrl             // unsigned ,    RW, default = 0
-//Bit 27:26        reg_dw_gclk_ctrl             // unsigned ,    RW, default = 0
-//Bit 25:24        reg_dith_gclk_ctrl           // unsigned ,    RW, default = 0
-//Bit 23:22        reg_afbce_gclk_ctrl          // unsigned ,    RW, default = 0
-//Bit 21:20        reg_meta_gclk_ctrl           // unsigned ,    RW, default = 0
-//Bit 19           reserved
-//Bit 18           reg_dw_frm_end_clr           // unsigned ,    RW, default = 0
-//Bit 17           reg_dout_frm_end_clr         // unsigned ,    RW, default = 0
-//Bit 16           reg_afbce_frm_end_clr        // unsigned ,    RW, default = 0
-//Bit 15           reg_meta_frm_end_clr         // unsigned ,    RW, default = 0
-//Bit 14:10        reserved
-//Bit  9           reg_dipath_en                // unsigned ,    RW, default = 0
-//Bit  8           reg_afbcepath_en             // unsigned ,    RW, default = 0
-//Bit  7           reg_dithpath_en              // unsigned ,    RW, default = 0
-//Bit  6           reg_dwpath_en                // unsigned ,    RW, default = 0
-//Bit  5           reg_pppath_en                // unsigned ,    RW, default = 0
-//Bit  4           reg_metapath_en              // unsigned ,    RW, default = 0
-//Bit  3           reg_meta_en                  // unsigned ,    RW, default = 0
-//Bit  2           reg_dith_en                  // unsigned ,    RW, default = 0
-//Bit  1           reg_dolby_en                 // unsigned ,    RW, default = 0
-//Bit  0           reg_detunnel_en              // unsigned ,    RW, default = 0
-#define P_VDIN0_CORE_DETUNNEL                      (volatile uint32_t *)0xff800804
-//Bit 31:19        reserved
-//Bit 18           reg_detunnel_u_start         // unsigned ,    RW, default = 0
-//Bit 17: 0        reg_detunnel_sel             // unsigned ,    RW, default = 0
-#define P_VDIN0_CORE_SIZE                          (volatile uint32_t *)0xff800808
-//Bit 31:29        reserved
-//Bit 28:16        reg_hsize                    // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_vsize                    // unsigned ,    RW, default = 0
-#define P_VDIN0_CORE_META_CRC                      (volatile uint32_t *)0xff80080c
-//Bit 31:10        reserved
-//Bit  9           reg_meta_crc_pass            // unsigned ,    RO, default = 0
-//Bit  8:1         reg_meta_crc_count           // unsigned ,    RO, default = 0
-//Bit  0           reg_meta_crc_interrupt       // unsigned ,    RO, default = 0
-#define P_VDIN0_CORE_FRM_END                       (volatile uint32_t *)0xff800810
-//Bit 31: 4        reserved
-//Bit  3           reg_dw_frm_end               // unsigned ,    RO, default = 0
-//Bit  2           reg_dout_frm_end             // unsigned ,    RO, default = 0
-//Bit  1           reg_afbce_frm_end            // unsigned ,    RO, default = 0
-//Bit  0           reg_meta_frm_end             // unsigned ,    RO, default = 0
-//`define VDIN0_DITH0_CTRL                        8'h10  // RW
-////Bit 31:30     reg_dith_gclk_ctrl  // unsigned ,    RW, default = 2'h0
-////Bit 29:20     reserved
-////Bit 19:16     reg_dith22_cntl     // unsigned ,    RW, default = 4'h0
-////Bit 15:14     reserved
-////Bit 13:4      reg_dith44_cntl     // unsigned ,    RW, default = 10'h3b4
-////Bit 3         reserved
-////Bit 2         reg_dith_md         // unsigned ,    RW, default = 1'h0
-////Bit 1         reg_round_en        // unsigned ,    RW, default = 1'h0
-////Bit 0         reserved
-#define P_VDIN0_PP_GCLK_CTRL                       (volatile uint32_t *)0xff800880
-//Bit 31:30           reg_top_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit 29:24           reserved
-//Bit 23:22           reg_mat0_gclk_ctrl      // unsigned ,    RW, default = 0
-//Bit 21:16           reg_cm_gclk_ctrl        // unsigned ,    RW, default = 0
-//Bit 15:14           reg_bri_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit 13:12           reg_phsc_gclk_ctrl      // unsigned ,    RW, default = 0
-//Bit 11:10           reg_hsc_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit  9: 8           reg_vsc_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit  7: 6           reg_hdr2_mat1_gclk_ctrl // unsigned ,    RW, default = 0
-//Bit  5: 4           reg_lfifo_gclk_ctrl     // unsigned ,    RW, default = 0
-//Bit  3: 2           reg_hist_gclk_ctrl      // unsigned ,    RW, default = 0
-//Bit  1: 0           reg_blkbar_gclk_ctrl    // unsigned ,    RW, default = 0
-#define P_VDIN0_PP_CTRL                            (volatile uint32_t *)0xff800884
-//Bit 31:30           reg_crc_ctrl            // unsigned ,    RW, default = 0
-//Bit 29:23           reserved
-//Bit 22              reg_cutwin_en           // unsigned ,    RW, default = 0
-//Bit 21              reg_discard_data_en     // unsigned ,    RW, default = 0
-//Bit 20:16           reserved
-//Bit 15:14           reg_blkbar_det_sel      // unsigned ,    RW, default = 0
-//Bit 13:12           reg_luma_hist_sel       // unsigned ,    RW, default = 0
-//Bit 11:10           reserved
-//Bit  9              reg_scl_mode            // unsigned ,    RW, default = 0
-//Bit  8              reg_blkbar_det_en       // unsigned ,    RW, default = 0
-//Bit  7              reg_luma_hist_en        // unsigned ,    RW, default = 0
-//Bit  6              reg_cm_en               // unsigned ,    RW, default = 0
-//Bit  5              reg_bri_en              // unsigned ,    RW, default = 0
-//Bit  4              reg_phsc_en             // unsigned ,    RW, default = 0
-//Bit  3              reg_hsc_en              // unsigned ,    RW, default = 0
-//Bit  2              reg_vsc_en              // unsigned ,    RW, default = 0
-//Bit  1              reg_mat0_en             // unsigned ,    RW, default = 0
-//Bit  0              reg_mat1_en             // unsigned ,    RW, default = 0
-#define P_VDIN0_PP_IN_SIZE                         (volatile uint32_t *)0xff800888
-//Bit 31:29           reserved
-//Bit 28:16           reg_in_hsize            // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12:0            reg_in_vsize            // unsigned ,    RW, default = 0
-#define P_VDIN0_PP_OUT_SIZE                        (volatile uint32_t *)0xff80088c
-//Bit 31:29           reserved
-//Bit 28:16           reg_out_hsize           // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12:0            reg_out_vsize           // unsigned ,    RW, default = 0
-#define P_VDIN0_PP_SCL_IN_SIZE                     (volatile uint32_t *)0xff800890
-//Bit 31:29           reserved
-//Bit 28:16           reg_scl_in_hsize        // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12:0            reg_scl_in_vsize        // unsigned ,    RW, default = 0
-#define P_VDIN0_PP_SCL_OUT_SIZE                    (volatile uint32_t *)0xff800894
-//Bit 31:29           reserved
-//Bit 28:16           reg_scl_out_hsize       // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12:0            reg_scl_out_vsize       // unsigned ,    RW, default = 0
-#define P_VDIN0_PP_CRC_OUT                         (volatile uint32_t *)0xff800898
-//Bit 31: 0           reg_crc_out             // unsigned ,    RO, default = 0
-#define P_VDIN0_CUTWIN_CTRL                        (volatile uint32_t *)0xff8008a0
-//Bit 31: 6           reserved
-//Bit  5: 4           reg_cutwin_swap2           // unsigned ,    RW, default = 2
-//Bit  3: 2           reg_cutwin_swap1           // unsigned ,    RW, default = 1
-//Bit  1: 0           reg_cutwin_swap0           // unsigned ,    RW, default = 0
-#define P_VDIN0_CUTWIN_H_WIN                       (volatile uint32_t *)0xff8008a4
-//Bit 31:29           reserved
-//Bit 28:16           reg_cutwin_h_start         // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12:0            reg_cutwin_h_end           // unsigned ,    RW, default = 13'h1fff
-#define P_VDIN0_CUTWIN_V_WIN                       (volatile uint32_t *)0xff8008a8
-//Bit 31:29           reserved
-//Bit 28:16           reg_cutwin_v_start         // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12:0            reg_cutwin_v_end           // unsigned ,    RW, default = 13'h1fff
-#define P_VDIN0_MAT0_CTRL                          (volatile uint32_t *)0xff8008b0
-//Bit 31:30        reg_mat_gclk_ctrl      // unsigned ,    RW, default = 0
-//Bit 29:27        reserved
-//Bit 26:24        reg_mat_conv_rs        // unsigned ,    RW, default = 0
-//Bit 23: 9        reserved
-//Bit  8           reg_mat_hl_en          // unsigned ,    RW, default = 0
-//Bit  7: 2        reserved
-//Bit  1           reg_mat_probe_sel      // unsigned ,    RW, default = 1
-//Bit  0           reg_mat_probe_post     // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT0_HL_COLOR                      (volatile uint32_t *)0xff8008b4
-//Bit 31:24        reserved
-//Bit 23: 0        reg_mat_hl_color       // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT0_PROBE_POS                     (volatile uint32_t *)0xff8008b8
-//Bit 31:16        reg_mat_probe_posx     // unsigned ,    RW, default = 0
-//Bit 15: 0        reg_mat_probe_posy     // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT0_COEF00_01                     (volatile uint32_t *)0xff8008bc
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef00         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef01         // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT0_COEF02_10                     (volatile uint32_t *)0xff8008c0
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef02         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef10         // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT0_COEF11_12                     (volatile uint32_t *)0xff8008c4
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef11         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef12         // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT0_COEF20_21                     (volatile uint32_t *)0xff8008c8
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef20         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef21         // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT0_COEF22                        (volatile uint32_t *)0xff8008cc
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mat_coef22         // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT0_OFFSET0_1                     (volatile uint32_t *)0xff8008d0
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_offset0        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_offset1        // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT0_OFFSET2                       (volatile uint32_t *)0xff8008d4
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mat_offset2        // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT0_PRE_OFFSET0_1                 (volatile uint32_t *)0xff8008d8
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_pre_offset0    // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_pre_offset1    // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT0_PRE_OFFSET2                   (volatile uint32_t *)0xff8008dc
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mat_pre_offset2    // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT0_PROBE_COLOR                   (volatile uint32_t *)0xff8008e0
-//Bit 31:0         reg_mat_probe_color    // unsigned ,    RO, default = 0
-#define P_VDIN0_CM_ADDR_PORT                       (volatile uint32_t *)0xff8008f0
-//Bit 31:10   reserved
-//Bit  9: 0   reg_cm_addr_port            // unsigned ,    RW, default = 0
-#define P_VDIN0_CM_DATA_PORT                       (volatile uint32_t *)0xff8008f4
-//Bit 31: 0   reg_cm_data_port            // unsigned ,    RW, default = 0
-#define P_VDIN0_BRI_CTRL                           (volatile uint32_t *)0xff800900
-//Bit 31:30        reg_bri_gclk_ctrl      // unsigned ,    RW, default = 0
-//Bit 29           reserved
-//Bit 28:26        reg_bri_sde_yuvinven   // unsigned ,    RW, default = 0
-//Bit 25:23        reserved
-//Bit 22:12        reg_bri_adj_bri        // unsigned ,    RW, default = 0
-//Bit 11: 0        reg_bri_adj_con        // unsigned ,    RW, default = 0
-#define P_VDIN0_PRE_HSCALE_INI_CTRL                (volatile uint32_t *)0xff800908
-//Bit 31:24        reserved
-//Bit 23:22        reg_phsc_gclk_ctrl        // unsigned ,    RW, default = 0
-//Bit 21           reserved
-//Bit 20:17        reg_prehsc_mode           // unsigned ,    RW, default = 0  , prehsc_mode, bit 3:2, prehsc odd line	interp mode, bit 1:0, prehsc even line interp mode, each 2bit, 00 pix0+pix1/2, average,	01:pix1,10:pix0
-//Bit 16           reserved
-//Bit 15:8         reg_prehsc_pattern        // unsigned ,    RW, default = 0  , prehsc	pattern,   each	patten	1	bit,	from	lsb	->	msb
-//Bit 7            reserved
-//Bit 6:4          reg_prehsc_pat_star       // unsigned ,    RW, default = 0  , prehsc	pattern	start
-//Bit 3            reserved
-//Bit 2:0          reg_prehsc_pat_end        // unsigned ,    RW, default = 0  , prehsc	pattern	end
-#define P_VDIN0_PRE_HSCALE_COEF_0                  (volatile uint32_t *)0xff80090c
-//Bit 31:26        reserved
-//Bit 25:16        reg_prehsc_coef_1         // signed   ,    RW, default = 0  , coefficient0  pre horizontal	filter
-//Bit 15:10        reserved
-//Bit  9: 0        reg_prehsc_coef_0         // signed   ,    RW, default = 256, coefficient1	pre horizontal	filter
-#define P_VDIN0_PRE_HSCALE_FLT_NUM                 (volatile uint32_t *)0xff800910
-//Bit 31:29        reserved
-//Bit 28:25        reg_preh_hb_num           // unsigned ,    RW, default = 8  , prehsc rtl h blank number
-//Bit 24:21        reg_preh_vb_num           // unsigned ,    RW, default = 8  , prehsc rtl v blank number
-//Bit 20:12        reserved
-//Bit 11: 8        reg_prehsc_flt_num        // unsigned ,    RW, default = 2  , prehsc filter tap num
-//Bit  7: 2        reserved
-//Bit  1: 0        reg_prehsc_rate           // unsigned ,    RW, default = 1  , pre hscale down rate, 0:width,1:width/2,2:width/4,3:width/8
-#define P_VDIN0_PRE_HSCALE_COEF_1                  (volatile uint32_t *)0xff800914
-//Bit 31:26        reserved
-//Bit 25:16        reg_prehsc_coef_3         // signed   ,    RW, default = 0  , coefficient2	pre horizontal	filter
-//Bit 15:10        reserved
-//Bit  9: 0        reg_prehsc_coef_2         // signed   ,    RW, default = 0  , coefficient3	pre horizontal	filter
-#define P_VDIN0_HSC_REGION12_STARTP                (volatile uint32_t *)0xff800918
-//Bit 31:29        reserved
-//Bit 28:16        reg_hsc_region1_startp    // unsigned ,    RW, default = 0 ,region1	startp
-//Bit 15:13        reserved
-//Bit 12: 0        reg_hsc_region2_startp    // unsigned ,    RW, default = 0 ,region2	startp
-#define P_VDIN0_HSC_REGION34_STARTP                (volatile uint32_t *)0xff80091c
-//Bit 31:29        reserved
-//Bit 28:16        reg_hsc_region3_startp    // unsigned ,    RW, default = 13'h780  ,region3	startp
-//Bit 15:13        reserved
-//Bit 12: 0        reg_hsc_region4_startp    // unsigned ,    RW, default = 13'h780  ,region4	startp
-#define P_VDIN0_HSC_REGION4_ENDP                   (volatile uint32_t *)0xff800920
-//Bit 31:24        reg_hsc_ini_phase1_exp    // unsigned ,    RW, default = 0  ,horizontal	scaler	for slice expand 8bit
-//Bit 23:16        reg_hsc_ini_phase0_exp    // unsigned ,    RW, default = 0  ,horizontal	scaler  for slice expand 8bit
-//Bit 15:13        reserved
-//Bit 12: 0        reg_hsc_region4_endp      // unsigned ,    RW, default = 1919 ,region4	startp
-#define P_VDIN0_HSC_START_PHASE_STEP               (volatile uint32_t *)0xff800924
-//Bit 31:28        reserved
-//Bit 27:24        reg_hsc_integer_part      // unsigned ,    RW, default = 1 ,integer	part	of	step
-//Bit 23: 0        reg_hsc_fraction_part     // unsigned ,    RW, default = 0 ,fraction	part	of	step
-#define P_VDIN0_HSC_REGION0_PHASE_SLOPE            (volatile uint32_t *)0xff800928
-//Bit 31:25        reserved
-//Bit 24: 0        reg_hsc_region0_phase_slope // unsigned ,  RW, default = 0  ,region0	phase	slope
-#define P_VDIN0_HSC_REGION1_PHASE_SLOPE            (volatile uint32_t *)0xff80092c
-//Bit 31:25        reserved
-//Bit 24: 0        reg_hsc_region1_phase_slope // unsigned ,  RW, default = 0  ,region1	phase	slope
-#define P_VDIN0_HSC_REGION3_PHASE_SLOPE            (volatile uint32_t *)0xff800930
-//Bit 31:25        reserved
-//Bit 24: 0        reg_hsc_region3_phase_slope // unsigned ,  RW, default = 0  ,region3	phase	slope
-#define P_VDIN0_HSC_REGION4_PHASE_SLOPE            (volatile uint32_t *)0xff800934
-//Bit 31:25        reserved
-//Bit 24: 0        reg_hsc_region4_phase_slope // unsigned ,  RW, default = 0  ,region4	phase	slope
-#define P_VDIN0_HSC_PHASE_CTRL                     (volatile uint32_t *)0xff800938
-//Bit 31:27        reserved
-//Bit 26:24        reg_hsc_ini_rcv_num0_exp  // unsigned ,    RW, default = 0  ,horizontal	scaler	initial	receiving number0 expand
-//Bit 23:20        reg_hsc_rpt_p0_num0       // unsigned ,    RW, default = 1  ,horizontal	scaler	initial	repeat	pixel0	number0
-//Bit 19:16        reg_hsc_ini_rcv_num0      // unsigned ,    RW, default = 4  ,horizontal	scaler	initial	receiving number0
-//Bit 15: 0        reg_hsc_ini_phase0        // unsigned ,    RW, default = 0  ,horizontal	scaler	top	field initial phase0
-#define P_VDIN0_HSC_SC_MISC                        (volatile uint32_t *)0xff80093c
-//Bit 31:7        reserved
-//Bit 6           reg_sc_coef_s11_mode         // unsigned ,  RW, default = 0  , sc coef bit-width 0:s9, 1:s11
-//Bit 5           reg_hf_sep_coef_4srnet_en    // unsigned ,  RW, default = 0  , if true, horizontal separated coef in normal path for SRNet enable
-//Bit 4           reg_hsc_nonlinear_4region_en // unsigned ,  RW, default = 0  , if	true, region0,region4 are nonlinear	regions, otherwise they	are	not	scaling	regions, for horizontal	scaler
-//Bit 3:0         reg_hsc_bank_length        // unsigned ,    RW, default = 4 ,horizontal	scaler	bank	length
-#define P_VDIN0_HSC_PHASE_CTRL1                    (volatile uint32_t *)0xff800940
-//Bit 31:29        reg_hsc_ini_rcv_num1_exp  // unsigned ,    RW, default = 0 ,horizontal	scaler	initial	receiving number1 expand
-//Bit 28           reg_hsc_double_pix_mode   // unsigned ,    RW, default = 0 ,horizontal	scaler	double	pixel	mode
-//Bit 27:24        reserved
-//Bit 23:20        reg_hsc_rpt_p0_num1       // unsigned ,    RW, default = 1 ,horizontal	scaler	initial	repeat	pixel0	number1
-//Bit 19:16        reg_hsc_ini_rcv_num1      // unsigned ,    RW, default = 4 ,horizontal	scaler	initial	receiving	number1
-//Bit 15: 0        reg_hsc_ini_phase1        // unsigned ,    RW, default = 0 ,horizontal	scaler	top	field	initial	phase1
-#define P_VDIN0_HSC_INI_PAT_CTRL                   (volatile uint32_t *)0xff800944
-//Bit 31:16        reserved
-//Bit 15: 8        reg_hsc_pattern           // unsigned ,    RW, default = 0 ,	hsc	pattern,	each	patten	1	bit,	from	lsb	->	msb
-//Bit  7           reserved
-//Bit  6: 4        reg_hsc_pat_start         // unsigned ,    RW, default = 0 ,	hsc	pattern	start
-//Bit  3           reserved
-//Bit  2: 0        reg_hsc_pat_end           // unsigned ,    RW, default = 0 ,	hsc	pattern	end
-#define P_VDIN0_HSC_EXTRA                          (volatile uint32_t *)0xff800948
-//Bit 31:19        reserved
-//Bit 18:17        reg_hsc_gclk_ctrl         // unsigned ,    RW, default = 0
-//Bit 16:13        reg_hsc_nor_rs_bits       // unsigned ,    RW, default = 7 , normalize right shift bits of hsc
-//Bit 12:11        reg_hsc_sp422_mode        // unsigned ,    RW, default = 0
-//Bit 10           reg_hsc_phase0_always_en  // unsigned ,    RW, default = 0
-//Bit  9           reg_hsc_nearest_en        // unsigned ,    RW, default = 0
-//Bit  8           reg_hsc_short_lineo_en    // unsigned ,    RW, default = 0
-//Bit  7           reserved
-//Bit  6:0         reg_hsc_ini_pixi_ptr      // unsigned ,    RW, default = 0
-#define P_VDIN0_CNTL_SCALE_COEF_IDX                (volatile uint32_t *)0xff80094c
-//Bit 31:21        reserved
-//Bit 20:17        reg_type_index_ext        // unsigned ,    RW, default = 0 ,type of index, 000: vertical coef, 001: vertical chroma coef: 010: horizontal coef part A, 011: horizontal coef part B, 100: horizontal chroma coef part A, 101: horizontal chroma coef part B
-//Bit 16           reg_ctype_ext_mode        // unsigned ,    RW, default = 0 , if true use type_index_ext rather than reg_type_index
-//Bit 15           reg_index_inc             // unsigned ,    RW, default = 0 ,default = 0x0 ,index increment, if bit9 == 1  then (0: index increase 1, 1: index increase 2) else (index increase 2)
-//Bit 14           reg_rd_cbus_coef_en       // unsigned ,    RW, default = 0 ,1: read coef through cbus enable, just for debug purpose in case when we wanna check the coef in ram in correct or not
-//Bit 13           reg_vf_sep_coef_en        // unsigned ,    RW, default = 0 ,if true, vertical separated coef enable
-//Bit 12:10        reserved
-//Bit  9           reg_high_reso_en          // unsigned ,    RW, default = 0 ,default = 0x0 ,if true, use 9bit resolution coef, other use 8bit resolution coef
-//Bit  8: 7        reg_type_index            // unsigned ,    RW, default = 0 ,default = 0x0 ,type of index, 00: vertical coef, 01: vertical chroma coef: 10: horizontal coef, 11: resevered
-//Bit  6: 0        reg_coef_index            // unsigned ,    RW, default = 0  ,coef	index
-#define P_VDIN0_CNTL_SCALE_COEF                    (volatile uint32_t *)0xff800950
-//Bit 31:24        reg_coef0                 // signed ,      RW, default = 0 ,	coefficients for vertical filter and horizontal	filter
-//Bit 23:16        reg_coef1                 // signed ,      RW, default = 0 ,	coefficients for vertical filter and horizontal	filter
-//Bit 15: 8        reg_coef2                 // signed ,      RW, default = 0 ,	coefficients for vertical filter and horizontal	filter
-//Bit  7: 0        reg_coef3                 // signed ,      RW, default = 0 ,	coefficients for vertical filter and horizontal	filter
-#define P_VDIN0_VSC_CTRL                           (volatile uint32_t *)0xff800958
-//Bit 31:28        reg_vsc_gclk_ctrl            // unsigned ,    RW, default = 0
-//Bit 27:21        reserved
-//Bit 20:16        reg_vsc_skip_line_num        // unsigned ,    RW, default = 0
-//Bit 15: 9        reserved
-//Bit  8           reg_vsc_phase0_always_en     // unsigned ,    RW, default = 0
-//Bit  7: 2        reserved
-//Bit  1           reg_vsc_outside_pic_pad_en   // unsigned ,    RW, default = 0
-//Bit  0           reg_vsc_rpt_last_ln_mode     // unsigned ,    RW, default = 0
-#define P_VDIN0_VSC_PHASE_STEP                     (volatile uint32_t *)0xff80095c
-//Bit 31:25        reserved
-//Bit 24: 0        reg_vsc_phase_step           // unsigned ,    RW, default = 0
-#define P_VDIN0_VSC_DUMMY_DATA                     (volatile uint32_t *)0xff800960
-//Bit 31:24        reserved
-//Bit 23: 0        reg_vsc_dummy_data           // unsigned ,    RW, default = 24'h8080
-#define P_VDIN0_VSC_INI_PHASE                      (volatile uint32_t *)0xff800964
-//Bit 31:16        reserved
-//Bit 15: 0        reg_vsc_ini_phase            // unsigned ,    RW, default = 0
-//
-#define P_VDIN0_LFIFO_CTRL                         (volatile uint32_t *)0xff800968
-//Bit 31:30        reg_lfifo_gclk_ctrl   // unsigned ,    RW, default = 0
-//Bit 29           reg_lfifo_soft_rst_en // unsigned ,    RW, default = 1
-//Bit 28:16        reg_lfifo_buf_size    // unsigned ,    RW, default = 2048
-//Bit 15: 0        reg_lfifo_urg_ctrl    // unsigned ,    RW, default = 0
-#define P_VDIN0_LFIFO_BUF_COUNT                    (volatile uint32_t *)0xff80096c
-//Bit 31:13        reserved
-//Bit 12: 0        reg_lfifo_buf_count   // unsigned ,    RO, default = 0
-#define P_VDIN0_LUMA_HIST_GCLK_CTRL                (volatile uint32_t *)0xff800980
-//Bit 31: 2        reserved
-//Bit  1: 0        reg_luma_hist_gclk_ctrl     // unsigned , RW, default = 0
-#define P_VDIN0_LUMA_HIST_CTRL                     (volatile uint32_t *)0xff800984
-//Bit 31:24        reg_luma_hist_pix_white_th  // unsigned , RW, default = 0    larger than this th is counted as white pixel
-//Bit 23:16        reg_luma_hist_pix_black_th  // unsigned , RW, default = 0    less than this th is counted as black pixel
-//Bit 15:12        reserved
-//Bit 11           reg_luma_hist_only_34bin    // unsigned , RW, default = 0    34 bin only mode, including white/black
-//Bit 10:9         reg_luma_hist_spl_sft       // unsigned , RW, default = 0
-//Bit 8            reserved
-//Bit 7:5          reg_luma_hist_dnlp_low      // unsigned , RW, default = 0    the real pixels in each bins got by VDIN_DNLP_LUMA_HISTXX should multiple with 2^(dnlp_low+3)
-//Bit  4: 2        reserved
-//Bit  1           reg_luma_hist_win_en        // unsigned , RW, default = 0    1'b0: hist used for full picture; 1'b1: hist used for pixels within hist window
-//Bit  0           reserved
-#define P_VDIN0_LUMA_HIST_H_START_END              (volatile uint32_t *)0xff800988
-//Bit 31:29        reserved
-//Bit 28:16        reg_luma_hist_hstart        // unsigned , RW, default = 0    horizontal start value to define hist window
-//Bit 15:13        reserved
-//Bit 12:0         reg_luma_hist_hend          // unsigned , RW, default = 0    horizontal end value to define hist window
-#define P_VDIN0_LUMA_HIST_V_START_END              (volatile uint32_t *)0xff80098c
-//Bit 31:29        reserved
-//Bit 28:16        reg_luma_hist_vstart        // unsigned , RW, default = 0    vertical start value to define hist window
-//Bit 15:13        reserved
-//Bit 12:0         reg_luma_hist_vend          // unsigned , RW, default = 0    vertical end value to define hist window
-#define P_VDIN0_LUMA_HIST_DNLP_IDX                 (volatile uint32_t *)0xff800990
-//Bit 31: 6        reserved
-//Bit  5: 0        reg_luma_hist_dnlp_index    // unsigned , RW, default = 0
-#define P_VDIN0_LUMA_HIST_DNLP_GRP                 (volatile uint32_t *)0xff800994
-//Bit 31:0         reg_luma_hist_dnlp_group    // unsigned , RO, default = 0
-#define P_VDIN0_LUMA_HIST_MAX_MIN                  (volatile uint32_t *)0xff800998
-//Bit 31:16        reserved
-//Bit 15: 8        reg_luma_hist_max           // unsigned , RO, default = 0        maximum value
-//Bit  7: 0        reg_luma_hist_min           // unsigned , RO, default = 8'hff    minimum value
-#define P_VDIN0_LUMA_HIST_SPL_VAL                  (volatile uint32_t *)0xff80099c
-//Bit 31:0         reg_luma_hist_spl_val       // unsigned , RO, default = 0    counts for the total luma value
-#define P_VDIN0_LUMA_HIST_SPL_CNT                  (volatile uint32_t *)0xff8009a0
-//Bit 31:24        reserved
-//Bit 23:0         reg_luma_hist_spl_cnt       // unsigned , RO, default = 0    counts for the total calculated pixels
-#define P_VDIN0_LUMA_HIST_CHROMA_SUM               (volatile uint32_t *)0xff8009a4
-//Bit 31:0         reg_luma_hist_chroma_sum    // unsigned , RO, default = 0    counts for the total chroma value
-#define P_VDIN0_BLKBAR_CTRL                        (volatile uint32_t *)0xff8009c0
-//Bit 31:30   reg_blkbar_gclk_ctrl              // unsigned , RW, default = 0
-//Bit 29:28   reg_blkbar_pat_gclk_ctrl          // unsigned , RW, default = 0
-//Bit 27:5    reserved
-//Bit 4:4     reg_blkbar_soft_rst               // unsigned , RW, default = 0
-//Bit 3:0     reg_blkbar_conv_num               // unsigned , RW, default = 9
-#define P_VDIN0_BLKBAR_H_V_WIDTH                   (volatile uint32_t *)0xff8009c4
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_hwidth                 // unsigned , RW, default = 512
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_vwidth                 // unsigned , RW, default = 360
-#define P_VDIN0_BLKBAR_ROW_TOP_BOT                 (volatile uint32_t *)0xff8009c8
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_row_top                // unsigned , RW, default = 1035
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_row_bot                // unsigned , RW, default = 383
-#define P_VDIN0_BLKBAR_TOP_BOT_H_START_END         (volatile uint32_t *)0xff8009cc
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_top_bot_hstart         // unsigned , RW, default = 384
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_top_bot_hend           // unsigned , RW, default = 1536
-#define P_VDIN0_BLKBAR_TOP_BOT_V_START_END         (volatile uint32_t *)0xff8009d0
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_top_vstart             // unsigned , RW, default = 0
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_bot_vend               // unsigned , RW, default = 1079
-#define P_VDIN0_BLKBAR_LEF_RIG_H_START_END         (volatile uint32_t *)0xff8009d4
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_left_hstart            // unsigned , RW, default = 512
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_right_hend             // unsigned , RW, default = 1408
-#define P_VDIN0_BLKBAR_LEF_RIG_V_START_END         (volatile uint32_t *)0xff8009d8
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_lef_rig_vstart         // unsigned , RW, default = 216
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_lef_rig_vend           // unsigned , RW, default = 864
-#define P_VDIN0_BLKBAR_BLK_WHT_LEVEL               (volatile uint32_t *)0xff8009dc
-//Bit 31:24   reg_blkbar_black_level            // unsigned , RW, default = 16
-//Bit 23:21   reserved
-//Bit 20:8    reg_blkbar_blk_col_th             // unsigned , RW, default = 576
-//Bit 7:0     reg_blkbar_white_level            // unsigned , RW, default = 16
-#define P_VDIN0_BLKBAR_RO_TOP_BOT_POS              (volatile uint32_t *)0xff8009e0
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_top_pos                // unsigned , RO, default = 0
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_bot_pos                // unsigned , RO, default = 0
-#define P_VDIN0_BLKBAR_RO_LEF_RIG_POS              (volatile uint32_t *)0xff8009e4
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_left_pos               // unsigned , RO, default = 0
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_right_pos              // unsigned , RO, default = 0
-#define P_VDIN0_BLKBAR_RO_DEBUG_TOP_BOT_CNT        (volatile uint32_t *)0xff8009e8
-//Bit 31:31   reg_blkbar_pat_bw_flag            // unsigned , RO, default = 0
-//Bit 30:29   reserved
-//Bit 28:16   reg_blkbar_debug_top_cnt          // unsigned , RO, default = 0
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_debug_bot_cnt          // unsigned , RO, default = 0
-#define P_VDIN0_BLKBAR_RO_DEBUG_LEF_RIG_CNT        (volatile uint32_t *)0xff8009ec
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_debug_lef_cnt          // unsigned , RO, default = 0
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_debug_rig_cnt          // unsigned , RO, default = 0
-#define P_VDIN0_BLKBAR_PAT_BLK_WHT_TH              (volatile uint32_t *)0xff8009f0
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_blk_wht_th             // unsigned , RW, default = 1680
-//Bit 15:8    reg_blkbar_black_th               // unsigned , RW, default = 17
-//Bit 7:0     reg_blkbar_white_th               // unsigned , RW, default = 236
-#define P_VDIN0_BLKBAR_PAT_H_START_END             (volatile uint32_t *)0xff8009f4
-//Bit 31:31   reg_blkbar_win_en                 // unsigned , RW, default = 0
-//Bit 30:29   reserved
-//Bit 28:16   reg_blkbar_h_bgn                  // unsigned , RW, default = 0
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_h_end                  // unsigned , RW, default = 100
-#define P_VDIN0_BLKBAR_PAT_V_START_END             (volatile uint32_t *)0xff8009f8
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_v_bgn                  // unsigned , RW, default = 0
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_v_end                  // unsigned , RW, default = 10
-#define P_VDIN0_MAT1_CTRL                          (volatile uint32_t *)0xff800a00
-//Bit 31:30        reg_mat_gclk_ctrl      // unsigned ,    RW, default = 0
-//Bit 29:27        reserved
-//Bit 26:24        reg_mat_conv_rs        // unsigned ,    RW, default = 0
-//Bit 23: 9        reserved
-//Bit  8           reg_mat_hl_en          // unsigned ,    RW, default = 0
-//Bit  7: 2        reserved
-//Bit  1           reg_mat_probe_sel      // unsigned ,    RW, default = 1
-//Bit  0           reg_mat_probe_post     // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT1_HL_COLOR                      (volatile uint32_t *)0xff800a04
-//Bit 31:24        reserved
-//Bit 23: 0        reg_mat_hl_color       // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT1_PROBE_POS                     (volatile uint32_t *)0xff800a08
-//Bit 31:16        reg_mat_probe_posx     // unsigned ,    RW, default = 0
-//Bit 15: 0        reg_mat_probe_posy     // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT1_COEF00_01                     (volatile uint32_t *)0xff800a0c
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef00         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef01         // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT1_COEF02_10                     (volatile uint32_t *)0xff800a10
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef02         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef10         // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT1_COEF11_12                     (volatile uint32_t *)0xff800a14
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef11         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef12         // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT1_COEF20_21                     (volatile uint32_t *)0xff800a18
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef20         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef21         // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT1_COEF22                        (volatile uint32_t *)0xff800a1c
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mat_coef22         // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT1_OFFSET0_1                     (volatile uint32_t *)0xff800a20
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_offset0        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_offset1        // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT1_OFFSET2                       (volatile uint32_t *)0xff800a24
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mat_offset2        // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT1_PRE_OFFSET0_1                 (volatile uint32_t *)0xff800a28
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_pre_offset0    // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_pre_offset1    // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT1_PRE_OFFSET2                   (volatile uint32_t *)0xff800a2c
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mat_pre_offset2    // unsigned ,    RW, default = 0
-#define P_VDIN0_MAT1_PROBE_COLOR                   (volatile uint32_t *)0xff800a30
-//Bit 31:0         reg_mat_probe_color    // unsigned ,    RO, default = 0
-#define P_VDIN0_DW_GCLK_CTRL                       (volatile uint32_t *)0xff800a40
-//Bit 31:30           reg_top_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit 29:10           reserved
-//Bit  9: 8           reg_dsc_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit  7: 6           reg_scb_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit  5: 4           reg_hsk_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit  3: 2           reg_vsk_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit  1: 0           reg_dith_gclk_ctrl      // unsigned ,    RW, default = 0
-#define P_VDIN0_DW_CTRL                            (volatile uint32_t *)0xff800a44
-//Bit 31:30           reg_fix_disable         // unsigned ,    RW, default = 0
-//Bit 29: 5           reserved
-//Bit 4               reg_dsc_en              // unsigned ,    RW, default = 0
-//Bit 3               reg_scb_en              // unsigned ,    RW, default = 0
-//Bit 2               reg_hsk_en              // unsigned ,    RW, default = 0
-//Bit 1               reg_vsk_en              // unsigned ,    RW, default = 0
-//Bit 0               reg_dith_en             // unsigned ,    RW, default = 0
-#define P_VDIN0_DW_IN_SIZE                         (volatile uint32_t *)0xff800a48
-//Bit 31:29           reserved
-//Bit 28:16           reg_in_hsize            // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12: 0           reg_in_vsize            // unsigned ,    RW, default = 0
-#define P_VDIN0_DW_OUT_SIZE                        (volatile uint32_t *)0xff800a4c
-//Bit 31:29           reserved
-//Bit 28:16           reg_out_hsize           // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12: 0           reg_out_vsize           // unsigned ,    RW, default = 0
-#define P_VDIN0_DSC_CTRL                           (volatile uint32_t *)0xff800a50
-//Bit 31:30     reg_dsc_gclk_ctrl             // unsigned ,    RW, default = 0
-//Bit 29: 9     reserved
-//Bit  8: 3     reg_dsc_dithout_switch        // unsigned ,    RW, default = 36
-//Bit  2        reg_dsc_detunnel_en           // unsigned ,    RW, default = 1
-//Bit  1        reg_dsc_detunnel_u_start      // unsigned ,    RW, default = 0
-//Bit  0        reg_dsc_comp_mode             // unsigned ,    RW, default = 1
-#define P_VDIN0_DSC_CFMT_CTRL                      (volatile uint32_t *)0xff800a54
-//Bit 31: 9     reserved
-//Bit  8        reg_dsc_chfmt_rpt_pix         // unsigned ,    RW, default = 0    if true, horizontal formatter use repeating to generate pixel, otherwise use bilinear interpolation
-//Bit  7: 4     reg_dsc_chfmt_ini_phase       // unsigned ,    RW, default = 0    horizontal formatter initial phase
-//Bit  3        reg_dsc_chfmt_rpt_p0_en       // unsigned ,    RW, default = 0    horizontal formatter repeat pixel 0 enable
-//Bit  2: 1     reg_dsc_chfmt_yc_ratio        // unsigned ,    RW, default = 1    horizontal Y/C ratio, 00: 1:1, 01: 2:1, 10: 4:1
-//Bit  0        reg_dsc_chfmt_en              // unsigned ,    RW, default = 1    horizontal formatter enable
-#define P_VDIN0_DSC_CFMT_W                         (volatile uint32_t *)0xff800a58
-//Bit 31:29     reserved
-//Bit 28:16     reg_dsc_chfmt_w               // unsigned ,    RW, default = 1920 horizontal formatter width
-//Bit 15:13     reserved
-//Bit 12: 0     reg_dsc_cvfmt_w               // unsigned ,    RW, default = 960  vertical formatter width
-#define P_VDIN0_DSC_HSIZE                          (volatile uint32_t *)0xff800a5c
-//Bit 31:29     reserved
-//Bit 28:16     reg_dsc_detunnel_hsize        // unsigned ,    RW, default = 1920
-//Bit 15: 0     reserved
-#define P_VDIN0_DSC_DETUNNEL_SEL                   (volatile uint32_t *)0xff800a60
-//Bit 31:18     reserved
-//Bit 17:0      reg_dsc_detunnel_sel          // unsigned ,    RW, default = 34658
-#define P_VDIN0_HSK_CTRL                           (volatile uint32_t *)0xff800a64
-//Bit 31:30    reg_hsk_gclk_ctrl              // unsigned,    RW, default = 0
-//Bit 29: 7    reserved
-//Bit  6: 0    reg_hsk_mode                   // unsigned,    RW, default = 4
-#define P_VDIN0_HSK_COEF_0                         (volatile uint32_t *)0xff800a68
-//Bit 31: 0    reg_hsk_coef00                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN0_HSK_COEF_1                         (volatile uint32_t *)0xff800a6c
-//Bit 31: 0    reg_hsk_coef01                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN0_HSK_COEF_2                         (volatile uint32_t *)0xff800a70
-//Bit 31: 0    reg_hsk_coef02                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN0_HSK_COEF_3                         (volatile uint32_t *)0xff800a74
-//Bit 31: 0    reg_hsk_coef03                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN0_HSK_COEF_4                         (volatile uint32_t *)0xff800a78
-//Bit 31: 0    reg_hsk_coef04                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN0_HSK_COEF_5                         (volatile uint32_t *)0xff800a7c
-//Bit 31: 0    reg_hsk_coef05                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN0_HSK_COEF_6                         (volatile uint32_t *)0xff800a80
-//Bit 31: 0    reg_hsk_coef06                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN0_HSK_COEF_7                         (volatile uint32_t *)0xff800a84
-//Bit 31: 0    reg_hsk_coef07                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN0_HSK_COEF_8                         (volatile uint32_t *)0xff800a88
-//Bit 31: 0    reg_hsk_coef08                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN0_HSK_COEF_9                         (volatile uint32_t *)0xff800a8c
-//Bit 31: 0    reg_hsk_coef09                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN0_HSK_COEF_10                        (volatile uint32_t *)0xff800a90
-//Bit 31: 0    reg_hsk_coef10                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN0_HSK_COEF_11                        (volatile uint32_t *)0xff800a94
-//Bit 31: 0    reg_hsk_coef11                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN0_HSK_COEF_12                        (volatile uint32_t *)0xff800a98
-//Bit 31: 0    reg_hsk_coef12                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN0_HSK_COEF_13                        (volatile uint32_t *)0xff800a9c
-//Bit 31: 0    reg_hsk_coef13                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN0_HSK_COEF_14                        (volatile uint32_t *)0xff800aa0
-//Bit 31: 0    reg_hsk_coef14                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN0_HSK_COEF_15                        (volatile uint32_t *)0xff800aa4
-//Bit 31: 0    reg_hsk_coef15                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN0_VSK_CTRL                           (volatile uint32_t *)0xff800aa8
-//Bit 31:28           reg_vsk_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit 27: 4           reserved
-//Bit  3: 2           reg_vsk_mode            // unsigned ,    RW, default = 0
-//Bit  1              reg_vsk_lpf_mode        // unsigned ,    RW, default = 0
-//Bit  0              reg_vsk_fix_en          // unsigned ,    RW, default = 0
-#define P_VDIN0_VSK_PTN_DATA0                      (volatile uint32_t *)0xff800aac
-//Bit 31:24           reserved
-//Bit 23: 0           reg_vsk_ptn_data0       // unsigned ,    RW, default = 24'h8080
-#define P_VDIN0_VSK_PTN_DATA1                      (volatile uint32_t *)0xff800ab0
-//Bit 31:24           reserved
-//Bit 23: 0           reg_vsk_ptn_data1       // unsigned ,    RW, default = 24'h8080
-#define P_VDIN0_VSK_PTN_DATA2                      (volatile uint32_t *)0xff800ab4
-//Bit 31:24           reserved
-//Bit 23: 0           reg_vsk_ptn_data2       // unsigned ,    RW, default = 24'h8080
-#define P_VDIN0_VSK_PTN_DATA3                      (volatile uint32_t *)0xff800ab8
-//Bit 31:24           reserved
-//Bit 23: 0           reg_vsk_ptn_data3       // unsigned ,    RW, default = 24'h8080
-#define P_VDIN0_SCB_CTRL                           (volatile uint32_t *)0xff800abc
-//Bit 31:30     reg_scb_gclk_ctrl             // unsigned , RW, default = 0
-//Bit 29: 5     reserved
-//Bit  4        reg_scb_444c422_gofield_en    // unsigned , RW, default = 1
-//Bit  3: 2     reg_scb_444c422_mode          // unsigned , RW, default = 0     0:left 1:right 2,3:avg
-//Bit  1        reg_scb_444c422_bypass        // unsigned , RW, default = 0     1:bypass
-//Bit  0        reg_scb_444c422_frmen         // unsigned , RW, default = 0
-#define P_VDIN0_SCB_SIZE                           (volatile uint32_t *)0xff800ac0
-//Bit 31:29     reserved
-//Bit 28:16     reg_scb_444c422_hsize         // unsigned , RW, default = 1920  horizontal size
-//Bit 15:13     reserved
-//Bit 12: 0     reg_scb_444c422_vsize         // unsigned , RW, default = 960   vertical size
-#define P_VDIN0_SCB_TUNNEL                         (volatile uint32_t *)0xff800ac4
-//Bit 31:25     reserved
-//Bit 24:19     reg_tunnel_outswitch          // unsigned , RW, default = 36
-//Bit 18: 1     reg_tunnel_sel                // unsigned , RW, default = 18'h110ec
-//Bit  0        reg_tunnel_en                 // unsigned , RW, default = 1
-//0xb2-0xb9
-//
-// Reading file:  ./vdin0_aads_reg.h
-//
-// synopsys translate_off
-// synopsys translate_on
-#define P_VDIN0_AA_DS_CTRL                         (volatile uint32_t *)0xff800ac8
-//Bit 31:22        reserved
-//Bit 21           reg_aa_ds_buf_mode           // unsigned,   RW, default = 0  wbuf_mode
-//Bit 20           reg_aa_ds_ue_clr             // unsigned,   RW, default = 0  clr undone status
-//Bit 19:18        reserved
-//Bit 17:16        reg_gclk_ctrl                // unsigned,   RW, default = 0  gate clk ctrl
-//Bit 15:12        reg_aa_ds_dsx_ofst           // signed ,    RW, default = 0  horizontal pixel offset for the input pixel to downsample filter
-//Bit 11:8         reg_aa_ds_dsy_ofst           // signed ,    RW, default = 0  vertical pixel offset for the input pixel to downsample filter
-//Bit 7 :6         reg_aa_ds_h_step             // unsigned,   RW, default = 1  downscale mode of x direction for me input data; 0: no downscale; 1:1/2 downscale; 2:1/4 downscale
-//Bit 5 :4         reg_aa_ds_v_step             // unsigned,   RW, default = 1  downscale mode of y direction for me input data; 0: no downscale; 1:1/2 downscale; 2:1/4 downscale
-//Bit 3 :2         reserved
-//Bit 1            reg_aa_ds_hdsc_en            // unsigned,   RW, default = 1  downscale of x direction enable
-//Bit 0            reg_aa_ds_vdsc_en            // unsigned,   RW, default = 1  downscale of y direction enable
-#define P_VDIN0_AA_DS_COEF_0                       (volatile uint32_t *)0xff800acc
-//Bit 31:16        reserved
-//Bit 15: 8        reg_aa_ds_dsx_coef_0         // signed ,    RW, default = 24  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
-//Bit  7: 0        reg_aa_ds_dsy_coef_0         // signed ,    RW, default = 24  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
-#define P_VDIN0_AA_DS_COEF_1                       (volatile uint32_t *)0xff800ad0
-//Bit 31:16        reserved
-//Bit 15: 8        reg_aa_ds_dsx_coef_1         // signed ,    RW, default = 20  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
-//Bit  7: 0        reg_aa_ds_dsy_coef_1         // signed ,    RW, default = 20  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
-#define P_VDIN0_AA_DS_COEF_2                       (volatile uint32_t *)0xff800ad4
-//Bit 31:16        reserved
-//Bit 15: 8        reg_aa_ds_dsx_coef_2         // signed ,    RW, default = 16  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
-//Bit  7: 0        reg_aa_ds_dsy_coef_2         // signed ,    RW, default = 16  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
-#define P_VDIN0_AA_DS_COEF_3                       (volatile uint32_t *)0xff800ad8
-//Bit 31:16        reserved
-//Bit 15: 8        reg_aa_ds_dsx_coef_3         // signed ,    RW, default = 16  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
-//Bit  7: 0        reg_aa_ds_dsy_coef_3         // signed ,    RW, default = 16  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
-#define P_VDIN0_AA_DS_BB_SCP_H                     (volatile uint32_t *)0xff800adc
-//Bit 31:16        reg_aa_ds_bb_hscp0           // unsigned ,  RW, default = 0     ds lft posi, dft0
-//Bit 15: 0        reg_aa_ds_bb_hscp1           // unsigned ,  RW, default = 1919  ds rit posi, dft0
-#define P_VDIN0_AA_DS_BB_SCP_V                     (volatile uint32_t *)0xff800ae0
-//Bit 31:16        reg_aa_ds_bb_vscp0           // unsigned ,  RW, default = 0     ds top posi, dft xsize-1
-//Bit 15: 0        reg_aa_ds_bb_vscp1           // unsigned ,  RW, default = 2159  ds bot posi, dft ysize-1
-#define P_VDIN0_AA_DS_RO_DBG                       (volatile uint32_t *)0xff800ae4
-//Bit 31:1         reserved
-//Bit 0            ro_undone_err                // unsigned ,  RO, default = 0
-// synopsys translate_off
-// synopsys translate_on
-//
-// Closing file:  ./vdin0_aads_reg.h
-//
-//`define VDIN0_DITH1_CTRL                      8'hba  // RW
-////Bit 31:30     reg_dith_gclk_ctrl            // unsigned ,    RW, default = 2'h0
-////Bit 29:20     reserved
-////Bit 19:16     reg_dith22_cntl               // unsigned ,    RW, default = 4'h0
-////Bit 15:14     reserved
-////Bit 13:4      reg_dith44_cntl               // unsigned ,    RW, default = 10'h3b4
-////Bit 3         reserved
-////Bit 2         reg_dith_md                   // unsigned ,    RW, default = 1'h0
-////Bit 1         reg_round_en                  // unsigned ,    RW, default = 1'h0
-////Bit 0         reserved
-#define P_VDIN0_META_DSC_CTRL0                     (volatile uint32_t *)0xff800b00
-//Bit 31           reg_meta_dolby_check_en          // unsigned ,    RW, default = 1
-//Bit 30           reg_meta_tunnel_swap_en          // unsigned ,    RW, default = 0
-//Bit 29:24        reg_meta_soft_rst                // unsigned ,    RW, default = 0
-//Bit 23:18        reserved
-//Bit 17           reg_meta_frame_rst               // unsigned ,    RW, default = 1
-//Bit 16           reg_meta_lsb                     // unsigned ,    RW, default = 1
-//Bit 15: 0        reg_meta_data_bytes              // unsigned ,    RW, default = 128
-#define P_VDIN0_META_DSC_CTRL1                     (volatile uint32_t *)0xff800b04
-//Bit 31:16        reg_meta_data_start              // unsigned ,    RW, default = 0
-//Bit 15: 8        reserved
-//Bit  7: 0        reg_meta_crc_ctrl                // unsigned ,    RW, default = 3
-#define P_VDIN0_META_DSC_CTRL2                     (volatile uint32_t *)0xff800b08
-//Bit 31           reserved
-//Bit 30           reg_meta_rd_mode                 // unsigned ,    RW, default = 0
-//Bit 29:20        reg_meta_wr_sum                  // unsigned ,    RW, default = 280
-//Bit 19:18        reserved
-//Bit 17: 0        reg_meta_tunnel_sel              // unsigned ,    RW, default = 18'h2c2d0
-#define P_VDIN0_META_DSC_CTRL3                     (volatile uint32_t *)0xff800b0c
-//Bit 31:16        reg_meta_start_addr              // unsigned ,    RW, default = 0
-//Bit 15: 0        reg_meta_byte_select             // unsigned ,    RW, default = 0
-#define P_VDIN0_META_AXI_CTRL0                     (volatile uint32_t *)0xff800b10
-//Bit 31: 0        reg_meta_axi_ctrl0               // unsigned ,    RW, default = 32'h97181000
-#define P_VDIN0_META_AXI_CTRL1                     (volatile uint32_t *)0xff800b14
-//Bit 31: 0        reg_meta_axi_ctrl1               // unsigned ,    RW, default = 32'h8000000
-#define P_VDIN0_META_AXI_CTRL2                     (volatile uint32_t *)0xff800b18
-//Bit 31: 0        reg_meta_axi_ctrl2               // unsigned ,    RW, default = 32'h10001000
-#define P_VDIN0_META_AXI_CTRL3                     (volatile uint32_t *)0xff800b1c
-//Bit 31: 0        reg_meta_axi_ctrl3               // unsigned ,    RW, default = 32'h10
-#define P_VDIN0_META_DSC_STATUS0                   (volatile uint32_t *)0xff800b20
-//Bit 31: 8        reg_meta_axi_status0             // unsigned ,    RO, default = 0
-//Bit  7: 0        reg_meta_byte                    // unsigned ,    RO, default = 0
-#define P_VDIN0_META_DSC_STATUS1                   (volatile uint32_t *)0xff800b24
-//Bit 31:0         reg_meta_sram                    // unsigned ,    RO, default = 0
-#define P_VDIN0_META_DSC_STATUS2                   (volatile uint32_t *)0xff800b28
-//Bit 31:28        reg_meta_axi_status1             // unsigned ,    RO, default = 0
-//Bit 27           reg_meta_valid                   // unsigned ,    RO, default = 0
-//Bit 26:21        reserved
-//Bit 20:19        reg_meta_crc_status              // unsigned ,    RO, default = 0
-//Bit 18:11        reg_meta_crc_count               // unsigned ,    RO, default = 0
-//Bit 10           reg_meta_crc_pass                // unsigned ,    RO, default = 0
-//Bit  9: 0        reg_meta_addr                    // unsigned ,    RO, default = 0
-#define P_VDIN0_META_DSC_STATUS3                   (volatile uint32_t *)0xff800b2c
-//Bit 31: 0        reg_meta_axi_status2             // unsigned ,    RO, default = 0
-//
-// Closing file:  ./vdin0_core_top_p0_reg.h
-//
-//===========================================================================
-// -----------------------------------------------
-// REG_BASE:  VDIN0_CORE_TOP_P1_VCBUS_BASE = 0x03
-// -----------------------------------------------
-//===========================================================================
-//
-// Reading file:  ./vdin0_core_top_p1_reg.h
-//
-//0x20-0x6f
-//
-// Reading file:  ./vdin0_hdr2_reg.h
-//
-// synopsys translate_off
-// synopsys translate_on
-#define P_VDIN0_HDR2_CTRL                          (volatile uint32_t *)0xff800c00
-//Bit 31:25        reserved
-//Bit 24           reg_ergb_sel_mode         // unsigned ,    RW, default = 0  hist input source select, 0: input rgb 1: output rgb
-//Bit 23:21        reserved
-//Bit 20:18        reg_din_swap              // unsigned ,    RW, default = 0  reg_din_swap, hw reg
-//Bit 17           reg_out_rgb               // unsigned ,    RW, default = 1  reg_out_fmt
-//Bit 16           reg_only_mat              // unsigned ,    RW, default = 0  reg_only_mat, hw reg
-//Bit 15           reg_mtrxo_en              // unsigned ,    RW, default = 1  mtrixo_en
-//Bit 14           reg_mtrxi_en              // unsigned ,    RW, default = 1  mtrixi_en
-//Bit 13           reg_hdr2_top_en           // unsigned ,    RW, default = 0  hdr2 top enable, hw reg
-//Bit 12           reg_c_gain_mode           // unsigned ,    RW, default = 1
-//Bit 11: 8        reserved
-//Bit  7: 6        reg_gmut_mode             // unsigned ,    RW, default = 1  gmut mode
-//Bit  5           reg_in_shift              // unsigned ,    RW, default = 0  0: use input U10 process,IE_BW=10; 1: use input u12 process
-//Bit  4           reg_in_fmt                // unsigned ,    RW, default = 1  20180719,input already RGB(2020),no need trans
-//Bit  3           reg_eo_enable             // unsigned ,    RW, default = 1
-//Bit  2           reg_oe_enable             // unsigned ,    RW, default = 1
-//Bit  1           reg_ogain_enable          // unsigned ,    RW, default = 1
-//Bit  0           reg_cgain_enable          // unsigned ,    RW, default = 0
-#define P_VDIN0_HDR2_CLK_GATE                      (volatile uint32_t *)0xff800c04
-//Bit 31: 0        reg_gclk_ctrl             // unsigned ,    RW, default = 0
-#define P_VDIN0_HDR2_MATRIXI_COEF00_01             (volatile uint32_t *)0xff800c08
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef00        // signed ,    RW, default = 1023  reg_mtrxi_coef_00
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef01        // signed ,    RW, default = 0  reg_mtrxi_coef_01
-#define P_VDIN0_HDR2_MATRIXI_COEF02_10             (volatile uint32_t *)0xff800c0c
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef02        // signed ,    RW, default = 1510  reg_mtrxi_coef_02
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef10        // signed ,    RW, default = 1023  reg_mtrxi_coef_10
-#define P_VDIN0_HDR2_MATRIXI_COEF11_12             (volatile uint32_t *)0xff800c10
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef11        // signed ,    RW, default = -168  reg_mtrxi_coef_11
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef12        // signed ,    RW, default = -585  reg_mtrxi_coef_12
-#define P_VDIN0_HDR2_MATRIXI_COEF20_21             (volatile uint32_t *)0xff800c14
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef20        // signed ,    RW, default = 1023  reg_mtrxi_coef_20
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef21        // signed ,    RW, default = 1926  reg_mtrxi_coef_21
-#define P_VDIN0_HDR2_MATRIXI_COEF22                (volatile uint32_t *)0xff800c18
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mtrxi_coef22        // signed ,    RW, default = 0  reg_mtrxi_coef_22
-#define P_VDIN0_HDR2_MATRIXI_COEF30_31             (volatile uint32_t *)0xff800c1c
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef30        // signed ,    RW, default = 0  reg_mtrxi_coef_30
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef31        // signed ,    RW, default = 0  reg_mtrxi_coef_31
-#define P_VDIN0_HDR2_MATRIXI_COEF32_40             (volatile uint32_t *)0xff800c20
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef32        // signed ,    RW, default = 0  reg_mtrxi_coef_32
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef40        // signed ,    RW, default = 0  reg_mtrxi_coef_40
-#define P_VDIN0_HDR2_MATRIXI_COEF41_42             (volatile uint32_t *)0xff800c24
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef41        // signed ,    RW, default = 0  reg_mtrxi_coef_41
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef42        // signed ,    RW, default = 0  reg_mtrxi_coef_42
-#define P_VDIN0_HDR2_MATRIXI_OFFSET0_1             (volatile uint32_t *)0xff800c28
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxi_offst_oup0     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_oup1     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_1
-#define P_VDIN0_HDR2_MATRIXI_OFFSET2               (volatile uint32_t *)0xff800c2c
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_oup2     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_2
-#define P_VDIN0_HDR2_MATRIXI_PRE_OFFSET0_1         (volatile uint32_t *)0xff800c30
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxi_offst_inp0     // signed ,    RW, default = 0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_inp1     // signed ,    RW, default = -512
-#define P_VDIN0_HDR2_MATRIXI_PRE_OFFSET2           (volatile uint32_t *)0xff800c34
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_inp2     // signed ,    RW, default = -512
-#define P_VDIN0_HDR2_MATRIXO_COEF00_01             (volatile uint32_t *)0xff800c38
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef00        // signed ,    RW, default = 218
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef01        // signed ,    RW, default = 732
-#define P_VDIN0_HDR2_MATRIXO_COEF02_10             (volatile uint32_t *)0xff800c3c
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef02        // signed ,    RW, default = 74
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef10        // signed ,    RW, default = -117
-#define P_VDIN0_HDR2_MATRIXO_COEF11_12             (volatile uint32_t *)0xff800c40
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef11        // signed ,    RW, default = -395
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef12        // signed ,    RW, default = 512
-#define P_VDIN0_HDR2_MATRIXO_COEF20_21             (volatile uint32_t *)0xff800c44
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef20        // signed ,    RW, default = 512
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef21        // signed ,    RW, default = -465
-#define P_VDIN0_HDR2_MATRIXO_COEF22                (volatile uint32_t *)0xff800c48
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mtrxo_coef22        // signed ,    RW, default = -47
-#define P_VDIN0_HDR2_MATRIXO_COEF30_31             (volatile uint32_t *)0xff800c4c
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef30        // signed ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef31        // signed ,    RW, default = 0
-#define P_VDIN0_HDR2_MATRIXO_COEF32_40             (volatile uint32_t *)0xff800c50
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef32        // signed ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef40        // signed ,    RW, default = 0
-#define P_VDIN0_HDR2_MATRIXO_COEF41_42             (volatile uint32_t *)0xff800c54
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef41        // signed ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef42        // signed ,    RW, default = 0
-#define P_VDIN0_HDR2_MATRIXO_OFFSET0_1             (volatile uint32_t *)0xff800c58
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxo_offst_oup0     // signed ,    RW, default = 0  reg_mtrxo_offst_oup_0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_oup1     // signed ,    RW, default = 512  reg_mtrxo_offst_oup_1
-#define P_VDIN0_HDR2_MATRIXO_OFFSET2               (volatile uint32_t *)0xff800c5c
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_oup2     // signed ,    RW, default = 512  reg_mtrxo_offst_oup_2
-#define P_VDIN0_HDR2_MATRIXO_PRE_OFFSET0_1         (volatile uint32_t *)0xff800c60
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxo_offst_inp0     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_inp1     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_1
-#define P_VDIN0_HDR2_MATRIXO_PRE_OFFSET2           (volatile uint32_t *)0xff800c64
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_inp2     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_2
-#define P_VDIN0_HDR2_MATRIXI_CLIP                  (volatile uint32_t *)0xff800c68
-//Bit 31:20        reserved
-//Bit 19: 8        reg_mtrxi_comp_thrd       // unsigned ,    RW, default = 0
-//Bit  7: 5        reg_mtrxi_rs              // signed ,    RW, default = 0  of the coef: -2: norm to 256; -1: norm to 512; 0: normalized to 1024 as 1; 1: norm to 2048; 2: norm to 4096;
-//Bit  4: 3        reg_mtrxi_clmod           // unsigned ,    RW, default = 0  luma mode of BT2020: 0: non-constant luma or none BT2020;  1: BT2020 CL Y'R'B'=>Y'Cb'Cr' (B'/R'-Y') sign; 2: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr' sign; 3: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr'- 2^(BL-1) sign;
-//Bit  2: 0        reserved
-#define P_VDIN0_HDR2_MATRIXO_CLIP                  (volatile uint32_t *)0xff800c6c
-//Bit 31:20        reserved
-//Bit 19: 8        reg_mtrxo_comp_thrd       // unsigned ,    RW, default = 0
-//Bit  7: 5        reg_mtrxo_rs              // signed ,    RW, default = 0  of the coef: -2: norm to 256; -1: norm to 512; 0: normalized to 1024 as 1; 1: norm to 2048; 2: norm to 4096;
-//Bit  4: 3        reg_mtrxo_clmod           // unsigned ,    RW, default = 0  luma mode of BT2020: 0: non-constant luma or none BT2020;  1: BT2020 CL Y'R'B'=>Y'Cb'Cr' (B'/R'-Y') sign; 2: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr' sign; 3: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr'- 2^(BL-1) sign;
-//Bit  2: 0        reserved
-#define P_VDIN0_HDR2_CGAIN_OFFT                    (volatile uint32_t *)0xff800c70
-//Bit 31:27        reserved
-//Bit 26:16        reg_cgain_oft2            // unsigned ,    RW, default = 512  hw reg
-//Bit 15:11        reserved
-//Bit 10: 0        reg_cgain_oft1            // unsigned ,    RW, default = 512  hw reg
-#define P_VDIN0_HDR2_HIST_RD                       (volatile uint32_t *)0xff800c74
-//Bit 31:24        reserved
-//Bit 23: 0        reg_hist_status           // unsigned ,    RW, default = 0
-#define P_VDIN0_HDR2_EOTF_LUT_ADDR_PORT            (volatile uint32_t *)0xff800c78
-#define P_VDIN0_HDR2_EOTF_LUT_DATA_PORT            (volatile uint32_t *)0xff800c7c
-#define P_VDIN0_HDR2_OETF_LUT_ADDR_PORT            (volatile uint32_t *)0xff800c80
-#define P_VDIN0_HDR2_OETF_LUT_DATA_PORT            (volatile uint32_t *)0xff800c84
-#define P_VDIN0_HDR2_CGAIN_LUT_ADDR_PORT           (volatile uint32_t *)0xff800c88
-#define P_VDIN0_HDR2_CGAIN_LUT_DATA_PORT           (volatile uint32_t *)0xff800c8c
-#define P_VDIN0_HDR2_CGAIN_COEF0                   (volatile uint32_t *)0xff800c90
-//Bit 31:28        reserved
-//Bit 27:16        reg_coef1                 // unsigned ,    RW, default = 2376  reg_c_gain_lim_coef1
-//Bit 15:12        reserved
-//Bit 11: 0        reg_coef0                 // unsigned ,    RW, default = 920  reg_c_gain_lim_coef0
-#define P_VDIN0_HDR2_CGAIN_COEF1                   (volatile uint32_t *)0xff800c94
-//Bit 31           reg_sel_opt               // unsigned ,    RW, default = 1
-//Bit 30:28        reserved
-//Bit 27:16        reg_maxrgb                // unsigned ,    RW, default = 1023  max rgb in nolinear domain
-//Bit 15:12        reserved
-//Bit 11: 0        reg_c_gain_lim_coef_2     // unsigned ,    RW, default = 208  reg_c_gain_lim_coef2
-#define P_VDIN0_HDR2_OGAIN_LUT_ADDR_PORT           (volatile uint32_t *)0xff800c98
-#define P_VDIN0_HDR2_OGAIN_LUT_DATA_PORT           (volatile uint32_t *)0xff800c9c
-#define P_VDIN0_HDR2_ADPS_CTRL                     (volatile uint32_t *)0xff800ca0
-//Bit 31:24        reserved
-//Bit 23:20        reg_adpscl1_sft           // unsigned ,    RW, default = 5  adpscl shift
-//Bit 19:18        reserved
-//Bit 17           reg_ogain_blend_mode      // unsigned ,    RW, default = 0  adpscl and adpscl1 result blending or not
-//Bit 16           reg_adpscl_sel_opt        // unsigned ,    RW, default = 1  hw reg
-//Bit 15:14        reserved
-//Bit 13: 8        reg_adpscl_max            // unsigned ,    RW, default = 24
-//Bit  7           reg_adpscl_clip_en        // unsigned ,    RW, default = 0  clip enable
-//Bit  6           reg_adpscl_bypass2        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
-//Bit  5           reg_adpscl_bypass1        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
-//Bit  4           reg_adpscl_bypass0        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
-//Bit  3: 2        reg_adpscl1_mode          // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
-//Bit  1: 0        reg_adpscl_mode           // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
-#define P_VDIN0_HDR2_ADPS_ALPHA0                   (volatile uint32_t *)0xff800ca4
-//Bit 31:30        reserved
-//Bit 29:16        reg_adpscl_alpha1        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
-//Bit 15:14        reserved
-//Bit 13: 0        reg_adpscl_alpha0        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
-#define P_VDIN0_HDR2_ADPS_ALPHA1                   (volatile uint32_t *)0xff800ca8
-//Bit 31:28        reg_adpscl_shift0         // unsigned ,    RW, default = 12
-//Bit 27:25        reserved
-//Bit 24:20        reg_adpscl_shift1         // unsigned ,    RW, default = 14
-//Bit 19:16        reg_adpscl_shift2         // unsigned ,    RW, default = 12  hw no use
-//Bit 15:14        reserved
-//Bit 13: 0        reg_adpscl_alpha2        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
-#define P_VDIN0_HDR2_ADPS_BETA0                    (volatile uint32_t *)0xff800cac
-//Bit 31:21        reserved
-//Bit 20: 0        reg_adpscl_beta0         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
-#define P_VDIN0_HDR2_ADPS_BETA1                    (volatile uint32_t *)0xff800cb0
-//Bit 31:21        reserved
-//Bit 20: 0        reg_adpscl_beta1         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
-#define P_VDIN0_HDR2_ADPS_BETA2                    (volatile uint32_t *)0xff800cb4
-//Bit 31:21        reserved
-//Bit 20: 0        reg_adpscl_beta2         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
-#define P_VDIN0_HDR2_ADPS_COEF0                    (volatile uint32_t *)0xff800cb8
-//Bit 31:28        reserved
-//Bit 27:16        reg_adpscl_ys_coef1      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
-//Bit 15:12        reserved
-//Bit 11: 0        reg_adpscl_ys_coef0      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
-#define P_VDIN0_HDR2_ADPS_COEF1                    (volatile uint32_t *)0xff800cbc
-//Bit 31:12        reserved
-//Bit 11: 0        reg_adpscl_ys_coef2      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
-#define P_VDIN0_HDR2_GMUT_CTRL                     (volatile uint32_t *)0xff800cc0
-//Bit 31: 5        reserved
-//Bit  4           reg_new_mode              // unsigned ,    RW, default = 0
-//Bit  3: 0        reg_gmut_shift            // unsigned ,    RW, default = 8  mult shift  means, if shift = 14, coef = 0x4000; gain = 1
-#define P_VDIN0_HDR2_GMUT_COEF0                    (volatile uint32_t *)0xff800cc4
-//Bit 31:16        reg_gmut_coef01         // signed ,    RW, default = -150
-//Bit 15: 0        reg_gmut_coef00         // signed ,    RW, default = 425
-#define P_VDIN0_HDR2_GMUT_COEF1                    (volatile uint32_t *)0xff800cc8
-//Bit 31:16        reg_gmut_coef10         // signed ,    RW, default = -31
-//Bit 15: 0        reg_gmut_coef02         // signed ,    RW, default = -18
-#define P_VDIN0_HDR2_GMUT_COEF2                    (volatile uint32_t *)0xff800ccc
-//Bit 31:16        reg_gmut_coef12         // signed ,    RW, default = -2
-//Bit 15: 0        reg_gmut_coef11         // signed ,    RW, default = 290
-#define P_VDIN0_HDR2_GMUT_COEF3                    (volatile uint32_t *)0xff800cd0
-//Bit 31:16        reg_gmut_coef21         // signed ,    RW, default = -25
-//Bit 15: 0        reg_gmut_coef20         // signed ,    RW, default = -5
-#define P_VDIN0_HDR2_GMUT_COEF4                    (volatile uint32_t *)0xff800cd4
-//Bit 31:16        reserved
-//Bit 15: 0        reg_gmut_coef_2_2         // signed ,    RW, default = 286
-#define P_VDIN0_HDR2_PIPE_CTRL1                    (volatile uint32_t *)0xff800cd8
-//Bit 31:24        reg_vblank_num_oetf       // unsigned ,    RW, default = 4
-//Bit 23:16        reg_hblank_num_oetf       // unsigned ,    RW, default = 4
-//Bit 15: 8        reg_vblank_num_eotf       // unsigned ,    RW, default = 10
-//Bit  7: 0        reg_hblank_num_eotf       // unsigned ,    RW, default = 10
-#define P_VDIN0_HDR2_PIPE_CTRL2                    (volatile uint32_t *)0xff800cdc
-//Bit 31:24        reg_vblank_num_cgain      // unsigned ,    RW, default = 10
-//Bit 23:16        reg_hblank_num_cgain      // unsigned ,    RW, default = 10
-//Bit 15: 8        reg_vblank_num_gmut       // unsigned ,    RW, default = 17
-//Bit  7: 0        reg_hblank_num_gmut       // unsigned ,    RW, default = 17
-#define P_VDIN0_HDR2_PIPE_CTRL3                    (volatile uint32_t *)0xff800ce0
-//Bit 31:24        reg_vblank_num_adps       // unsigned ,    RW, default = 22
-//Bit 23:16        reg_hblank_num_adps       // unsigned ,    RW, default = 22
-//Bit 15: 8        reg_vblank_num_uv         // unsigned ,    RW, default = 4
-//Bit  7: 0        reg_hblank_num_uv         // unsigned ,    RW, default = 4
-#define P_VDIN0_HDR2_PROC_WIN1                     (volatile uint32_t *)0xff800ce4
-//Bit 31           reg_proc_win_gmut_en      // unsigned ,    RW, default = 0  hw reg
-//Bit 30           reg_proc_win_adps_en      // unsigned ,    RW, default = 0  hw reg
-//Bit 29           reg_proc_win_cgain_en     // unsigned ,    RW, default = 0  hw reg
-//Bit 28:16        reg_proc_x_ed             // unsigned ,    RW, default = 99
-//Bit 15:13        reserved
-//Bit 12: 0        reg_proc_x_st             // unsigned ,    RW, default = 0
-#define P_VDIN0_HDR2_PROC_WIN2                     (volatile uint32_t *)0xff800ce8
-//Bit 31:30        reserved
-//Bit 29           reg_proc_win_aicr_en      // unsigned ,    RW, default = 1  hw reg
-//Bit 28:16        reg_proc_y_ed             // unsigned ,    RW, default = 99
-//Bit 15:13        reserved
-//Bit 12: 0        reg_proc_y_st             // unsigned ,    RW, default = 0
-#define P_VDIN0_HDR2_MATRIXI_EN_CTRL               (volatile uint32_t *)0xff800cec
-//Bit 31: 8        reserved
-//Bit  7: 0        reg_matrixi_en_ctrl       // unsigned ,    RW, default = 0
-#define P_VDIN0_HDR2_MATRIXO_EN_CTRL               (volatile uint32_t *)0xff800cf0
-//Bit 31: 8        reserved
-//Bit  7: 0        reg_matrixo_en_ctrl       // unsigned ,    RW, default = 0
-#define P_VDIN0_HDR2_HIST_CTRL                     (volatile uint32_t *)0xff800cf4
-//Bit 31:25        reserved
-//Bit 24:17        reg_vcbus_rd_idx          // unsigned ,    RW, default = 0  hw reg
-//Bit 16           reg_hist_enable           // unsigned ,    RW, default = 0  hw reg
-//Bit 15: 8        reg_gclk_ctrl0            // unsigned ,    RW, default = 20  hw reg
-//Bit  7: 6        reserved
-//Bit  5           reg_piecewise_mode        // unsigned ,    RW, default = 0  hist statistic mode select; 1 for piecewise,0 for equal step
-//Bit  4           reg_hist_win_mode         // unsigned ,    RW, default = 1  1 for doing hist statistic processing inside window; 0 for outside window
-//Bit  3           reg_maxRGB_rshift         // unsigned ,    RW, default = 0  o domain data (mainly sdr) shift
-//Bit  2: 0        reg_maxRGB_sel            // unsigned ,    RW, default = 0  hist statistic data select 0: non-linear MAX(R',G',B') before EOTF 2: non-linear Y' before EOTF 3:non-linear sat before EOTF; 4:   linear MAX(R,G,B) after EOTF, default 5~7:  linear Y after EOTF
-#define P_VDIN0_HDR2_HIST_H_START_END              (volatile uint32_t *)0xff800cf8
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_proc_x_st        // unsigned ,    RW, default = 0  hist proc start x
-//Bit 15:13        reserved
-//Bit 12: 0        reg_hist_proc_x_ed        // unsigned ,    RW, default = 99  hist proc end x
-#define P_VDIN0_HDR2_HIST_V_START_END              (volatile uint32_t *)0xff800cfc
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_proc_y_st        // unsigned ,    RW, default = 0  hist proc start y
-//Bit 15:13        reserved
-//Bit 12: 0        reg_hist_proc_y_ed        // unsigned ,    RW, default = 99  hist proc end y
-#define P_VDIN0_HDR2_OGAIN_LUT1_ADDR_PORT          (volatile uint32_t *)0xff800d00
-#define P_VDIN0_HDR2_OGAIN_LUT1_DATA_PORT          (volatile uint32_t *)0xff800d04
-#define P_VDIN0_HDR2_CGAIN_VIVID                   (volatile uint32_t *)0xff800d08
-//Bit 31:30        reserved
-//Bit 29:26        reg_omax_sync_gain_sft    // unsigned ,    RW, default = 0
-//Bit 25:16        reg_omax_sync_gain        // unsigned ,    RW, default = 1
-//Bit 15: 4        reserved
-//Bit 3:2          reg_cgain_pos             // unsigned ,    RW, default = 0
-//Bit 1            reg_ogain_inser           // unsigned ,    RW, default = 0
-//Bit 0            reserved
-#define P_VDIN0_HDR2_GMUT_COMP0                    (volatile uint32_t *)0xff800d0c
-//Bit 31           reg_hdr2_gm_comp_en       // unsigned ,    RW, default = 1
-//Bit 30:28        reserved
-//Bit 27: 8        reg_hdr_comp_ofst_r       // unsigned ,    RW, default = 85900
-//Bit  7: 0        reserved
-#define P_VDIN0_HDR2_GMUT_COMP1                    (volatile uint32_t *)0xff800d10
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_ofst_g       // unsigned ,    RW, default = 85900
-//Bit  7: 0        reserved
-#define P_VDIN0_HDR2_GMUT_COMP2                    (volatile uint32_t *)0xff800d14
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_ofst_b       // unsigned ,    RW, default = 85900
-//Bit  7: 0        reserved
-#define P_VDIN0_HDR2_GMUT_COMP3                    (volatile uint32_t *)0xff800d18
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_min_r        // unsigned ,    RW, default = 510025
-//Bit  7: 0        reserved
-#define P_VDIN0_HDR2_GMUT_COMP4                    (volatile uint32_t *)0xff800d1c
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_min_g        // unsigned ,    RW, default = 472965
-//Bit  7: 0        reserved
-#define P_VDIN0_HDR2_GMUT_COMP5                    (volatile uint32_t *)0xff800d20
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_min_b        // unsigned ,    RW, default = 467019
-//Bit  7: 0        reserved
-#define P_VDIN0_HDR2_GMUT_COMP6                    (volatile uint32_t *)0xff800d24
-//Bit 31:30        reserved
-//Bit 29: 8        reg_hdr_comp_rat_r        // unsigned ,    RW, default = 152108
-//Bit  7: 0        reserved
-#define P_VDIN0_HDR2_GMUT_COMP7                    (volatile uint32_t *)0xff800d28
-//Bit 31:30        reserved
-//Bit 29: 8        reg_hdr_comp_rat_g        // unsigned ,    RW, default = 472965
-//Bit  7: 0        reserved
-#define P_VDIN0_HDR2_GMUT_COMP8                    (volatile uint32_t *)0xff800d2c
-//Bit 31:30        reserved
-//Bit 29: 8        reg_hdr_comp_rat_b        // unsigned ,    RW, default = 467019
-//Bit  7: 0        reserved
-#define P_VDIN0_HDR2_HIST_SLC_X_ST_ED_0            (volatile uint32_t *)0xff800d30
-//Bit 31:29        reg_hist_slc_num          // unsigned ,    RW, default = 1
-//Bit 28:16        reg_hist_slc0_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc0_x_ed        // unsigned ,    RW, default = 239
-#define P_VDIN0_HDR2_HIST_SLC_X_ST_ED_1            (volatile uint32_t *)0xff800d34
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_slc1_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc1_x_ed        // unsigned ,    RW, default = 239
-#define P_VDIN0_HDR2_HIST_SLC_X_ST_ED_2            (volatile uint32_t *)0xff800d38
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_slc2_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc2_x_ed        // unsigned ,    RW, default = 239
-#define P_VDIN0_HDR2_HIST_SLC_X_ST_ED_3            (volatile uint32_t *)0xff800d3c
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_slc3_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc3_x_ed        // unsigned ,    RW, default = 239
-#define P_VDIN0_HDR2_1_CTRL                        (volatile uint32_t *)0xff800dc0
-//Bit 31:25        reserved
-//Bit 24           reg_ergb_sel_mode         // unsigned ,    RW, default = 0  hist input source select, 0: input rgb 1: output rgb
-//Bit 23:21        reserved
-//Bit 20:18        reg_din_swap              // unsigned ,    RW, default = 0  reg_din_swap, hw reg
-//Bit 17           reg_out_rgb               // unsigned ,    RW, default = 1  reg_out_fmt
-//Bit 16           reg_only_mat              // unsigned ,    RW, default = 0  reg_only_mat, hw reg
-//Bit 15           reg_mtrxo_en              // unsigned ,    RW, default = 1  mtrixo_en
-//Bit 14           reg_mtrxi_en              // unsigned ,    RW, default = 1  mtrixi_en
-//Bit 13           reg_hdr2_top_en           // unsigned ,    RW, default = 0  hdr2 top enable, hw reg
-//Bit 12           reg_c_gain_mode           // unsigned ,    RW, default = 1
-//Bit 11: 8        reserved
-//Bit  7: 6        reg_gmut_mode             // unsigned ,    RW, default = 1  gmut mode
-//Bit  5           reg_in_shift              // unsigned ,    RW, default = 0  0: use input U10 process,IE_BW=10; 1: use input u12 process
-//Bit  4           reg_in_fmt                // unsigned ,    RW, default = 1  20180719,input already RGB(2020),no need trans
-//Bit  3           reg_eo_enable             // unsigned ,    RW, default = 1
-//Bit  2           reg_oe_enable             // unsigned ,    RW, default = 1
-//Bit  1           reg_ogain_enable          // unsigned ,    RW, default = 1
-//Bit  0           reg_cgain_enable          // unsigned ,    RW, default = 0
-#define P_VDIN0_HDR2_1_CLK_GATE                    (volatile uint32_t *)0xff800dc4
-//Bit 31: 0        reg_gclk_ctrl             // unsigned ,    RW, default = 0
-#define P_VDIN0_HDR2_1_MATRIXI_COEF00_01           (volatile uint32_t *)0xff800dc8
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef00        // signed ,    RW, default = 1023  reg_mtrxi_coef_00
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef01        // signed ,    RW, default = 0  reg_mtrxi_coef_01
-#define P_VDIN0_HDR2_1_MATRIXI_COEF02_10           (volatile uint32_t *)0xff800dcc
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef02        // signed ,    RW, default = 1510  reg_mtrxi_coef_02
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef10        // signed ,    RW, default = 1023  reg_mtrxi_coef_10
-#define P_VDIN0_HDR2_1_MATRIXI_COEF11_12           (volatile uint32_t *)0xff800dd0
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef11        // signed ,    RW, default = -168  reg_mtrxi_coef_11
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef12        // signed ,    RW, default = -585  reg_mtrxi_coef_12
-#define P_VDIN0_HDR2_1_MATRIXI_COEF20_21           (volatile uint32_t *)0xff800dd4
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef20        // signed ,    RW, default = 1023  reg_mtrxi_coef_20
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef21        // signed ,    RW, default = 1926  reg_mtrxi_coef_21
-#define P_VDIN0_HDR2_1_MATRIXI_COEF22              (volatile uint32_t *)0xff800dd8
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mtrxi_coef22        // signed ,    RW, default = 0  reg_mtrxi_coef_22
-#define P_VDIN0_HDR2_1_MATRIXI_COEF30_31           (volatile uint32_t *)0xff800ddc
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef30        // signed ,    RW, default = 0  reg_mtrxi_coef_30
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef31        // signed ,    RW, default = 0  reg_mtrxi_coef_31
-#define P_VDIN0_HDR2_1_MATRIXI_COEF32_40           (volatile uint32_t *)0xff800de0
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef32        // signed ,    RW, default = 0  reg_mtrxi_coef_32
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef40        // signed ,    RW, default = 0  reg_mtrxi_coef_40
-#define P_VDIN0_HDR2_1_MATRIXI_COEF41_42           (volatile uint32_t *)0xff800de4
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef41        // signed ,    RW, default = 0  reg_mtrxi_coef_41
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef42        // signed ,    RW, default = 0  reg_mtrxi_coef_42
-#define P_VDIN0_HDR2_1_MATRIXI_OFFSET0_1           (volatile uint32_t *)0xff800de8
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxi_offst_oup0     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_oup1     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_1
-#define P_VDIN0_HDR2_1_MATRIXI_OFFSET2             (volatile uint32_t *)0xff800dec
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_oup2     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_2
-#define P_VDIN0_HDR2_1_MATRIXI_PRE_OFFSET0_1       (volatile uint32_t *)0xff800df0
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxi_offst_inp0     // signed ,    RW, default = 0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_inp1     // signed ,    RW, default = -512
-#define P_VDIN0_HDR2_1_MATRIXI_PRE_OFFSET2         (volatile uint32_t *)0xff800df4
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_inp2     // signed ,    RW, default = -512
-#define P_VDIN0_HDR2_1_MATRIXO_COEF00_01           (volatile uint32_t *)0xff800df8
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef00        // signed ,    RW, default = 218
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef01        // signed ,    RW, default = 732
-#define P_VDIN0_HDR2_1_MATRIXO_COEF02_10           (volatile uint32_t *)0xff800dfc
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef02        // signed ,    RW, default = 74
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef10        // signed ,    RW, default = -117
-#define P_VDIN0_HDR2_1_MATRIXO_COEF11_12           (volatile uint32_t *)0xff800e00
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef11        // signed ,    RW, default = -395
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef12        // signed ,    RW, default = 512
-#define P_VDIN0_HDR2_1_MATRIXO_COEF20_21           (volatile uint32_t *)0xff800e04
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef20        // signed ,    RW, default = 512
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef21        // signed ,    RW, default = -465
-#define P_VDIN0_HDR2_1_MATRIXO_COEF22              (volatile uint32_t *)0xff800e08
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mtrxo_coef22        // signed ,    RW, default = -47
-#define P_VDIN0_HDR2_1_MATRIXO_COEF30_31           (volatile uint32_t *)0xff800e0c
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef30        // signed ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef31        // signed ,    RW, default = 0
-#define P_VDIN0_HDR2_1_MATRIXO_COEF32_40           (volatile uint32_t *)0xff800e10
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef32        // signed ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef40        // signed ,    RW, default = 0
-#define P_VDIN0_HDR2_1_MATRIXO_COEF41_42           (volatile uint32_t *)0xff800e14
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef41        // signed ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef42        // signed ,    RW, default = 0
-#define P_VDIN0_HDR2_1_MATRIXO_OFFSET0_1           (volatile uint32_t *)0xff800e18
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxo_offst_oup0     // signed ,    RW, default = 0  reg_mtrxo_offst_oup_0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_oup1     // signed ,    RW, default = 512  reg_mtrxo_offst_oup_1
-#define P_VDIN0_HDR2_1_MATRIXO_OFFSET2             (volatile uint32_t *)0xff800e1c
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_oup2     // signed ,    RW, default = 512  reg_mtrxo_offst_oup_2
-#define P_VDIN0_HDR2_1_MATRIXO_PRE_OFFSET0_1       (volatile uint32_t *)0xff800e20
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxo_offst_inp0     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_inp1     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_1
-#define P_VDIN0_HDR2_1_MATRIXO_PRE_OFFSET2         (volatile uint32_t *)0xff800e24
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_inp2     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_2
-#define P_VDIN0_HDR2_1_MATRIXI_CLIP                (volatile uint32_t *)0xff800e28
-//Bit 31:20        reserved
-//Bit 19: 8        reg_mtrxi_comp_thrd       // unsigned ,    RW, default = 0
-//Bit  7: 5        reg_mtrxi_rs              // signed ,    RW, default = 0  of the coef: -2: norm to 256; -1: norm to 512; 0: normalized to 1024 as 1; 1: norm to 2048; 2: norm to 4096;
-//Bit  4: 3        reg_mtrxi_clmod           // unsigned ,    RW, default = 0  luma mode of BT2020: 0: non-constant luma or none BT2020;  1: BT2020 CL Y'R'B'=>Y'Cb'Cr' (B'/R'-Y') sign; 2: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr' sign; 3: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr'- 2^(BL-1) sign;
-//Bit  2: 0        reserved
-#define P_VDIN0_HDR2_1_MATRIXO_CLIP                (volatile uint32_t *)0xff800e2c
-//Bit 31:20        reserved
-//Bit 19: 8        reg_mtrxo_comp_thrd       // unsigned ,    RW, default = 0
-//Bit  7: 5        reg_mtrxo_rs              // signed ,    RW, default = 0  of the coef: -2: norm to 256; -1: norm to 512; 0: normalized to 1024 as 1; 1: norm to 2048; 2: norm to 4096;
-//Bit  4: 3        reg_mtrxo_clmod           // unsigned ,    RW, default = 0  luma mode of BT2020: 0: non-constant luma or none BT2020;  1: BT2020 CL Y'R'B'=>Y'Cb'Cr' (B'/R'-Y') sign; 2: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr' sign; 3: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr'- 2^(BL-1) sign;
-//Bit  2: 0        reserved
-#define P_VDIN0_HDR2_1_CGAIN_OFFT                  (volatile uint32_t *)0xff800e30
-//Bit 31:27        reserved
-//Bit 26:16        reg_cgain_oft2            // unsigned ,    RW, default = 512  hw reg
-//Bit 15:11        reserved
-//Bit 10: 0        reg_cgain_oft1            // unsigned ,    RW, default = 512  hw reg
-#define P_VDIN0_HDR2_1_HIST_RD                     (volatile uint32_t *)0xff800e34
-//Bit 31:24        reserved
-//Bit 23: 0        reg_hist_status           // unsigned ,    RW, default = 0
-#define P_VDIN0_HDR2_1_EOTF_LUT_ADDR_PORT          (volatile uint32_t *)0xff800e38
-#define P_VDIN0_HDR2_1_EOTF_LUT_DATA_PORT          (volatile uint32_t *)0xff800e3c
-#define P_VDIN0_HDR2_1_OETF_LUT_ADDR_PORT          (volatile uint32_t *)0xff800e40
-#define P_VDIN0_HDR2_1_OETF_LUT_DATA_PORT          (volatile uint32_t *)0xff800e44
-#define P_VDIN0_HDR2_1_CGAIN_LUT_ADDR_PORT         (volatile uint32_t *)0xff800e48
-#define P_VDIN0_HDR2_1_CGAIN_LUT_DATA_PORT         (volatile uint32_t *)0xff800e4c
-#define P_VDIN0_HDR2_1_CGAIN_COEF0                 (volatile uint32_t *)0xff800e50
-//Bit 31:28        reserved
-//Bit 27:16        reg_coef1                 // unsigned ,    RW, default = 2376  reg_c_gain_lim_coef1
-//Bit 15:12        reserved
-//Bit 11: 0        reg_coef0                 // unsigned ,    RW, default = 920  reg_c_gain_lim_coef0
-#define P_VDIN0_HDR2_1_CGAIN_COEF1                 (volatile uint32_t *)0xff800e54
-//Bit 31           reg_sel_opt               // unsigned ,    RW, default = 1
-//Bit 30:28        reserved
-//Bit 27:16        reg_maxrgb                // unsigned ,    RW, default = 1023  max rgb in nolinear domain
-//Bit 15:12        reserved
-//Bit 11: 0        reg_c_gain_lim_coef_2     // unsigned ,    RW, default = 208  reg_c_gain_lim_coef2
-#define P_VDIN0_HDR2_1_OGAIN_LUT_ADDR_PORT         (volatile uint32_t *)0xff800e58
-#define P_VDIN0_HDR2_1_OGAIN_LUT_DATA_PORT         (volatile uint32_t *)0xff800e5c
-#define P_VDIN0_HDR2_1_ADPS_CTRL                   (volatile uint32_t *)0xff800e60
-//Bit 31:24        reserved
-//Bit 23:20        reg_adpscl1_sft           // unsigned ,    RW, default = 5  adpscl shift
-//Bit 19:18        reserved
-//Bit 17           reg_ogain_blend_mode      // unsigned ,    RW, default = 0  adpscl and adpscl1 result blending or not
-//Bit 16           reg_adpscl_sel_opt        // unsigned ,    RW, default = 1  hw reg
-//Bit 15:14        reserved
-//Bit 13: 8        reg_adpscl_max            // unsigned ,    RW, default = 24
-//Bit  7           reg_adpscl_clip_en        // unsigned ,    RW, default = 0  clip enable
-//Bit  6           reg_adpscl_bypass2        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
-//Bit  5           reg_adpscl_bypass1        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
-//Bit  4           reg_adpscl_bypass0        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
-//Bit  3: 2        reg_adpscl1_mode          // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
-//Bit  1: 0        reg_adpscl_mode           // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
-#define P_VDIN0_HDR2_1_ADPS_ALPHA0                 (volatile uint32_t *)0xff800e64
-//Bit 31:30        reserved
-//Bit 29:16        reg_adpscl_alpha1        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
-//Bit 15:14        reserved
-//Bit 13: 0        reg_adpscl_alpha0        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
-#define P_VDIN0_HDR2_1_ADPS_ALPHA1                 (volatile uint32_t *)0xff800e68
-//Bit 31:28        reg_adpscl_shift0         // unsigned ,    RW, default = 12
-//Bit 27:25        reserved
-//Bit 24:20        reg_adpscl_shift1         // unsigned ,    RW, default = 14
-//Bit 19:16        reg_adpscl_shift2         // unsigned ,    RW, default = 12  hw no use
-//Bit 15:14        reserved
-//Bit 13: 0        reg_adpscl_alpha2        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
-#define P_VDIN0_HDR2_1_ADPS_BETA0                  (volatile uint32_t *)0xff800e6c
-//Bit 31:21        reserved
-//Bit 20: 0        reg_adpscl_beta0         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
-#define P_VDIN0_HDR2_1_ADPS_BETA1                  (volatile uint32_t *)0xff800e70
-//Bit 31:21        reserved
-//Bit 20: 0        reg_adpscl_beta1         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
-#define P_VDIN0_HDR2_1_ADPS_BETA2                  (volatile uint32_t *)0xff800e74
-//Bit 31:21        reserved
-//Bit 20: 0        reg_adpscl_beta2         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
-#define P_VDIN0_HDR2_1_ADPS_COEF0                  (volatile uint32_t *)0xff800e78
-//Bit 31:28        reserved
-//Bit 27:16        reg_adpscl_ys_coef1      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
-//Bit 15:12        reserved
-//Bit 11: 0        reg_adpscl_ys_coef0      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
-#define P_VDIN0_HDR2_1_ADPS_COEF1                  (volatile uint32_t *)0xff800e7c
-//Bit 31:12        reserved
-//Bit 11: 0        reg_adpscl_ys_coef2      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
-#define P_VDIN0_HDR2_1_GMUT_CTRL                   (volatile uint32_t *)0xff800e80
-//Bit 31: 5        reserved
-//Bit  4           reg_new_mode              // unsigned ,    RW, default = 0
-//Bit  3: 0        reg_gmut_shift            // unsigned ,    RW, default = 8  mult shift  means, if shift = 14, coef = 0x4000; gain = 1
-#define P_VDIN0_HDR2_1_GMUT_COEF0                  (volatile uint32_t *)0xff800e84
-//Bit 31:16        reg_gmut_coef01         // signed ,    RW, default = -150
-//Bit 15: 0        reg_gmut_coef00         // signed ,    RW, default = 425
-#define P_VDIN0_HDR2_1_GMUT_COEF1                  (volatile uint32_t *)0xff800e88
-//Bit 31:16        reg_gmut_coef10         // signed ,    RW, default = -31
-//Bit 15: 0        reg_gmut_coef02         // signed ,    RW, default = -18
-#define P_VDIN0_HDR2_1_GMUT_COEF2                  (volatile uint32_t *)0xff800e8c
-//Bit 31:16        reg_gmut_coef12         // signed ,    RW, default = -2
-//Bit 15: 0        reg_gmut_coef11         // signed ,    RW, default = 290
-#define P_VDIN0_HDR2_1_GMUT_COEF3                  (volatile uint32_t *)0xff800e90
-//Bit 31:16        reg_gmut_coef21         // signed ,    RW, default = -25
-//Bit 15: 0        reg_gmut_coef20         // signed ,    RW, default = -5
-#define P_VDIN0_HDR2_1_GMUT_COEF4                  (volatile uint32_t *)0xff800e94
-//Bit 31:16        reserved
-//Bit 15: 0        reg_gmut_coef_2_2         // signed ,    RW, default = 286
-#define P_VDIN0_HDR2_1_PIPE_CTRL1                  (volatile uint32_t *)0xff800e98
-//Bit 31:24        reg_vblank_num_oetf       // unsigned ,    RW, default = 4
-//Bit 23:16        reg_hblank_num_oetf       // unsigned ,    RW, default = 4
-//Bit 15: 8        reg_vblank_num_eotf       // unsigned ,    RW, default = 10
-//Bit  7: 0        reg_hblank_num_eotf       // unsigned ,    RW, default = 10
-#define P_VDIN0_HDR2_1_PIPE_CTRL2                  (volatile uint32_t *)0xff800e9c
-//Bit 31:24        reg_vblank_num_cgain      // unsigned ,    RW, default = 10
-//Bit 23:16        reg_hblank_num_cgain      // unsigned ,    RW, default = 10
-//Bit 15: 8        reg_vblank_num_gmut       // unsigned ,    RW, default = 17
-//Bit  7: 0        reg_hblank_num_gmut       // unsigned ,    RW, default = 17
-#define P_VDIN0_HDR2_1_PIPE_CTRL3                  (volatile uint32_t *)0xff800ea0
-//Bit 31:24        reg_vblank_num_adps       // unsigned ,    RW, default = 22
-//Bit 23:16        reg_hblank_num_adps       // unsigned ,    RW, default = 22
-//Bit 15: 8        reg_vblank_num_uv         // unsigned ,    RW, default = 4
-//Bit  7: 0        reg_hblank_num_uv         // unsigned ,    RW, default = 4
-#define P_VDIN0_HDR2_1_PROC_WIN1                   (volatile uint32_t *)0xff800ea4
-//Bit 31           reg_proc_win_gmut_en      // unsigned ,    RW, default = 0  hw reg
-//Bit 30           reg_proc_win_adps_en      // unsigned ,    RW, default = 0  hw reg
-//Bit 29           reg_proc_win_cgain_en     // unsigned ,    RW, default = 0  hw reg
-//Bit 28:16        reg_proc_x_ed             // unsigned ,    RW, default = 99
-//Bit 15:13        reserved
-//Bit 12: 0        reg_proc_x_st             // unsigned ,    RW, default = 0
-#define P_VDIN0_HDR2_1_PROC_WIN2                   (volatile uint32_t *)0xff800ea8
-//Bit 31:30        reserved
-//Bit 29           reg_proc_win_aicr_en      // unsigned ,    RW, default = 1  hw reg
-//Bit 28:16        reg_proc_y_ed             // unsigned ,    RW, default = 99
-//Bit 15:13        reserved
-//Bit 12: 0        reg_proc_y_st             // unsigned ,    RW, default = 0
-#define P_VDIN0_HDR2_1_MATRIXI_EN_CTRL             (volatile uint32_t *)0xff800eac
-//Bit 31: 8        reserved
-//Bit  7: 0        reg_matrixi_en_ctrl       // unsigned ,    RW, default = 0
-#define P_VDIN0_HDR2_1_MATRIXO_EN_CTRL             (volatile uint32_t *)0xff800eb0
-//Bit 31: 8        reserved
-//Bit  7: 0        reg_matrixo_en_ctrl       // unsigned ,    RW, default = 0
-#define P_VDIN0_HDR2_1_HIST_CTRL                   (volatile uint32_t *)0xff800eb4
-//Bit 31:25        reserved
-//Bit 24:17        reg_vcbus_rd_idx          // unsigned ,    RW, default = 0  hw reg
-//Bit 16           reg_hist_enable           // unsigned ,    RW, default = 0  hw reg
-//Bit 15: 8        reg_gclk_ctrl0            // unsigned ,    RW, default = 20  hw reg
-//Bit  7: 6        reserved
-//Bit  5           reg_piecewise_mode        // unsigned ,    RW, default = 0  hist statistic mode select; 1 for piecewise,0 for equal step
-//Bit  4           reg_hist_win_mode         // unsigned ,    RW, default = 1  1 for doing hist statistic processing inside window; 0 for outside window
-//Bit  3           reg_maxRGB_rshift         // unsigned ,    RW, default = 0  o domain data (mainly sdr) shift
-//Bit  2: 0        reg_maxRGB_sel            // unsigned ,    RW, default = 0  hist statistic data select 0: non-linear MAX(R',G',B') before EOTF 2: non-linear Y' before EOTF 3:non-linear sat before EOTF; 4:   linear MAX(R,G,B) after EOTF, default 5~7:  linear Y after EOTF
-#define P_VDIN0_HDR2_1_HIST_H_START_END            (volatile uint32_t *)0xff800eb8
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_proc_x_st        // unsigned ,    RW, default = 0  hist proc start x
-//Bit 15:13        reserved
-//Bit 12: 0        reg_hist_proc_x_ed        // unsigned ,    RW, default = 99  hist proc end x
-#define P_VDIN0_HDR2_1_HIST_V_START_END            (volatile uint32_t *)0xff800ebc
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_proc_y_st        // unsigned ,    RW, default = 0  hist proc start y
-//Bit 15:13        reserved
-//Bit 12: 0        reg_hist_proc_y_ed        // unsigned ,    RW, default = 99  hist proc end y
-#define P_VDIN0_HDR2_1_OGAIN_LUT1_ADDR_PORT        (volatile uint32_t *)0xff800ec0
-#define P_VDIN0_HDR2_1_OGAIN_LUT1_DATA_PORT        (volatile uint32_t *)0xff800ec4
-#define P_VDIN0_HDR2_1_CGAIN_VIVID                 (volatile uint32_t *)0xff800ec8
-//Bit 31:30        reserved
-//Bit 29:26        reg_omax_sync_gain_sft    // unsigned ,    RW, default = 0
-//Bit 25:16        reg_omax_sync_gain        // unsigned ,    RW, default = 1
-//Bit 15: 4        reserved
-//Bit 3:2          reg_cgain_pos             // unsigned ,    RW, default = 0
-//Bit 1            reg_ogain_inser           // unsigned ,    RW, default = 0
-//Bit 0            reserved
-#define P_VDIN0_HDR2_1_GMUT_COMP0                  (volatile uint32_t *)0xff800ecc
-//Bit 31           reg_hdr2_gm_comp_en       // unsigned ,    RW, default = 1
-//Bit 30:28        reserved
-//Bit 27: 8        reg_hdr_comp_ofst_r       // unsigned ,    RW, default = 85900
-//Bit  7: 0        reserved
-#define P_VDIN0_HDR2_1_GMUT_COMP1                  (volatile uint32_t *)0xff800ed0
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_ofst_g       // unsigned ,    RW, default = 85900
-//Bit  7: 0        reserved
-#define P_VDIN0_HDR2_1_GMUT_COMP2                  (volatile uint32_t *)0xff800ed4
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_ofst_b       // unsigned ,    RW, default = 85900
-//Bit  7: 0        reserved
-#define P_VDIN0_HDR2_1_GMUT_COMP3                  (volatile uint32_t *)0xff800ed8
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_min_r        // unsigned ,    RW, default = 510025
-//Bit  7: 0        reserved
-#define P_VDIN0_HDR2_1_GMUT_COMP4                  (volatile uint32_t *)0xff800edc
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_min_g        // unsigned ,    RW, default = 472965
-//Bit  7: 0        reserved
-#define P_VDIN0_HDR2_1_GMUT_COMP5                  (volatile uint32_t *)0xff800ee0
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_min_b        // unsigned ,    RW, default = 467019
-//Bit  7: 0        reserved
-#define P_VDIN0_HDR2_1_GMUT_COMP6                  (volatile uint32_t *)0xff800ee4
-//Bit 31:30        reserved
-//Bit 29: 8        reg_hdr_comp_rat_r        // unsigned ,    RW, default = 152108
-//Bit  7: 0        reserved
-#define P_VDIN0_HDR2_1_GMUT_COMP7                  (volatile uint32_t *)0xff800ee8
-//Bit 31:30        reserved
-//Bit 29: 8        reg_hdr_comp_rat_g        // unsigned ,    RW, default = 472965
-//Bit  7: 0        reserved
-#define P_VDIN0_HDR2_1_GMUT_COMP8                  (volatile uint32_t *)0xff800eec
-//Bit 31:30        reserved
-//Bit 29: 8        reg_hdr_comp_rat_b        // unsigned ,    RW, default = 467019
-//Bit  7: 0        reserved
-#define P_VDIN0_HDR2_1_HIST_SLC_X_ST_ED_0          (volatile uint32_t *)0xff800ef0
-//Bit 31:29        reg_hist_slc_num          // unsigned ,    RW, default = 1
-//Bit 28:16        reg_hist_slc0_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc0_x_ed        // unsigned ,    RW, default = 239
-#define P_VDIN0_HDR2_1_HIST_SLC_X_ST_ED_1          (volatile uint32_t *)0xff800ef4
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_slc1_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc1_x_ed        // unsigned ,    RW, default = 239
-#define P_VDIN0_HDR2_1_HIST_SLC_X_ST_ED_2          (volatile uint32_t *)0xff800ef8
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_slc2_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc2_x_ed        // unsigned ,    RW, default = 239
-#define P_VDIN0_HDR2_1_HIST_SLC_X_ST_ED_3          (volatile uint32_t *)0xff800efc
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_slc3_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc3_x_ed        // unsigned ,    RW, default = 239
-// synopsys translate_off
-// synopsys translate_on
-//
-// Closing file:  ./vdin0_hdr2_reg.h
-//
-//
-// Closing file:  ./vdin0_core_top_p1_reg.h
-//
-//===========================================================================
-// -----------------------------------------------
-// REG_BASE:  VDIN1_CORE_TOP_P0_VCBUS_BASE = 0x04
-// -----------------------------------------------
-//===========================================================================
-//
-// Reading file:  ./vdin1_core_top_p0_reg.h
-//
-#define P_VDIN1_CORE_CTRL                          (volatile uint32_t *)0xff801000
-//Bit 31:30        reg_top_gclk_ctrl            // unsigned ,    RW, default = 0
-//Bit 29:28        reg_pp_gclk_ctrl             // unsigned ,    RW, default = 0
-//Bit 27:26        reg_dw_gclk_ctrl             // unsigned ,    RW, default = 0
-//Bit 25:24        reg_dith_gclk_ctrl           // unsigned ,    RW, default = 0
-//Bit 23:22        reg_afbce_gclk_ctrl          // unsigned ,    RW, default = 0
-//Bit 21:20        reg_meta_gclk_ctrl           // unsigned ,    RW, default = 0
-//Bit 19           reserved
-//Bit 18           reg_dw_frm_end_clr           // unsigned ,    RW, default = 0
-//Bit 17           reg_dout_frm_end_clr         // unsigned ,    RW, default = 0
-//Bit 16           reg_afbce_frm_end_clr        // unsigned ,    RW, default = 0
-//Bit 15           reg_meta_frm_end_clr         // unsigned ,    RW, default = 0
-//Bit 14:10        reserved
-//Bit  9           reg_dipath_en                // unsigned ,    RW, default = 0
-//Bit  8           reg_afbcepath_en             // unsigned ,    RW, default = 0
-//Bit  7           reg_dithpath_en              // unsigned ,    RW, default = 0
-//Bit  6           reg_dwpath_en                // unsigned ,    RW, default = 0
-//Bit  5           reg_pppath_en                // unsigned ,    RW, default = 0
-//Bit  4           reg_metapath_en              // unsigned ,    RW, default = 0
-//Bit  3           reg_meta_en                  // unsigned ,    RW, default = 0
-//Bit  2           reg_dith_en                  // unsigned ,    RW, default = 0
-//Bit  1           reg_dolby_en                 // unsigned ,    RW, default = 0
-//Bit  0           reg_detunnel_en              // unsigned ,    RW, default = 0
-#define P_VDIN1_CORE_DETUNNEL                      (volatile uint32_t *)0xff801004
-//Bit 31:19        reserved
-//Bit 18           reg_detunnel_u_start         // unsigned ,    RW, default = 0
-//Bit 17: 0        reg_detunnel_sel             // unsigned ,    RW, default = 0
-#define P_VDIN1_CORE_SIZE                          (volatile uint32_t *)0xff801008
-//Bit 31:29        reserved
-//Bit 28:16        reg_hsize                    // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_vsize                    // unsigned ,    RW, default = 0
-#define P_VDIN1_CORE_META_CRC                      (volatile uint32_t *)0xff80100c
-//Bit 31:10        reserved
-//Bit  9           reg_meta_crc_pass            // unsigned ,    RO, default = 0
-//Bit  8:1         reg_meta_crc_count           // unsigned ,    RO, default = 0
-//Bit  0           reg_meta_crc_interrupt       // unsigned ,    RO, default = 0
-#define P_VDIN1_CORE_FRM_END                       (volatile uint32_t *)0xff801010
-//Bit 31: 4        reserved
-//Bit  3           reg_dw_frm_end               // unsigned ,    RO, default = 0
-//Bit  2           reg_dout_frm_end             // unsigned ,    RO, default = 0
-//Bit  1           reg_afbce_frm_end            // unsigned ,    RO, default = 0
-//Bit  0           reg_meta_frm_end             // unsigned ,    RO, default = 0
-//`define VDIN1_DITH0_CTRL                        8'h10  // RW
-////Bit 31:30     reg_dith_gclk_ctrl  // unsigned ,    RW, default = 2'h0
-////Bit 29:20     reserved
-////Bit 19:16     reg_dith22_cntl     // unsigned ,    RW, default = 4'h0
-////Bit 15:14     reserved
-////Bit 13:4      reg_dith44_cntl     // unsigned ,    RW, default = 10'h3b4
-////Bit 3         reserved
-////Bit 2         reg_dith_md         // unsigned ,    RW, default = 1'h0
-////Bit 1         reg_round_en        // unsigned ,    RW, default = 1'h0
-////Bit 0         reserved
-#define P_VDIN1_PP_GCLK_CTRL                       (volatile uint32_t *)0xff801080
-//Bit 31:30           reg_top_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit 29:24           reserved
-//Bit 23:22           reg_mat0_gclk_ctrl      // unsigned ,    RW, default = 0
-//Bit 21:16           reg_cm_gclk_ctrl        // unsigned ,    RW, default = 0
-//Bit 15:14           reg_bri_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit 13:12           reg_phsc_gclk_ctrl      // unsigned ,    RW, default = 0
-//Bit 11:10           reg_hsc_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit  9: 8           reg_vsc_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit  7: 6           reg_hdr2_mat1_gclk_ctrl // unsigned ,    RW, default = 0
-//Bit  5: 4           reg_lfifo_gclk_ctrl     // unsigned ,    RW, default = 0
-//Bit  3: 2           reg_hist_gclk_ctrl      // unsigned ,    RW, default = 0
-//Bit  1: 0           reg_blkbar_gclk_ctrl    // unsigned ,    RW, default = 0
-#define P_VDIN1_PP_CTRL                            (volatile uint32_t *)0xff801084
-//Bit 31:30           reg_crc_ctrl            // unsigned ,    RW, default = 0
-//Bit 29:23           reserved
-//Bit 22              reg_cutwin_en           // unsigned ,    RW, default = 0
-//Bit 21              reg_discard_data_en     // unsigned ,    RW, default = 0
-//Bit 20:16           reserved
-//Bit 15:14           reg_blkbar_det_sel      // unsigned ,    RW, default = 0
-//Bit 13:12           reg_luma_hist_sel       // unsigned ,    RW, default = 0
-//Bit 11:10           reserved
-//Bit  9              reg_scl_mode            // unsigned ,    RW, default = 0
-//Bit  8              reg_blkbar_det_en       // unsigned ,    RW, default = 0
-//Bit  7              reg_luma_hist_en        // unsigned ,    RW, default = 0
-//Bit  6              reg_cm_en               // unsigned ,    RW, default = 0
-//Bit  5              reg_bri_en              // unsigned ,    RW, default = 0
-//Bit  4              reg_phsc_en             // unsigned ,    RW, default = 0
-//Bit  3              reg_hsc_en              // unsigned ,    RW, default = 0
-//Bit  2              reg_vsc_en              // unsigned ,    RW, default = 0
-//Bit  1              reg_mat0_en             // unsigned ,    RW, default = 0
-//Bit  0              reg_mat1_en             // unsigned ,    RW, default = 0
-#define P_VDIN1_PP_IN_SIZE                         (volatile uint32_t *)0xff801088
-//Bit 31:29           reserved
-//Bit 28:16           reg_in_hsize            // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12:0            reg_in_vsize            // unsigned ,    RW, default = 0
-#define P_VDIN1_PP_OUT_SIZE                        (volatile uint32_t *)0xff80108c
-//Bit 31:29           reserved
-//Bit 28:16           reg_out_hsize           // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12:0            reg_out_vsize           // unsigned ,    RW, default = 0
-#define P_VDIN1_PP_SCL_IN_SIZE                     (volatile uint32_t *)0xff801090
-//Bit 31:29           reserved
-//Bit 28:16           reg_scl_in_hsize        // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12:0            reg_scl_in_vsize        // unsigned ,    RW, default = 0
-#define P_VDIN1_PP_SCL_OUT_SIZE                    (volatile uint32_t *)0xff801094
-//Bit 31:29           reserved
-//Bit 28:16           reg_scl_out_hsize       // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12:0            reg_scl_out_vsize       // unsigned ,    RW, default = 0
-#define P_VDIN1_PP_CRC_OUT                         (volatile uint32_t *)0xff801098
-//Bit 31: 0           reg_crc_out             // unsigned ,    RO, default = 0
-#define P_VDIN1_CUTWIN_CTRL                        (volatile uint32_t *)0xff8010a0
-//Bit 31: 6           reserved
-//Bit  5: 4           reg_cutwin_swap2           // unsigned ,    RW, default = 2
-//Bit  3: 2           reg_cutwin_swap1           // unsigned ,    RW, default = 1
-//Bit  1: 0           reg_cutwin_swap0           // unsigned ,    RW, default = 0
-#define P_VDIN1_CUTWIN_H_WIN                       (volatile uint32_t *)0xff8010a4
-//Bit 31:29           reserved
-//Bit 28:16           reg_cutwin_h_start         // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12:0            reg_cutwin_h_end           // unsigned ,    RW, default = 13'h1fff
-#define P_VDIN1_CUTWIN_V_WIN                       (volatile uint32_t *)0xff8010a8
-//Bit 31:29           reserved
-//Bit 28:16           reg_cutwin_v_start         // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12:0            reg_cutwin_v_end           // unsigned ,    RW, default = 13'h1fff
-#define P_VDIN1_MAT0_CTRL                          (volatile uint32_t *)0xff8010b0
-//Bit 31:30        reg_mat_gclk_ctrl      // unsigned ,    RW, default = 0
-//Bit 29:27        reserved
-//Bit 26:24        reg_mat_conv_rs        // unsigned ,    RW, default = 0
-//Bit 23: 9        reserved
-//Bit  8           reg_mat_hl_en          // unsigned ,    RW, default = 0
-//Bit  7: 2        reserved
-//Bit  1           reg_mat_probe_sel      // unsigned ,    RW, default = 1
-//Bit  0           reg_mat_probe_post     // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT0_HL_COLOR                      (volatile uint32_t *)0xff8010b4
-//Bit 31:24        reserved
-//Bit 23: 0        reg_mat_hl_color       // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT0_PROBE_POS                     (volatile uint32_t *)0xff8010b8
-//Bit 31:16        reg_mat_probe_posx     // unsigned ,    RW, default = 0
-//Bit 15: 0        reg_mat_probe_posy     // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT0_COEF00_01                     (volatile uint32_t *)0xff8010bc
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef00         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef01         // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT0_COEF02_10                     (volatile uint32_t *)0xff8010c0
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef02         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef10         // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT0_COEF11_12                     (volatile uint32_t *)0xff8010c4
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef11         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef12         // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT0_COEF20_21                     (volatile uint32_t *)0xff8010c8
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef20         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef21         // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT0_COEF22                        (volatile uint32_t *)0xff8010cc
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mat_coef22         // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT0_OFFSET0_1                     (volatile uint32_t *)0xff8010d0
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_offset0        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_offset1        // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT0_OFFSET2                       (volatile uint32_t *)0xff8010d4
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mat_offset2        // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT0_PRE_OFFSET0_1                 (volatile uint32_t *)0xff8010d8
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_pre_offset0    // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_pre_offset1    // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT0_PRE_OFFSET2                   (volatile uint32_t *)0xff8010dc
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mat_pre_offset2    // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT0_PROBE_COLOR                   (volatile uint32_t *)0xff8010e0
-//Bit 31:0         reg_mat_probe_color    // unsigned ,    RO, default = 0
-#define P_VDIN1_CM_ADDR_PORT                       (volatile uint32_t *)0xff8010f0
-//Bit 31:10   reserved
-//Bit  9: 0   reg_cm_addr_port            // unsigned ,    RW, default = 0
-#define P_VDIN1_CM_DATA_PORT                       (volatile uint32_t *)0xff8010f4
-//Bit 31: 0   reg_cm_data_port            // unsigned ,    RW, default = 0
-#define P_VDIN1_BRI_CTRL                           (volatile uint32_t *)0xff801100
-//Bit 31:30        reg_bri_gclk_ctrl      // unsigned ,    RW, default = 0
-//Bit 29           reserved
-//Bit 28:26        reg_bri_sde_yuvinven   // unsigned ,    RW, default = 0
-//Bit 25:23        reserved
-//Bit 22:12        reg_bri_adj_bri        // unsigned ,    RW, default = 0
-//Bit 11: 0        reg_bri_adj_con        // unsigned ,    RW, default = 0
-#define P_VDIN1_PRE_HSCALE_INI_CTRL                (volatile uint32_t *)0xff801108
-//Bit 31:24        reserved
-//Bit 23:22        reg_phsc_gclk_ctrl        // unsigned ,    RW, default = 0
-//Bit 21           reserved
-//Bit 20:17        reg_prehsc_mode           // unsigned ,    RW, default = 0  , prehsc_mode, bit 3:2, prehsc odd line	interp mode, bit 1:0, prehsc even line interp mode, each 2bit, 00 pix0+pix1/2, average,	01:pix1,10:pix0
-//Bit 16           reserved
-//Bit 15:8         reg_prehsc_pattern        // unsigned ,    RW, default = 0  , prehsc	pattern,   each	patten	1	bit,	from	lsb	->	msb
-//Bit 7            reserved
-//Bit 6:4          reg_prehsc_pat_star       // unsigned ,    RW, default = 0  , prehsc	pattern	start
-//Bit 3            reserved
-//Bit 2:0          reg_prehsc_pat_end        // unsigned ,    RW, default = 0  , prehsc	pattern	end
-#define P_VDIN1_PRE_HSCALE_COEF_0                  (volatile uint32_t *)0xff80110c
-//Bit 31:26        reserved
-//Bit 25:16        reg_prehsc_coef_1         // signed   ,    RW, default = 0  , coefficient0  pre horizontal	filter
-//Bit 15:10        reserved
-//Bit  9: 0        reg_prehsc_coef_0         // signed   ,    RW, default = 256, coefficient1	pre horizontal	filter
-#define P_VDIN1_PRE_HSCALE_FLT_NUM                 (volatile uint32_t *)0xff801110
-//Bit 31:29        reserved
-//Bit 28:25        reg_preh_hb_num           // unsigned ,    RW, default = 8  , prehsc rtl h blank number
-//Bit 24:21        reg_preh_vb_num           // unsigned ,    RW, default = 8  , prehsc rtl v blank number
-//Bit 20:12        reserved
-//Bit 11: 8        reg_prehsc_flt_num        // unsigned ,    RW, default = 2  , prehsc filter tap num
-//Bit  7: 2        reserved
-//Bit  1: 0        reg_prehsc_rate           // unsigned ,    RW, default = 1  , pre hscale down rate, 0:width,1:width/2,2:width/4,3:width/8
-#define P_VDIN1_PRE_HSCALE_COEF_1                  (volatile uint32_t *)0xff801114
-//Bit 31:26        reserved
-//Bit 25:16        reg_prehsc_coef_3         // signed   ,    RW, default = 0  , coefficient2	pre horizontal	filter
-//Bit 15:10        reserved
-//Bit  9: 0        reg_prehsc_coef_2         // signed   ,    RW, default = 0  , coefficient3	pre horizontal	filter
-#define P_VDIN1_HSC_REGION12_STARTP                (volatile uint32_t *)0xff801118
-//Bit 31:29        reserved
-//Bit 28:16        reg_hsc_region1_startp    // unsigned ,    RW, default = 0 ,region1	startp
-//Bit 15:13        reserved
-//Bit 12: 0        reg_hsc_region2_startp    // unsigned ,    RW, default = 0 ,region2	startp
-#define P_VDIN1_HSC_REGION34_STARTP                (volatile uint32_t *)0xff80111c
-//Bit 31:29        reserved
-//Bit 28:16        reg_hsc_region3_startp    // unsigned ,    RW, default = 13'h780  ,region3	startp
-//Bit 15:13        reserved
-//Bit 12: 0        reg_hsc_region4_startp    // unsigned ,    RW, default = 13'h780  ,region4	startp
-#define P_VDIN1_HSC_REGION4_ENDP                   (volatile uint32_t *)0xff801120
-//Bit 31:24        reg_hsc_ini_phase1_exp    // unsigned ,    RW, default = 0  ,horizontal	scaler	for slice expand 8bit
-//Bit 23:16        reg_hsc_ini_phase0_exp    // unsigned ,    RW, default = 0  ,horizontal	scaler  for slice expand 8bit
-//Bit 15:13        reserved
-//Bit 12: 0        reg_hsc_region4_endp      // unsigned ,    RW, default = 1919 ,region4	startp
-#define P_VDIN1_HSC_START_PHASE_STEP               (volatile uint32_t *)0xff801124
-//Bit 31:28        reserved
-//Bit 27:24        reg_hsc_integer_part      // unsigned ,    RW, default = 1 ,integer	part	of	step
-//Bit 23: 0        reg_hsc_fraction_part     // unsigned ,    RW, default = 0 ,fraction	part	of	step
-#define P_VDIN1_HSC_REGION0_PHASE_SLOPE            (volatile uint32_t *)0xff801128
-//Bit 31:25        reserved
-//Bit 24: 0        reg_hsc_region0_phase_slope // unsigned ,  RW, default = 0  ,region0	phase	slope
-#define P_VDIN1_HSC_REGION1_PHASE_SLOPE            (volatile uint32_t *)0xff80112c
-//Bit 31:25        reserved
-//Bit 24: 0        reg_hsc_region1_phase_slope // unsigned ,  RW, default = 0  ,region1	phase	slope
-#define P_VDIN1_HSC_REGION3_PHASE_SLOPE            (volatile uint32_t *)0xff801130
-//Bit 31:25        reserved
-//Bit 24: 0        reg_hsc_region3_phase_slope // unsigned ,  RW, default = 0  ,region3	phase	slope
-#define P_VDIN1_HSC_REGION4_PHASE_SLOPE            (volatile uint32_t *)0xff801134
-//Bit 31:25        reserved
-//Bit 24: 0        reg_hsc_region4_phase_slope // unsigned ,  RW, default = 0  ,region4	phase	slope
-#define P_VDIN1_HSC_PHASE_CTRL                     (volatile uint32_t *)0xff801138
-//Bit 31:27        reserved
-//Bit 26:24        reg_hsc_ini_rcv_num0_exp  // unsigned ,    RW, default = 0  ,horizontal	scaler	initial	receiving number0 expand
-//Bit 23:20        reg_hsc_rpt_p0_num0       // unsigned ,    RW, default = 1  ,horizontal	scaler	initial	repeat	pixel0	number0
-//Bit 19:16        reg_hsc_ini_rcv_num0      // unsigned ,    RW, default = 4  ,horizontal	scaler	initial	receiving number0
-//Bit 15: 0        reg_hsc_ini_phase0        // unsigned ,    RW, default = 0  ,horizontal	scaler	top	field initial phase0
-#define P_VDIN1_HSC_SC_MISC                        (volatile uint32_t *)0xff80113c
-//Bit 31:7        reserved
-//Bit 6           reg_sc_coef_s11_mode         // unsigned ,  RW, default = 0  , sc coef bit-width 0:s9, 1:s11
-//Bit 5           reg_hf_sep_coef_4srnet_en    // unsigned ,  RW, default = 0  , if true, horizontal separated coef in normal path for SRNet enable
-//Bit 4           reg_hsc_nonlinear_4region_en // unsigned ,  RW, default = 0  , if	true, region0,region4 are nonlinear	regions, otherwise they	are	not	scaling	regions, for horizontal	scaler
-//Bit 3:0         reg_hsc_bank_length        // unsigned ,    RW, default = 4 ,horizontal	scaler	bank	length
-#define P_VDIN1_HSC_PHASE_CTRL1                    (volatile uint32_t *)0xff801140
-//Bit 31:29        reg_hsc_ini_rcv_num1_exp  // unsigned ,    RW, default = 0 ,horizontal	scaler	initial	receiving number1 expand
-//Bit 28           reg_hsc_double_pix_mode   // unsigned ,    RW, default = 0 ,horizontal	scaler	double	pixel	mode
-//Bit 27:24        reserved
-//Bit 23:20        reg_hsc_rpt_p0_num1       // unsigned ,    RW, default = 1 ,horizontal	scaler	initial	repeat	pixel0	number1
-//Bit 19:16        reg_hsc_ini_rcv_num1      // unsigned ,    RW, default = 4 ,horizontal	scaler	initial	receiving	number1
-//Bit 15: 0        reg_hsc_ini_phase1        // unsigned ,    RW, default = 0 ,horizontal	scaler	top	field	initial	phase1
-#define P_VDIN1_HSC_INI_PAT_CTRL                   (volatile uint32_t *)0xff801144
-//Bit 31:16        reserved
-//Bit 15: 8        reg_hsc_pattern           // unsigned ,    RW, default = 0 ,	hsc	pattern,	each	patten	1	bit,	from	lsb	->	msb
-//Bit  7           reserved
-//Bit  6: 4        reg_hsc_pat_start         // unsigned ,    RW, default = 0 ,	hsc	pattern	start
-//Bit  3           reserved
-//Bit  2: 0        reg_hsc_pat_end           // unsigned ,    RW, default = 0 ,	hsc	pattern	end
-#define P_VDIN1_HSC_EXTRA                          (volatile uint32_t *)0xff801148
-//Bit 31:19        reserved
-//Bit 18:17        reg_hsc_gclk_ctrl         // unsigned ,    RW, default = 0
-//Bit 16:13        reg_hsc_nor_rs_bits       // unsigned ,    RW, default = 7 , normalize right shift bits of hsc
-//Bit 12:11        reg_hsc_sp422_mode        // unsigned ,    RW, default = 0
-//Bit 10           reg_hsc_phase0_always_en  // unsigned ,    RW, default = 0
-//Bit  9           reg_hsc_nearest_en        // unsigned ,    RW, default = 0
-//Bit  8           reg_hsc_short_lineo_en    // unsigned ,    RW, default = 0
-//Bit  7           reserved
-//Bit  6:0         reg_hsc_ini_pixi_ptr      // unsigned ,    RW, default = 0
-#define P_VDIN1_CNTL_SCALE_COEF_IDX                (volatile uint32_t *)0xff80114c
-//Bit 31:21        reserved
-//Bit 20:17        reg_type_index_ext        // unsigned ,    RW, default = 0 ,type of index, 000: vertical coef, 001: vertical chroma coef: 010: horizontal coef part A, 011: horizontal coef part B, 100: horizontal chroma coef part A, 101: horizontal chroma coef part B
-//Bit 16           reg_ctype_ext_mode        // unsigned ,    RW, default = 0 , if true use type_index_ext rather than reg_type_index
-//Bit 15           reg_index_inc             // unsigned ,    RW, default = 0 ,default = 0x0 ,index increment, if bit9 == 1  then (0: index increase 1, 1: index increase 2) else (index increase 2)
-//Bit 14           reg_rd_cbus_coef_en       // unsigned ,    RW, default = 0 ,1: read coef through cbus enable, just for debug purpose in case when we wanna check the coef in ram in correct or not
-//Bit 13           reg_vf_sep_coef_en        // unsigned ,    RW, default = 0 ,if true, vertical separated coef enable
-//Bit 12:10        reserved
-//Bit  9           reg_high_reso_en          // unsigned ,    RW, default = 0 ,default = 0x0 ,if true, use 9bit resolution coef, other use 8bit resolution coef
-//Bit  8: 7        reg_type_index            // unsigned ,    RW, default = 0 ,default = 0x0 ,type of index, 00: vertical coef, 01: vertical chroma coef: 10: horizontal coef, 11: resevered
-//Bit  6: 0        reg_coef_index            // unsigned ,    RW, default = 0  ,coef	index
-#define P_VDIN1_CNTL_SCALE_COEF                    (volatile uint32_t *)0xff801150
-//Bit 31:24        reg_coef0                 // signed ,      RW, default = 0 ,	coefficients for vertical filter and horizontal	filter
-//Bit 23:16        reg_coef1                 // signed ,      RW, default = 0 ,	coefficients for vertical filter and horizontal	filter
-//Bit 15: 8        reg_coef2                 // signed ,      RW, default = 0 ,	coefficients for vertical filter and horizontal	filter
-//Bit  7: 0        reg_coef3                 // signed ,      RW, default = 0 ,	coefficients for vertical filter and horizontal	filter
-#define P_VDIN1_VSC_CTRL                           (volatile uint32_t *)0xff801158
-//Bit 31:28        reg_vsc_gclk_ctrl            // unsigned ,    RW, default = 0
-//Bit 27:21        reserved
-//Bit 20:16        reg_vsc_skip_line_num        // unsigned ,    RW, default = 0
-//Bit 15: 9        reserved
-//Bit  8           reg_vsc_phase0_always_en     // unsigned ,    RW, default = 0
-//Bit  7: 2        reserved
-//Bit  1           reg_vsc_outside_pic_pad_en   // unsigned ,    RW, default = 0
-//Bit  0           reg_vsc_rpt_last_ln_mode     // unsigned ,    RW, default = 0
-#define P_VDIN1_VSC_PHASE_STEP                     (volatile uint32_t *)0xff80115c
-//Bit 31:25        reserved
-//Bit 24: 0        reg_vsc_phase_step           // unsigned ,    RW, default = 0
-#define P_VDIN1_VSC_DUMMY_DATA                     (volatile uint32_t *)0xff801160
-//Bit 31:24        reserved
-//Bit 23: 0        reg_vsc_dummy_data           // unsigned ,    RW, default = 24'h8080
-#define P_VDIN1_VSC_INI_PHASE                      (volatile uint32_t *)0xff801164
-//Bit 31:16        reserved
-//Bit 15: 0        reg_vsc_ini_phase            // unsigned ,    RW, default = 0
-//
-#define P_VDIN1_LFIFO_CTRL                         (volatile uint32_t *)0xff801168
-//Bit 31:30        reg_lfifo_gclk_ctrl   // unsigned ,    RW, default = 0
-//Bit 29           reg_lfifo_soft_rst_en // unsigned ,    RW, default = 1
-//Bit 28:16        reg_lfifo_buf_size    // unsigned ,    RW, default = 2048
-//Bit 15: 0        reg_lfifo_urg_ctrl    // unsigned ,    RW, default = 0
-#define P_VDIN1_LFIFO_BUF_COUNT                    (volatile uint32_t *)0xff80116c
-//Bit 31:13        reserved
-//Bit 12: 0        reg_lfifo_buf_count   // unsigned ,    RO, default = 0
-#define P_VDIN1_LUMA_HIST_GCLK_CTRL                (volatile uint32_t *)0xff801180
-//Bit 31: 2        reserved
-//Bit  1: 0        reg_luma_hist_gclk_ctrl     // unsigned , RW, default = 0
-#define P_VDIN1_LUMA_HIST_CTRL                     (volatile uint32_t *)0xff801184
-//Bit 31:24        reg_luma_hist_pix_white_th  // unsigned , RW, default = 0    larger than this th is counted as white pixel
-//Bit 23:16        reg_luma_hist_pix_black_th  // unsigned , RW, default = 0    less than this th is counted as black pixel
-//Bit 15:12        reserved
-//Bit 11           reg_luma_hist_only_34bin    // unsigned , RW, default = 0    34 bin only mode, including white/black
-//Bit 10:9         reg_luma_hist_spl_sft       // unsigned , RW, default = 0
-//Bit 8            reserved
-//Bit 7:5          reg_luma_hist_dnlp_low      // unsigned , RW, default = 0    the real pixels in each bins got by VDIN_DNLP_LUMA_HISTXX should multiple with 2^(dnlp_low+3)
-//Bit  4: 2        reserved
-//Bit  1           reg_luma_hist_win_en        // unsigned , RW, default = 0    1'b0: hist used for full picture; 1'b1: hist used for pixels within hist window
-//Bit  0           reserved
-#define P_VDIN1_LUMA_HIST_H_START_END              (volatile uint32_t *)0xff801188
-//Bit 31:29        reserved
-//Bit 28:16        reg_luma_hist_hstart        // unsigned , RW, default = 0    horizontal start value to define hist window
-//Bit 15:13        reserved
-//Bit 12:0         reg_luma_hist_hend          // unsigned , RW, default = 0    horizontal end value to define hist window
-#define P_VDIN1_LUMA_HIST_V_START_END              (volatile uint32_t *)0xff80118c
-//Bit 31:29        reserved
-//Bit 28:16        reg_luma_hist_vstart        // unsigned , RW, default = 0    vertical start value to define hist window
-//Bit 15:13        reserved
-//Bit 12:0         reg_luma_hist_vend          // unsigned , RW, default = 0    vertical end value to define hist window
-#define P_VDIN1_LUMA_HIST_DNLP_IDX                 (volatile uint32_t *)0xff801190
-//Bit 31: 6        reserved
-//Bit  5: 0        reg_luma_hist_dnlp_index    // unsigned , RW, default = 0
-#define P_VDIN1_LUMA_HIST_DNLP_GRP                 (volatile uint32_t *)0xff801194
-//Bit 31:0         reg_luma_hist_dnlp_group    // unsigned , RO, default = 0
-#define P_VDIN1_LUMA_HIST_MAX_MIN                  (volatile uint32_t *)0xff801198
-//Bit 31:16        reserved
-//Bit 15: 8        reg_luma_hist_max           // unsigned , RO, default = 0        maximum value
-//Bit  7: 0        reg_luma_hist_min           // unsigned , RO, default = 8'hff    minimum value
-#define P_VDIN1_LUMA_HIST_SPL_VAL                  (volatile uint32_t *)0xff80119c
-//Bit 31:0         reg_luma_hist_spl_val       // unsigned , RO, default = 0    counts for the total luma value
-#define P_VDIN1_LUMA_HIST_SPL_CNT                  (volatile uint32_t *)0xff8011a0
-//Bit 31:24        reserved
-//Bit 23:0         reg_luma_hist_spl_cnt       // unsigned , RO, default = 0    counts for the total calculated pixels
-#define P_VDIN1_LUMA_HIST_CHROMA_SUM               (volatile uint32_t *)0xff8011a4
-//Bit 31:0         reg_luma_hist_chroma_sum    // unsigned , RO, default = 0    counts for the total chroma value
-#define P_VDIN1_BLKBAR_CTRL                        (volatile uint32_t *)0xff8011c0
-//Bit 31:30   reg_blkbar_gclk_ctrl              // unsigned , RW, default = 0
-//Bit 29:28   reg_blkbar_pat_gclk_ctrl          // unsigned , RW, default = 0
-//Bit 27:5    reserved
-//Bit 4:4     reg_blkbar_soft_rst               // unsigned , RW, default = 0
-//Bit 3:0     reg_blkbar_conv_num               // unsigned , RW, default = 9
-#define P_VDIN1_BLKBAR_H_V_WIDTH                   (volatile uint32_t *)0xff8011c4
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_hwidth                 // unsigned , RW, default = 512
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_vwidth                 // unsigned , RW, default = 360
-#define P_VDIN1_BLKBAR_ROW_TOP_BOT                 (volatile uint32_t *)0xff8011c8
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_row_top                // unsigned , RW, default = 1035
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_row_bot                // unsigned , RW, default = 383
-#define P_VDIN1_BLKBAR_TOP_BOT_H_START_END         (volatile uint32_t *)0xff8011cc
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_top_bot_hstart         // unsigned , RW, default = 384
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_top_bot_hend           // unsigned , RW, default = 1536
-#define P_VDIN1_BLKBAR_TOP_BOT_V_START_END         (volatile uint32_t *)0xff8011d0
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_top_vstart             // unsigned , RW, default = 0
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_bot_vend               // unsigned , RW, default = 1079
-#define P_VDIN1_BLKBAR_LEF_RIG_H_START_END         (volatile uint32_t *)0xff8011d4
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_left_hstart            // unsigned , RW, default = 512
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_right_hend             // unsigned , RW, default = 1408
-#define P_VDIN1_BLKBAR_LEF_RIG_V_START_END         (volatile uint32_t *)0xff8011d8
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_lef_rig_vstart         // unsigned , RW, default = 216
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_lef_rig_vend           // unsigned , RW, default = 864
-#define P_VDIN1_BLKBAR_BLK_WHT_LEVEL               (volatile uint32_t *)0xff8011dc
-//Bit 31:24   reg_blkbar_black_level            // unsigned , RW, default = 16
-//Bit 23:21   reserved
-//Bit 20:8    reg_blkbar_blk_col_th             // unsigned , RW, default = 576
-//Bit 7:0     reg_blkbar_white_level            // unsigned , RW, default = 16
-#define P_VDIN1_BLKBAR_RO_TOP_BOT_POS              (volatile uint32_t *)0xff8011e0
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_top_pos                // unsigned , RO, default = 0
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_bot_pos                // unsigned , RO, default = 0
-#define P_VDIN1_BLKBAR_RO_LEF_RIG_POS              (volatile uint32_t *)0xff8011e4
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_left_pos               // unsigned , RO, default = 0
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_right_pos              // unsigned , RO, default = 0
-#define P_VDIN1_BLKBAR_RO_DEBUG_TOP_BOT_CNT        (volatile uint32_t *)0xff8011e8
-//Bit 31:31   reg_blkbar_pat_bw_flag            // unsigned , RO, default = 0
-//Bit 30:29   reserved
-//Bit 28:16   reg_blkbar_debug_top_cnt          // unsigned , RO, default = 0
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_debug_bot_cnt          // unsigned , RO, default = 0
-#define P_VDIN1_BLKBAR_RO_DEBUG_LEF_RIG_CNT        (volatile uint32_t *)0xff8011ec
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_debug_lef_cnt          // unsigned , RO, default = 0
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_debug_rig_cnt          // unsigned , RO, default = 0
-#define P_VDIN1_BLKBAR_PAT_BLK_WHT_TH              (volatile uint32_t *)0xff8011f0
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_blk_wht_th             // unsigned , RW, default = 1680
-//Bit 15:8    reg_blkbar_black_th               // unsigned , RW, default = 17
-//Bit 7:0     reg_blkbar_white_th               // unsigned , RW, default = 236
-#define P_VDIN1_BLKBAR_PAT_H_START_END             (volatile uint32_t *)0xff8011f4
-//Bit 31:31   reg_blkbar_win_en                 // unsigned , RW, default = 0
-//Bit 30:29   reserved
-//Bit 28:16   reg_blkbar_h_bgn                  // unsigned , RW, default = 0
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_h_end                  // unsigned , RW, default = 100
-#define P_VDIN1_BLKBAR_PAT_V_START_END             (volatile uint32_t *)0xff8011f8
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_v_bgn                  // unsigned , RW, default = 0
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_v_end                  // unsigned , RW, default = 10
-#define P_VDIN1_MAT1_CTRL                          (volatile uint32_t *)0xff801200
-//Bit 31:30        reg_mat_gclk_ctrl      // unsigned ,    RW, default = 0
-//Bit 29:27        reserved
-//Bit 26:24        reg_mat_conv_rs        // unsigned ,    RW, default = 0
-//Bit 23: 9        reserved
-//Bit  8           reg_mat_hl_en          // unsigned ,    RW, default = 0
-//Bit  7: 2        reserved
-//Bit  1           reg_mat_probe_sel      // unsigned ,    RW, default = 1
-//Bit  0           reg_mat_probe_post     // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT1_HL_COLOR                      (volatile uint32_t *)0xff801204
-//Bit 31:24        reserved
-//Bit 23: 0        reg_mat_hl_color       // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT1_PROBE_POS                     (volatile uint32_t *)0xff801208
-//Bit 31:16        reg_mat_probe_posx     // unsigned ,    RW, default = 0
-//Bit 15: 0        reg_mat_probe_posy     // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT1_COEF00_01                     (volatile uint32_t *)0xff80120c
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef00         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef01         // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT1_COEF02_10                     (volatile uint32_t *)0xff801210
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef02         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef10         // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT1_COEF11_12                     (volatile uint32_t *)0xff801214
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef11         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef12         // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT1_COEF20_21                     (volatile uint32_t *)0xff801218
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef20         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef21         // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT1_COEF22                        (volatile uint32_t *)0xff80121c
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mat_coef22         // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT1_OFFSET0_1                     (volatile uint32_t *)0xff801220
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_offset0        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_offset1        // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT1_OFFSET2                       (volatile uint32_t *)0xff801224
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mat_offset2        // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT1_PRE_OFFSET0_1                 (volatile uint32_t *)0xff801228
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_pre_offset0    // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_pre_offset1    // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT1_PRE_OFFSET2                   (volatile uint32_t *)0xff80122c
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mat_pre_offset2    // unsigned ,    RW, default = 0
-#define P_VDIN1_MAT1_PROBE_COLOR                   (volatile uint32_t *)0xff801230
-//Bit 31:0         reg_mat_probe_color    // unsigned ,    RO, default = 0
-#define P_VDIN1_DW_GCLK_CTRL                       (volatile uint32_t *)0xff801240
-//Bit 31:30           reg_top_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit 29:10           reserved
-//Bit  9: 8           reg_dsc_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit  7: 6           reg_scb_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit  5: 4           reg_hsk_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit  3: 2           reg_vsk_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit  1: 0           reg_dith_gclk_ctrl      // unsigned ,    RW, default = 0
-#define P_VDIN1_DW_CTRL                            (volatile uint32_t *)0xff801244
-//Bit 31:30           reg_fix_disable         // unsigned ,    RW, default = 0
-//Bit 29: 5           reserved
-//Bit 4               reg_dsc_en              // unsigned ,    RW, default = 0
-//Bit 3               reg_scb_en              // unsigned ,    RW, default = 0
-//Bit 2               reg_hsk_en              // unsigned ,    RW, default = 0
-//Bit 1               reg_vsk_en              // unsigned ,    RW, default = 0
-//Bit 0               reg_dith_en             // unsigned ,    RW, default = 0
-#define P_VDIN1_DW_IN_SIZE                         (volatile uint32_t *)0xff801248
-//Bit 31:29           reserved
-//Bit 28:16           reg_in_hsize            // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12: 0           reg_in_vsize            // unsigned ,    RW, default = 0
-#define P_VDIN1_DW_OUT_SIZE                        (volatile uint32_t *)0xff80124c
-//Bit 31:29           reserved
-//Bit 28:16           reg_out_hsize           // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12: 0           reg_out_vsize           // unsigned ,    RW, default = 0
-#define P_VDIN1_DSC_CTRL                           (volatile uint32_t *)0xff801250
-//Bit 31:30     reg_dsc_gclk_ctrl             // unsigned ,    RW, default = 0
-//Bit 29: 9     reserved
-//Bit  8: 3     reg_dsc_dithout_switch        // unsigned ,    RW, default = 36
-//Bit  2        reg_dsc_detunnel_en           // unsigned ,    RW, default = 1
-//Bit  1        reg_dsc_detunnel_u_start      // unsigned ,    RW, default = 0
-//Bit  0        reg_dsc_comp_mode             // unsigned ,    RW, default = 1
-#define P_VDIN1_DSC_CFMT_CTRL                      (volatile uint32_t *)0xff801254
-//Bit 31: 9     reserved
-//Bit  8        reg_dsc_chfmt_rpt_pix         // unsigned ,    RW, default = 0    if true, horizontal formatter use repeating to generate pixel, otherwise use bilinear interpolation
-//Bit  7: 4     reg_dsc_chfmt_ini_phase       // unsigned ,    RW, default = 0    horizontal formatter initial phase
-//Bit  3        reg_dsc_chfmt_rpt_p0_en       // unsigned ,    RW, default = 0    horizontal formatter repeat pixel 0 enable
-//Bit  2: 1     reg_dsc_chfmt_yc_ratio        // unsigned ,    RW, default = 1    horizontal Y/C ratio, 00: 1:1, 01: 2:1, 10: 4:1
-//Bit  0        reg_dsc_chfmt_en              // unsigned ,    RW, default = 1    horizontal formatter enable
-#define P_VDIN1_DSC_CFMT_W                         (volatile uint32_t *)0xff801258
-//Bit 31:29     reserved
-//Bit 28:16     reg_dsc_chfmt_w               // unsigned ,    RW, default = 1920 horizontal formatter width
-//Bit 15:13     reserved
-//Bit 12: 0     reg_dsc_cvfmt_w               // unsigned ,    RW, default = 960  vertical formatter width
-#define P_VDIN1_DSC_HSIZE                          (volatile uint32_t *)0xff80125c
-//Bit 31:29     reserved
-//Bit 28:16     reg_dsc_detunnel_hsize        // unsigned ,    RW, default = 1920
-//Bit 15: 0     reserved
-#define P_VDIN1_DSC_DETUNNEL_SEL                   (volatile uint32_t *)0xff801260
-//Bit 31:18     reserved
-//Bit 17:0      reg_dsc_detunnel_sel          // unsigned ,    RW, default = 34658
-#define P_VDIN1_HSK_CTRL                           (volatile uint32_t *)0xff801264
-//Bit 31:30    reg_hsk_gclk_ctrl              // unsigned,    RW, default = 0
-//Bit 29: 7    reserved
-//Bit  6: 0    reg_hsk_mode                   // unsigned,    RW, default = 4
-#define P_VDIN1_HSK_COEF_0                         (volatile uint32_t *)0xff801268
-//Bit 31: 0    reg_hsk_coef00                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN1_HSK_COEF_1                         (volatile uint32_t *)0xff80126c
-//Bit 31: 0    reg_hsk_coef01                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN1_HSK_COEF_2                         (volatile uint32_t *)0xff801270
-//Bit 31: 0    reg_hsk_coef02                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN1_HSK_COEF_3                         (volatile uint32_t *)0xff801274
-//Bit 31: 0    reg_hsk_coef03                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN1_HSK_COEF_4                         (volatile uint32_t *)0xff801278
-//Bit 31: 0    reg_hsk_coef04                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN1_HSK_COEF_5                         (volatile uint32_t *)0xff80127c
-//Bit 31: 0    reg_hsk_coef05                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN1_HSK_COEF_6                         (volatile uint32_t *)0xff801280
-//Bit 31: 0    reg_hsk_coef06                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN1_HSK_COEF_7                         (volatile uint32_t *)0xff801284
-//Bit 31: 0    reg_hsk_coef07                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN1_HSK_COEF_8                         (volatile uint32_t *)0xff801288
-//Bit 31: 0    reg_hsk_coef08                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN1_HSK_COEF_9                         (volatile uint32_t *)0xff80128c
-//Bit 31: 0    reg_hsk_coef09                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN1_HSK_COEF_10                        (volatile uint32_t *)0xff801290
-//Bit 31: 0    reg_hsk_coef10                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN1_HSK_COEF_11                        (volatile uint32_t *)0xff801294
-//Bit 31: 0    reg_hsk_coef11                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN1_HSK_COEF_12                        (volatile uint32_t *)0xff801298
-//Bit 31: 0    reg_hsk_coef12                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN1_HSK_COEF_13                        (volatile uint32_t *)0xff80129c
-//Bit 31: 0    reg_hsk_coef13                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN1_HSK_COEF_14                        (volatile uint32_t *)0xff8012a0
-//Bit 31: 0    reg_hsk_coef14                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN1_HSK_COEF_15                        (volatile uint32_t *)0xff8012a4
-//Bit 31: 0    reg_hsk_coef15                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN1_VSK_CTRL                           (volatile uint32_t *)0xff8012a8
-//Bit 31:28           reg_vsk_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit 27: 4           reserved
-//Bit  3: 2           reg_vsk_mode            // unsigned ,    RW, default = 0
-//Bit  1              reg_vsk_lpf_mode        // unsigned ,    RW, default = 0
-//Bit  0              reg_vsk_fix_en          // unsigned ,    RW, default = 0
-#define P_VDIN1_VSK_PTN_DATA0                      (volatile uint32_t *)0xff8012ac
-//Bit 31:24           reserved
-//Bit 23: 0           reg_vsk_ptn_data0       // unsigned ,    RW, default = 24'h8080
-#define P_VDIN1_VSK_PTN_DATA1                      (volatile uint32_t *)0xff8012b0
-//Bit 31:24           reserved
-//Bit 23: 0           reg_vsk_ptn_data1       // unsigned ,    RW, default = 24'h8080
-#define P_VDIN1_VSK_PTN_DATA2                      (volatile uint32_t *)0xff8012b4
-//Bit 31:24           reserved
-//Bit 23: 0           reg_vsk_ptn_data2       // unsigned ,    RW, default = 24'h8080
-#define P_VDIN1_VSK_PTN_DATA3                      (volatile uint32_t *)0xff8012b8
-//Bit 31:24           reserved
-//Bit 23: 0           reg_vsk_ptn_data3       // unsigned ,    RW, default = 24'h8080
-#define P_VDIN1_SCB_CTRL                           (volatile uint32_t *)0xff8012bc
-//Bit 31:30     reg_scb_gclk_ctrl             // unsigned , RW, default = 0
-//Bit 29: 5     reserved
-//Bit  4        reg_scb_444c422_gofield_en    // unsigned , RW, default = 1
-//Bit  3: 2     reg_scb_444c422_mode          // unsigned , RW, default = 0     0:left 1:right 2,3:avg
-//Bit  1        reg_scb_444c422_bypass        // unsigned , RW, default = 0     1:bypass
-//Bit  0        reg_scb_444c422_frmen         // unsigned , RW, default = 0
-#define P_VDIN1_SCB_SIZE                           (volatile uint32_t *)0xff8012c0
-//Bit 31:29     reserved
-//Bit 28:16     reg_scb_444c422_hsize         // unsigned , RW, default = 1920  horizontal size
-//Bit 15:13     reserved
-//Bit 12: 0     reg_scb_444c422_vsize         // unsigned , RW, default = 960   vertical size
-#define P_VDIN1_SCB_TUNNEL                         (volatile uint32_t *)0xff8012c4
-//Bit 31:25     reserved
-//Bit 24:19     reg_tunnel_outswitch          // unsigned , RW, default = 36
-//Bit 18: 1     reg_tunnel_sel                // unsigned , RW, default = 18'h110ec
-//Bit  0        reg_tunnel_en                 // unsigned , RW, default = 1
-//0xb2-0xb9
-//
-// Reading file:  ./vdin1_aads_reg.h
-//
-// synopsys translate_off
-// synopsys translate_on
-#define P_VDIN1_AA_DS_CTRL                         (volatile uint32_t *)0xff8012c8
-//Bit 31:22        reserved
-//Bit 21           reg_aa_ds_buf_mode           // unsigned,   RW, default = 0  wbuf_mode
-//Bit 20           reg_aa_ds_ue_clr             // unsigned,   RW, default = 0  clr undone status
-//Bit 19:18        reserved
-//Bit 17:16        reg_gclk_ctrl                // unsigned,   RW, default = 0  gate clk ctrl
-//Bit 15:12        reg_aa_ds_dsx_ofst           // signed ,    RW, default = 0  horizontal pixel offset for the input pixel to downsample filter
-//Bit 11:8         reg_aa_ds_dsy_ofst           // signed ,    RW, default = 0  vertical pixel offset for the input pixel to downsample filter
-//Bit 7 :6         reg_aa_ds_h_step             // unsigned,   RW, default = 1  downscale mode of x direction for me input data; 0: no downscale; 1:1/2 downscale; 2:1/4 downscale
-//Bit 5 :4         reg_aa_ds_v_step             // unsigned,   RW, default = 1  downscale mode of y direction for me input data; 0: no downscale; 1:1/2 downscale; 2:1/4 downscale
-//Bit 3 :2         reserved
-//Bit 1            reg_aa_ds_hdsc_en            // unsigned,   RW, default = 1  downscale of x direction enable
-//Bit 0            reg_aa_ds_vdsc_en            // unsigned,   RW, default = 1  downscale of y direction enable
-#define P_VDIN1_AA_DS_COEF_0                       (volatile uint32_t *)0xff8012cc
-//Bit 31:16        reserved
-//Bit 15: 8        reg_aa_ds_dsx_coef_0         // signed ,    RW, default = 24  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
-//Bit  7: 0        reg_aa_ds_dsy_coef_0         // signed ,    RW, default = 24  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
-#define P_VDIN1_AA_DS_COEF_1                       (volatile uint32_t *)0xff8012d0
-//Bit 31:16        reserved
-//Bit 15: 8        reg_aa_ds_dsx_coef_1         // signed ,    RW, default = 20  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
-//Bit  7: 0        reg_aa_ds_dsy_coef_1         // signed ,    RW, default = 20  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
-#define P_VDIN1_AA_DS_COEF_2                       (volatile uint32_t *)0xff8012d4
-//Bit 31:16        reserved
-//Bit 15: 8        reg_aa_ds_dsx_coef_2         // signed ,    RW, default = 16  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
-//Bit  7: 0        reg_aa_ds_dsy_coef_2         // signed ,    RW, default = 16  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
-#define P_VDIN1_AA_DS_COEF_3                       (volatile uint32_t *)0xff8012d8
-//Bit 31:16        reserved
-//Bit 15: 8        reg_aa_ds_dsx_coef_3         // signed ,    RW, default = 16  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
-//Bit  7: 0        reg_aa_ds_dsy_coef_3         // signed ,    RW, default = 16  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
-#define P_VDIN1_AA_DS_BB_SCP_H                     (volatile uint32_t *)0xff8012dc
-//Bit 31:16        reg_aa_ds_bb_hscp0           // unsigned ,  RW, default = 0     ds lft posi, dft0
-//Bit 15: 0        reg_aa_ds_bb_hscp1           // unsigned ,  RW, default = 1919  ds rit posi, dft0
-#define P_VDIN1_AA_DS_BB_SCP_V                     (volatile uint32_t *)0xff8012e0
-//Bit 31:16        reg_aa_ds_bb_vscp0           // unsigned ,  RW, default = 0     ds top posi, dft xsize-1
-//Bit 15: 0        reg_aa_ds_bb_vscp1           // unsigned ,  RW, default = 2159  ds bot posi, dft ysize-1
-#define P_VDIN1_AA_DS_RO_DBG                       (volatile uint32_t *)0xff8012e4
-//Bit 31:1         reserved
-//Bit 0            ro_undone_err                // unsigned ,  RO, default = 0
-// synopsys translate_off
-// synopsys translate_on
-//
-// Closing file:  ./vdin1_aads_reg.h
-//
-//`define VDIN1_DITH1_CTRL                      8'hba  // RW
-////Bit 31:30     reg_dith_gclk_ctrl            // unsigned ,    RW, default = 2'h0
-////Bit 29:20     reserved
-////Bit 19:16     reg_dith22_cntl               // unsigned ,    RW, default = 4'h0
-////Bit 15:14     reserved
-////Bit 13:4      reg_dith44_cntl               // unsigned ,    RW, default = 10'h3b4
-////Bit 3         reserved
-////Bit 2         reg_dith_md                   // unsigned ,    RW, default = 1'h0
-////Bit 1         reg_round_en                  // unsigned ,    RW, default = 1'h0
-////Bit 0         reserved
-#define P_VDIN1_META_DSC_CTRL0                     (volatile uint32_t *)0xff801300
-//Bit 31           reg_meta_dolby_check_en          // unsigned ,    RW, default = 1
-//Bit 30           reg_meta_tunnel_swap_en          // unsigned ,    RW, default = 0
-//Bit 29:24        reg_meta_soft_rst                // unsigned ,    RW, default = 0
-//Bit 23:18        reserved
-//Bit 17           reg_meta_frame_rst               // unsigned ,    RW, default = 1
-//Bit 16           reg_meta_lsb                     // unsigned ,    RW, default = 1
-//Bit 15: 0        reg_meta_data_bytes              // unsigned ,    RW, default = 128
-#define P_VDIN1_META_DSC_CTRL1                     (volatile uint32_t *)0xff801304
-//Bit 31:16        reg_meta_data_start              // unsigned ,    RW, default = 0
-//Bit 15: 8        reserved
-//Bit  7: 0        reg_meta_crc_ctrl                // unsigned ,    RW, default = 3
-#define P_VDIN1_META_DSC_CTRL2                     (volatile uint32_t *)0xff801308
-//Bit 31           reserved
-//Bit 30           reg_meta_rd_mode                 // unsigned ,    RW, default = 0
-//Bit 29:20        reg_meta_wr_sum                  // unsigned ,    RW, default = 280
-//Bit 19:18        reserved
-//Bit 17: 0        reg_meta_tunnel_sel              // unsigned ,    RW, default = 18'h2c2d0
-#define P_VDIN1_META_DSC_CTRL3                     (volatile uint32_t *)0xff80130c
-//Bit 31:16        reg_meta_start_addr              // unsigned ,    RW, default = 0
-//Bit 15: 0        reg_meta_byte_select             // unsigned ,    RW, default = 0
-#define P_VDIN1_META_AXI_CTRL0                     (volatile uint32_t *)0xff801310
-//Bit 31: 0        reg_meta_axi_ctrl0               // unsigned ,    RW, default = 32'h97181000
-#define P_VDIN1_META_AXI_CTRL1                     (volatile uint32_t *)0xff801314
-//Bit 31: 0        reg_meta_axi_ctrl1               // unsigned ,    RW, default = 32'h8000000
-#define P_VDIN1_META_AXI_CTRL2                     (volatile uint32_t *)0xff801318
-//Bit 31: 0        reg_meta_axi_ctrl2               // unsigned ,    RW, default = 32'h10001000
-#define P_VDIN1_META_AXI_CTRL3                     (volatile uint32_t *)0xff80131c
-//Bit 31: 0        reg_meta_axi_ctrl3               // unsigned ,    RW, default = 32'h10
-#define P_VDIN1_META_DSC_STATUS0                   (volatile uint32_t *)0xff801320
-//Bit 31: 8        reg_meta_axi_status0             // unsigned ,    RO, default = 0
-//Bit  7: 0        reg_meta_byte                    // unsigned ,    RO, default = 0
-#define P_VDIN1_META_DSC_STATUS1                   (volatile uint32_t *)0xff801324
-//Bit 31:0         reg_meta_sram                    // unsigned ,    RO, default = 0
-#define P_VDIN1_META_DSC_STATUS2                   (volatile uint32_t *)0xff801328
-//Bit 31:28        reg_meta_axi_status1             // unsigned ,    RO, default = 0
-//Bit 27           reg_meta_valid                   // unsigned ,    RO, default = 0
-//Bit 26:21        reserved
-//Bit 20:19        reg_meta_crc_status              // unsigned ,    RO, default = 0
-//Bit 18:11        reg_meta_crc_count               // unsigned ,    RO, default = 0
-//Bit 10           reg_meta_crc_pass                // unsigned ,    RO, default = 0
-//Bit  9: 0        reg_meta_addr                    // unsigned ,    RO, default = 0
-#define P_VDIN1_META_DSC_STATUS3                   (volatile uint32_t *)0xff80132c
-//Bit 31: 0        reg_meta_axi_status2             // unsigned ,    RO, default = 0
-//
-// Closing file:  ./vdin1_core_top_p0_reg.h
-//
-//===========================================================================
-// -----------------------------------------------
-// REG_BASE:  VDIN1_CORE_TOP_P1_VCBUS_BASE = 0x05
-// -----------------------------------------------
-//===========================================================================
-//
-// Reading file:  ./vdin1_core_top_p1_reg.h
-//
-//0x20-0x6f
-//
-// Reading file:  ./vdin1_hdr2_reg.h
-//
-// synopsys translate_off
-// synopsys translate_on
-#define P_VDIN1_HDR2_CTRL                          (volatile uint32_t *)0xff801400
-//Bit 31:25        reserved
-//Bit 24           reg_ergb_sel_mode         // unsigned ,    RW, default = 0  hist input source select, 0: input rgb 1: output rgb
-//Bit 23:21        reserved
-//Bit 20:18        reg_din_swap              // unsigned ,    RW, default = 0  reg_din_swap, hw reg
-//Bit 17           reg_out_rgb               // unsigned ,    RW, default = 1  reg_out_fmt
-//Bit 16           reg_only_mat              // unsigned ,    RW, default = 0  reg_only_mat, hw reg
-//Bit 15           reg_mtrxo_en              // unsigned ,    RW, default = 1  mtrixo_en
-//Bit 14           reg_mtrxi_en              // unsigned ,    RW, default = 1  mtrixi_en
-//Bit 13           reg_hdr2_top_en           // unsigned ,    RW, default = 0  hdr2 top enable, hw reg
-//Bit 12           reg_c_gain_mode           // unsigned ,    RW, default = 1
-//Bit 11: 8        reserved
-//Bit  7: 6        reg_gmut_mode             // unsigned ,    RW, default = 1  gmut mode
-//Bit  5           reg_in_shift              // unsigned ,    RW, default = 0  0: use input U10 process,IE_BW=10; 1: use input u12 process
-//Bit  4           reg_in_fmt                // unsigned ,    RW, default = 1  20180719,input already RGB(2020),no need trans
-//Bit  3           reg_eo_enable             // unsigned ,    RW, default = 1
-//Bit  2           reg_oe_enable             // unsigned ,    RW, default = 1
-//Bit  1           reg_ogain_enable          // unsigned ,    RW, default = 1
-//Bit  0           reg_cgain_enable          // unsigned ,    RW, default = 0
-#define P_VDIN1_HDR2_CLK_GATE                      (volatile uint32_t *)0xff801404
-//Bit 31: 0        reg_gclk_ctrl             // unsigned ,    RW, default = 0
-#define P_VDIN1_HDR2_MATRIXI_COEF00_01             (volatile uint32_t *)0xff801408
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef00        // signed ,    RW, default = 1023  reg_mtrxi_coef_00
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef01        // signed ,    RW, default = 0  reg_mtrxi_coef_01
-#define P_VDIN1_HDR2_MATRIXI_COEF02_10             (volatile uint32_t *)0xff80140c
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef02        // signed ,    RW, default = 1510  reg_mtrxi_coef_02
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef10        // signed ,    RW, default = 1023  reg_mtrxi_coef_10
-#define P_VDIN1_HDR2_MATRIXI_COEF11_12             (volatile uint32_t *)0xff801410
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef11        // signed ,    RW, default = -168  reg_mtrxi_coef_11
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef12        // signed ,    RW, default = -585  reg_mtrxi_coef_12
-#define P_VDIN1_HDR2_MATRIXI_COEF20_21             (volatile uint32_t *)0xff801414
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef20        // signed ,    RW, default = 1023  reg_mtrxi_coef_20
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef21        // signed ,    RW, default = 1926  reg_mtrxi_coef_21
-#define P_VDIN1_HDR2_MATRIXI_COEF22                (volatile uint32_t *)0xff801418
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mtrxi_coef22        // signed ,    RW, default = 0  reg_mtrxi_coef_22
-#define P_VDIN1_HDR2_MATRIXI_COEF30_31             (volatile uint32_t *)0xff80141c
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef30        // signed ,    RW, default = 0  reg_mtrxi_coef_30
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef31        // signed ,    RW, default = 0  reg_mtrxi_coef_31
-#define P_VDIN1_HDR2_MATRIXI_COEF32_40             (volatile uint32_t *)0xff801420
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef32        // signed ,    RW, default = 0  reg_mtrxi_coef_32
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef40        // signed ,    RW, default = 0  reg_mtrxi_coef_40
-#define P_VDIN1_HDR2_MATRIXI_COEF41_42             (volatile uint32_t *)0xff801424
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef41        // signed ,    RW, default = 0  reg_mtrxi_coef_41
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef42        // signed ,    RW, default = 0  reg_mtrxi_coef_42
-#define P_VDIN1_HDR2_MATRIXI_OFFSET0_1             (volatile uint32_t *)0xff801428
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxi_offst_oup0     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_oup1     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_1
-#define P_VDIN1_HDR2_MATRIXI_OFFSET2               (volatile uint32_t *)0xff80142c
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_oup2     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_2
-#define P_VDIN1_HDR2_MATRIXI_PRE_OFFSET0_1         (volatile uint32_t *)0xff801430
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxi_offst_inp0     // signed ,    RW, default = 0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_inp1     // signed ,    RW, default = -512
-#define P_VDIN1_HDR2_MATRIXI_PRE_OFFSET2           (volatile uint32_t *)0xff801434
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_inp2     // signed ,    RW, default = -512
-#define P_VDIN1_HDR2_MATRIXO_COEF00_01             (volatile uint32_t *)0xff801438
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef00        // signed ,    RW, default = 218
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef01        // signed ,    RW, default = 732
-#define P_VDIN1_HDR2_MATRIXO_COEF02_10             (volatile uint32_t *)0xff80143c
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef02        // signed ,    RW, default = 74
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef10        // signed ,    RW, default = -117
-#define P_VDIN1_HDR2_MATRIXO_COEF11_12             (volatile uint32_t *)0xff801440
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef11        // signed ,    RW, default = -395
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef12        // signed ,    RW, default = 512
-#define P_VDIN1_HDR2_MATRIXO_COEF20_21             (volatile uint32_t *)0xff801444
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef20        // signed ,    RW, default = 512
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef21        // signed ,    RW, default = -465
-#define P_VDIN1_HDR2_MATRIXO_COEF22                (volatile uint32_t *)0xff801448
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mtrxo_coef22        // signed ,    RW, default = -47
-#define P_VDIN1_HDR2_MATRIXO_COEF30_31             (volatile uint32_t *)0xff80144c
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef30        // signed ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef31        // signed ,    RW, default = 0
-#define P_VDIN1_HDR2_MATRIXO_COEF32_40             (volatile uint32_t *)0xff801450
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef32        // signed ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef40        // signed ,    RW, default = 0
-#define P_VDIN1_HDR2_MATRIXO_COEF41_42             (volatile uint32_t *)0xff801454
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef41        // signed ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef42        // signed ,    RW, default = 0
-#define P_VDIN1_HDR2_MATRIXO_OFFSET0_1             (volatile uint32_t *)0xff801458
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxo_offst_oup0     // signed ,    RW, default = 0  reg_mtrxo_offst_oup_0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_oup1     // signed ,    RW, default = 512  reg_mtrxo_offst_oup_1
-#define P_VDIN1_HDR2_MATRIXO_OFFSET2               (volatile uint32_t *)0xff80145c
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_oup2     // signed ,    RW, default = 512  reg_mtrxo_offst_oup_2
-#define P_VDIN1_HDR2_MATRIXO_PRE_OFFSET0_1         (volatile uint32_t *)0xff801460
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxo_offst_inp0     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_inp1     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_1
-#define P_VDIN1_HDR2_MATRIXO_PRE_OFFSET2           (volatile uint32_t *)0xff801464
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_inp2     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_2
-#define P_VDIN1_HDR2_MATRIXI_CLIP                  (volatile uint32_t *)0xff801468
-//Bit 31:20        reserved
-//Bit 19: 8        reg_mtrxi_comp_thrd       // unsigned ,    RW, default = 0
-//Bit  7: 5        reg_mtrxi_rs              // signed ,    RW, default = 0  of the coef: -2: norm to 256; -1: norm to 512; 0: normalized to 1024 as 1; 1: norm to 2048; 2: norm to 4096;
-//Bit  4: 3        reg_mtrxi_clmod           // unsigned ,    RW, default = 0  luma mode of BT2020: 0: non-constant luma or none BT2020;  1: BT2020 CL Y'R'B'=>Y'Cb'Cr' (B'/R'-Y') sign; 2: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr' sign; 3: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr'- 2^(BL-1) sign;
-//Bit  2: 0        reserved
-#define P_VDIN1_HDR2_MATRIXO_CLIP                  (volatile uint32_t *)0xff80146c
-//Bit 31:20        reserved
-//Bit 19: 8        reg_mtrxo_comp_thrd       // unsigned ,    RW, default = 0
-//Bit  7: 5        reg_mtrxo_rs              // signed ,    RW, default = 0  of the coef: -2: norm to 256; -1: norm to 512; 0: normalized to 1024 as 1; 1: norm to 2048; 2: norm to 4096;
-//Bit  4: 3        reg_mtrxo_clmod           // unsigned ,    RW, default = 0  luma mode of BT2020: 0: non-constant luma or none BT2020;  1: BT2020 CL Y'R'B'=>Y'Cb'Cr' (B'/R'-Y') sign; 2: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr' sign; 3: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr'- 2^(BL-1) sign;
-//Bit  2: 0        reserved
-#define P_VDIN1_HDR2_CGAIN_OFFT                    (volatile uint32_t *)0xff801470
-//Bit 31:27        reserved
-//Bit 26:16        reg_cgain_oft2            // unsigned ,    RW, default = 512  hw reg
-//Bit 15:11        reserved
-//Bit 10: 0        reg_cgain_oft1            // unsigned ,    RW, default = 512  hw reg
-#define P_VDIN1_HDR2_HIST_RD                       (volatile uint32_t *)0xff801474
-//Bit 31:24        reserved
-//Bit 23: 0        reg_hist_status           // unsigned ,    RW, default = 0
-#define P_VDIN1_HDR2_EOTF_LUT_ADDR_PORT            (volatile uint32_t *)0xff801478
-#define P_VDIN1_HDR2_EOTF_LUT_DATA_PORT            (volatile uint32_t *)0xff80147c
-#define P_VDIN1_HDR2_OETF_LUT_ADDR_PORT            (volatile uint32_t *)0xff801480
-#define P_VDIN1_HDR2_OETF_LUT_DATA_PORT            (volatile uint32_t *)0xff801484
-#define P_VDIN1_HDR2_CGAIN_LUT_ADDR_PORT           (volatile uint32_t *)0xff801488
-#define P_VDIN1_HDR2_CGAIN_LUT_DATA_PORT           (volatile uint32_t *)0xff80148c
-#define P_VDIN1_HDR2_CGAIN_COEF0                   (volatile uint32_t *)0xff801490
-//Bit 31:28        reserved
-//Bit 27:16        reg_coef1                 // unsigned ,    RW, default = 2376  reg_c_gain_lim_coef1
-//Bit 15:12        reserved
-//Bit 11: 0        reg_coef0                 // unsigned ,    RW, default = 920  reg_c_gain_lim_coef0
-#define P_VDIN1_HDR2_CGAIN_COEF1                   (volatile uint32_t *)0xff801494
-//Bit 31           reg_sel_opt               // unsigned ,    RW, default = 1
-//Bit 30:28        reserved
-//Bit 27:16        reg_maxrgb                // unsigned ,    RW, default = 1023  max rgb in nolinear domain
-//Bit 15:12        reserved
-//Bit 11: 0        reg_c_gain_lim_coef_2     // unsigned ,    RW, default = 208  reg_c_gain_lim_coef2
-#define P_VDIN1_HDR2_OGAIN_LUT_ADDR_PORT           (volatile uint32_t *)0xff801498
-#define P_VDIN1_HDR2_OGAIN_LUT_DATA_PORT           (volatile uint32_t *)0xff80149c
-#define P_VDIN1_HDR2_ADPS_CTRL                     (volatile uint32_t *)0xff8014a0
-//Bit 31:24        reserved
-//Bit 23:20        reg_adpscl1_sft           // unsigned ,    RW, default = 5  adpscl shift
-//Bit 19:18        reserved
-//Bit 17           reg_ogain_blend_mode      // unsigned ,    RW, default = 0  adpscl and adpscl1 result blending or not
-//Bit 16           reg_adpscl_sel_opt        // unsigned ,    RW, default = 1  hw reg
-//Bit 15:14        reserved
-//Bit 13: 8        reg_adpscl_max            // unsigned ,    RW, default = 24
-//Bit  7           reg_adpscl_clip_en        // unsigned ,    RW, default = 0  clip enable
-//Bit  6           reg_adpscl_bypass2        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
-//Bit  5           reg_adpscl_bypass1        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
-//Bit  4           reg_adpscl_bypass0        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
-//Bit  3: 2        reg_adpscl1_mode          // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
-//Bit  1: 0        reg_adpscl_mode           // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
-#define P_VDIN1_HDR2_ADPS_ALPHA0                   (volatile uint32_t *)0xff8014a4
-//Bit 31:30        reserved
-//Bit 29:16        reg_adpscl_alpha1        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
-//Bit 15:14        reserved
-//Bit 13: 0        reg_adpscl_alpha0        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
-#define P_VDIN1_HDR2_ADPS_ALPHA1                   (volatile uint32_t *)0xff8014a8
-//Bit 31:28        reg_adpscl_shift0         // unsigned ,    RW, default = 12
-//Bit 27:25        reserved
-//Bit 24:20        reg_adpscl_shift1         // unsigned ,    RW, default = 14
-//Bit 19:16        reg_adpscl_shift2         // unsigned ,    RW, default = 12  hw no use
-//Bit 15:14        reserved
-//Bit 13: 0        reg_adpscl_alpha2        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
-#define P_VDIN1_HDR2_ADPS_BETA0                    (volatile uint32_t *)0xff8014ac
-//Bit 31:21        reserved
-//Bit 20: 0        reg_adpscl_beta0         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
-#define P_VDIN1_HDR2_ADPS_BETA1                    (volatile uint32_t *)0xff8014b0
-//Bit 31:21        reserved
-//Bit 20: 0        reg_adpscl_beta1         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
-#define P_VDIN1_HDR2_ADPS_BETA2                    (volatile uint32_t *)0xff8014b4
-//Bit 31:21        reserved
-//Bit 20: 0        reg_adpscl_beta2         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
-#define P_VDIN1_HDR2_ADPS_COEF0                    (volatile uint32_t *)0xff8014b8
-//Bit 31:28        reserved
-//Bit 27:16        reg_adpscl_ys_coef1      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
-//Bit 15:12        reserved
-//Bit 11: 0        reg_adpscl_ys_coef0      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
-#define P_VDIN1_HDR2_ADPS_COEF1                    (volatile uint32_t *)0xff8014bc
-//Bit 31:12        reserved
-//Bit 11: 0        reg_adpscl_ys_coef2      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
-#define P_VDIN1_HDR2_GMUT_CTRL                     (volatile uint32_t *)0xff8014c0
-//Bit 31: 5        reserved
-//Bit  4           reg_new_mode              // unsigned ,    RW, default = 0
-//Bit  3: 0        reg_gmut_shift            // unsigned ,    RW, default = 8  mult shift  means, if shift = 14, coef = 0x4000; gain = 1
-#define P_VDIN1_HDR2_GMUT_COEF0                    (volatile uint32_t *)0xff8014c4
-//Bit 31:16        reg_gmut_coef01         // signed ,    RW, default = -150
-//Bit 15: 0        reg_gmut_coef00         // signed ,    RW, default = 425
-#define P_VDIN1_HDR2_GMUT_COEF1                    (volatile uint32_t *)0xff8014c8
-//Bit 31:16        reg_gmut_coef10         // signed ,    RW, default = -31
-//Bit 15: 0        reg_gmut_coef02         // signed ,    RW, default = -18
-#define P_VDIN1_HDR2_GMUT_COEF2                    (volatile uint32_t *)0xff8014cc
-//Bit 31:16        reg_gmut_coef12         // signed ,    RW, default = -2
-//Bit 15: 0        reg_gmut_coef11         // signed ,    RW, default = 290
-#define P_VDIN1_HDR2_GMUT_COEF3                    (volatile uint32_t *)0xff8014d0
-//Bit 31:16        reg_gmut_coef21         // signed ,    RW, default = -25
-//Bit 15: 0        reg_gmut_coef20         // signed ,    RW, default = -5
-#define P_VDIN1_HDR2_GMUT_COEF4                    (volatile uint32_t *)0xff8014d4
-//Bit 31:16        reserved
-//Bit 15: 0        reg_gmut_coef_2_2         // signed ,    RW, default = 286
-#define P_VDIN1_HDR2_PIPE_CTRL1                    (volatile uint32_t *)0xff8014d8
-//Bit 31:24        reg_vblank_num_oetf       // unsigned ,    RW, default = 4
-//Bit 23:16        reg_hblank_num_oetf       // unsigned ,    RW, default = 4
-//Bit 15: 8        reg_vblank_num_eotf       // unsigned ,    RW, default = 10
-//Bit  7: 0        reg_hblank_num_eotf       // unsigned ,    RW, default = 10
-#define P_VDIN1_HDR2_PIPE_CTRL2                    (volatile uint32_t *)0xff8014dc
-//Bit 31:24        reg_vblank_num_cgain      // unsigned ,    RW, default = 10
-//Bit 23:16        reg_hblank_num_cgain      // unsigned ,    RW, default = 10
-//Bit 15: 8        reg_vblank_num_gmut       // unsigned ,    RW, default = 17
-//Bit  7: 0        reg_hblank_num_gmut       // unsigned ,    RW, default = 17
-#define P_VDIN1_HDR2_PIPE_CTRL3                    (volatile uint32_t *)0xff8014e0
-//Bit 31:24        reg_vblank_num_adps       // unsigned ,    RW, default = 22
-//Bit 23:16        reg_hblank_num_adps       // unsigned ,    RW, default = 22
-//Bit 15: 8        reg_vblank_num_uv         // unsigned ,    RW, default = 4
-//Bit  7: 0        reg_hblank_num_uv         // unsigned ,    RW, default = 4
-#define P_VDIN1_HDR2_PROC_WIN1                     (volatile uint32_t *)0xff8014e4
-//Bit 31           reg_proc_win_gmut_en      // unsigned ,    RW, default = 0  hw reg
-//Bit 30           reg_proc_win_adps_en      // unsigned ,    RW, default = 0  hw reg
-//Bit 29           reg_proc_win_cgain_en     // unsigned ,    RW, default = 0  hw reg
-//Bit 28:16        reg_proc_x_ed             // unsigned ,    RW, default = 99
-//Bit 15:13        reserved
-//Bit 12: 0        reg_proc_x_st             // unsigned ,    RW, default = 0
-#define P_VDIN1_HDR2_PROC_WIN2                     (volatile uint32_t *)0xff8014e8
-//Bit 31:30        reserved
-//Bit 29           reg_proc_win_aicr_en      // unsigned ,    RW, default = 1  hw reg
-//Bit 28:16        reg_proc_y_ed             // unsigned ,    RW, default = 99
-//Bit 15:13        reserved
-//Bit 12: 0        reg_proc_y_st             // unsigned ,    RW, default = 0
-#define P_VDIN1_HDR2_MATRIXI_EN_CTRL               (volatile uint32_t *)0xff8014ec
-//Bit 31: 8        reserved
-//Bit  7: 0        reg_matrixi_en_ctrl       // unsigned ,    RW, default = 0
-#define P_VDIN1_HDR2_MATRIXO_EN_CTRL               (volatile uint32_t *)0xff8014f0
-//Bit 31: 8        reserved
-//Bit  7: 0        reg_matrixo_en_ctrl       // unsigned ,    RW, default = 0
-#define P_VDIN1_HDR2_HIST_CTRL                     (volatile uint32_t *)0xff8014f4
-//Bit 31:25        reserved
-//Bit 24:17        reg_vcbus_rd_idx          // unsigned ,    RW, default = 0  hw reg
-//Bit 16           reg_hist_enable           // unsigned ,    RW, default = 0  hw reg
-//Bit 15: 8        reg_gclk_ctrl0            // unsigned ,    RW, default = 20  hw reg
-//Bit  7: 6        reserved
-//Bit  5           reg_piecewise_mode        // unsigned ,    RW, default = 0  hist statistic mode select; 1 for piecewise,0 for equal step
-//Bit  4           reg_hist_win_mode         // unsigned ,    RW, default = 1  1 for doing hist statistic processing inside window; 0 for outside window
-//Bit  3           reg_maxRGB_rshift         // unsigned ,    RW, default = 0  o domain data (mainly sdr) shift
-//Bit  2: 0        reg_maxRGB_sel            // unsigned ,    RW, default = 0  hist statistic data select 0: non-linear MAX(R',G',B') before EOTF 2: non-linear Y' before EOTF 3:non-linear sat before EOTF; 4:   linear MAX(R,G,B) after EOTF, default 5~7:  linear Y after EOTF
-#define P_VDIN1_HDR2_HIST_H_START_END              (volatile uint32_t *)0xff8014f8
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_proc_x_st        // unsigned ,    RW, default = 0  hist proc start x
-//Bit 15:13        reserved
-//Bit 12: 0        reg_hist_proc_x_ed        // unsigned ,    RW, default = 99  hist proc end x
-#define P_VDIN1_HDR2_HIST_V_START_END              (volatile uint32_t *)0xff8014fc
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_proc_y_st        // unsigned ,    RW, default = 0  hist proc start y
-//Bit 15:13        reserved
-//Bit 12: 0        reg_hist_proc_y_ed        // unsigned ,    RW, default = 99  hist proc end y
-#define P_VDIN1_HDR2_OGAIN_LUT1_ADDR_PORT          (volatile uint32_t *)0xff801500
-#define P_VDIN1_HDR2_OGAIN_LUT1_DATA_PORT          (volatile uint32_t *)0xff801504
-#define P_VDIN1_HDR2_CGAIN_VIVID                   (volatile uint32_t *)0xff801508
-//Bit 31:30        reserved
-//Bit 29:26        reg_omax_sync_gain_sft    // unsigned ,    RW, default = 0
-//Bit 25:16        reg_omax_sync_gain        // unsigned ,    RW, default = 1
-//Bit 15: 4        reserved
-//Bit 3:2          reg_cgain_pos             // unsigned ,    RW, default = 0
-//Bit 1            reg_ogain_inser           // unsigned ,    RW, default = 0
-//Bit 0            reserved
-#define P_VDIN1_HDR2_GMUT_COMP0                    (volatile uint32_t *)0xff80150c
-//Bit 31           reg_hdr2_gm_comp_en       // unsigned ,    RW, default = 1
-//Bit 30:28        reserved
-//Bit 27: 8        reg_hdr_comp_ofst_r       // unsigned ,    RW, default = 85900
-//Bit  7: 0        reserved
-#define P_VDIN1_HDR2_GMUT_COMP1                    (volatile uint32_t *)0xff801510
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_ofst_g       // unsigned ,    RW, default = 85900
-//Bit  7: 0        reserved
-#define P_VDIN1_HDR2_GMUT_COMP2                    (volatile uint32_t *)0xff801514
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_ofst_b       // unsigned ,    RW, default = 85900
-//Bit  7: 0        reserved
-#define P_VDIN1_HDR2_GMUT_COMP3                    (volatile uint32_t *)0xff801518
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_min_r        // unsigned ,    RW, default = 510025
-//Bit  7: 0        reserved
-#define P_VDIN1_HDR2_GMUT_COMP4                    (volatile uint32_t *)0xff80151c
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_min_g        // unsigned ,    RW, default = 472965
-//Bit  7: 0        reserved
-#define P_VDIN1_HDR2_GMUT_COMP5                    (volatile uint32_t *)0xff801520
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_min_b        // unsigned ,    RW, default = 467019
-//Bit  7: 0        reserved
-#define P_VDIN1_HDR2_GMUT_COMP6                    (volatile uint32_t *)0xff801524
-//Bit 31:30        reserved
-//Bit 29: 8        reg_hdr_comp_rat_r        // unsigned ,    RW, default = 152108
-//Bit  7: 0        reserved
-#define P_VDIN1_HDR2_GMUT_COMP7                    (volatile uint32_t *)0xff801528
-//Bit 31:30        reserved
-//Bit 29: 8        reg_hdr_comp_rat_g        // unsigned ,    RW, default = 472965
-//Bit  7: 0        reserved
-#define P_VDIN1_HDR2_GMUT_COMP8                    (volatile uint32_t *)0xff80152c
-//Bit 31:30        reserved
-//Bit 29: 8        reg_hdr_comp_rat_b        // unsigned ,    RW, default = 467019
-//Bit  7: 0        reserved
-#define P_VDIN1_HDR2_HIST_SLC_X_ST_ED_0            (volatile uint32_t *)0xff801530
-//Bit 31:29        reg_hist_slc_num          // unsigned ,    RW, default = 1
-//Bit 28:16        reg_hist_slc0_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc0_x_ed        // unsigned ,    RW, default = 239
-#define P_VDIN1_HDR2_HIST_SLC_X_ST_ED_1            (volatile uint32_t *)0xff801534
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_slc1_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc1_x_ed        // unsigned ,    RW, default = 239
-#define P_VDIN1_HDR2_HIST_SLC_X_ST_ED_2            (volatile uint32_t *)0xff801538
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_slc2_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc2_x_ed        // unsigned ,    RW, default = 239
-#define P_VDIN1_HDR2_HIST_SLC_X_ST_ED_3            (volatile uint32_t *)0xff80153c
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_slc3_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc3_x_ed        // unsigned ,    RW, default = 239
-#define P_VDIN1_HDR2_1_CTRL                        (volatile uint32_t *)0xff8015c0
-//Bit 31:25        reserved
-//Bit 24           reg_ergb_sel_mode         // unsigned ,    RW, default = 0  hist input source select, 0: input rgb 1: output rgb
-//Bit 23:21        reserved
-//Bit 20:18        reg_din_swap              // unsigned ,    RW, default = 0  reg_din_swap, hw reg
-//Bit 17           reg_out_rgb               // unsigned ,    RW, default = 1  reg_out_fmt
-//Bit 16           reg_only_mat              // unsigned ,    RW, default = 0  reg_only_mat, hw reg
-//Bit 15           reg_mtrxo_en              // unsigned ,    RW, default = 1  mtrixo_en
-//Bit 14           reg_mtrxi_en              // unsigned ,    RW, default = 1  mtrixi_en
-//Bit 13           reg_hdr2_top_en           // unsigned ,    RW, default = 0  hdr2 top enable, hw reg
-//Bit 12           reg_c_gain_mode           // unsigned ,    RW, default = 1
-//Bit 11: 8        reserved
-//Bit  7: 6        reg_gmut_mode             // unsigned ,    RW, default = 1  gmut mode
-//Bit  5           reg_in_shift              // unsigned ,    RW, default = 0  0: use input U10 process,IE_BW=10; 1: use input u12 process
-//Bit  4           reg_in_fmt                // unsigned ,    RW, default = 1  20180719,input already RGB(2020),no need trans
-//Bit  3           reg_eo_enable             // unsigned ,    RW, default = 1
-//Bit  2           reg_oe_enable             // unsigned ,    RW, default = 1
-//Bit  1           reg_ogain_enable          // unsigned ,    RW, default = 1
-//Bit  0           reg_cgain_enable          // unsigned ,    RW, default = 0
-#define P_VDIN1_HDR2_1_CLK_GATE                    (volatile uint32_t *)0xff8015c4
-//Bit 31: 0        reg_gclk_ctrl             // unsigned ,    RW, default = 0
-#define P_VDIN1_HDR2_1_MATRIXI_COEF00_01           (volatile uint32_t *)0xff8015c8
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef00        // signed ,    RW, default = 1023  reg_mtrxi_coef_00
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef01        // signed ,    RW, default = 0  reg_mtrxi_coef_01
-#define P_VDIN1_HDR2_1_MATRIXI_COEF02_10           (volatile uint32_t *)0xff8015cc
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef02        // signed ,    RW, default = 1510  reg_mtrxi_coef_02
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef10        // signed ,    RW, default = 1023  reg_mtrxi_coef_10
-#define P_VDIN1_HDR2_1_MATRIXI_COEF11_12           (volatile uint32_t *)0xff8015d0
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef11        // signed ,    RW, default = -168  reg_mtrxi_coef_11
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef12        // signed ,    RW, default = -585  reg_mtrxi_coef_12
-#define P_VDIN1_HDR2_1_MATRIXI_COEF20_21           (volatile uint32_t *)0xff8015d4
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef20        // signed ,    RW, default = 1023  reg_mtrxi_coef_20
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef21        // signed ,    RW, default = 1926  reg_mtrxi_coef_21
-#define P_VDIN1_HDR2_1_MATRIXI_COEF22              (volatile uint32_t *)0xff8015d8
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mtrxi_coef22        // signed ,    RW, default = 0  reg_mtrxi_coef_22
-#define P_VDIN1_HDR2_1_MATRIXI_COEF30_31           (volatile uint32_t *)0xff8015dc
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef30        // signed ,    RW, default = 0  reg_mtrxi_coef_30
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef31        // signed ,    RW, default = 0  reg_mtrxi_coef_31
-#define P_VDIN1_HDR2_1_MATRIXI_COEF32_40           (volatile uint32_t *)0xff8015e0
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef32        // signed ,    RW, default = 0  reg_mtrxi_coef_32
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef40        // signed ,    RW, default = 0  reg_mtrxi_coef_40
-#define P_VDIN1_HDR2_1_MATRIXI_COEF41_42           (volatile uint32_t *)0xff8015e4
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef41        // signed ,    RW, default = 0  reg_mtrxi_coef_41
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef42        // signed ,    RW, default = 0  reg_mtrxi_coef_42
-#define P_VDIN1_HDR2_1_MATRIXI_OFFSET0_1           (volatile uint32_t *)0xff8015e8
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxi_offst_oup0     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_oup1     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_1
-#define P_VDIN1_HDR2_1_MATRIXI_OFFSET2             (volatile uint32_t *)0xff8015ec
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_oup2     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_2
-#define P_VDIN1_HDR2_1_MATRIXI_PRE_OFFSET0_1       (volatile uint32_t *)0xff8015f0
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxi_offst_inp0     // signed ,    RW, default = 0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_inp1     // signed ,    RW, default = -512
-#define P_VDIN1_HDR2_1_MATRIXI_PRE_OFFSET2         (volatile uint32_t *)0xff8015f4
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_inp2     // signed ,    RW, default = -512
-#define P_VDIN1_HDR2_1_MATRIXO_COEF00_01           (volatile uint32_t *)0xff8015f8
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef00        // signed ,    RW, default = 218
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef01        // signed ,    RW, default = 732
-#define P_VDIN1_HDR2_1_MATRIXO_COEF02_10           (volatile uint32_t *)0xff8015fc
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef02        // signed ,    RW, default = 74
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef10        // signed ,    RW, default = -117
-#define P_VDIN1_HDR2_1_MATRIXO_COEF11_12           (volatile uint32_t *)0xff801600
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef11        // signed ,    RW, default = -395
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef12        // signed ,    RW, default = 512
-#define P_VDIN1_HDR2_1_MATRIXO_COEF20_21           (volatile uint32_t *)0xff801604
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef20        // signed ,    RW, default = 512
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef21        // signed ,    RW, default = -465
-#define P_VDIN1_HDR2_1_MATRIXO_COEF22              (volatile uint32_t *)0xff801608
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mtrxo_coef22        // signed ,    RW, default = -47
-#define P_VDIN1_HDR2_1_MATRIXO_COEF30_31           (volatile uint32_t *)0xff80160c
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef30        // signed ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef31        // signed ,    RW, default = 0
-#define P_VDIN1_HDR2_1_MATRIXO_COEF32_40           (volatile uint32_t *)0xff801610
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef32        // signed ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef40        // signed ,    RW, default = 0
-#define P_VDIN1_HDR2_1_MATRIXO_COEF41_42           (volatile uint32_t *)0xff801614
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef41        // signed ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef42        // signed ,    RW, default = 0
-#define P_VDIN1_HDR2_1_MATRIXO_OFFSET0_1           (volatile uint32_t *)0xff801618
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxo_offst_oup0     // signed ,    RW, default = 0  reg_mtrxo_offst_oup_0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_oup1     // signed ,    RW, default = 512  reg_mtrxo_offst_oup_1
-#define P_VDIN1_HDR2_1_MATRIXO_OFFSET2             (volatile uint32_t *)0xff80161c
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_oup2     // signed ,    RW, default = 512  reg_mtrxo_offst_oup_2
-#define P_VDIN1_HDR2_1_MATRIXO_PRE_OFFSET0_1       (volatile uint32_t *)0xff801620
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxo_offst_inp0     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_inp1     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_1
-#define P_VDIN1_HDR2_1_MATRIXO_PRE_OFFSET2         (volatile uint32_t *)0xff801624
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_inp2     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_2
-#define P_VDIN1_HDR2_1_MATRIXI_CLIP                (volatile uint32_t *)0xff801628
-//Bit 31:20        reserved
-//Bit 19: 8        reg_mtrxi_comp_thrd       // unsigned ,    RW, default = 0
-//Bit  7: 5        reg_mtrxi_rs              // signed ,    RW, default = 0  of the coef: -2: norm to 256; -1: norm to 512; 0: normalized to 1024 as 1; 1: norm to 2048; 2: norm to 4096;
-//Bit  4: 3        reg_mtrxi_clmod           // unsigned ,    RW, default = 0  luma mode of BT2020: 0: non-constant luma or none BT2020;  1: BT2020 CL Y'R'B'=>Y'Cb'Cr' (B'/R'-Y') sign; 2: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr' sign; 3: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr'- 2^(BL-1) sign;
-//Bit  2: 0        reserved
-#define P_VDIN1_HDR2_1_MATRIXO_CLIP                (volatile uint32_t *)0xff80162c
-//Bit 31:20        reserved
-//Bit 19: 8        reg_mtrxo_comp_thrd       // unsigned ,    RW, default = 0
-//Bit  7: 5        reg_mtrxo_rs              // signed ,    RW, default = 0  of the coef: -2: norm to 256; -1: norm to 512; 0: normalized to 1024 as 1; 1: norm to 2048; 2: norm to 4096;
-//Bit  4: 3        reg_mtrxo_clmod           // unsigned ,    RW, default = 0  luma mode of BT2020: 0: non-constant luma or none BT2020;  1: BT2020 CL Y'R'B'=>Y'Cb'Cr' (B'/R'-Y') sign; 2: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr' sign; 3: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr'- 2^(BL-1) sign;
-//Bit  2: 0        reserved
-#define P_VDIN1_HDR2_1_CGAIN_OFFT                  (volatile uint32_t *)0xff801630
-//Bit 31:27        reserved
-//Bit 26:16        reg_cgain_oft2            // unsigned ,    RW, default = 512  hw reg
-//Bit 15:11        reserved
-//Bit 10: 0        reg_cgain_oft1            // unsigned ,    RW, default = 512  hw reg
-#define P_VDIN1_HDR2_1_HIST_RD                     (volatile uint32_t *)0xff801634
-//Bit 31:24        reserved
-//Bit 23: 0        reg_hist_status           // unsigned ,    RW, default = 0
-#define P_VDIN1_HDR2_1_EOTF_LUT_ADDR_PORT          (volatile uint32_t *)0xff801638
-#define P_VDIN1_HDR2_1_EOTF_LUT_DATA_PORT          (volatile uint32_t *)0xff80163c
-#define P_VDIN1_HDR2_1_OETF_LUT_ADDR_PORT          (volatile uint32_t *)0xff801640
-#define P_VDIN1_HDR2_1_OETF_LUT_DATA_PORT          (volatile uint32_t *)0xff801644
-#define P_VDIN1_HDR2_1_CGAIN_LUT_ADDR_PORT         (volatile uint32_t *)0xff801648
-#define P_VDIN1_HDR2_1_CGAIN_LUT_DATA_PORT         (volatile uint32_t *)0xff80164c
-#define P_VDIN1_HDR2_1_CGAIN_COEF0                 (volatile uint32_t *)0xff801650
-//Bit 31:28        reserved
-//Bit 27:16        reg_coef1                 // unsigned ,    RW, default = 2376  reg_c_gain_lim_coef1
-//Bit 15:12        reserved
-//Bit 11: 0        reg_coef0                 // unsigned ,    RW, default = 920  reg_c_gain_lim_coef0
-#define P_VDIN1_HDR2_1_CGAIN_COEF1                 (volatile uint32_t *)0xff801654
-//Bit 31           reg_sel_opt               // unsigned ,    RW, default = 1
-//Bit 30:28        reserved
-//Bit 27:16        reg_maxrgb                // unsigned ,    RW, default = 1023  max rgb in nolinear domain
-//Bit 15:12        reserved
-//Bit 11: 0        reg_c_gain_lim_coef_2     // unsigned ,    RW, default = 208  reg_c_gain_lim_coef2
-#define P_VDIN1_HDR2_1_OGAIN_LUT_ADDR_PORT         (volatile uint32_t *)0xff801658
-#define P_VDIN1_HDR2_1_OGAIN_LUT_DATA_PORT         (volatile uint32_t *)0xff80165c
-#define P_VDIN1_HDR2_1_ADPS_CTRL                   (volatile uint32_t *)0xff801660
-//Bit 31:24        reserved
-//Bit 23:20        reg_adpscl1_sft           // unsigned ,    RW, default = 5  adpscl shift
-//Bit 19:18        reserved
-//Bit 17           reg_ogain_blend_mode      // unsigned ,    RW, default = 0  adpscl and adpscl1 result blending or not
-//Bit 16           reg_adpscl_sel_opt        // unsigned ,    RW, default = 1  hw reg
-//Bit 15:14        reserved
-//Bit 13: 8        reg_adpscl_max            // unsigned ,    RW, default = 24
-//Bit  7           reg_adpscl_clip_en        // unsigned ,    RW, default = 0  clip enable
-//Bit  6           reg_adpscl_bypass2        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
-//Bit  5           reg_adpscl_bypass1        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
-//Bit  4           reg_adpscl_bypass0        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
-//Bit  3: 2        reg_adpscl1_mode          // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
-//Bit  1: 0        reg_adpscl_mode           // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
-#define P_VDIN1_HDR2_1_ADPS_ALPHA0                 (volatile uint32_t *)0xff801664
-//Bit 31:30        reserved
-//Bit 29:16        reg_adpscl_alpha1        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
-//Bit 15:14        reserved
-//Bit 13: 0        reg_adpscl_alpha0        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
-#define P_VDIN1_HDR2_1_ADPS_ALPHA1                 (volatile uint32_t *)0xff801668
-//Bit 31:28        reg_adpscl_shift0         // unsigned ,    RW, default = 12
-//Bit 27:25        reserved
-//Bit 24:20        reg_adpscl_shift1         // unsigned ,    RW, default = 14
-//Bit 19:16        reg_adpscl_shift2         // unsigned ,    RW, default = 12  hw no use
-//Bit 15:14        reserved
-//Bit 13: 0        reg_adpscl_alpha2        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
-#define P_VDIN1_HDR2_1_ADPS_BETA0                  (volatile uint32_t *)0xff80166c
-//Bit 31:21        reserved
-//Bit 20: 0        reg_adpscl_beta0         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
-#define P_VDIN1_HDR2_1_ADPS_BETA1                  (volatile uint32_t *)0xff801670
-//Bit 31:21        reserved
-//Bit 20: 0        reg_adpscl_beta1         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
-#define P_VDIN1_HDR2_1_ADPS_BETA2                  (volatile uint32_t *)0xff801674
-//Bit 31:21        reserved
-//Bit 20: 0        reg_adpscl_beta2         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
-#define P_VDIN1_HDR2_1_ADPS_COEF0                  (volatile uint32_t *)0xff801678
-//Bit 31:28        reserved
-//Bit 27:16        reg_adpscl_ys_coef1      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
-//Bit 15:12        reserved
-//Bit 11: 0        reg_adpscl_ys_coef0      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
-#define P_VDIN1_HDR2_1_ADPS_COEF1                  (volatile uint32_t *)0xff80167c
-//Bit 31:12        reserved
-//Bit 11: 0        reg_adpscl_ys_coef2      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
-#define P_VDIN1_HDR2_1_GMUT_CTRL                   (volatile uint32_t *)0xff801680
-//Bit 31: 5        reserved
-//Bit  4           reg_new_mode              // unsigned ,    RW, default = 0
-//Bit  3: 0        reg_gmut_shift            // unsigned ,    RW, default = 8  mult shift  means, if shift = 14, coef = 0x4000; gain = 1
-#define P_VDIN1_HDR2_1_GMUT_COEF0                  (volatile uint32_t *)0xff801684
-//Bit 31:16        reg_gmut_coef01         // signed ,    RW, default = -150
-//Bit 15: 0        reg_gmut_coef00         // signed ,    RW, default = 425
-#define P_VDIN1_HDR2_1_GMUT_COEF1                  (volatile uint32_t *)0xff801688
-//Bit 31:16        reg_gmut_coef10         // signed ,    RW, default = -31
-//Bit 15: 0        reg_gmut_coef02         // signed ,    RW, default = -18
-#define P_VDIN1_HDR2_1_GMUT_COEF2                  (volatile uint32_t *)0xff80168c
-//Bit 31:16        reg_gmut_coef12         // signed ,    RW, default = -2
-//Bit 15: 0        reg_gmut_coef11         // signed ,    RW, default = 290
-#define P_VDIN1_HDR2_1_GMUT_COEF3                  (volatile uint32_t *)0xff801690
-//Bit 31:16        reg_gmut_coef21         // signed ,    RW, default = -25
-//Bit 15: 0        reg_gmut_coef20         // signed ,    RW, default = -5
-#define P_VDIN1_HDR2_1_GMUT_COEF4                  (volatile uint32_t *)0xff801694
-//Bit 31:16        reserved
-//Bit 15: 0        reg_gmut_coef_2_2         // signed ,    RW, default = 286
-#define P_VDIN1_HDR2_1_PIPE_CTRL1                  (volatile uint32_t *)0xff801698
-//Bit 31:24        reg_vblank_num_oetf       // unsigned ,    RW, default = 4
-//Bit 23:16        reg_hblank_num_oetf       // unsigned ,    RW, default = 4
-//Bit 15: 8        reg_vblank_num_eotf       // unsigned ,    RW, default = 10
-//Bit  7: 0        reg_hblank_num_eotf       // unsigned ,    RW, default = 10
-#define P_VDIN1_HDR2_1_PIPE_CTRL2                  (volatile uint32_t *)0xff80169c
-//Bit 31:24        reg_vblank_num_cgain      // unsigned ,    RW, default = 10
-//Bit 23:16        reg_hblank_num_cgain      // unsigned ,    RW, default = 10
-//Bit 15: 8        reg_vblank_num_gmut       // unsigned ,    RW, default = 17
-//Bit  7: 0        reg_hblank_num_gmut       // unsigned ,    RW, default = 17
-#define P_VDIN1_HDR2_1_PIPE_CTRL3                  (volatile uint32_t *)0xff8016a0
-//Bit 31:24        reg_vblank_num_adps       // unsigned ,    RW, default = 22
-//Bit 23:16        reg_hblank_num_adps       // unsigned ,    RW, default = 22
-//Bit 15: 8        reg_vblank_num_uv         // unsigned ,    RW, default = 4
-//Bit  7: 0        reg_hblank_num_uv         // unsigned ,    RW, default = 4
-#define P_VDIN1_HDR2_1_PROC_WIN1                   (volatile uint32_t *)0xff8016a4
-//Bit 31           reg_proc_win_gmut_en      // unsigned ,    RW, default = 0  hw reg
-//Bit 30           reg_proc_win_adps_en      // unsigned ,    RW, default = 0  hw reg
-//Bit 29           reg_proc_win_cgain_en     // unsigned ,    RW, default = 0  hw reg
-//Bit 28:16        reg_proc_x_ed             // unsigned ,    RW, default = 99
-//Bit 15:13        reserved
-//Bit 12: 0        reg_proc_x_st             // unsigned ,    RW, default = 0
-#define P_VDIN1_HDR2_1_PROC_WIN2                   (volatile uint32_t *)0xff8016a8
-//Bit 31:30        reserved
-//Bit 29           reg_proc_win_aicr_en      // unsigned ,    RW, default = 1  hw reg
-//Bit 28:16        reg_proc_y_ed             // unsigned ,    RW, default = 99
-//Bit 15:13        reserved
-//Bit 12: 0        reg_proc_y_st             // unsigned ,    RW, default = 0
-#define P_VDIN1_HDR2_1_MATRIXI_EN_CTRL             (volatile uint32_t *)0xff8016ac
-//Bit 31: 8        reserved
-//Bit  7: 0        reg_matrixi_en_ctrl       // unsigned ,    RW, default = 0
-#define P_VDIN1_HDR2_1_MATRIXO_EN_CTRL             (volatile uint32_t *)0xff8016b0
-//Bit 31: 8        reserved
-//Bit  7: 0        reg_matrixo_en_ctrl       // unsigned ,    RW, default = 0
-#define P_VDIN1_HDR2_1_HIST_CTRL                   (volatile uint32_t *)0xff8016b4
-//Bit 31:25        reserved
-//Bit 24:17        reg_vcbus_rd_idx          // unsigned ,    RW, default = 0  hw reg
-//Bit 16           reg_hist_enable           // unsigned ,    RW, default = 0  hw reg
-//Bit 15: 8        reg_gclk_ctrl0            // unsigned ,    RW, default = 20  hw reg
-//Bit  7: 6        reserved
-//Bit  5           reg_piecewise_mode        // unsigned ,    RW, default = 0  hist statistic mode select; 1 for piecewise,0 for equal step
-//Bit  4           reg_hist_win_mode         // unsigned ,    RW, default = 1  1 for doing hist statistic processing inside window; 0 for outside window
-//Bit  3           reg_maxRGB_rshift         // unsigned ,    RW, default = 0  o domain data (mainly sdr) shift
-//Bit  2: 0        reg_maxRGB_sel            // unsigned ,    RW, default = 0  hist statistic data select 0: non-linear MAX(R',G',B') before EOTF 2: non-linear Y' before EOTF 3:non-linear sat before EOTF; 4:   linear MAX(R,G,B) after EOTF, default 5~7:  linear Y after EOTF
-#define P_VDIN1_HDR2_1_HIST_H_START_END            (volatile uint32_t *)0xff8016b8
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_proc_x_st        // unsigned ,    RW, default = 0  hist proc start x
-//Bit 15:13        reserved
-//Bit 12: 0        reg_hist_proc_x_ed        // unsigned ,    RW, default = 99  hist proc end x
-#define P_VDIN1_HDR2_1_HIST_V_START_END            (volatile uint32_t *)0xff8016bc
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_proc_y_st        // unsigned ,    RW, default = 0  hist proc start y
-//Bit 15:13        reserved
-//Bit 12: 0        reg_hist_proc_y_ed        // unsigned ,    RW, default = 99  hist proc end y
-#define P_VDIN1_HDR2_1_OGAIN_LUT1_ADDR_PORT        (volatile uint32_t *)0xff8016c0
-#define P_VDIN1_HDR2_1_OGAIN_LUT1_DATA_PORT        (volatile uint32_t *)0xff8016c4
-#define P_VDIN1_HDR2_1_CGAIN_VIVID                 (volatile uint32_t *)0xff8016c8
-//Bit 31:30        reserved
-//Bit 29:26        reg_omax_sync_gain_sft    // unsigned ,    RW, default = 0
-//Bit 25:16        reg_omax_sync_gain        // unsigned ,    RW, default = 1
-//Bit 15: 4        reserved
-//Bit 3:2          reg_cgain_pos             // unsigned ,    RW, default = 0
-//Bit 1            reg_ogain_inser           // unsigned ,    RW, default = 0
-//Bit 0            reserved
-#define P_VDIN1_HDR2_1_GMUT_COMP0                  (volatile uint32_t *)0xff8016cc
-//Bit 31           reg_hdr2_gm_comp_en       // unsigned ,    RW, default = 1
-//Bit 30:28        reserved
-//Bit 27: 8        reg_hdr_comp_ofst_r       // unsigned ,    RW, default = 85900
-//Bit  7: 0        reserved
-#define P_VDIN1_HDR2_1_GMUT_COMP1                  (volatile uint32_t *)0xff8016d0
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_ofst_g       // unsigned ,    RW, default = 85900
-//Bit  7: 0        reserved
-#define P_VDIN1_HDR2_1_GMUT_COMP2                  (volatile uint32_t *)0xff8016d4
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_ofst_b       // unsigned ,    RW, default = 85900
-//Bit  7: 0        reserved
-#define P_VDIN1_HDR2_1_GMUT_COMP3                  (volatile uint32_t *)0xff8016d8
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_min_r        // unsigned ,    RW, default = 510025
-//Bit  7: 0        reserved
-#define P_VDIN1_HDR2_1_GMUT_COMP4                  (volatile uint32_t *)0xff8016dc
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_min_g        // unsigned ,    RW, default = 472965
-//Bit  7: 0        reserved
-#define P_VDIN1_HDR2_1_GMUT_COMP5                  (volatile uint32_t *)0xff8016e0
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_min_b        // unsigned ,    RW, default = 467019
-//Bit  7: 0        reserved
-#define P_VDIN1_HDR2_1_GMUT_COMP6                  (volatile uint32_t *)0xff8016e4
-//Bit 31:30        reserved
-//Bit 29: 8        reg_hdr_comp_rat_r        // unsigned ,    RW, default = 152108
-//Bit  7: 0        reserved
-#define P_VDIN1_HDR2_1_GMUT_COMP7                  (volatile uint32_t *)0xff8016e8
-//Bit 31:30        reserved
-//Bit 29: 8        reg_hdr_comp_rat_g        // unsigned ,    RW, default = 472965
-//Bit  7: 0        reserved
-#define P_VDIN1_HDR2_1_GMUT_COMP8                  (volatile uint32_t *)0xff8016ec
-//Bit 31:30        reserved
-//Bit 29: 8        reg_hdr_comp_rat_b        // unsigned ,    RW, default = 467019
-//Bit  7: 0        reserved
-#define P_VDIN1_HDR2_1_HIST_SLC_X_ST_ED_0          (volatile uint32_t *)0xff8016f0
-//Bit 31:29        reg_hist_slc_num          // unsigned ,    RW, default = 1
-//Bit 28:16        reg_hist_slc0_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc0_x_ed        // unsigned ,    RW, default = 239
-#define P_VDIN1_HDR2_1_HIST_SLC_X_ST_ED_1          (volatile uint32_t *)0xff8016f4
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_slc1_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc1_x_ed        // unsigned ,    RW, default = 239
-#define P_VDIN1_HDR2_1_HIST_SLC_X_ST_ED_2          (volatile uint32_t *)0xff8016f8
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_slc2_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc2_x_ed        // unsigned ,    RW, default = 239
-#define P_VDIN1_HDR2_1_HIST_SLC_X_ST_ED_3          (volatile uint32_t *)0xff8016fc
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_slc3_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc3_x_ed        // unsigned ,    RW, default = 239
-// synopsys translate_off
-// synopsys translate_on
-//
-// Closing file:  ./vdin1_hdr2_reg.h
-//
-//
-// Closing file:  ./vdin1_core_top_p1_reg.h
-//
-//===========================================================================
-// -----------------------------------------------
-// REG_BASE:  VDIN2_CORE_TOP_P0_VCBUS_BASE = 0x06
-// -----------------------------------------------
-//===========================================================================
-//
-// Reading file:  ./vdin2_core_top_p0_reg.h
-//
-#define P_VDIN2_CORE_CTRL                          (volatile uint32_t *)0xff801800
-//Bit 31:30        reg_top_gclk_ctrl            // unsigned ,    RW, default = 0
-//Bit 29:28        reg_pp_gclk_ctrl             // unsigned ,    RW, default = 0
-//Bit 27:26        reg_dw_gclk_ctrl             // unsigned ,    RW, default = 0
-//Bit 25:24        reg_dith_gclk_ctrl           // unsigned ,    RW, default = 0
-//Bit 23:22        reg_afbce_gclk_ctrl          // unsigned ,    RW, default = 0
-//Bit 21:20        reg_meta_gclk_ctrl           // unsigned ,    RW, default = 0
-//Bit 19           reserved
-//Bit 18           reg_dw_frm_end_clr           // unsigned ,    RW, default = 0
-//Bit 17           reg_dout_frm_end_clr         // unsigned ,    RW, default = 0
-//Bit 16           reg_afbce_frm_end_clr        // unsigned ,    RW, default = 0
-//Bit 15           reg_meta_frm_end_clr         // unsigned ,    RW, default = 0
-//Bit 14:10        reserved
-//Bit  9           reg_dipath_en                // unsigned ,    RW, default = 0
-//Bit  8           reg_afbcepath_en             // unsigned ,    RW, default = 0
-//Bit  7           reg_dithpath_en              // unsigned ,    RW, default = 0
-//Bit  6           reg_dwpath_en                // unsigned ,    RW, default = 0
-//Bit  5           reg_pppath_en                // unsigned ,    RW, default = 0
-//Bit  4           reg_metapath_en              // unsigned ,    RW, default = 0
-//Bit  3           reg_meta_en                  // unsigned ,    RW, default = 0
-//Bit  2           reg_dith_en                  // unsigned ,    RW, default = 0
-//Bit  1           reg_dolby_en                 // unsigned ,    RW, default = 0
-//Bit  0           reg_detunnel_en              // unsigned ,    RW, default = 0
-#define P_VDIN2_CORE_DETUNNEL                      (volatile uint32_t *)0xff801804
-//Bit 31:19        reserved
-//Bit 18           reg_detunnel_u_start         // unsigned ,    RW, default = 0
-//Bit 17: 0        reg_detunnel_sel             // unsigned ,    RW, default = 0
-#define P_VDIN2_CORE_SIZE                          (volatile uint32_t *)0xff801808
-//Bit 31:29        reserved
-//Bit 28:16        reg_hsize                    // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_vsize                    // unsigned ,    RW, default = 0
-#define P_VDIN2_CORE_META_CRC                      (volatile uint32_t *)0xff80180c
-//Bit 31:10        reserved
-//Bit  9           reg_meta_crc_pass            // unsigned ,    RO, default = 0
-//Bit  8:1         reg_meta_crc_count           // unsigned ,    RO, default = 0
-//Bit  0           reg_meta_crc_interrupt       // unsigned ,    RO, default = 0
-#define P_VDIN2_CORE_FRM_END                       (volatile uint32_t *)0xff801810
-//Bit 31: 4        reserved
-//Bit  3           reg_dw_frm_end               // unsigned ,    RO, default = 0
-//Bit  2           reg_dout_frm_end             // unsigned ,    RO, default = 0
-//Bit  1           reg_afbce_frm_end            // unsigned ,    RO, default = 0
-//Bit  0           reg_meta_frm_end             // unsigned ,    RO, default = 0
-//`define VDIN2_DITH0_CTRL                        8'h10  // RW
-////Bit 31:30     reg_dith_gclk_ctrl  // unsigned ,    RW, default = 2'h0
-////Bit 29:20     reserved
-////Bit 19:16     reg_dith22_cntl     // unsigned ,    RW, default = 4'h0
-////Bit 15:14     reserved
-////Bit 13:4      reg_dith44_cntl     // unsigned ,    RW, default = 10'h3b4
-////Bit 3         reserved
-////Bit 2         reg_dith_md         // unsigned ,    RW, default = 1'h0
-////Bit 1         reg_round_en        // unsigned ,    RW, default = 1'h0
-////Bit 0         reserved
-#define P_VDIN2_PP_GCLK_CTRL                       (volatile uint32_t *)0xff801880
-//Bit 31:30           reg_top_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit 29:24           reserved
-//Bit 23:22           reg_mat0_gclk_ctrl      // unsigned ,    RW, default = 0
-//Bit 21:16           reg_cm_gclk_ctrl        // unsigned ,    RW, default = 0
-//Bit 15:14           reg_bri_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit 13:12           reg_phsc_gclk_ctrl      // unsigned ,    RW, default = 0
-//Bit 11:10           reg_hsc_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit  9: 8           reg_vsc_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit  7: 6           reg_hdr2_mat1_gclk_ctrl // unsigned ,    RW, default = 0
-//Bit  5: 4           reg_lfifo_gclk_ctrl     // unsigned ,    RW, default = 0
-//Bit  3: 2           reg_hist_gclk_ctrl      // unsigned ,    RW, default = 0
-//Bit  1: 0           reg_blkbar_gclk_ctrl    // unsigned ,    RW, default = 0
-#define P_VDIN2_PP_CTRL                            (volatile uint32_t *)0xff801884
-//Bit 31:30           reg_crc_ctrl            // unsigned ,    RW, default = 0
-//Bit 29:23           reserved
-//Bit 22              reg_cutwin_en           // unsigned ,    RW, default = 0
-//Bit 21              reg_discard_data_en     // unsigned ,    RW, default = 0
-//Bit 20:16           reserved
-//Bit 15:14           reg_blkbar_det_sel      // unsigned ,    RW, default = 0
-//Bit 13:12           reg_luma_hist_sel       // unsigned ,    RW, default = 0
-//Bit 11:10           reserved
-//Bit  9              reg_scl_mode            // unsigned ,    RW, default = 0
-//Bit  8              reg_blkbar_det_en       // unsigned ,    RW, default = 0
-//Bit  7              reg_luma_hist_en        // unsigned ,    RW, default = 0
-//Bit  6              reg_cm_en               // unsigned ,    RW, default = 0
-//Bit  5              reg_bri_en              // unsigned ,    RW, default = 0
-//Bit  4              reg_phsc_en             // unsigned ,    RW, default = 0
-//Bit  3              reg_hsc_en              // unsigned ,    RW, default = 0
-//Bit  2              reg_vsc_en              // unsigned ,    RW, default = 0
-//Bit  1              reg_mat0_en             // unsigned ,    RW, default = 0
-//Bit  0              reg_mat1_en             // unsigned ,    RW, default = 0
-#define P_VDIN2_PP_IN_SIZE                         (volatile uint32_t *)0xff801888
-//Bit 31:29           reserved
-//Bit 28:16           reg_in_hsize            // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12:0            reg_in_vsize            // unsigned ,    RW, default = 0
-#define P_VDIN2_PP_OUT_SIZE                        (volatile uint32_t *)0xff80188c
-//Bit 31:29           reserved
-//Bit 28:16           reg_out_hsize           // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12:0            reg_out_vsize           // unsigned ,    RW, default = 0
-#define P_VDIN2_PP_SCL_IN_SIZE                     (volatile uint32_t *)0xff801890
-//Bit 31:29           reserved
-//Bit 28:16           reg_scl_in_hsize        // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12:0            reg_scl_in_vsize        // unsigned ,    RW, default = 0
-#define P_VDIN2_PP_SCL_OUT_SIZE                    (volatile uint32_t *)0xff801894
-//Bit 31:29           reserved
-//Bit 28:16           reg_scl_out_hsize       // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12:0            reg_scl_out_vsize       // unsigned ,    RW, default = 0
-#define P_VDIN2_PP_CRC_OUT                         (volatile uint32_t *)0xff801898
-//Bit 31: 0           reg_crc_out             // unsigned ,    RO, default = 0
-#define P_VDIN2_CUTWIN_CTRL                        (volatile uint32_t *)0xff8018a0
-//Bit 31: 6           reserved
-//Bit  5: 4           reg_cutwin_swap2           // unsigned ,    RW, default = 2
-//Bit  3: 2           reg_cutwin_swap1           // unsigned ,    RW, default = 1
-//Bit  1: 0           reg_cutwin_swap0           // unsigned ,    RW, default = 0
-#define P_VDIN2_CUTWIN_H_WIN                       (volatile uint32_t *)0xff8018a4
-//Bit 31:29           reserved
-//Bit 28:16           reg_cutwin_h_start         // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12:0            reg_cutwin_h_end           // unsigned ,    RW, default = 13'h1fff
-#define P_VDIN2_CUTWIN_V_WIN                       (volatile uint32_t *)0xff8018a8
-//Bit 31:29           reserved
-//Bit 28:16           reg_cutwin_v_start         // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12:0            reg_cutwin_v_end           // unsigned ,    RW, default = 13'h1fff
-#define P_VDIN2_MAT0_CTRL                          (volatile uint32_t *)0xff8018b0
-//Bit 31:30        reg_mat_gclk_ctrl      // unsigned ,    RW, default = 0
-//Bit 29:27        reserved
-//Bit 26:24        reg_mat_conv_rs        // unsigned ,    RW, default = 0
-//Bit 23: 9        reserved
-//Bit  8           reg_mat_hl_en          // unsigned ,    RW, default = 0
-//Bit  7: 2        reserved
-//Bit  1           reg_mat_probe_sel      // unsigned ,    RW, default = 1
-//Bit  0           reg_mat_probe_post     // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT0_HL_COLOR                      (volatile uint32_t *)0xff8018b4
-//Bit 31:24        reserved
-//Bit 23: 0        reg_mat_hl_color       // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT0_PROBE_POS                     (volatile uint32_t *)0xff8018b8
-//Bit 31:16        reg_mat_probe_posx     // unsigned ,    RW, default = 0
-//Bit 15: 0        reg_mat_probe_posy     // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT0_COEF00_01                     (volatile uint32_t *)0xff8018bc
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef00         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef01         // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT0_COEF02_10                     (volatile uint32_t *)0xff8018c0
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef02         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef10         // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT0_COEF11_12                     (volatile uint32_t *)0xff8018c4
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef11         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef12         // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT0_COEF20_21                     (volatile uint32_t *)0xff8018c8
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef20         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef21         // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT0_COEF22                        (volatile uint32_t *)0xff8018cc
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mat_coef22         // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT0_OFFSET0_1                     (volatile uint32_t *)0xff8018d0
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_offset0        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_offset1        // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT0_OFFSET2                       (volatile uint32_t *)0xff8018d4
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mat_offset2        // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT0_PRE_OFFSET0_1                 (volatile uint32_t *)0xff8018d8
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_pre_offset0    // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_pre_offset1    // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT0_PRE_OFFSET2                   (volatile uint32_t *)0xff8018dc
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mat_pre_offset2    // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT0_PROBE_COLOR                   (volatile uint32_t *)0xff8018e0
-//Bit 31:0         reg_mat_probe_color    // unsigned ,    RO, default = 0
-#define P_VDIN2_CM_ADDR_PORT                       (volatile uint32_t *)0xff8018f0
-//Bit 31:10   reserved
-//Bit  9: 0   reg_cm_addr_port            // unsigned ,    RW, default = 0
-#define P_VDIN2_CM_DATA_PORT                       (volatile uint32_t *)0xff8018f4
-//Bit 31: 0   reg_cm_data_port            // unsigned ,    RW, default = 0
-#define P_VDIN2_BRI_CTRL                           (volatile uint32_t *)0xff801900
-//Bit 31:30        reg_bri_gclk_ctrl      // unsigned ,    RW, default = 0
-//Bit 29           reserved
-//Bit 28:26        reg_bri_sde_yuvinven   // unsigned ,    RW, default = 0
-//Bit 25:23        reserved
-//Bit 22:12        reg_bri_adj_bri        // unsigned ,    RW, default = 0
-//Bit 11: 0        reg_bri_adj_con        // unsigned ,    RW, default = 0
-#define P_VDIN2_PRE_HSCALE_INI_CTRL                (volatile uint32_t *)0xff801908
-//Bit 31:24        reserved
-//Bit 23:22        reg_phsc_gclk_ctrl        // unsigned ,    RW, default = 0
-//Bit 21           reserved
-//Bit 20:17        reg_prehsc_mode           // unsigned ,    RW, default = 0  , prehsc_mode, bit 3:2, prehsc odd line	interp mode, bit 1:0, prehsc even line interp mode, each 2bit, 00 pix0+pix1/2, average,	01:pix1,10:pix0
-//Bit 16           reserved
-//Bit 15:8         reg_prehsc_pattern        // unsigned ,    RW, default = 0  , prehsc	pattern,   each	patten	1	bit,	from	lsb	->	msb
-//Bit 7            reserved
-//Bit 6:4          reg_prehsc_pat_star       // unsigned ,    RW, default = 0  , prehsc	pattern	start
-//Bit 3            reserved
-//Bit 2:0          reg_prehsc_pat_end        // unsigned ,    RW, default = 0  , prehsc	pattern	end
-#define P_VDIN2_PRE_HSCALE_COEF_0                  (volatile uint32_t *)0xff80190c
-//Bit 31:26        reserved
-//Bit 25:16        reg_prehsc_coef_1         // signed   ,    RW, default = 0  , coefficient0  pre horizontal	filter
-//Bit 15:10        reserved
-//Bit  9: 0        reg_prehsc_coef_0         // signed   ,    RW, default = 256, coefficient1	pre horizontal	filter
-#define P_VDIN2_PRE_HSCALE_FLT_NUM                 (volatile uint32_t *)0xff801910
-//Bit 31:29        reserved
-//Bit 28:25        reg_preh_hb_num           // unsigned ,    RW, default = 8  , prehsc rtl h blank number
-//Bit 24:21        reg_preh_vb_num           // unsigned ,    RW, default = 8  , prehsc rtl v blank number
-//Bit 20:12        reserved
-//Bit 11: 8        reg_prehsc_flt_num        // unsigned ,    RW, default = 2  , prehsc filter tap num
-//Bit  7: 2        reserved
-//Bit  1: 0        reg_prehsc_rate           // unsigned ,    RW, default = 1  , pre hscale down rate, 0:width,1:width/2,2:width/4,3:width/8
-#define P_VDIN2_PRE_HSCALE_COEF_1                  (volatile uint32_t *)0xff801914
-//Bit 31:26        reserved
-//Bit 25:16        reg_prehsc_coef_3         // signed   ,    RW, default = 0  , coefficient2	pre horizontal	filter
-//Bit 15:10        reserved
-//Bit  9: 0        reg_prehsc_coef_2         // signed   ,    RW, default = 0  , coefficient3	pre horizontal	filter
-#define P_VDIN2_HSC_REGION12_STARTP                (volatile uint32_t *)0xff801918
-//Bit 31:29        reserved
-//Bit 28:16        reg_hsc_region1_startp    // unsigned ,    RW, default = 0 ,region1	startp
-//Bit 15:13        reserved
-//Bit 12: 0        reg_hsc_region2_startp    // unsigned ,    RW, default = 0 ,region2	startp
-#define P_VDIN2_HSC_REGION34_STARTP                (volatile uint32_t *)0xff80191c
-//Bit 31:29        reserved
-//Bit 28:16        reg_hsc_region3_startp    // unsigned ,    RW, default = 13'h780  ,region3	startp
-//Bit 15:13        reserved
-//Bit 12: 0        reg_hsc_region4_startp    // unsigned ,    RW, default = 13'h780  ,region4	startp
-#define P_VDIN2_HSC_REGION4_ENDP                   (volatile uint32_t *)0xff801920
-//Bit 31:24        reg_hsc_ini_phase1_exp    // unsigned ,    RW, default = 0  ,horizontal	scaler	for slice expand 8bit
-//Bit 23:16        reg_hsc_ini_phase0_exp    // unsigned ,    RW, default = 0  ,horizontal	scaler  for slice expand 8bit
-//Bit 15:13        reserved
-//Bit 12: 0        reg_hsc_region4_endp      // unsigned ,    RW, default = 1919 ,region4	startp
-#define P_VDIN2_HSC_START_PHASE_STEP               (volatile uint32_t *)0xff801924
-//Bit 31:28        reserved
-//Bit 27:24        reg_hsc_integer_part      // unsigned ,    RW, default = 1 ,integer	part	of	step
-//Bit 23: 0        reg_hsc_fraction_part     // unsigned ,    RW, default = 0 ,fraction	part	of	step
-#define P_VDIN2_HSC_REGION0_PHASE_SLOPE            (volatile uint32_t *)0xff801928
-//Bit 31:25        reserved
-//Bit 24: 0        reg_hsc_region0_phase_slope // unsigned ,  RW, default = 0  ,region0	phase	slope
-#define P_VDIN2_HSC_REGION1_PHASE_SLOPE            (volatile uint32_t *)0xff80192c
-//Bit 31:25        reserved
-//Bit 24: 0        reg_hsc_region1_phase_slope // unsigned ,  RW, default = 0  ,region1	phase	slope
-#define P_VDIN2_HSC_REGION3_PHASE_SLOPE            (volatile uint32_t *)0xff801930
-//Bit 31:25        reserved
-//Bit 24: 0        reg_hsc_region3_phase_slope // unsigned ,  RW, default = 0  ,region3	phase	slope
-#define P_VDIN2_HSC_REGION4_PHASE_SLOPE            (volatile uint32_t *)0xff801934
-//Bit 31:25        reserved
-//Bit 24: 0        reg_hsc_region4_phase_slope // unsigned ,  RW, default = 0  ,region4	phase	slope
-#define P_VDIN2_HSC_PHASE_CTRL                     (volatile uint32_t *)0xff801938
-//Bit 31:27        reserved
-//Bit 26:24        reg_hsc_ini_rcv_num0_exp  // unsigned ,    RW, default = 0  ,horizontal	scaler	initial	receiving number0 expand
-//Bit 23:20        reg_hsc_rpt_p0_num0       // unsigned ,    RW, default = 1  ,horizontal	scaler	initial	repeat	pixel0	number0
-//Bit 19:16        reg_hsc_ini_rcv_num0      // unsigned ,    RW, default = 4  ,horizontal	scaler	initial	receiving number0
-//Bit 15: 0        reg_hsc_ini_phase0        // unsigned ,    RW, default = 0  ,horizontal	scaler	top	field initial phase0
-#define P_VDIN2_HSC_SC_MISC                        (volatile uint32_t *)0xff80193c
-//Bit 31:7        reserved
-//Bit 6           reg_sc_coef_s11_mode         // unsigned ,  RW, default = 0  , sc coef bit-width 0:s9, 1:s11
-//Bit 5           reg_hf_sep_coef_4srnet_en    // unsigned ,  RW, default = 0  , if true, horizontal separated coef in normal path for SRNet enable
-//Bit 4           reg_hsc_nonlinear_4region_en // unsigned ,  RW, default = 0  , if	true, region0,region4 are nonlinear	regions, otherwise they	are	not	scaling	regions, for horizontal	scaler
-//Bit 3:0         reg_hsc_bank_length        // unsigned ,    RW, default = 4 ,horizontal	scaler	bank	length
-#define P_VDIN2_HSC_PHASE_CTRL1                    (volatile uint32_t *)0xff801940
-//Bit 31:29        reg_hsc_ini_rcv_num1_exp  // unsigned ,    RW, default = 0 ,horizontal	scaler	initial	receiving number1 expand
-//Bit 28           reg_hsc_double_pix_mode   // unsigned ,    RW, default = 0 ,horizontal	scaler	double	pixel	mode
-//Bit 27:24        reserved
-//Bit 23:20        reg_hsc_rpt_p0_num1       // unsigned ,    RW, default = 1 ,horizontal	scaler	initial	repeat	pixel0	number1
-//Bit 19:16        reg_hsc_ini_rcv_num1      // unsigned ,    RW, default = 4 ,horizontal	scaler	initial	receiving	number1
-//Bit 15: 0        reg_hsc_ini_phase1        // unsigned ,    RW, default = 0 ,horizontal	scaler	top	field	initial	phase1
-#define P_VDIN2_HSC_INI_PAT_CTRL                   (volatile uint32_t *)0xff801944
-//Bit 31:16        reserved
-//Bit 15: 8        reg_hsc_pattern           // unsigned ,    RW, default = 0 ,	hsc	pattern,	each	patten	1	bit,	from	lsb	->	msb
-//Bit  7           reserved
-//Bit  6: 4        reg_hsc_pat_start         // unsigned ,    RW, default = 0 ,	hsc	pattern	start
-//Bit  3           reserved
-//Bit  2: 0        reg_hsc_pat_end           // unsigned ,    RW, default = 0 ,	hsc	pattern	end
-#define P_VDIN2_HSC_EXTRA                          (volatile uint32_t *)0xff801948
-//Bit 31:19        reserved
-//Bit 18:17        reg_hsc_gclk_ctrl         // unsigned ,    RW, default = 0
-//Bit 16:13        reg_hsc_nor_rs_bits       // unsigned ,    RW, default = 7 , normalize right shift bits of hsc
-//Bit 12:11        reg_hsc_sp422_mode        // unsigned ,    RW, default = 0
-//Bit 10           reg_hsc_phase0_always_en  // unsigned ,    RW, default = 0
-//Bit  9           reg_hsc_nearest_en        // unsigned ,    RW, default = 0
-//Bit  8           reg_hsc_short_lineo_en    // unsigned ,    RW, default = 0
-//Bit  7           reserved
-//Bit  6:0         reg_hsc_ini_pixi_ptr      // unsigned ,    RW, default = 0
-#define P_VDIN2_CNTL_SCALE_COEF_IDX                (volatile uint32_t *)0xff80194c
-//Bit 31:21        reserved
-//Bit 20:17        reg_type_index_ext        // unsigned ,    RW, default = 0 ,type of index, 000: vertical coef, 001: vertical chroma coef: 010: horizontal coef part A, 011: horizontal coef part B, 100: horizontal chroma coef part A, 101: horizontal chroma coef part B
-//Bit 16           reg_ctype_ext_mode        // unsigned ,    RW, default = 0 , if true use type_index_ext rather than reg_type_index
-//Bit 15           reg_index_inc             // unsigned ,    RW, default = 0 ,default = 0x0 ,index increment, if bit9 == 1  then (0: index increase 1, 1: index increase 2) else (index increase 2)
-//Bit 14           reg_rd_cbus_coef_en       // unsigned ,    RW, default = 0 ,1: read coef through cbus enable, just for debug purpose in case when we wanna check the coef in ram in correct or not
-//Bit 13           reg_vf_sep_coef_en        // unsigned ,    RW, default = 0 ,if true, vertical separated coef enable
-//Bit 12:10        reserved
-//Bit  9           reg_high_reso_en          // unsigned ,    RW, default = 0 ,default = 0x0 ,if true, use 9bit resolution coef, other use 8bit resolution coef
-//Bit  8: 7        reg_type_index            // unsigned ,    RW, default = 0 ,default = 0x0 ,type of index, 00: vertical coef, 01: vertical chroma coef: 10: horizontal coef, 11: resevered
-//Bit  6: 0        reg_coef_index            // unsigned ,    RW, default = 0  ,coef	index
-#define P_VDIN2_CNTL_SCALE_COEF                    (volatile uint32_t *)0xff801950
-//Bit 31:24        reg_coef0                 // signed ,      RW, default = 0 ,	coefficients for vertical filter and horizontal	filter
-//Bit 23:16        reg_coef1                 // signed ,      RW, default = 0 ,	coefficients for vertical filter and horizontal	filter
-//Bit 15: 8        reg_coef2                 // signed ,      RW, default = 0 ,	coefficients for vertical filter and horizontal	filter
-//Bit  7: 0        reg_coef3                 // signed ,      RW, default = 0 ,	coefficients for vertical filter and horizontal	filter
-#define P_VDIN2_VSC_CTRL                           (volatile uint32_t *)0xff801958
-//Bit 31:28        reg_vsc_gclk_ctrl            // unsigned ,    RW, default = 0
-//Bit 27:21        reserved
-//Bit 20:16        reg_vsc_skip_line_num        // unsigned ,    RW, default = 0
-//Bit 15: 9        reserved
-//Bit  8           reg_vsc_phase0_always_en     // unsigned ,    RW, default = 0
-//Bit  7: 2        reserved
-//Bit  1           reg_vsc_outside_pic_pad_en   // unsigned ,    RW, default = 0
-//Bit  0           reg_vsc_rpt_last_ln_mode     // unsigned ,    RW, default = 0
-#define P_VDIN2_VSC_PHASE_STEP                     (volatile uint32_t *)0xff80195c
-//Bit 31:25        reserved
-//Bit 24: 0        reg_vsc_phase_step           // unsigned ,    RW, default = 0
-#define P_VDIN2_VSC_DUMMY_DATA                     (volatile uint32_t *)0xff801960
-//Bit 31:24        reserved
-//Bit 23: 0        reg_vsc_dummy_data           // unsigned ,    RW, default = 24'h8080
-#define P_VDIN2_VSC_INI_PHASE                      (volatile uint32_t *)0xff801964
-//Bit 31:16        reserved
-//Bit 15: 0        reg_vsc_ini_phase            // unsigned ,    RW, default = 0
-//
-#define P_VDIN2_LFIFO_CTRL                         (volatile uint32_t *)0xff801968
-//Bit 31:30        reg_lfifo_gclk_ctrl   // unsigned ,    RW, default = 0
-//Bit 29           reg_lfifo_soft_rst_en // unsigned ,    RW, default = 1
-//Bit 28:16        reg_lfifo_buf_size    // unsigned ,    RW, default = 2048
-//Bit 15: 0        reg_lfifo_urg_ctrl    // unsigned ,    RW, default = 0
-#define P_VDIN2_LFIFO_BUF_COUNT                    (volatile uint32_t *)0xff80196c
-//Bit 31:13        reserved
-//Bit 12: 0        reg_lfifo_buf_count   // unsigned ,    RO, default = 0
-#define P_VDIN2_LUMA_HIST_GCLK_CTRL                (volatile uint32_t *)0xff801980
-//Bit 31: 2        reserved
-//Bit  1: 0        reg_luma_hist_gclk_ctrl     // unsigned , RW, default = 0
-#define P_VDIN2_LUMA_HIST_CTRL                     (volatile uint32_t *)0xff801984
-//Bit 31:24        reg_luma_hist_pix_white_th  // unsigned , RW, default = 0    larger than this th is counted as white pixel
-//Bit 23:16        reg_luma_hist_pix_black_th  // unsigned , RW, default = 0    less than this th is counted as black pixel
-//Bit 15:12        reserved
-//Bit 11           reg_luma_hist_only_34bin    // unsigned , RW, default = 0    34 bin only mode, including white/black
-//Bit 10:9         reg_luma_hist_spl_sft       // unsigned , RW, default = 0
-//Bit 8            reserved
-//Bit 7:5          reg_luma_hist_dnlp_low      // unsigned , RW, default = 0    the real pixels in each bins got by VDIN_DNLP_LUMA_HISTXX should multiple with 2^(dnlp_low+3)
-//Bit  4: 2        reserved
-//Bit  1           reg_luma_hist_win_en        // unsigned , RW, default = 0    1'b0: hist used for full picture; 1'b1: hist used for pixels within hist window
-//Bit  0           reserved
-#define P_VDIN2_LUMA_HIST_H_START_END              (volatile uint32_t *)0xff801988
-//Bit 31:29        reserved
-//Bit 28:16        reg_luma_hist_hstart        // unsigned , RW, default = 0    horizontal start value to define hist window
-//Bit 15:13        reserved
-//Bit 12:0         reg_luma_hist_hend          // unsigned , RW, default = 0    horizontal end value to define hist window
-#define P_VDIN2_LUMA_HIST_V_START_END              (volatile uint32_t *)0xff80198c
-//Bit 31:29        reserved
-//Bit 28:16        reg_luma_hist_vstart        // unsigned , RW, default = 0    vertical start value to define hist window
-//Bit 15:13        reserved
-//Bit 12:0         reg_luma_hist_vend          // unsigned , RW, default = 0    vertical end value to define hist window
-#define P_VDIN2_LUMA_HIST_DNLP_IDX                 (volatile uint32_t *)0xff801990
-//Bit 31: 6        reserved
-//Bit  5: 0        reg_luma_hist_dnlp_index    // unsigned , RW, default = 0
-#define P_VDIN2_LUMA_HIST_DNLP_GRP                 (volatile uint32_t *)0xff801994
-//Bit 31:0         reg_luma_hist_dnlp_group    // unsigned , RO, default = 0
-#define P_VDIN2_LUMA_HIST_MAX_MIN                  (volatile uint32_t *)0xff801998
-//Bit 31:16        reserved
-//Bit 15: 8        reg_luma_hist_max           // unsigned , RO, default = 0        maximum value
-//Bit  7: 0        reg_luma_hist_min           // unsigned , RO, default = 8'hff    minimum value
-#define P_VDIN2_LUMA_HIST_SPL_VAL                  (volatile uint32_t *)0xff80199c
-//Bit 31:0         reg_luma_hist_spl_val       // unsigned , RO, default = 0    counts for the total luma value
-#define P_VDIN2_LUMA_HIST_SPL_CNT                  (volatile uint32_t *)0xff8019a0
-//Bit 31:24        reserved
-//Bit 23:0         reg_luma_hist_spl_cnt       // unsigned , RO, default = 0    counts for the total calculated pixels
-#define P_VDIN2_LUMA_HIST_CHROMA_SUM               (volatile uint32_t *)0xff8019a4
-//Bit 31:0         reg_luma_hist_chroma_sum    // unsigned , RO, default = 0    counts for the total chroma value
-#define P_VDIN2_BLKBAR_CTRL                        (volatile uint32_t *)0xff8019c0
-//Bit 31:30   reg_blkbar_gclk_ctrl              // unsigned , RW, default = 0
-//Bit 29:28   reg_blkbar_pat_gclk_ctrl          // unsigned , RW, default = 0
-//Bit 27:5    reserved
-//Bit 4:4     reg_blkbar_soft_rst               // unsigned , RW, default = 0
-//Bit 3:0     reg_blkbar_conv_num               // unsigned , RW, default = 9
-#define P_VDIN2_BLKBAR_H_V_WIDTH                   (volatile uint32_t *)0xff8019c4
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_hwidth                 // unsigned , RW, default = 512
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_vwidth                 // unsigned , RW, default = 360
-#define P_VDIN2_BLKBAR_ROW_TOP_BOT                 (volatile uint32_t *)0xff8019c8
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_row_top                // unsigned , RW, default = 1035
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_row_bot                // unsigned , RW, default = 383
-#define P_VDIN2_BLKBAR_TOP_BOT_H_START_END         (volatile uint32_t *)0xff8019cc
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_top_bot_hstart         // unsigned , RW, default = 384
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_top_bot_hend           // unsigned , RW, default = 1536
-#define P_VDIN2_BLKBAR_TOP_BOT_V_START_END         (volatile uint32_t *)0xff8019d0
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_top_vstart             // unsigned , RW, default = 0
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_bot_vend               // unsigned , RW, default = 1079
-#define P_VDIN2_BLKBAR_LEF_RIG_H_START_END         (volatile uint32_t *)0xff8019d4
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_left_hstart            // unsigned , RW, default = 512
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_right_hend             // unsigned , RW, default = 1408
-#define P_VDIN2_BLKBAR_LEF_RIG_V_START_END         (volatile uint32_t *)0xff8019d8
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_lef_rig_vstart         // unsigned , RW, default = 216
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_lef_rig_vend           // unsigned , RW, default = 864
-#define P_VDIN2_BLKBAR_BLK_WHT_LEVEL               (volatile uint32_t *)0xff8019dc
-//Bit 31:24   reg_blkbar_black_level            // unsigned , RW, default = 16
-//Bit 23:21   reserved
-//Bit 20:8    reg_blkbar_blk_col_th             // unsigned , RW, default = 576
-//Bit 7:0     reg_blkbar_white_level            // unsigned , RW, default = 16
-#define P_VDIN2_BLKBAR_RO_TOP_BOT_POS              (volatile uint32_t *)0xff8019e0
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_top_pos                // unsigned , RO, default = 0
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_bot_pos                // unsigned , RO, default = 0
-#define P_VDIN2_BLKBAR_RO_LEF_RIG_POS              (volatile uint32_t *)0xff8019e4
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_left_pos               // unsigned , RO, default = 0
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_right_pos              // unsigned , RO, default = 0
-#define P_VDIN2_BLKBAR_RO_DEBUG_TOP_BOT_CNT        (volatile uint32_t *)0xff8019e8
-//Bit 31:31   reg_blkbar_pat_bw_flag            // unsigned , RO, default = 0
-//Bit 30:29   reserved
-//Bit 28:16   reg_blkbar_debug_top_cnt          // unsigned , RO, default = 0
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_debug_bot_cnt          // unsigned , RO, default = 0
-#define P_VDIN2_BLKBAR_RO_DEBUG_LEF_RIG_CNT        (volatile uint32_t *)0xff8019ec
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_debug_lef_cnt          // unsigned , RO, default = 0
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_debug_rig_cnt          // unsigned , RO, default = 0
-#define P_VDIN2_BLKBAR_PAT_BLK_WHT_TH              (volatile uint32_t *)0xff8019f0
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_blk_wht_th             // unsigned , RW, default = 1680
-//Bit 15:8    reg_blkbar_black_th               // unsigned , RW, default = 17
-//Bit 7:0     reg_blkbar_white_th               // unsigned , RW, default = 236
-#define P_VDIN2_BLKBAR_PAT_H_START_END             (volatile uint32_t *)0xff8019f4
-//Bit 31:31   reg_blkbar_win_en                 // unsigned , RW, default = 0
-//Bit 30:29   reserved
-//Bit 28:16   reg_blkbar_h_bgn                  // unsigned , RW, default = 0
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_h_end                  // unsigned , RW, default = 100
-#define P_VDIN2_BLKBAR_PAT_V_START_END             (volatile uint32_t *)0xff8019f8
-//Bit 31:29   reserved
-//Bit 28:16   reg_blkbar_v_bgn                  // unsigned , RW, default = 0
-//Bit 15:13   reserved
-//Bit 12:0    reg_blkbar_v_end                  // unsigned , RW, default = 10
-#define P_VDIN2_MAT1_CTRL                          (volatile uint32_t *)0xff801a00
-//Bit 31:30        reg_mat_gclk_ctrl      // unsigned ,    RW, default = 0
-//Bit 29:27        reserved
-//Bit 26:24        reg_mat_conv_rs        // unsigned ,    RW, default = 0
-//Bit 23: 9        reserved
-//Bit  8           reg_mat_hl_en          // unsigned ,    RW, default = 0
-//Bit  7: 2        reserved
-//Bit  1           reg_mat_probe_sel      // unsigned ,    RW, default = 1
-//Bit  0           reg_mat_probe_post     // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT1_HL_COLOR                      (volatile uint32_t *)0xff801a04
-//Bit 31:24        reserved
-//Bit 23: 0        reg_mat_hl_color       // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT1_PROBE_POS                     (volatile uint32_t *)0xff801a08
-//Bit 31:16        reg_mat_probe_posx     // unsigned ,    RW, default = 0
-//Bit 15: 0        reg_mat_probe_posy     // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT1_COEF00_01                     (volatile uint32_t *)0xff801a0c
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef00         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef01         // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT1_COEF02_10                     (volatile uint32_t *)0xff801a10
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef02         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef10         // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT1_COEF11_12                     (volatile uint32_t *)0xff801a14
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef11         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef12         // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT1_COEF20_21                     (volatile uint32_t *)0xff801a18
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_coef20         // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_coef21         // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT1_COEF22                        (volatile uint32_t *)0xff801a1c
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mat_coef22         // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT1_OFFSET0_1                     (volatile uint32_t *)0xff801a20
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_offset0        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_offset1        // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT1_OFFSET2                       (volatile uint32_t *)0xff801a24
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mat_offset2        // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT1_PRE_OFFSET0_1                 (volatile uint32_t *)0xff801a28
-//Bit 31:29        reserved
-//Bit 28:16        reg_mat_pre_offset0    // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mat_pre_offset1    // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT1_PRE_OFFSET2                   (volatile uint32_t *)0xff801a2c
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mat_pre_offset2    // unsigned ,    RW, default = 0
-#define P_VDIN2_MAT1_PROBE_COLOR                   (volatile uint32_t *)0xff801a30
-//Bit 31:0         reg_mat_probe_color    // unsigned ,    RO, default = 0
-#define P_VDIN2_DW_GCLK_CTRL                       (volatile uint32_t *)0xff801a40
-//Bit 31:30           reg_top_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit 29:10           reserved
-//Bit  9: 8           reg_dsc_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit  7: 6           reg_scb_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit  5: 4           reg_hsk_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit  3: 2           reg_vsk_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit  1: 0           reg_dith_gclk_ctrl      // unsigned ,    RW, default = 0
-#define P_VDIN2_DW_CTRL                            (volatile uint32_t *)0xff801a44
-//Bit 31:30           reg_fix_disable         // unsigned ,    RW, default = 0
-//Bit 29: 5           reserved
-//Bit 4               reg_dsc_en              // unsigned ,    RW, default = 0
-//Bit 3               reg_scb_en              // unsigned ,    RW, default = 0
-//Bit 2               reg_hsk_en              // unsigned ,    RW, default = 0
-//Bit 1               reg_vsk_en              // unsigned ,    RW, default = 0
-//Bit 0               reg_dith_en             // unsigned ,    RW, default = 0
-#define P_VDIN2_DW_IN_SIZE                         (volatile uint32_t *)0xff801a48
-//Bit 31:29           reserved
-//Bit 28:16           reg_in_hsize            // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12: 0           reg_in_vsize            // unsigned ,    RW, default = 0
-#define P_VDIN2_DW_OUT_SIZE                        (volatile uint32_t *)0xff801a4c
-//Bit 31:29           reserved
-//Bit 28:16           reg_out_hsize           // unsigned ,    RW, default = 0
-//Bit 15:13           reserved
-//Bit 12: 0           reg_out_vsize           // unsigned ,    RW, default = 0
-#define P_VDIN2_DSC_CTRL                           (volatile uint32_t *)0xff801a50
-//Bit 31:30     reg_dsc_gclk_ctrl             // unsigned ,    RW, default = 0
-//Bit 29: 9     reserved
-//Bit  8: 3     reg_dsc_dithout_switch        // unsigned ,    RW, default = 36
-//Bit  2        reg_dsc_detunnel_en           // unsigned ,    RW, default = 1
-//Bit  1        reg_dsc_detunnel_u_start      // unsigned ,    RW, default = 0
-//Bit  0        reg_dsc_comp_mode             // unsigned ,    RW, default = 1
-#define P_VDIN2_DSC_CFMT_CTRL                      (volatile uint32_t *)0xff801a54
-//Bit 31: 9     reserved
-//Bit  8        reg_dsc_chfmt_rpt_pix         // unsigned ,    RW, default = 0    if true, horizontal formatter use repeating to generate pixel, otherwise use bilinear interpolation
-//Bit  7: 4     reg_dsc_chfmt_ini_phase       // unsigned ,    RW, default = 0    horizontal formatter initial phase
-//Bit  3        reg_dsc_chfmt_rpt_p0_en       // unsigned ,    RW, default = 0    horizontal formatter repeat pixel 0 enable
-//Bit  2: 1     reg_dsc_chfmt_yc_ratio        // unsigned ,    RW, default = 1    horizontal Y/C ratio, 00: 1:1, 01: 2:1, 10: 4:1
-//Bit  0        reg_dsc_chfmt_en              // unsigned ,    RW, default = 1    horizontal formatter enable
-#define P_VDIN2_DSC_CFMT_W                         (volatile uint32_t *)0xff801a58
-//Bit 31:29     reserved
-//Bit 28:16     reg_dsc_chfmt_w               // unsigned ,    RW, default = 1920 horizontal formatter width
-//Bit 15:13     reserved
-//Bit 12: 0     reg_dsc_cvfmt_w               // unsigned ,    RW, default = 960  vertical formatter width
-#define P_VDIN2_DSC_HSIZE                          (volatile uint32_t *)0xff801a5c
-//Bit 31:29     reserved
-//Bit 28:16     reg_dsc_detunnel_hsize        // unsigned ,    RW, default = 1920
-//Bit 15: 0     reserved
-#define P_VDIN2_DSC_DETUNNEL_SEL                   (volatile uint32_t *)0xff801a60
-//Bit 31:18     reserved
-//Bit 17:0      reg_dsc_detunnel_sel          // unsigned ,    RW, default = 34658
-#define P_VDIN2_HSK_CTRL                           (volatile uint32_t *)0xff801a64
-//Bit 31:30    reg_hsk_gclk_ctrl              // unsigned,    RW, default = 0
-//Bit 29: 7    reserved
-//Bit  6: 0    reg_hsk_mode                   // unsigned,    RW, default = 4
-#define P_VDIN2_HSK_COEF_0                         (volatile uint32_t *)0xff801a68
-//Bit 31: 0    reg_hsk_coef00                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN2_HSK_COEF_1                         (volatile uint32_t *)0xff801a6c
-//Bit 31: 0    reg_hsk_coef01                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN2_HSK_COEF_2                         (volatile uint32_t *)0xff801a70
-//Bit 31: 0    reg_hsk_coef02                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN2_HSK_COEF_3                         (volatile uint32_t *)0xff801a74
-//Bit 31: 0    reg_hsk_coef03                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN2_HSK_COEF_4                         (volatile uint32_t *)0xff801a78
-//Bit 31: 0    reg_hsk_coef04                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN2_HSK_COEF_5                         (volatile uint32_t *)0xff801a7c
-//Bit 31: 0    reg_hsk_coef05                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN2_HSK_COEF_6                         (volatile uint32_t *)0xff801a80
-//Bit 31: 0    reg_hsk_coef06                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN2_HSK_COEF_7                         (volatile uint32_t *)0xff801a84
-//Bit 31: 0    reg_hsk_coef07                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN2_HSK_COEF_8                         (volatile uint32_t *)0xff801a88
-//Bit 31: 0    reg_hsk_coef08                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN2_HSK_COEF_9                         (volatile uint32_t *)0xff801a8c
-//Bit 31: 0    reg_hsk_coef09                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN2_HSK_COEF_10                        (volatile uint32_t *)0xff801a90
-//Bit 31: 0    reg_hsk_coef10                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN2_HSK_COEF_11                        (volatile uint32_t *)0xff801a94
-//Bit 31: 0    reg_hsk_coef11                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN2_HSK_COEF_12                        (volatile uint32_t *)0xff801a98
-//Bit 31: 0    reg_hsk_coef12                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN2_HSK_COEF_13                        (volatile uint32_t *)0xff801a9c
-//Bit 31: 0    reg_hsk_coef13                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN2_HSK_COEF_14                        (volatile uint32_t *)0xff801aa0
-//Bit 31: 0    reg_hsk_coef14                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN2_HSK_COEF_15                        (volatile uint32_t *)0xff801aa4
-//Bit 31: 0    reg_hsk_coef15                 // unsigned,    RW, default = 32'h10101010
-#define P_VDIN2_VSK_CTRL                           (volatile uint32_t *)0xff801aa8
-//Bit 31:28           reg_vsk_gclk_ctrl       // unsigned ,    RW, default = 0
-//Bit 27: 4           reserved
-//Bit  3: 2           reg_vsk_mode            // unsigned ,    RW, default = 0
-//Bit  1              reg_vsk_lpf_mode        // unsigned ,    RW, default = 0
-//Bit  0              reg_vsk_fix_en          // unsigned ,    RW, default = 0
-#define P_VDIN2_VSK_PTN_DATA0                      (volatile uint32_t *)0xff801aac
-//Bit 31:24           reserved
-//Bit 23: 0           reg_vsk_ptn_data0       // unsigned ,    RW, default = 24'h8080
-#define P_VDIN2_VSK_PTN_DATA1                      (volatile uint32_t *)0xff801ab0
-//Bit 31:24           reserved
-//Bit 23: 0           reg_vsk_ptn_data1       // unsigned ,    RW, default = 24'h8080
-#define P_VDIN2_VSK_PTN_DATA2                      (volatile uint32_t *)0xff801ab4
-//Bit 31:24           reserved
-//Bit 23: 0           reg_vsk_ptn_data2       // unsigned ,    RW, default = 24'h8080
-#define P_VDIN2_VSK_PTN_DATA3                      (volatile uint32_t *)0xff801ab8
-//Bit 31:24           reserved
-//Bit 23: 0           reg_vsk_ptn_data3       // unsigned ,    RW, default = 24'h8080
-#define P_VDIN2_SCB_CTRL                           (volatile uint32_t *)0xff801abc
-//Bit 31:30     reg_scb_gclk_ctrl             // unsigned , RW, default = 0
-//Bit 29: 5     reserved
-//Bit  4        reg_scb_444c422_gofield_en    // unsigned , RW, default = 1
-//Bit  3: 2     reg_scb_444c422_mode          // unsigned , RW, default = 0     0:left 1:right 2,3:avg
-//Bit  1        reg_scb_444c422_bypass        // unsigned , RW, default = 0     1:bypass
-//Bit  0        reg_scb_444c422_frmen         // unsigned , RW, default = 0
-#define P_VDIN2_SCB_SIZE                           (volatile uint32_t *)0xff801ac0
-//Bit 31:29     reserved
-//Bit 28:16     reg_scb_444c422_hsize         // unsigned , RW, default = 1920  horizontal size
-//Bit 15:13     reserved
-//Bit 12: 0     reg_scb_444c422_vsize         // unsigned , RW, default = 960   vertical size
-#define P_VDIN2_SCB_TUNNEL                         (volatile uint32_t *)0xff801ac4
-//Bit 31:25     reserved
-//Bit 24:19     reg_tunnel_outswitch          // unsigned , RW, default = 36
-//Bit 18: 1     reg_tunnel_sel                // unsigned , RW, default = 18'h110ec
-//Bit  0        reg_tunnel_en                 // unsigned , RW, default = 1
-//0xb2-0xb9
-//
-// Reading file:  ./vdin2_aads_reg.h
-//
-// synopsys translate_off
-// synopsys translate_on
-#define P_VDIN2_AA_DS_CTRL                         (volatile uint32_t *)0xff801ac8
-//Bit 31:22        reserved
-//Bit 21           reg_aa_ds_buf_mode           // unsigned,   RW, default = 0  wbuf_mode
-//Bit 20           reg_aa_ds_ue_clr             // unsigned,   RW, default = 0  clr undone status
-//Bit 19:18        reserved
-//Bit 17:16        reg_gclk_ctrl                // unsigned,   RW, default = 0  gate clk ctrl
-//Bit 15:12        reg_aa_ds_dsx_ofst           // signed ,    RW, default = 0  horizontal pixel offset for the input pixel to downsample filter
-//Bit 11:8         reg_aa_ds_dsy_ofst           // signed ,    RW, default = 0  vertical pixel offset for the input pixel to downsample filter
-//Bit 7 :6         reg_aa_ds_h_step             // unsigned,   RW, default = 1  downscale mode of x direction for me input data; 0: no downscale; 1:1/2 downscale; 2:1/4 downscale
-//Bit 5 :4         reg_aa_ds_v_step             // unsigned,   RW, default = 1  downscale mode of y direction for me input data; 0: no downscale; 1:1/2 downscale; 2:1/4 downscale
-//Bit 3 :2         reserved
-//Bit 1            reg_aa_ds_hdsc_en            // unsigned,   RW, default = 1  downscale of x direction enable
-//Bit 0            reg_aa_ds_vdsc_en            // unsigned,   RW, default = 1  downscale of y direction enable
-#define P_VDIN2_AA_DS_COEF_0                       (volatile uint32_t *)0xff801acc
-//Bit 31:16        reserved
-//Bit 15: 8        reg_aa_ds_dsx_coef_0         // signed ,    RW, default = 24  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
-//Bit  7: 0        reg_aa_ds_dsy_coef_0         // signed ,    RW, default = 24  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
-#define P_VDIN2_AA_DS_COEF_1                       (volatile uint32_t *)0xff801ad0
-//Bit 31:16        reserved
-//Bit 15: 8        reg_aa_ds_dsx_coef_1         // signed ,    RW, default = 20  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
-//Bit  7: 0        reg_aa_ds_dsy_coef_1         // signed ,    RW, default = 20  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
-#define P_VDIN2_AA_DS_COEF_2                       (volatile uint32_t *)0xff801ad4
-//Bit 31:16        reserved
-//Bit 15: 8        reg_aa_ds_dsx_coef_2         // signed ,    RW, default = 16  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
-//Bit  7: 0        reg_aa_ds_dsy_coef_2         // signed ,    RW, default = 16  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
-#define P_VDIN2_AA_DS_COEF_3                       (volatile uint32_t *)0xff801ad8
-//Bit 31:16        reserved
-//Bit 15: 8        reg_aa_ds_dsx_coef_3         // signed ,    RW, default = 16  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
-//Bit  7: 0        reg_aa_ds_dsy_coef_3         // signed ,    RW, default = 16  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
-#define P_VDIN2_AA_DS_BB_SCP_H                     (volatile uint32_t *)0xff801adc
-//Bit 31:16        reg_aa_ds_bb_hscp0           // unsigned ,  RW, default = 0     ds lft posi, dft0
-//Bit 15: 0        reg_aa_ds_bb_hscp1           // unsigned ,  RW, default = 1919  ds rit posi, dft0
-#define P_VDIN2_AA_DS_BB_SCP_V                     (volatile uint32_t *)0xff801ae0
-//Bit 31:16        reg_aa_ds_bb_vscp0           // unsigned ,  RW, default = 0     ds top posi, dft xsize-1
-//Bit 15: 0        reg_aa_ds_bb_vscp1           // unsigned ,  RW, default = 2159  ds bot posi, dft ysize-1
-#define P_VDIN2_AA_DS_RO_DBG                       (volatile uint32_t *)0xff801ae4
-//Bit 31:1         reserved
-//Bit 0            ro_undone_err                // unsigned ,  RO, default = 0
-// synopsys translate_off
-// synopsys translate_on
-//
-// Closing file:  ./vdin2_aads_reg.h
-//
-//`define VDIN2_DITH1_CTRL                      8'hba  // RW
-////Bit 31:30     reg_dith_gclk_ctrl            // unsigned ,    RW, default = 2'h0
-////Bit 29:20     reserved
-////Bit 19:16     reg_dith22_cntl               // unsigned ,    RW, default = 4'h0
-////Bit 15:14     reserved
-////Bit 13:4      reg_dith44_cntl               // unsigned ,    RW, default = 10'h3b4
-////Bit 3         reserved
-////Bit 2         reg_dith_md                   // unsigned ,    RW, default = 1'h0
-////Bit 1         reg_round_en                  // unsigned ,    RW, default = 1'h0
-////Bit 0         reserved
-#define P_VDIN2_META_DSC_CTRL0                     (volatile uint32_t *)0xff801b00
-//Bit 31           reg_meta_dolby_check_en          // unsigned ,    RW, default = 1
-//Bit 30           reg_meta_tunnel_swap_en          // unsigned ,    RW, default = 0
-//Bit 29:24        reg_meta_soft_rst                // unsigned ,    RW, default = 0
-//Bit 23:18        reserved
-//Bit 17           reg_meta_frame_rst               // unsigned ,    RW, default = 1
-//Bit 16           reg_meta_lsb                     // unsigned ,    RW, default = 1
-//Bit 15: 0        reg_meta_data_bytes              // unsigned ,    RW, default = 128
-#define P_VDIN2_META_DSC_CTRL1                     (volatile uint32_t *)0xff801b04
-//Bit 31:16        reg_meta_data_start              // unsigned ,    RW, default = 0
-//Bit 15: 8        reserved
-//Bit  7: 0        reg_meta_crc_ctrl                // unsigned ,    RW, default = 3
-#define P_VDIN2_META_DSC_CTRL2                     (volatile uint32_t *)0xff801b08
-//Bit 31           reserved
-//Bit 30           reg_meta_rd_mode                 // unsigned ,    RW, default = 0
-//Bit 29:20        reg_meta_wr_sum                  // unsigned ,    RW, default = 280
-//Bit 19:18        reserved
-//Bit 17: 0        reg_meta_tunnel_sel              // unsigned ,    RW, default = 18'h2c2d0
-#define P_VDIN2_META_DSC_CTRL3                     (volatile uint32_t *)0xff801b0c
-//Bit 31:16        reg_meta_start_addr              // unsigned ,    RW, default = 0
-//Bit 15: 0        reg_meta_byte_select             // unsigned ,    RW, default = 0
-#define P_VDIN2_META_AXI_CTRL0                     (volatile uint32_t *)0xff801b10
-//Bit 31: 0        reg_meta_axi_ctrl0               // unsigned ,    RW, default = 32'h97181000
-#define P_VDIN2_META_AXI_CTRL1                     (volatile uint32_t *)0xff801b14
-//Bit 31: 0        reg_meta_axi_ctrl1               // unsigned ,    RW, default = 32'h8000000
-#define P_VDIN2_META_AXI_CTRL2                     (volatile uint32_t *)0xff801b18
-//Bit 31: 0        reg_meta_axi_ctrl2               // unsigned ,    RW, default = 32'h10001000
-#define P_VDIN2_META_AXI_CTRL3                     (volatile uint32_t *)0xff801b1c
-//Bit 31: 0        reg_meta_axi_ctrl3               // unsigned ,    RW, default = 32'h10
-#define P_VDIN2_META_DSC_STATUS0                   (volatile uint32_t *)0xff801b20
-//Bit 31: 8        reg_meta_axi_status0             // unsigned ,    RO, default = 0
-//Bit  7: 0        reg_meta_byte                    // unsigned ,    RO, default = 0
-#define P_VDIN2_META_DSC_STATUS1                   (volatile uint32_t *)0xff801b24
-//Bit 31:0         reg_meta_sram                    // unsigned ,    RO, default = 0
-#define P_VDIN2_META_DSC_STATUS2                   (volatile uint32_t *)0xff801b28
-//Bit 31:28        reg_meta_axi_status1             // unsigned ,    RO, default = 0
-//Bit 27           reg_meta_valid                   // unsigned ,    RO, default = 0
-//Bit 26:21        reserved
-//Bit 20:19        reg_meta_crc_status              // unsigned ,    RO, default = 0
-//Bit 18:11        reg_meta_crc_count               // unsigned ,    RO, default = 0
-//Bit 10           reg_meta_crc_pass                // unsigned ,    RO, default = 0
-//Bit  9: 0        reg_meta_addr                    // unsigned ,    RO, default = 0
-#define P_VDIN2_META_DSC_STATUS3                   (volatile uint32_t *)0xff801b2c
-//Bit 31: 0        reg_meta_axi_status2             // unsigned ,    RO, default = 0
-//
-// Closing file:  ./vdin2_core_top_p0_reg.h
-//
-//===========================================================================
-// -----------------------------------------------
-// REG_BASE:  VDIN2_CORE_TOP_P1_VCBUS_BASE = 0x07
-// -----------------------------------------------
-//===========================================================================
-//
-// Reading file:  ./vdin2_core_top_p1_reg.h
-//
-//0x20-0x6f
-//
-// Reading file:  ./vdin2_hdr2_reg.h
-//
-// synopsys translate_off
-// synopsys translate_on
-#define P_VDIN2_HDR2_CTRL                          (volatile uint32_t *)0xff801c00
-//Bit 31:25        reserved
-//Bit 24           reg_ergb_sel_mode         // unsigned ,    RW, default = 0  hist input source select, 0: input rgb 1: output rgb
-//Bit 23:21        reserved
-//Bit 20:18        reg_din_swap              // unsigned ,    RW, default = 0  reg_din_swap, hw reg
-//Bit 17           reg_out_rgb               // unsigned ,    RW, default = 1  reg_out_fmt
-//Bit 16           reg_only_mat              // unsigned ,    RW, default = 0  reg_only_mat, hw reg
-//Bit 15           reg_mtrxo_en              // unsigned ,    RW, default = 1  mtrixo_en
-//Bit 14           reg_mtrxi_en              // unsigned ,    RW, default = 1  mtrixi_en
-//Bit 13           reg_hdr2_top_en           // unsigned ,    RW, default = 0  hdr2 top enable, hw reg
-//Bit 12           reg_c_gain_mode           // unsigned ,    RW, default = 1
-//Bit 11: 8        reserved
-//Bit  7: 6        reg_gmut_mode             // unsigned ,    RW, default = 1  gmut mode
-//Bit  5           reg_in_shift              // unsigned ,    RW, default = 0  0: use input U10 process,IE_BW=10; 1: use input u12 process
-//Bit  4           reg_in_fmt                // unsigned ,    RW, default = 1  20180719,input already RGB(2020),no need trans
-//Bit  3           reg_eo_enable             // unsigned ,    RW, default = 1
-//Bit  2           reg_oe_enable             // unsigned ,    RW, default = 1
-//Bit  1           reg_ogain_enable          // unsigned ,    RW, default = 1
-//Bit  0           reg_cgain_enable          // unsigned ,    RW, default = 0
-#define P_VDIN2_HDR2_CLK_GATE                      (volatile uint32_t *)0xff801c04
-//Bit 31: 0        reg_gclk_ctrl             // unsigned ,    RW, default = 0
-#define P_VDIN2_HDR2_MATRIXI_COEF00_01             (volatile uint32_t *)0xff801c08
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef00        // signed ,    RW, default = 1023  reg_mtrxi_coef_00
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef01        // signed ,    RW, default = 0  reg_mtrxi_coef_01
-#define P_VDIN2_HDR2_MATRIXI_COEF02_10             (volatile uint32_t *)0xff801c0c
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef02        // signed ,    RW, default = 1510  reg_mtrxi_coef_02
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef10        // signed ,    RW, default = 1023  reg_mtrxi_coef_10
-#define P_VDIN2_HDR2_MATRIXI_COEF11_12             (volatile uint32_t *)0xff801c10
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef11        // signed ,    RW, default = -168  reg_mtrxi_coef_11
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef12        // signed ,    RW, default = -585  reg_mtrxi_coef_12
-#define P_VDIN2_HDR2_MATRIXI_COEF20_21             (volatile uint32_t *)0xff801c14
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef20        // signed ,    RW, default = 1023  reg_mtrxi_coef_20
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef21        // signed ,    RW, default = 1926  reg_mtrxi_coef_21
-#define P_VDIN2_HDR2_MATRIXI_COEF22                (volatile uint32_t *)0xff801c18
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mtrxi_coef22        // signed ,    RW, default = 0  reg_mtrxi_coef_22
-#define P_VDIN2_HDR2_MATRIXI_COEF30_31             (volatile uint32_t *)0xff801c1c
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef30        // signed ,    RW, default = 0  reg_mtrxi_coef_30
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef31        // signed ,    RW, default = 0  reg_mtrxi_coef_31
-#define P_VDIN2_HDR2_MATRIXI_COEF32_40             (volatile uint32_t *)0xff801c20
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef32        // signed ,    RW, default = 0  reg_mtrxi_coef_32
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef40        // signed ,    RW, default = 0  reg_mtrxi_coef_40
-#define P_VDIN2_HDR2_MATRIXI_COEF41_42             (volatile uint32_t *)0xff801c24
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef41        // signed ,    RW, default = 0  reg_mtrxi_coef_41
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef42        // signed ,    RW, default = 0  reg_mtrxi_coef_42
-#define P_VDIN2_HDR2_MATRIXI_OFFSET0_1             (volatile uint32_t *)0xff801c28
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxi_offst_oup0     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_oup1     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_1
-#define P_VDIN2_HDR2_MATRIXI_OFFSET2               (volatile uint32_t *)0xff801c2c
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_oup2     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_2
-#define P_VDIN2_HDR2_MATRIXI_PRE_OFFSET0_1         (volatile uint32_t *)0xff801c30
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxi_offst_inp0     // signed ,    RW, default = 0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_inp1     // signed ,    RW, default = -512
-#define P_VDIN2_HDR2_MATRIXI_PRE_OFFSET2           (volatile uint32_t *)0xff801c34
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_inp2     // signed ,    RW, default = -512
-#define P_VDIN2_HDR2_MATRIXO_COEF00_01             (volatile uint32_t *)0xff801c38
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef00        // signed ,    RW, default = 218
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef01        // signed ,    RW, default = 732
-#define P_VDIN2_HDR2_MATRIXO_COEF02_10             (volatile uint32_t *)0xff801c3c
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef02        // signed ,    RW, default = 74
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef10        // signed ,    RW, default = -117
-#define P_VDIN2_HDR2_MATRIXO_COEF11_12             (volatile uint32_t *)0xff801c40
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef11        // signed ,    RW, default = -395
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef12        // signed ,    RW, default = 512
-#define P_VDIN2_HDR2_MATRIXO_COEF20_21             (volatile uint32_t *)0xff801c44
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef20        // signed ,    RW, default = 512
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef21        // signed ,    RW, default = -465
-#define P_VDIN2_HDR2_MATRIXO_COEF22                (volatile uint32_t *)0xff801c48
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mtrxo_coef22        // signed ,    RW, default = -47
-#define P_VDIN2_HDR2_MATRIXO_COEF30_31             (volatile uint32_t *)0xff801c4c
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef30        // signed ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef31        // signed ,    RW, default = 0
-#define P_VDIN2_HDR2_MATRIXO_COEF32_40             (volatile uint32_t *)0xff801c50
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef32        // signed ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef40        // signed ,    RW, default = 0
-#define P_VDIN2_HDR2_MATRIXO_COEF41_42             (volatile uint32_t *)0xff801c54
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef41        // signed ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef42        // signed ,    RW, default = 0
-#define P_VDIN2_HDR2_MATRIXO_OFFSET0_1             (volatile uint32_t *)0xff801c58
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxo_offst_oup0     // signed ,    RW, default = 0  reg_mtrxo_offst_oup_0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_oup1     // signed ,    RW, default = 512  reg_mtrxo_offst_oup_1
-#define P_VDIN2_HDR2_MATRIXO_OFFSET2               (volatile uint32_t *)0xff801c5c
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_oup2     // signed ,    RW, default = 512  reg_mtrxo_offst_oup_2
-#define P_VDIN2_HDR2_MATRIXO_PRE_OFFSET0_1         (volatile uint32_t *)0xff801c60
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxo_offst_inp0     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_inp1     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_1
-#define P_VDIN2_HDR2_MATRIXO_PRE_OFFSET2           (volatile uint32_t *)0xff801c64
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_inp2     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_2
-#define P_VDIN2_HDR2_MATRIXI_CLIP                  (volatile uint32_t *)0xff801c68
-//Bit 31:20        reserved
-//Bit 19: 8        reg_mtrxi_comp_thrd       // unsigned ,    RW, default = 0
-//Bit  7: 5        reg_mtrxi_rs              // signed ,    RW, default = 0  of the coef: -2: norm to 256; -1: norm to 512; 0: normalized to 1024 as 1; 1: norm to 2048; 2: norm to 4096;
-//Bit  4: 3        reg_mtrxi_clmod           // unsigned ,    RW, default = 0  luma mode of BT2020: 0: non-constant luma or none BT2020;  1: BT2020 CL Y'R'B'=>Y'Cb'Cr' (B'/R'-Y') sign; 2: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr' sign; 3: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr'- 2^(BL-1) sign;
-//Bit  2: 0        reserved
-#define P_VDIN2_HDR2_MATRIXO_CLIP                  (volatile uint32_t *)0xff801c6c
-//Bit 31:20        reserved
-//Bit 19: 8        reg_mtrxo_comp_thrd       // unsigned ,    RW, default = 0
-//Bit  7: 5        reg_mtrxo_rs              // signed ,    RW, default = 0  of the coef: -2: norm to 256; -1: norm to 512; 0: normalized to 1024 as 1; 1: norm to 2048; 2: norm to 4096;
-//Bit  4: 3        reg_mtrxo_clmod           // unsigned ,    RW, default = 0  luma mode of BT2020: 0: non-constant luma or none BT2020;  1: BT2020 CL Y'R'B'=>Y'Cb'Cr' (B'/R'-Y') sign; 2: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr' sign; 3: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr'- 2^(BL-1) sign;
-//Bit  2: 0        reserved
-#define P_VDIN2_HDR2_CGAIN_OFFT                    (volatile uint32_t *)0xff801c70
-//Bit 31:27        reserved
-//Bit 26:16        reg_cgain_oft2            // unsigned ,    RW, default = 512  hw reg
-//Bit 15:11        reserved
-//Bit 10: 0        reg_cgain_oft1            // unsigned ,    RW, default = 512  hw reg
-#define P_VDIN2_HDR2_HIST_RD                       (volatile uint32_t *)0xff801c74
-//Bit 31:24        reserved
-//Bit 23: 0        reg_hist_status           // unsigned ,    RW, default = 0
-#define P_VDIN2_HDR2_EOTF_LUT_ADDR_PORT            (volatile uint32_t *)0xff801c78
-#define P_VDIN2_HDR2_EOTF_LUT_DATA_PORT            (volatile uint32_t *)0xff801c7c
-#define P_VDIN2_HDR2_OETF_LUT_ADDR_PORT            (volatile uint32_t *)0xff801c80
-#define P_VDIN2_HDR2_OETF_LUT_DATA_PORT            (volatile uint32_t *)0xff801c84
-#define P_VDIN2_HDR2_CGAIN_LUT_ADDR_PORT           (volatile uint32_t *)0xff801c88
-#define P_VDIN2_HDR2_CGAIN_LUT_DATA_PORT           (volatile uint32_t *)0xff801c8c
-#define P_VDIN2_HDR2_CGAIN_COEF0                   (volatile uint32_t *)0xff801c90
-//Bit 31:28        reserved
-//Bit 27:16        reg_coef1                 // unsigned ,    RW, default = 2376  reg_c_gain_lim_coef1
-//Bit 15:12        reserved
-//Bit 11: 0        reg_coef0                 // unsigned ,    RW, default = 920  reg_c_gain_lim_coef0
-#define P_VDIN2_HDR2_CGAIN_COEF1                   (volatile uint32_t *)0xff801c94
-//Bit 31           reg_sel_opt               // unsigned ,    RW, default = 1
-//Bit 30:28        reserved
-//Bit 27:16        reg_maxrgb                // unsigned ,    RW, default = 1023  max rgb in nolinear domain
-//Bit 15:12        reserved
-//Bit 11: 0        reg_c_gain_lim_coef_2     // unsigned ,    RW, default = 208  reg_c_gain_lim_coef2
-#define P_VDIN2_HDR2_OGAIN_LUT_ADDR_PORT           (volatile uint32_t *)0xff801c98
-#define P_VDIN2_HDR2_OGAIN_LUT_DATA_PORT           (volatile uint32_t *)0xff801c9c
-#define P_VDIN2_HDR2_ADPS_CTRL                     (volatile uint32_t *)0xff801ca0
-//Bit 31:24        reserved
-//Bit 23:20        reg_adpscl1_sft           // unsigned ,    RW, default = 5  adpscl shift
-//Bit 19:18        reserved
-//Bit 17           reg_ogain_blend_mode      // unsigned ,    RW, default = 0  adpscl and adpscl1 result blending or not
-//Bit 16           reg_adpscl_sel_opt        // unsigned ,    RW, default = 1  hw reg
-//Bit 15:14        reserved
-//Bit 13: 8        reg_adpscl_max            // unsigned ,    RW, default = 24
-//Bit  7           reg_adpscl_clip_en        // unsigned ,    RW, default = 0  clip enable
-//Bit  6           reg_adpscl_bypass2        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
-//Bit  5           reg_adpscl_bypass1        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
-//Bit  4           reg_adpscl_bypass0        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
-//Bit  3: 2        reg_adpscl1_mode          // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
-//Bit  1: 0        reg_adpscl_mode           // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
-#define P_VDIN2_HDR2_ADPS_ALPHA0                   (volatile uint32_t *)0xff801ca4
-//Bit 31:30        reserved
-//Bit 29:16        reg_adpscl_alpha1        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
-//Bit 15:14        reserved
-//Bit 13: 0        reg_adpscl_alpha0        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
-#define P_VDIN2_HDR2_ADPS_ALPHA1                   (volatile uint32_t *)0xff801ca8
-//Bit 31:28        reg_adpscl_shift0         // unsigned ,    RW, default = 12
-//Bit 27:25        reserved
-//Bit 24:20        reg_adpscl_shift1         // unsigned ,    RW, default = 14
-//Bit 19:16        reg_adpscl_shift2         // unsigned ,    RW, default = 12  hw no use
-//Bit 15:14        reserved
-//Bit 13: 0        reg_adpscl_alpha2        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
-#define P_VDIN2_HDR2_ADPS_BETA0                    (volatile uint32_t *)0xff801cac
-//Bit 31:21        reserved
-//Bit 20: 0        reg_adpscl_beta0         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
-#define P_VDIN2_HDR2_ADPS_BETA1                    (volatile uint32_t *)0xff801cb0
-//Bit 31:21        reserved
-//Bit 20: 0        reg_adpscl_beta1         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
-#define P_VDIN2_HDR2_ADPS_BETA2                    (volatile uint32_t *)0xff801cb4
-//Bit 31:21        reserved
-//Bit 20: 0        reg_adpscl_beta2         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
-#define P_VDIN2_HDR2_ADPS_COEF0                    (volatile uint32_t *)0xff801cb8
-//Bit 31:28        reserved
-//Bit 27:16        reg_adpscl_ys_coef1      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
-//Bit 15:12        reserved
-//Bit 11: 0        reg_adpscl_ys_coef0      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
-#define P_VDIN2_HDR2_ADPS_COEF1                    (volatile uint32_t *)0xff801cbc
-//Bit 31:12        reserved
-//Bit 11: 0        reg_adpscl_ys_coef2      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
-#define P_VDIN2_HDR2_GMUT_CTRL                     (volatile uint32_t *)0xff801cc0
-//Bit 31: 5        reserved
-//Bit  4           reg_new_mode              // unsigned ,    RW, default = 0
-//Bit  3: 0        reg_gmut_shift            // unsigned ,    RW, default = 8  mult shift  means, if shift = 14, coef = 0x4000; gain = 1
-#define P_VDIN2_HDR2_GMUT_COEF0                    (volatile uint32_t *)0xff801cc4
-//Bit 31:16        reg_gmut_coef01         // signed ,    RW, default = -150
-//Bit 15: 0        reg_gmut_coef00         // signed ,    RW, default = 425
-#define P_VDIN2_HDR2_GMUT_COEF1                    (volatile uint32_t *)0xff801cc8
-//Bit 31:16        reg_gmut_coef10         // signed ,    RW, default = -31
-//Bit 15: 0        reg_gmut_coef02         // signed ,    RW, default = -18
-#define P_VDIN2_HDR2_GMUT_COEF2                    (volatile uint32_t *)0xff801ccc
-//Bit 31:16        reg_gmut_coef12         // signed ,    RW, default = -2
-//Bit 15: 0        reg_gmut_coef11         // signed ,    RW, default = 290
-#define P_VDIN2_HDR2_GMUT_COEF3                    (volatile uint32_t *)0xff801cd0
-//Bit 31:16        reg_gmut_coef21         // signed ,    RW, default = -25
-//Bit 15: 0        reg_gmut_coef20         // signed ,    RW, default = -5
-#define P_VDIN2_HDR2_GMUT_COEF4                    (volatile uint32_t *)0xff801cd4
-//Bit 31:16        reserved
-//Bit 15: 0        reg_gmut_coef_2_2         // signed ,    RW, default = 286
-#define P_VDIN2_HDR2_PIPE_CTRL1                    (volatile uint32_t *)0xff801cd8
-//Bit 31:24        reg_vblank_num_oetf       // unsigned ,    RW, default = 4
-//Bit 23:16        reg_hblank_num_oetf       // unsigned ,    RW, default = 4
-//Bit 15: 8        reg_vblank_num_eotf       // unsigned ,    RW, default = 10
-//Bit  7: 0        reg_hblank_num_eotf       // unsigned ,    RW, default = 10
-#define P_VDIN2_HDR2_PIPE_CTRL2                    (volatile uint32_t *)0xff801cdc
-//Bit 31:24        reg_vblank_num_cgain      // unsigned ,    RW, default = 10
-//Bit 23:16        reg_hblank_num_cgain      // unsigned ,    RW, default = 10
-//Bit 15: 8        reg_vblank_num_gmut       // unsigned ,    RW, default = 17
-//Bit  7: 0        reg_hblank_num_gmut       // unsigned ,    RW, default = 17
-#define P_VDIN2_HDR2_PIPE_CTRL3                    (volatile uint32_t *)0xff801ce0
-//Bit 31:24        reg_vblank_num_adps       // unsigned ,    RW, default = 22
-//Bit 23:16        reg_hblank_num_adps       // unsigned ,    RW, default = 22
-//Bit 15: 8        reg_vblank_num_uv         // unsigned ,    RW, default = 4
-//Bit  7: 0        reg_hblank_num_uv         // unsigned ,    RW, default = 4
-#define P_VDIN2_HDR2_PROC_WIN1                     (volatile uint32_t *)0xff801ce4
-//Bit 31           reg_proc_win_gmut_en      // unsigned ,    RW, default = 0  hw reg
-//Bit 30           reg_proc_win_adps_en      // unsigned ,    RW, default = 0  hw reg
-//Bit 29           reg_proc_win_cgain_en     // unsigned ,    RW, default = 0  hw reg
-//Bit 28:16        reg_proc_x_ed             // unsigned ,    RW, default = 99
-//Bit 15:13        reserved
-//Bit 12: 0        reg_proc_x_st             // unsigned ,    RW, default = 0
-#define P_VDIN2_HDR2_PROC_WIN2                     (volatile uint32_t *)0xff801ce8
-//Bit 31:30        reserved
-//Bit 29           reg_proc_win_aicr_en      // unsigned ,    RW, default = 1  hw reg
-//Bit 28:16        reg_proc_y_ed             // unsigned ,    RW, default = 99
-//Bit 15:13        reserved
-//Bit 12: 0        reg_proc_y_st             // unsigned ,    RW, default = 0
-#define P_VDIN2_HDR2_MATRIXI_EN_CTRL               (volatile uint32_t *)0xff801cec
-//Bit 31: 8        reserved
-//Bit  7: 0        reg_matrixi_en_ctrl       // unsigned ,    RW, default = 0
-#define P_VDIN2_HDR2_MATRIXO_EN_CTRL               (volatile uint32_t *)0xff801cf0
-//Bit 31: 8        reserved
-//Bit  7: 0        reg_matrixo_en_ctrl       // unsigned ,    RW, default = 0
-#define P_VDIN2_HDR2_HIST_CTRL                     (volatile uint32_t *)0xff801cf4
-//Bit 31:25        reserved
-//Bit 24:17        reg_vcbus_rd_idx          // unsigned ,    RW, default = 0  hw reg
-//Bit 16           reg_hist_enable           // unsigned ,    RW, default = 0  hw reg
-//Bit 15: 8        reg_gclk_ctrl0            // unsigned ,    RW, default = 20  hw reg
-//Bit  7: 6        reserved
-//Bit  5           reg_piecewise_mode        // unsigned ,    RW, default = 0  hist statistic mode select; 1 for piecewise,0 for equal step
-//Bit  4           reg_hist_win_mode         // unsigned ,    RW, default = 1  1 for doing hist statistic processing inside window; 0 for outside window
-//Bit  3           reg_maxRGB_rshift         // unsigned ,    RW, default = 0  o domain data (mainly sdr) shift
-//Bit  2: 0        reg_maxRGB_sel            // unsigned ,    RW, default = 0  hist statistic data select 0: non-linear MAX(R',G',B') before EOTF 2: non-linear Y' before EOTF 3:non-linear sat before EOTF; 4:   linear MAX(R,G,B) after EOTF, default 5~7:  linear Y after EOTF
-#define P_VDIN2_HDR2_HIST_H_START_END              (volatile uint32_t *)0xff801cf8
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_proc_x_st        // unsigned ,    RW, default = 0  hist proc start x
-//Bit 15:13        reserved
-//Bit 12: 0        reg_hist_proc_x_ed        // unsigned ,    RW, default = 99  hist proc end x
-#define P_VDIN2_HDR2_HIST_V_START_END              (volatile uint32_t *)0xff801cfc
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_proc_y_st        // unsigned ,    RW, default = 0  hist proc start y
-//Bit 15:13        reserved
-//Bit 12: 0        reg_hist_proc_y_ed        // unsigned ,    RW, default = 99  hist proc end y
-#define P_VDIN2_HDR2_OGAIN_LUT1_ADDR_PORT          (volatile uint32_t *)0xff801d00
-#define P_VDIN2_HDR2_OGAIN_LUT1_DATA_PORT          (volatile uint32_t *)0xff801d04
-#define P_VDIN2_HDR2_CGAIN_VIVID                   (volatile uint32_t *)0xff801d08
-//Bit 31:30        reserved
-//Bit 29:26        reg_omax_sync_gain_sft    // unsigned ,    RW, default = 0
-//Bit 25:16        reg_omax_sync_gain        // unsigned ,    RW, default = 1
-//Bit 15: 4        reserved
-//Bit 3:2          reg_cgain_pos             // unsigned ,    RW, default = 0
-//Bit 1            reg_ogain_inser           // unsigned ,    RW, default = 0
-//Bit 0            reserved
-#define P_VDIN2_HDR2_GMUT_COMP0                    (volatile uint32_t *)0xff801d0c
-//Bit 31           reg_hdr2_gm_comp_en       // unsigned ,    RW, default = 1
-//Bit 30:28        reserved
-//Bit 27: 8        reg_hdr_comp_ofst_r       // unsigned ,    RW, default = 85900
-//Bit  7: 0        reserved
-#define P_VDIN2_HDR2_GMUT_COMP1                    (volatile uint32_t *)0xff801d10
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_ofst_g       // unsigned ,    RW, default = 85900
-//Bit  7: 0        reserved
-#define P_VDIN2_HDR2_GMUT_COMP2                    (volatile uint32_t *)0xff801d14
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_ofst_b       // unsigned ,    RW, default = 85900
-//Bit  7: 0        reserved
-#define P_VDIN2_HDR2_GMUT_COMP3                    (volatile uint32_t *)0xff801d18
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_min_r        // unsigned ,    RW, default = 510025
-//Bit  7: 0        reserved
-#define P_VDIN2_HDR2_GMUT_COMP4                    (volatile uint32_t *)0xff801d1c
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_min_g        // unsigned ,    RW, default = 472965
-//Bit  7: 0        reserved
-#define P_VDIN2_HDR2_GMUT_COMP5                    (volatile uint32_t *)0xff801d20
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_min_b        // unsigned ,    RW, default = 467019
-//Bit  7: 0        reserved
-#define P_VDIN2_HDR2_GMUT_COMP6                    (volatile uint32_t *)0xff801d24
-//Bit 31:30        reserved
-//Bit 29: 8        reg_hdr_comp_rat_r        // unsigned ,    RW, default = 152108
-//Bit  7: 0        reserved
-#define P_VDIN2_HDR2_GMUT_COMP7                    (volatile uint32_t *)0xff801d28
-//Bit 31:30        reserved
-//Bit 29: 8        reg_hdr_comp_rat_g        // unsigned ,    RW, default = 472965
-//Bit  7: 0        reserved
-#define P_VDIN2_HDR2_GMUT_COMP8                    (volatile uint32_t *)0xff801d2c
-//Bit 31:30        reserved
-//Bit 29: 8        reg_hdr_comp_rat_b        // unsigned ,    RW, default = 467019
-//Bit  7: 0        reserved
-#define P_VDIN2_HDR2_HIST_SLC_X_ST_ED_0            (volatile uint32_t *)0xff801d30
-//Bit 31:29        reg_hist_slc_num          // unsigned ,    RW, default = 1
-//Bit 28:16        reg_hist_slc0_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc0_x_ed        // unsigned ,    RW, default = 239
-#define P_VDIN2_HDR2_HIST_SLC_X_ST_ED_1            (volatile uint32_t *)0xff801d34
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_slc1_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc1_x_ed        // unsigned ,    RW, default = 239
-#define P_VDIN2_HDR2_HIST_SLC_X_ST_ED_2            (volatile uint32_t *)0xff801d38
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_slc2_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc2_x_ed        // unsigned ,    RW, default = 239
-#define P_VDIN2_HDR2_HIST_SLC_X_ST_ED_3            (volatile uint32_t *)0xff801d3c
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_slc3_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc3_x_ed        // unsigned ,    RW, default = 239
-#define P_VDIN2_HDR2_1_CTRL                        (volatile uint32_t *)0xff801dc0
-//Bit 31:25        reserved
-//Bit 24           reg_ergb_sel_mode         // unsigned ,    RW, default = 0  hist input source select, 0: input rgb 1: output rgb
-//Bit 23:21        reserved
-//Bit 20:18        reg_din_swap              // unsigned ,    RW, default = 0  reg_din_swap, hw reg
-//Bit 17           reg_out_rgb               // unsigned ,    RW, default = 1  reg_out_fmt
-//Bit 16           reg_only_mat              // unsigned ,    RW, default = 0  reg_only_mat, hw reg
-//Bit 15           reg_mtrxo_en              // unsigned ,    RW, default = 1  mtrixo_en
-//Bit 14           reg_mtrxi_en              // unsigned ,    RW, default = 1  mtrixi_en
-//Bit 13           reg_hdr2_top_en           // unsigned ,    RW, default = 0  hdr2 top enable, hw reg
-//Bit 12           reg_c_gain_mode           // unsigned ,    RW, default = 1
-//Bit 11: 8        reserved
-//Bit  7: 6        reg_gmut_mode             // unsigned ,    RW, default = 1  gmut mode
-//Bit  5           reg_in_shift              // unsigned ,    RW, default = 0  0: use input U10 process,IE_BW=10; 1: use input u12 process
-//Bit  4           reg_in_fmt                // unsigned ,    RW, default = 1  20180719,input already RGB(2020),no need trans
-//Bit  3           reg_eo_enable             // unsigned ,    RW, default = 1
-//Bit  2           reg_oe_enable             // unsigned ,    RW, default = 1
-//Bit  1           reg_ogain_enable          // unsigned ,    RW, default = 1
-//Bit  0           reg_cgain_enable          // unsigned ,    RW, default = 0
-#define P_VDIN2_HDR2_1_CLK_GATE                    (volatile uint32_t *)0xff801dc4
-//Bit 31: 0        reg_gclk_ctrl             // unsigned ,    RW, default = 0
-#define P_VDIN2_HDR2_1_MATRIXI_COEF00_01           (volatile uint32_t *)0xff801dc8
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef00        // signed ,    RW, default = 1023  reg_mtrxi_coef_00
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef01        // signed ,    RW, default = 0  reg_mtrxi_coef_01
-#define P_VDIN2_HDR2_1_MATRIXI_COEF02_10           (volatile uint32_t *)0xff801dcc
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef02        // signed ,    RW, default = 1510  reg_mtrxi_coef_02
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef10        // signed ,    RW, default = 1023  reg_mtrxi_coef_10
-#define P_VDIN2_HDR2_1_MATRIXI_COEF11_12           (volatile uint32_t *)0xff801dd0
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef11        // signed ,    RW, default = -168  reg_mtrxi_coef_11
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef12        // signed ,    RW, default = -585  reg_mtrxi_coef_12
-#define P_VDIN2_HDR2_1_MATRIXI_COEF20_21           (volatile uint32_t *)0xff801dd4
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef20        // signed ,    RW, default = 1023  reg_mtrxi_coef_20
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef21        // signed ,    RW, default = 1926  reg_mtrxi_coef_21
-#define P_VDIN2_HDR2_1_MATRIXI_COEF22              (volatile uint32_t *)0xff801dd8
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mtrxi_coef22        // signed ,    RW, default = 0  reg_mtrxi_coef_22
-#define P_VDIN2_HDR2_1_MATRIXI_COEF30_31           (volatile uint32_t *)0xff801ddc
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef30        // signed ,    RW, default = 0  reg_mtrxi_coef_30
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef31        // signed ,    RW, default = 0  reg_mtrxi_coef_31
-#define P_VDIN2_HDR2_1_MATRIXI_COEF32_40           (volatile uint32_t *)0xff801de0
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef32        // signed ,    RW, default = 0  reg_mtrxi_coef_32
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef40        // signed ,    RW, default = 0  reg_mtrxi_coef_40
-#define P_VDIN2_HDR2_1_MATRIXI_COEF41_42           (volatile uint32_t *)0xff801de4
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxi_coef41        // signed ,    RW, default = 0  reg_mtrxi_coef_41
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxi_coef42        // signed ,    RW, default = 0  reg_mtrxi_coef_42
-#define P_VDIN2_HDR2_1_MATRIXI_OFFSET0_1           (volatile uint32_t *)0xff801de8
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxi_offst_oup0     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_oup1     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_1
-#define P_VDIN2_HDR2_1_MATRIXI_OFFSET2             (volatile uint32_t *)0xff801dec
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_oup2     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_2
-#define P_VDIN2_HDR2_1_MATRIXI_PRE_OFFSET0_1       (volatile uint32_t *)0xff801df0
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxi_offst_inp0     // signed ,    RW, default = 0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_inp1     // signed ,    RW, default = -512
-#define P_VDIN2_HDR2_1_MATRIXI_PRE_OFFSET2         (volatile uint32_t *)0xff801df4
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxi_offst_inp2     // signed ,    RW, default = -512
-#define P_VDIN2_HDR2_1_MATRIXO_COEF00_01           (volatile uint32_t *)0xff801df8
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef00        // signed ,    RW, default = 218
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef01        // signed ,    RW, default = 732
-#define P_VDIN2_HDR2_1_MATRIXO_COEF02_10           (volatile uint32_t *)0xff801dfc
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef02        // signed ,    RW, default = 74
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef10        // signed ,    RW, default = -117
-#define P_VDIN2_HDR2_1_MATRIXO_COEF11_12           (volatile uint32_t *)0xff801e00
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef11        // signed ,    RW, default = -395
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef12        // signed ,    RW, default = 512
-#define P_VDIN2_HDR2_1_MATRIXO_COEF20_21           (volatile uint32_t *)0xff801e04
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef20        // signed ,    RW, default = 512
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef21        // signed ,    RW, default = -465
-#define P_VDIN2_HDR2_1_MATRIXO_COEF22              (volatile uint32_t *)0xff801e08
-//Bit 31:13        reserved
-//Bit 12: 0        reg_mtrxo_coef22        // signed ,    RW, default = -47
-#define P_VDIN2_HDR2_1_MATRIXO_COEF30_31           (volatile uint32_t *)0xff801e0c
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef30        // signed ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef31        // signed ,    RW, default = 0
-#define P_VDIN2_HDR2_1_MATRIXO_COEF32_40           (volatile uint32_t *)0xff801e10
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef32        // signed ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef40        // signed ,    RW, default = 0
-#define P_VDIN2_HDR2_1_MATRIXO_COEF41_42           (volatile uint32_t *)0xff801e14
-//Bit 31:29        reserved
-//Bit 28:16        reg_mtrxo_coef41        // signed ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12: 0        reg_mtrxo_coef42        // signed ,    RW, default = 0
-#define P_VDIN2_HDR2_1_MATRIXO_OFFSET0_1           (volatile uint32_t *)0xff801e18
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxo_offst_oup0     // signed ,    RW, default = 0  reg_mtrxo_offst_oup_0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_oup1     // signed ,    RW, default = 512  reg_mtrxo_offst_oup_1
-#define P_VDIN2_HDR2_1_MATRIXO_OFFSET2             (volatile uint32_t *)0xff801e1c
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_oup2     // signed ,    RW, default = 512  reg_mtrxo_offst_oup_2
-#define P_VDIN2_HDR2_1_MATRIXO_PRE_OFFSET0_1       (volatile uint32_t *)0xff801e20
-//Bit 31:27        reserved
-//Bit 26:16        reg_mtrxo_offst_inp0     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_0
-//Bit 15:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_inp1     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_1
-#define P_VDIN2_HDR2_1_MATRIXO_PRE_OFFSET2         (volatile uint32_t *)0xff801e24
-//Bit 31:11        reserved
-//Bit 10: 0        reg_mtrxo_offst_inp2     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_2
-#define P_VDIN2_HDR2_1_MATRIXI_CLIP                (volatile uint32_t *)0xff801e28
-//Bit 31:20        reserved
-//Bit 19: 8        reg_mtrxi_comp_thrd       // unsigned ,    RW, default = 0
-//Bit  7: 5        reg_mtrxi_rs              // signed ,    RW, default = 0  of the coef: -2: norm to 256; -1: norm to 512; 0: normalized to 1024 as 1; 1: norm to 2048; 2: norm to 4096;
-//Bit  4: 3        reg_mtrxi_clmod           // unsigned ,    RW, default = 0  luma mode of BT2020: 0: non-constant luma or none BT2020;  1: BT2020 CL Y'R'B'=>Y'Cb'Cr' (B'/R'-Y') sign; 2: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr' sign; 3: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr'- 2^(BL-1) sign;
-//Bit  2: 0        reserved
-#define P_VDIN2_HDR2_1_MATRIXO_CLIP                (volatile uint32_t *)0xff801e2c
-//Bit 31:20        reserved
-//Bit 19: 8        reg_mtrxo_comp_thrd       // unsigned ,    RW, default = 0
-//Bit  7: 5        reg_mtrxo_rs              // signed ,    RW, default = 0  of the coef: -2: norm to 256; -1: norm to 512; 0: normalized to 1024 as 1; 1: norm to 2048; 2: norm to 4096;
-//Bit  4: 3        reg_mtrxo_clmod           // unsigned ,    RW, default = 0  luma mode of BT2020: 0: non-constant luma or none BT2020;  1: BT2020 CL Y'R'B'=>Y'Cb'Cr' (B'/R'-Y') sign; 2: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr' sign; 3: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr'- 2^(BL-1) sign;
-//Bit  2: 0        reserved
-#define P_VDIN2_HDR2_1_CGAIN_OFFT                  (volatile uint32_t *)0xff801e30
-//Bit 31:27        reserved
-//Bit 26:16        reg_cgain_oft2            // unsigned ,    RW, default = 512  hw reg
-//Bit 15:11        reserved
-//Bit 10: 0        reg_cgain_oft1            // unsigned ,    RW, default = 512  hw reg
-#define P_VDIN2_HDR2_1_HIST_RD                     (volatile uint32_t *)0xff801e34
-//Bit 31:24        reserved
-//Bit 23: 0        reg_hist_status           // unsigned ,    RW, default = 0
-#define P_VDIN2_HDR2_1_EOTF_LUT_ADDR_PORT          (volatile uint32_t *)0xff801e38
-#define P_VDIN2_HDR2_1_EOTF_LUT_DATA_PORT          (volatile uint32_t *)0xff801e3c
-#define P_VDIN2_HDR2_1_OETF_LUT_ADDR_PORT          (volatile uint32_t *)0xff801e40
-#define P_VDIN2_HDR2_1_OETF_LUT_DATA_PORT          (volatile uint32_t *)0xff801e44
-#define P_VDIN2_HDR2_1_CGAIN_LUT_ADDR_PORT         (volatile uint32_t *)0xff801e48
-#define P_VDIN2_HDR2_1_CGAIN_LUT_DATA_PORT         (volatile uint32_t *)0xff801e4c
-#define P_VDIN2_HDR2_1_CGAIN_COEF0                 (volatile uint32_t *)0xff801e50
-//Bit 31:28        reserved
-//Bit 27:16        reg_coef1                 // unsigned ,    RW, default = 2376  reg_c_gain_lim_coef1
-//Bit 15:12        reserved
-//Bit 11: 0        reg_coef0                 // unsigned ,    RW, default = 920  reg_c_gain_lim_coef0
-#define P_VDIN2_HDR2_1_CGAIN_COEF1                 (volatile uint32_t *)0xff801e54
-//Bit 31           reg_sel_opt               // unsigned ,    RW, default = 1
-//Bit 30:28        reserved
-//Bit 27:16        reg_maxrgb                // unsigned ,    RW, default = 1023  max rgb in nolinear domain
-//Bit 15:12        reserved
-//Bit 11: 0        reg_c_gain_lim_coef_2     // unsigned ,    RW, default = 208  reg_c_gain_lim_coef2
-#define P_VDIN2_HDR2_1_OGAIN_LUT_ADDR_PORT         (volatile uint32_t *)0xff801e58
-#define P_VDIN2_HDR2_1_OGAIN_LUT_DATA_PORT         (volatile uint32_t *)0xff801e5c
-#define P_VDIN2_HDR2_1_ADPS_CTRL                   (volatile uint32_t *)0xff801e60
-//Bit 31:24        reserved
-//Bit 23:20        reg_adpscl1_sft           // unsigned ,    RW, default = 5  adpscl shift
-//Bit 19:18        reserved
-//Bit 17           reg_ogain_blend_mode      // unsigned ,    RW, default = 0  adpscl and adpscl1 result blending or not
-//Bit 16           reg_adpscl_sel_opt        // unsigned ,    RW, default = 1  hw reg
-//Bit 15:14        reserved
-//Bit 13: 8        reg_adpscl_max            // unsigned ,    RW, default = 24
-//Bit  7           reg_adpscl_clip_en        // unsigned ,    RW, default = 0  clip enable
-//Bit  6           reg_adpscl_bypass2        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
-//Bit  5           reg_adpscl_bypass1        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
-//Bit  4           reg_adpscl_bypass0        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
-//Bit  3: 2        reg_adpscl1_mode          // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
-//Bit  1: 0        reg_adpscl_mode           // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
-#define P_VDIN2_HDR2_1_ADPS_ALPHA0                 (volatile uint32_t *)0xff801e64
-//Bit 31:30        reserved
-//Bit 29:16        reg_adpscl_alpha1        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
-//Bit 15:14        reserved
-//Bit 13: 0        reg_adpscl_alpha0        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
-#define P_VDIN2_HDR2_1_ADPS_ALPHA1                 (volatile uint32_t *)0xff801e68
-//Bit 31:28        reg_adpscl_shift0         // unsigned ,    RW, default = 12
-//Bit 27:25        reserved
-//Bit 24:20        reg_adpscl_shift1         // unsigned ,    RW, default = 14
-//Bit 19:16        reg_adpscl_shift2         // unsigned ,    RW, default = 12  hw no use
-//Bit 15:14        reserved
-//Bit 13: 0        reg_adpscl_alpha2        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
-#define P_VDIN2_HDR2_1_ADPS_BETA0                  (volatile uint32_t *)0xff801e6c
-//Bit 31:21        reserved
-//Bit 20: 0        reg_adpscl_beta0         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
-#define P_VDIN2_HDR2_1_ADPS_BETA1                  (volatile uint32_t *)0xff801e70
-//Bit 31:21        reserved
-//Bit 20: 0        reg_adpscl_beta1         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
-#define P_VDIN2_HDR2_1_ADPS_BETA2                  (volatile uint32_t *)0xff801e74
-//Bit 31:21        reserved
-//Bit 20: 0        reg_adpscl_beta2         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
-#define P_VDIN2_HDR2_1_ADPS_COEF0                  (volatile uint32_t *)0xff801e78
-//Bit 31:28        reserved
-//Bit 27:16        reg_adpscl_ys_coef1      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
-//Bit 15:12        reserved
-//Bit 11: 0        reg_adpscl_ys_coef0      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
-#define P_VDIN2_HDR2_1_ADPS_COEF1                  (volatile uint32_t *)0xff801e7c
-//Bit 31:12        reserved
-//Bit 11: 0        reg_adpscl_ys_coef2      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
-#define P_VDIN2_HDR2_1_GMUT_CTRL                   (volatile uint32_t *)0xff801e80
-//Bit 31: 5        reserved
-//Bit  4           reg_new_mode              // unsigned ,    RW, default = 0
-//Bit  3: 0        reg_gmut_shift            // unsigned ,    RW, default = 8  mult shift  means, if shift = 14, coef = 0x4000; gain = 1
-#define P_VDIN2_HDR2_1_GMUT_COEF0                  (volatile uint32_t *)0xff801e84
-//Bit 31:16        reg_gmut_coef01         // signed ,    RW, default = -150
-//Bit 15: 0        reg_gmut_coef00         // signed ,    RW, default = 425
-#define P_VDIN2_HDR2_1_GMUT_COEF1                  (volatile uint32_t *)0xff801e88
-//Bit 31:16        reg_gmut_coef10         // signed ,    RW, default = -31
-//Bit 15: 0        reg_gmut_coef02         // signed ,    RW, default = -18
-#define P_VDIN2_HDR2_1_GMUT_COEF2                  (volatile uint32_t *)0xff801e8c
-//Bit 31:16        reg_gmut_coef12         // signed ,    RW, default = -2
-//Bit 15: 0        reg_gmut_coef11         // signed ,    RW, default = 290
-#define P_VDIN2_HDR2_1_GMUT_COEF3                  (volatile uint32_t *)0xff801e90
-//Bit 31:16        reg_gmut_coef21         // signed ,    RW, default = -25
-//Bit 15: 0        reg_gmut_coef20         // signed ,    RW, default = -5
-#define P_VDIN2_HDR2_1_GMUT_COEF4                  (volatile uint32_t *)0xff801e94
-//Bit 31:16        reserved
-//Bit 15: 0        reg_gmut_coef_2_2         // signed ,    RW, default = 286
-#define P_VDIN2_HDR2_1_PIPE_CTRL1                  (volatile uint32_t *)0xff801e98
-//Bit 31:24        reg_vblank_num_oetf       // unsigned ,    RW, default = 4
-//Bit 23:16        reg_hblank_num_oetf       // unsigned ,    RW, default = 4
-//Bit 15: 8        reg_vblank_num_eotf       // unsigned ,    RW, default = 10
-//Bit  7: 0        reg_hblank_num_eotf       // unsigned ,    RW, default = 10
-#define P_VDIN2_HDR2_1_PIPE_CTRL2                  (volatile uint32_t *)0xff801e9c
-//Bit 31:24        reg_vblank_num_cgain      // unsigned ,    RW, default = 10
-//Bit 23:16        reg_hblank_num_cgain      // unsigned ,    RW, default = 10
-//Bit 15: 8        reg_vblank_num_gmut       // unsigned ,    RW, default = 17
-//Bit  7: 0        reg_hblank_num_gmut       // unsigned ,    RW, default = 17
-#define P_VDIN2_HDR2_1_PIPE_CTRL3                  (volatile uint32_t *)0xff801ea0
-//Bit 31:24        reg_vblank_num_adps       // unsigned ,    RW, default = 22
-//Bit 23:16        reg_hblank_num_adps       // unsigned ,    RW, default = 22
-//Bit 15: 8        reg_vblank_num_uv         // unsigned ,    RW, default = 4
-//Bit  7: 0        reg_hblank_num_uv         // unsigned ,    RW, default = 4
-#define P_VDIN2_HDR2_1_PROC_WIN1                   (volatile uint32_t *)0xff801ea4
-//Bit 31           reg_proc_win_gmut_en      // unsigned ,    RW, default = 0  hw reg
-//Bit 30           reg_proc_win_adps_en      // unsigned ,    RW, default = 0  hw reg
-//Bit 29           reg_proc_win_cgain_en     // unsigned ,    RW, default = 0  hw reg
-//Bit 28:16        reg_proc_x_ed             // unsigned ,    RW, default = 99
-//Bit 15:13        reserved
-//Bit 12: 0        reg_proc_x_st             // unsigned ,    RW, default = 0
-#define P_VDIN2_HDR2_1_PROC_WIN2                   (volatile uint32_t *)0xff801ea8
-//Bit 31:30        reserved
-//Bit 29           reg_proc_win_aicr_en      // unsigned ,    RW, default = 1  hw reg
-//Bit 28:16        reg_proc_y_ed             // unsigned ,    RW, default = 99
-//Bit 15:13        reserved
-//Bit 12: 0        reg_proc_y_st             // unsigned ,    RW, default = 0
-#define P_VDIN2_HDR2_1_MATRIXI_EN_CTRL             (volatile uint32_t *)0xff801eac
-//Bit 31: 8        reserved
-//Bit  7: 0        reg_matrixi_en_ctrl       // unsigned ,    RW, default = 0
-#define P_VDIN2_HDR2_1_MATRIXO_EN_CTRL             (volatile uint32_t *)0xff801eb0
-//Bit 31: 8        reserved
-//Bit  7: 0        reg_matrixo_en_ctrl       // unsigned ,    RW, default = 0
-#define P_VDIN2_HDR2_1_HIST_CTRL                   (volatile uint32_t *)0xff801eb4
-//Bit 31:25        reserved
-//Bit 24:17        reg_vcbus_rd_idx          // unsigned ,    RW, default = 0  hw reg
-//Bit 16           reg_hist_enable           // unsigned ,    RW, default = 0  hw reg
-//Bit 15: 8        reg_gclk_ctrl0            // unsigned ,    RW, default = 20  hw reg
-//Bit  7: 6        reserved
-//Bit  5           reg_piecewise_mode        // unsigned ,    RW, default = 0  hist statistic mode select; 1 for piecewise,0 for equal step
-//Bit  4           reg_hist_win_mode         // unsigned ,    RW, default = 1  1 for doing hist statistic processing inside window; 0 for outside window
-//Bit  3           reg_maxRGB_rshift         // unsigned ,    RW, default = 0  o domain data (mainly sdr) shift
-//Bit  2: 0        reg_maxRGB_sel            // unsigned ,    RW, default = 0  hist statistic data select 0: non-linear MAX(R',G',B') before EOTF 2: non-linear Y' before EOTF 3:non-linear sat before EOTF; 4:   linear MAX(R,G,B) after EOTF, default 5~7:  linear Y after EOTF
-#define P_VDIN2_HDR2_1_HIST_H_START_END            (volatile uint32_t *)0xff801eb8
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_proc_x_st        // unsigned ,    RW, default = 0  hist proc start x
-//Bit 15:13        reserved
-//Bit 12: 0        reg_hist_proc_x_ed        // unsigned ,    RW, default = 99  hist proc end x
-#define P_VDIN2_HDR2_1_HIST_V_START_END            (volatile uint32_t *)0xff801ebc
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_proc_y_st        // unsigned ,    RW, default = 0  hist proc start y
-//Bit 15:13        reserved
-//Bit 12: 0        reg_hist_proc_y_ed        // unsigned ,    RW, default = 99  hist proc end y
-#define P_VDIN2_HDR2_1_OGAIN_LUT1_ADDR_PORT        (volatile uint32_t *)0xff801ec0
-#define P_VDIN2_HDR2_1_OGAIN_LUT1_DATA_PORT        (volatile uint32_t *)0xff801ec4
-#define P_VDIN2_HDR2_1_CGAIN_VIVID                 (volatile uint32_t *)0xff801ec8
-//Bit 31:30        reserved
-//Bit 29:26        reg_omax_sync_gain_sft    // unsigned ,    RW, default = 0
-//Bit 25:16        reg_omax_sync_gain        // unsigned ,    RW, default = 1
-//Bit 15: 4        reserved
-//Bit 3:2          reg_cgain_pos             // unsigned ,    RW, default = 0
-//Bit 1            reg_ogain_inser           // unsigned ,    RW, default = 0
-//Bit 0            reserved
-#define P_VDIN2_HDR2_1_GMUT_COMP0                  (volatile uint32_t *)0xff801ecc
-//Bit 31           reg_hdr2_gm_comp_en       // unsigned ,    RW, default = 1
-//Bit 30:28        reserved
-//Bit 27: 8        reg_hdr_comp_ofst_r       // unsigned ,    RW, default = 85900
-//Bit  7: 0        reserved
-#define P_VDIN2_HDR2_1_GMUT_COMP1                  (volatile uint32_t *)0xff801ed0
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_ofst_g       // unsigned ,    RW, default = 85900
-//Bit  7: 0        reserved
-#define P_VDIN2_HDR2_1_GMUT_COMP2                  (volatile uint32_t *)0xff801ed4
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_ofst_b       // unsigned ,    RW, default = 85900
-//Bit  7: 0        reserved
-#define P_VDIN2_HDR2_1_GMUT_COMP3                  (volatile uint32_t *)0xff801ed8
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_min_r        // unsigned ,    RW, default = 510025
-//Bit  7: 0        reserved
-#define P_VDIN2_HDR2_1_GMUT_COMP4                  (volatile uint32_t *)0xff801edc
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_min_g        // unsigned ,    RW, default = 472965
-//Bit  7: 0        reserved
-#define P_VDIN2_HDR2_1_GMUT_COMP5                  (volatile uint32_t *)0xff801ee0
-//Bit 31:28        reserved
-//Bit 27: 8        reg_hdr_comp_min_b        // unsigned ,    RW, default = 467019
-//Bit  7: 0        reserved
-#define P_VDIN2_HDR2_1_GMUT_COMP6                  (volatile uint32_t *)0xff801ee4
-//Bit 31:30        reserved
-//Bit 29: 8        reg_hdr_comp_rat_r        // unsigned ,    RW, default = 152108
-//Bit  7: 0        reserved
-#define P_VDIN2_HDR2_1_GMUT_COMP7                  (volatile uint32_t *)0xff801ee8
-//Bit 31:30        reserved
-//Bit 29: 8        reg_hdr_comp_rat_g        // unsigned ,    RW, default = 472965
-//Bit  7: 0        reserved
-#define P_VDIN2_HDR2_1_GMUT_COMP8                  (volatile uint32_t *)0xff801eec
-//Bit 31:30        reserved
-//Bit 29: 8        reg_hdr_comp_rat_b        // unsigned ,    RW, default = 467019
-//Bit  7: 0        reserved
-#define P_VDIN2_HDR2_1_HIST_SLC_X_ST_ED_0          (volatile uint32_t *)0xff801ef0
-//Bit 31:29        reg_hist_slc_num          // unsigned ,    RW, default = 1
-//Bit 28:16        reg_hist_slc0_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc0_x_ed        // unsigned ,    RW, default = 239
-#define P_VDIN2_HDR2_1_HIST_SLC_X_ST_ED_1          (volatile uint32_t *)0xff801ef4
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_slc1_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc1_x_ed        // unsigned ,    RW, default = 239
-#define P_VDIN2_HDR2_1_HIST_SLC_X_ST_ED_2          (volatile uint32_t *)0xff801ef8
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_slc2_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc2_x_ed        // unsigned ,    RW, default = 239
-#define P_VDIN2_HDR2_1_HIST_SLC_X_ST_ED_3          (volatile uint32_t *)0xff801efc
-//Bit 31:29        reserved
-//Bit 28:16        reg_hist_slc3_x_st        // unsigned ,    RW, default = 0
-//Bit 15:13        reserved
-//Bit 12 :0        reg_hist_slc3_x_ed        // unsigned ,    RW, default = 239
-// synopsys translate_off
-// synopsys translate_on
-//
-// Closing file:  ./vdin2_hdr2_reg.h
-//
-//
-// Closing file:  ./vdin2_core_top_p1_reg.h
-//
-//===========================================================================
-// -----------------------------------------------
-// REG_BASE:  VDIN_WR_INTF_TOP_VCBUS_BASE = 0x08
-// -----------------------------------------------
-//===========================================================================
-//
-// Reading file:  ./vdin_wr_intf_wrmif0_reg.h
-//
-// synopsys translate_off
-// synopsys translate_on
-#define P_VDIN_WR_INTF_WRMIF0_FRM_EN_CTRL          (volatile uint32_t *)0xff802000
-#define P_VDIN_WR_INTF_WRMIF0_CTRL0                (volatile uint32_t *)0xff802004
-//Bit 31:18 reserved
-//Bit 17    reg_req_ctrl                //unsigned, RW, default=1
-//Bit 16    reg_420_p010                //unsigned, RW, default=0
-//Bit 15    reserved
-//Bit 14:13 reg_field_mode              //unsigned, RW, default=0
-//Bit 12    reg_eol_sel                 //unsigned, RW, default=0
-//Bit 11    reserved
-//Bit 10:8  reg_cmd_intr_len            //unsigned, RW, default=1
-//Bit 7:6   reg_cmd_req_size            //unsigned, RW, default=1
-//Bit 5:4   reg_burst_len               //unsigned, RW, default=1
-//Bit 3:2   reg_int_clr                 //unsigned, RW, default=0
-//Bit 1:0   ro_wrmif_abort              //unsigned, RO, default=0
-#define P_VDIN_WR_INTF_WRMIF0_CTRL1                (volatile uint32_t *)0xff802008
-//Bit 31    reg_bubble                  //unsigned, RW, default=0
-//Bit 30    reg_swap_y                  //unsigned, RW, default=0
-//Bit 29:28 reg_pix_bits                //unsigned, RW, default=1 //0:8bit 1:10bit 2:12bit 3:16bit
-//Bit 27:26 reg_pix_fmt                 //unsigned, RW, default=0 //0:444 1:422 2:420 3:422(no bubble)
-//Bit 25    reg_pix_separate            //unsigned, RW, default=0
-//Bit 24    reg_uvswap                  //unsigned, RW, default=0
-//Bit 23:22 reg_vmode                   //unsigned, RW, default=2
-//Bit 21:20 reg_hmode                   //unsigned, RW, default=0
-//Bit 19    reserved
-//Bit 18:0  reg_descramble_ctrl         //unsigned, RW, default=0
-#define P_VDIN_WR_INTF_WRMIF0_LUMA_CTRL0           (volatile uint32_t *)0xff80200c
-//Bit 31:30  reg_luma_sw_rst            //unsigned, RW, default=0
-//Bit 29:26  reserved
-//Bit 25     reg_luma_swap_64bit        //unsigned, RW, default=0
-//Bit 24     reg_luma_little_endian     //unsigned, RW, default=1
-//Bit 23     reg_luma_y_rev             //unsigned, RW, default=0
-//Bit 22     reg_luma_x_rev             //unsigned, RW, default=0
-//Bit 21:20  reg_luma_gclk_ctrl         //unsigned, RW, default=0
-//Bit 19:17  reserved
-//Bit 16:0   reg_luma_urgent_ctrl       //unsigned, RW, default=0
-#define P_VDIN_WR_INTF_WRMIF0_LUMA_BADDR           (volatile uint32_t *)0xff802010
-//Bit 31:0   reg_luma_baddr             //unsigned, RW, default=0
-#define P_VDIN_WR_INTF_WRMIF0_LUMA_X               (volatile uint32_t *)0xff802014
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_x_end0              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_x_start0            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF0_LUMA_Y               (volatile uint32_t *)0xff802018
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_y_end0              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_y_start0            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF0_LUMA_CTRL1           (volatile uint32_t *)0xff80201c
-//Bit 31:16 ro_luma_status              //unsigned, RO, default=0
-//Bit 15:14 ro_luma_abort               //unsigned, RO, default=0
-//Bit 13    reserved
-//Bit 12:0  reg_luma_stride             //unsigned, RW, default=4096
-#define P_VDIN_WR_INTF_WRMIF0_CHRM_CTRL0           (volatile uint32_t *)0xff802020
-//Bit 31:30  reg_chrm_sw_rst            //unsigned, RW, default=0
-//Bit 29:26  reserved
-//Bit 25     reg_chrm_swap_64bit        //unsigned, RW, default=0
-//Bit 24     reg_chrm_little_endian     //unsigned, RW, default=1
-//Bit 23     reg_chrm_y_rev             //unsigned, RW, default=0
-//Bit 22     reg_chrm_x_rev             //unsigned, RW, default=0
-//Bit 21:20  reg_chrm_gclk_ctrl         //unsigned, RW, default=0
-//Bit 19:17  reserved
-//Bit 16:0   reg_chrm_urgent_ctrl       //unsigned, RW, default=0
-#define P_VDIN_WR_INTF_WRMIF0_CHRM_BADDR           (volatile uint32_t *)0xff802024
-//Bit 31:0   reg_chrm_baddr             //unsigned, RW, default=0
-#define P_VDIN_WR_INTF_WRMIF0_CHRM_X               (volatile uint32_t *)0xff802028
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_x_end0              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_x_start0            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF0_CHRM_Y               (volatile uint32_t *)0xff80202c
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_y_end0              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_y_start0            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF0_CHRM_CTRL1           (volatile uint32_t *)0xff802030
-//Bit 31:16 ro_chrm_status              //unsigned, RO, default=0
-//Bit 15:14 ro_chrm_abort               //unsigned, RO, default=0
-//Bit 13    reserved
-//Bit 12:0  reg_chrm_stride             //unsigned, RW, default=4096
-#define P_VDIN_WR_INTF_WRMIF0_RGBA_CTRL            (volatile uint32_t *)0xff802034
-//Bit 31:12   reserved
-//Bit 11:4    reg_rgba_alp             //unsigned, RW, default=0
-//Bit 3       reserved
-//Bit 2:1     reg_rgba_mode            //unsigned, RW, default=0
-//Bit 0       reg_rgba_en              //unsigned, RW, default=0
-#define P_VDIN_WR_INTF_WRMIF0_LUMA_X_SLC1          (volatile uint32_t *)0xff802038
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_x_end1              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_x_start1            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF0_LUMA_Y_SLC1          (volatile uint32_t *)0xff80203c
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_y_end1              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_y_start1            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF0_CHRM_X_SLC1          (volatile uint32_t *)0xff802040
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_x_end1              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_x_start1            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF0_CHRM_Y_SLC1          (volatile uint32_t *)0xff802044
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_y_end1              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_y_start1            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF0_LUMA_X_SLC2          (volatile uint32_t *)0xff802048
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_x_end2              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_x_start2            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF0_LUMA_Y_SLC2          (volatile uint32_t *)0xff80204c
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_y_end2              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_y_start2            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF0_CHRM_X_SLC2          (volatile uint32_t *)0xff802050
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_x_end2              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_x_start2            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF0_CHRM_Y_SLC2          (volatile uint32_t *)0xff802054
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_y_end2              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_y_start2            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF0_LUMA_X_SLC3          (volatile uint32_t *)0xff802058
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_x_end3              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_x_start3            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF0_LUMA_Y_SLC3          (volatile uint32_t *)0xff80205c
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_y_end3              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_y_start3            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF0_CHRM_X_SLC3          (volatile uint32_t *)0xff802060
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_x_end3              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_x_start3            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF0_CHRM_Y_SLC3          (volatile uint32_t *)0xff802064
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_y_end3              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_y_start3            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF0_MMU_CTRL             (volatile uint32_t *)0xff802068
-//Bit 31:7  reserved
-//Bit 6:2   reg_mmu_pre_num         // unsigned , RW, default = 4,
-//Bit 1     reg_mmu_pg_mode         // unsigned , RW, default = 0,
-//Bit 0     reg_mmu_mode_en         // unsigned , RW, default = 0,
-// synopsys translate_off
-// synopsys translate_on
-//
-// Closing file:  ./vdin_wr_intf_wrmif0_reg.h
-//
-//
-// Reading file:  ./vdin_wr_intf_wrmif1_reg.h
-//
-// synopsys translate_off
-// synopsys translate_on
-#define P_VDIN_WR_INTF_WRMIF1_FRM_EN_CTRL          (volatile uint32_t *)0xff802080
-#define P_VDIN_WR_INTF_WRMIF1_CTRL0                (volatile uint32_t *)0xff802084
-//Bit 31:18 reserved
-//Bit 17    reg_req_ctrl                //unsigned, RW, default=1
-//Bit 16    reg_420_p010                //unsigned, RW, default=0
-//Bit 15    reserved
-//Bit 14:13 reg_field_mode              //unsigned, RW, default=0
-//Bit 12    reg_eol_sel                 //unsigned, RW, default=0
-//Bit 11    reserved
-//Bit 10:8  reg_cmd_intr_len            //unsigned, RW, default=1
-//Bit 7:6   reg_cmd_req_size            //unsigned, RW, default=1
-//Bit 5:4   reg_burst_len               //unsigned, RW, default=1
-//Bit 3:2   reg_int_clr                 //unsigned, RW, default=0
-//Bit 1:0   ro_wrmif_abort              //unsigned, RO, default=0
-#define P_VDIN_WR_INTF_WRMIF1_CTRL1                (volatile uint32_t *)0xff802088
-//Bit 31    reg_bubble                  //unsigned, RW, default=0
-//Bit 30    reg_swap_y                  //unsigned, RW, default=0
-//Bit 29:28 reg_pix_bits                //unsigned, RW, default=1 //0:8bit 1:10bit 2:12bit 3:16bit
-//Bit 27:26 reg_pix_fmt                 //unsigned, RW, default=0 //0:444 1:422 2:420 3:422(no bubble)
-//Bit 25    reg_pix_separate            //unsigned, RW, default=0
-//Bit 24    reg_uvswap                  //unsigned, RW, default=0
-//Bit 23:22 reg_vmode                   //unsigned, RW, default=2
-//Bit 21:20 reg_hmode                   //unsigned, RW, default=0
-//Bit 19    reserved
-//Bit 18:0  reg_descramble_ctrl         //unsigned, RW, default=0
-#define P_VDIN_WR_INTF_WRMIF1_LUMA_CTRL0           (volatile uint32_t *)0xff80208c
-//Bit 31:30  reg_luma_sw_rst            //unsigned, RW, default=0
-//Bit 29:26  reserved
-//Bit 25     reg_luma_swap_64bit        //unsigned, RW, default=0
-//Bit 24     reg_luma_little_endian     //unsigned, RW, default=1
-//Bit 23     reg_luma_y_rev             //unsigned, RW, default=0
-//Bit 22     reg_luma_x_rev             //unsigned, RW, default=0
-//Bit 21:20  reg_luma_gclk_ctrl         //unsigned, RW, default=0
-//Bit 19:17  reserved
-//Bit 16:0   reg_luma_urgent_ctrl       //unsigned, RW, default=0
-#define P_VDIN_WR_INTF_WRMIF1_LUMA_BADDR           (volatile uint32_t *)0xff802090
-//Bit 31:0   reg_luma_baddr             //unsigned, RW, default=0
-#define P_VDIN_WR_INTF_WRMIF1_LUMA_X               (volatile uint32_t *)0xff802094
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_x_end0              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_x_start0            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF1_LUMA_Y               (volatile uint32_t *)0xff802098
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_y_end0              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_y_start0            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF1_LUMA_CTRL1           (volatile uint32_t *)0xff80209c
-//Bit 31:16 ro_luma_status              //unsigned, RO, default=0
-//Bit 15:14 ro_luma_abort               //unsigned, RO, default=0
-//Bit 13    reserved
-//Bit 12:0  reg_luma_stride             //unsigned, RW, default=4096
-#define P_VDIN_WR_INTF_WRMIF1_CHRM_CTRL0           (volatile uint32_t *)0xff8020a0
-//Bit 31:30  reg_chrm_sw_rst            //unsigned, RW, default=0
-//Bit 29:26  reserved
-//Bit 25     reg_chrm_swap_64bit        //unsigned, RW, default=0
-//Bit 24     reg_chrm_little_endian     //unsigned, RW, default=1
-//Bit 23     reg_chrm_y_rev             //unsigned, RW, default=0
-//Bit 22     reg_chrm_x_rev             //unsigned, RW, default=0
-//Bit 21:20  reg_chrm_gclk_ctrl         //unsigned, RW, default=0
-//Bit 19:17  reserved
-//Bit 16:0   reg_chrm_urgent_ctrl       //unsigned, RW, default=0
-#define P_VDIN_WR_INTF_WRMIF1_CHRM_BADDR           (volatile uint32_t *)0xff8020a4
-//Bit 31:0   reg_chrm_baddr             //unsigned, RW, default=0
-#define P_VDIN_WR_INTF_WRMIF1_CHRM_X               (volatile uint32_t *)0xff8020a8
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_x_end0              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_x_start0            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF1_CHRM_Y               (volatile uint32_t *)0xff8020ac
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_y_end0              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_y_start0            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF1_CHRM_CTRL1           (volatile uint32_t *)0xff8020b0
-//Bit 31:16 ro_chrm_status              //unsigned, RO, default=0
-//Bit 15:14 ro_chrm_abort               //unsigned, RO, default=0
-//Bit 13    reserved
-//Bit 12:0  reg_chrm_stride             //unsigned, RW, default=4096
-#define P_VDIN_WR_INTF_WRMIF1_RGBA_CTRL            (volatile uint32_t *)0xff8020b4
-//Bit 31:12   reserved
-//Bit 11:4    reg_rgba_alp             //unsigned, RW, default=0
-//Bit 3       reserved
-//Bit 2:1     reg_rgba_mode            //unsigned, RW, default=0
-//Bit 0       reg_rgba_en              //unsigned, RW, default=0
-#define P_VDIN_WR_INTF_WRMIF1_LUMA_X_SLC1          (volatile uint32_t *)0xff8020b8
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_x_end1              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_x_start1            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF1_LUMA_Y_SLC1          (volatile uint32_t *)0xff8020bc
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_y_end1              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_y_start1            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF1_CHRM_X_SLC1          (volatile uint32_t *)0xff8020c0
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_x_end1              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_x_start1            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF1_CHRM_Y_SLC1          (volatile uint32_t *)0xff8020c4
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_y_end1              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_y_start1            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF1_LUMA_X_SLC2          (volatile uint32_t *)0xff8020c8
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_x_end2              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_x_start2            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF1_LUMA_Y_SLC2          (volatile uint32_t *)0xff8020cc
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_y_end2              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_y_start2            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF1_CHRM_X_SLC2          (volatile uint32_t *)0xff8020d0
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_x_end2              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_x_start2            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF1_CHRM_Y_SLC2          (volatile uint32_t *)0xff8020d4
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_y_end2              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_y_start2            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF1_LUMA_X_SLC3          (volatile uint32_t *)0xff8020d8
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_x_end3              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_x_start3            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF1_LUMA_Y_SLC3          (volatile uint32_t *)0xff8020dc
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_y_end3              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_y_start3            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF1_CHRM_X_SLC3          (volatile uint32_t *)0xff8020e0
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_x_end3              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_x_start3            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF1_CHRM_Y_SLC3          (volatile uint32_t *)0xff8020e4
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_y_end3              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_y_start3            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF1_MMU_CTRL             (volatile uint32_t *)0xff8020e8
-//Bit 31:7  reserved
-//Bit 6:2   reg_mmu_pre_num         // unsigned , RW, default = 4,
-//Bit 1     reg_mmu_pg_mode         // unsigned , RW, default = 0,
-//Bit 0     reg_mmu_mode_en         // unsigned , RW, default = 0,
-// synopsys translate_off
-// synopsys translate_on
-//
-// Closing file:  ./vdin_wr_intf_wrmif1_reg.h
-//
-//
-// Reading file:  ./vdin_wr_intf_wrmif2_reg.h
-//
-// synopsys translate_off
-// synopsys translate_on
-#define P_VDIN_WR_INTF_WRMIF2_FRM_EN_CTRL          (volatile uint32_t *)0xff802100
-#define P_VDIN_WR_INTF_WRMIF2_CTRL0                (volatile uint32_t *)0xff802104
-//Bit 31:18 reserved
-//Bit 17    reg_req_ctrl                //unsigned, RW, default=1
-//Bit 16    reg_420_p010                //unsigned, RW, default=0
-//Bit 15    reserved
-//Bit 14:13 reg_field_mode              //unsigned, RW, default=0
-//Bit 12    reg_eol_sel                 //unsigned, RW, default=0
-//Bit 11    reserved
-//Bit 10:8  reg_cmd_intr_len            //unsigned, RW, default=1
-//Bit 7:6   reg_cmd_req_size            //unsigned, RW, default=1
-//Bit 5:4   reg_burst_len               //unsigned, RW, default=1
-//Bit 3:2   reg_int_clr                 //unsigned, RW, default=0
-//Bit 1:0   ro_wrmif_abort              //unsigned, RO, default=0
-#define P_VDIN_WR_INTF_WRMIF2_CTRL1                (volatile uint32_t *)0xff802108
-//Bit 31    reg_bubble                  //unsigned, RW, default=0
-//Bit 30    reg_swap_y                  //unsigned, RW, default=0
-//Bit 29:28 reg_pix_bits                //unsigned, RW, default=1 //0:8bit 1:10bit 2:12bit 3:16bit
-//Bit 27:26 reg_pix_fmt                 //unsigned, RW, default=0 //0:444 1:422 2:420 3:422(no bubble)
-//Bit 25    reg_pix_separate            //unsigned, RW, default=0
-//Bit 24    reg_uvswap                  //unsigned, RW, default=0
-//Bit 23:22 reg_vmode                   //unsigned, RW, default=2
-//Bit 21:20 reg_hmode                   //unsigned, RW, default=0
-//Bit 19    reserved
-//Bit 18:0  reg_descramble_ctrl         //unsigned, RW, default=0
-#define P_VDIN_WR_INTF_WRMIF2_LUMA_CTRL0           (volatile uint32_t *)0xff80210c
-//Bit 31:30  reg_luma_sw_rst            //unsigned, RW, default=0
-//Bit 29:26  reserved
-//Bit 25     reg_luma_swap_64bit        //unsigned, RW, default=0
-//Bit 24     reg_luma_little_endian     //unsigned, RW, default=1
-//Bit 23     reg_luma_y_rev             //unsigned, RW, default=0
-//Bit 22     reg_luma_x_rev             //unsigned, RW, default=0
-//Bit 21:20  reg_luma_gclk_ctrl         //unsigned, RW, default=0
-//Bit 19:17  reserved
-//Bit 16:0   reg_luma_urgent_ctrl       //unsigned, RW, default=0
-#define P_VDIN_WR_INTF_WRMIF2_LUMA_BADDR           (volatile uint32_t *)0xff802110
-//Bit 31:0   reg_luma_baddr             //unsigned, RW, default=0
-#define P_VDIN_WR_INTF_WRMIF2_LUMA_X               (volatile uint32_t *)0xff802114
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_x_end0              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_x_start0            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF2_LUMA_Y               (volatile uint32_t *)0xff802118
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_y_end0              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_y_start0            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF2_LUMA_CTRL1           (volatile uint32_t *)0xff80211c
-//Bit 31:16 ro_luma_status              //unsigned, RO, default=0
-//Bit 15:14 ro_luma_abort               //unsigned, RO, default=0
-//Bit 13    reserved
-//Bit 12:0  reg_luma_stride             //unsigned, RW, default=4096
-#define P_VDIN_WR_INTF_WRMIF2_CHRM_CTRL0           (volatile uint32_t *)0xff802120
-//Bit 31:30  reg_chrm_sw_rst            //unsigned, RW, default=0
-//Bit 29:26  reserved
-//Bit 25     reg_chrm_swap_64bit        //unsigned, RW, default=0
-//Bit 24     reg_chrm_little_endian     //unsigned, RW, default=1
-//Bit 23     reg_chrm_y_rev             //unsigned, RW, default=0
-//Bit 22     reg_chrm_x_rev             //unsigned, RW, default=0
-//Bit 21:20  reg_chrm_gclk_ctrl         //unsigned, RW, default=0
-//Bit 19:17  reserved
-//Bit 16:0   reg_chrm_urgent_ctrl       //unsigned, RW, default=0
-#define P_VDIN_WR_INTF_WRMIF2_CHRM_BADDR           (volatile uint32_t *)0xff802124
-//Bit 31:0   reg_chrm_baddr             //unsigned, RW, default=0
-#define P_VDIN_WR_INTF_WRMIF2_CHRM_X               (volatile uint32_t *)0xff802128
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_x_end0              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_x_start0            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF2_CHRM_Y               (volatile uint32_t *)0xff80212c
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_y_end0              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_y_start0            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF2_CHRM_CTRL1           (volatile uint32_t *)0xff802130
-//Bit 31:16 ro_chrm_status              //unsigned, RO, default=0
-//Bit 15:14 ro_chrm_abort               //unsigned, RO, default=0
-//Bit 13    reserved
-//Bit 12:0  reg_chrm_stride             //unsigned, RW, default=4096
-#define P_VDIN_WR_INTF_WRMIF2_RGBA_CTRL            (volatile uint32_t *)0xff802134
-//Bit 31:12   reserved
-//Bit 11:4    reg_rgba_alp             //unsigned, RW, default=0
-//Bit 3       reserved
-//Bit 2:1     reg_rgba_mode            //unsigned, RW, default=0
-//Bit 0       reg_rgba_en              //unsigned, RW, default=0
-#define P_VDIN_WR_INTF_WRMIF2_LUMA_X_SLC1          (volatile uint32_t *)0xff802138
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_x_end1              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_x_start1            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF2_LUMA_Y_SLC1          (volatile uint32_t *)0xff80213c
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_y_end1              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_y_start1            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF2_CHRM_X_SLC1          (volatile uint32_t *)0xff802140
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_x_end1              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_x_start1            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF2_CHRM_Y_SLC1          (volatile uint32_t *)0xff802144
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_y_end1              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_y_start1            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF2_LUMA_X_SLC2          (volatile uint32_t *)0xff802148
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_x_end2              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_x_start2            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF2_LUMA_Y_SLC2          (volatile uint32_t *)0xff80214c
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_y_end2              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_y_start2            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF2_CHRM_X_SLC2          (volatile uint32_t *)0xff802150
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_x_end2              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_x_start2            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF2_CHRM_Y_SLC2          (volatile uint32_t *)0xff802154
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_y_end2              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_y_start2            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF2_LUMA_X_SLC3          (volatile uint32_t *)0xff802158
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_x_end3              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_x_start3            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF2_LUMA_Y_SLC3          (volatile uint32_t *)0xff80215c
-//Bit 31:29 reserved
-//Bit 28:16 reg_luma_y_end3              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_luma_y_start3            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF2_CHRM_X_SLC3          (volatile uint32_t *)0xff802160
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_x_end3              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_x_start3            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF2_CHRM_Y_SLC3          (volatile uint32_t *)0xff802164
-//Bit 31:29 reserved
-//Bit 28:16 reg_chrm_y_end3              //unsigned , RW, default = 4095, the canvas hor end pixel position
-//Bit 15:13 reserved
-//Bit 12: 0 reg_chrm_y_start3            //unsigned , RW, default = 0, the canvas hor start pixel position
-#define P_VDIN_WR_INTF_WRMIF2_MMU_CTRL             (volatile uint32_t *)0xff802168
-//Bit 31:7  reserved
-//Bit 6:2   reg_mmu_pre_num         // unsigned , RW, default = 4,
-//Bit 1     reg_mmu_pg_mode         // unsigned , RW, default = 0,
-//Bit 0     reg_mmu_mode_en         // unsigned , RW, default = 0,
-// synopsys translate_off
-// synopsys translate_on
-//
-// Closing file:  ./vdin_wr_intf_wrmif2_reg.h
-//
-//
-// Reading file:  ./vdin_wr_intf_top_reg.h
-//
-// synopsys translate_off
-// synopsys translate_on
-#define P_VDIN_WR_INTF_TOP_MISC_CTRL               (volatile uint32_t *)0xff802280
-//Bit 31:10     reserved
-//Bit  9:8      reg_afbce_gclk_ctrl               // unsigned,   RW, default = 'h0
-//Bit  7:4      reg_wr_intf_sw_reset              // unsigned,   RW, default = 'h0
-//Bit  3:1      reserved
-//Bit  0        reg_mmu_rst                       // unsigned,   RW, default = 'h0
-#define P_VDIN_WR_INTF_DONE_CTRL                   (volatile uint32_t *)0xff802284
-//Bit 31:29     reserved
-//Bit 28:24     reg_vdin2_int_mask                // unsigned,   RW, default = 'h0
-//Bit 23:21     reserved
-//Bit 20:16     reg_vdin1_int_mask                // unsigned,   RW, default = 'h0
-//Bit 15:13     reserved
-//Bit 12:8      reg_vdin0_int_mask                // unsigned,   RW, default = 'h0
-//Bit  7:5      reg_vdin_int_en                   // unsigned,   RW, default = 'h0
-//Bit  4:0      reg_done_flg_clr                  // unsigned,   RW, default = 'h0
-#define P_VDIN_WR_INTF_REORDER_CTRL                (volatile uint32_t *)0xff802288
-//Bit 31:16     reserved
-//Bit 15:0      reg_vdin_wr_intf_reorder_sel      // unsigned,   RW, default = 'h310  sel vdin0/vdin1 output to wrmif/afbce
-#define P_VDIN_WR_INTF_DETUNNEL_CTRL               (volatile uint32_t *)0xff80228c
-//Bit 31:20     reserved
-//Bit 19:2      reg_vfce_detunnel_sel             // unsigned,   RW, default = 'h8762
-//Bit 1         reg_vfce_detunnel_u_start         // unsigned,   RW, default = 'h0
-//Bit 0         reg_vfce_detunnel_en              // unsigned,   RW, default = 'h0
-#define P_VDIN_WR_INTF_DETUNNEL_HSIZE              (volatile uint32_t *)0xff802290
-//Bit 31:13     reserved
-//Bit 12:0      reg_vfce_detunnel_hsize           // unsigned,   RW, default = 'h780
-#define P_VDIN_WR_INTF_VFCE_TRIGGER                (volatile uint32_t *)0xff802294
-//Bit 31:15     reserved
-//Bit 14        reg_frm_start                     // unsigned,   RW, default = 'h0
-//Bit 13        reg_frm_start_sel                 // unsigned,   RW, default = 'h0
-//Bit 12:0      reg_hold_line_num                 // unsigned,   RW, default = 'h8
-#define P_VDIN_WR_INTF_VDIN0_MISC_CTRL             (volatile uint32_t *)0xff802298
-//Bit 31:11     reserved
-//Bit 10:9      reg_vdin0_line_clr_sel            // unsigned,   RW, default = 'h0
-//Bit  8        reg_vdin0_idx_int_en              // unsigned,   RW, default = 'h0
-//Bit  7:4      reg_vdin0_idx_num                 // unsigned,   RW, default = 'h0
-//Bit  3:0      reg_vdin0_idx_int                 // unsigned,   RW, default = 'h0
-#define P_VDIN_WR_INTF_RO_DONE                     (volatile uint32_t *)0xff80229c
-//Bit 31:5      reserved
-//Bit 4         reg_vid2_done_flg                 // unsigned,   RO
-//Bit 3         reg_vid1_done_flg                 // unsigned,   RO
-//Bit 2         reg_vid0_done_flg                 // unsigned,   RO
-//Bit 1         reg_vfce1_done_flg                // unsigned,   RO
-//Bit 0         reg_vfce0_done_flg                // unsigned,   RO
-#define P_VDIN_WR_INTF_DITH_MISC_CTRL              (volatile uint32_t *)0xff8022a0
-//Bit 31:12     reserved
-//Bit 11:10     reg_wrmif2_dith_gclk_ctrl         // unsigned,   RW, default = 'h0
-//Bit  9:8      reg_wrmif1_dith_gclk_ctrl         // unsigned,   RW, default = 'h0
-//Bit  7:6      reg_wrmif0_dith_gclk_ctrl         // unsigned,   RW, default = 'h0
-//Bit  5:4      reg_vfce_dith_gclk_ctrl           // unsigned,   RW, default = 'h0
-//Bit  3        reg_wrmif2_dith_en                // unsigned,   RW, default = 'h0
-//Bit  2        reg_wrmif1_dith_en                // unsigned,   RW, default = 'h0
-//Bit  1        reg_wrmif0_dith_en                // unsigned,   RW, default = 'h0
-//Bit  0        reg_vfce_dith_en                  // unsigned,   RW, default = 'h0
-#define P_VDIN_WR_INTF_DITH_MISC_HSIZE0            (volatile uint32_t *)0xff8022a4
-//Bit 31:29     reserved
-//Bit 28:16     reg_wrmif0_dith_hsize             // unsigned,   RW, default = 'h0
-//Bit 15:13     reserved
-//Bit 12:0      reg_vfce_dith_hsize               // unsigned,   RW, default = 'h0
-#define P_VDIN_WR_INTF_DITH_MISC_HSIZE1            (volatile uint32_t *)0xff8022a8
-//Bit 31:29     reserved
-//Bit 28:16     reg_wrmif2_dith_hsize             // unsigned,   RW, default = 'h0
-//Bit 15:13     reserved
-//Bit 12:0      reg_wrmif1_dith_hsize             // unsigned,   RW, default = 'h0
-#define P_VDIN_WR_INTF_VFCE_DITH_CTRL              (volatile uint32_t *)0xff8022c0
-//Bit 31:30     reg_dith_gclk_ctrl                // unsigned ,  RW, default = 2'h0
-//Bit 29:20     reserved
-//Bit 19:16     reg_dith22_cntl                   // unsigned ,  RW, default = 4'h0
-//Bit 15:14     reserved
-//Bit 13:4      reg_dith44_cntl                   // unsigned ,  RW, default = 10'h3b4
-//Bit 3         reserved
-//Bit 2         reg_dith_md                       // unsigned ,  RW, default = 1'h0
-//Bit 1         reg_round_en                      // unsigned ,  RW, default = 1'h0
-//Bit 0         reserved
-#define P_VDIN_WR_INTF_WRMIF0_DITH_CTRL            (volatile uint32_t *)0xff8022c4
-//Bit 31:30     reg_dith_gclk_ctrl                // unsigned ,  RW, default = 2'h0
-//Bit 29:20     reserved
-//Bit 19:16     reg_dith22_cntl                   // unsigned ,  RW, default = 4'h0
-//Bit 15:14     reserved
-//Bit 13:4      reg_dith44_cntl                   // unsigned ,  RW, default = 10'h3b4
-//Bit 3         reserved
-//Bit 2         reg_dith_md                       // unsigned ,  RW, default = 1'h0
-//Bit 1         reg_round_en                      // unsigned ,  RW, default = 1'h0
-//Bit 0         reserved
-#define P_VDIN_WR_INTF_WRMIF1_DITH_CTRL            (volatile uint32_t *)0xff8022c8
-//Bit 31:30     reg_dith_gclk_ctrl                // unsigned ,  RW, default = 2'h0
-//Bit 29:20     reserved
-//Bit 19:16     reg_dith22_cntl                   // unsigned ,  RW, default = 4'h0
-//Bit 15:14     reserved
-//Bit 13:4      reg_dith44_cntl                   // unsigned ,  RW, default = 10'h3b4
-//Bit 3         reserved
-//Bit 2         reg_dith_md                       // unsigned ,  RW, default = 1'h0
-//Bit 1         reg_round_en                      // unsigned ,  RW, default = 1'h0
-//Bit 0         reserved
-#define P_VDIN_WR_INTF_WRMIF2_DITH_CTRL            (volatile uint32_t *)0xff8022cc
-//Bit 31:30     reg_dith_gclk_ctrl                // unsigned ,  RW, default = 2'h0
-//Bit 29:20     reserved
-//Bit 19:16     reg_dith22_cntl                   // unsigned ,  RW, default = 4'h0
-//Bit 15:14     reserved
-//Bit 13:4      reg_dith44_cntl                   // unsigned ,  RW, default = 10'h3b4
-//Bit 3         reserved
-//Bit 2         reg_dith_md                       // unsigned ,  RW, default = 1'h0
-//Bit 1         reg_round_en                      // unsigned ,  RW, default = 1'h0
-//Bit 0         reserved
-// synopsys translate_off
-// synopsys translate_on
-//
-// Closing file:  ./vdin_wr_intf_top_reg.h
-//
-////===========================================================================
-// -----------------------------------------------
-// REG_BASE:  VDIN_DOLBY_DSC_VCBUS_BASE = 0x09
-// -----------------------------------------------
-////===========================================================================
-//===========================================================================
-// -----------------------------------------------
 // REG_BASE:  RDMA_VCBUS_BASE = 0x11
 // -----------------------------------------------
 //===========================================================================
@@ -16645,59 +10976,1308 @@
 //
 //===========================================================================
 //===========================================================================
-//`include "vpu_vdin0_regs.h"
+//
+// Reading file:  ./vpu_vdin0_regs.h
+//
+// synopsys translate_off
+// synopsys translate_on
+//===========================================================================
+// VDIN
+//===========================================================================
+// -----------------------------------------------
+// REG_BASE:  VDIN0_VCBUS_BASE = 0x12
+// -----------------------------------------------
+//
+// Reading file:  ./vpu_vdin_regs.h
+//
+// synopsys translate_off
+// synopsys translate_on
+//===========================================================================
+// VDIN
+//===========================================================================
+#define P_VDIN_SCALE_COEF_IDX                      (volatile uint32_t *)0xff804800
+#define P_VDIN_SCALE_COEF                          (volatile uint32_t *)0xff804804
+//bit 31,   mpeg_to_vdin_sel, 0: mpeg source to NR directly, 1: mpeg source pass through here
+//bit 30,   mpeg_field info which can be written by software
+//Bit 29,   force go_field, pulse signal
+//Bit 28,   force go_line, pulse signal
+//Bit 27,   enable mpeg_go_field input signal
+//Bit 26:20, hold lines
+//Bit 19,   delay go_field function enable
+//Bit 18:12, delay go_field line number
+//Bit 11:10, component2 output switch, 00: select component0 in, 01: select component1 in, 10: select component2 in
+//Bit 9:8, component1 output switch, 00: select component0 in, 01: select component1 in, 10: select component2 in
+//Bit 7:6, component0 output switch, 00: select component0 in, 01: select component1 in, 10: select component2 in
+//Bit 5,   input window selection function enable
+//Bit 4, enable VDIN common data input, otherwise there will be no video data input
+//Bit 3:0 vdin selection, 1: mpeg_in from dram, 2: bt656 input, 3: component input, 4: tvdecoder input, 5: hdmi rx input, 6: digital video input, 7: loopback from Viu1, 8: MIPI.
+#define P_VDIN_COM_CTRL0                           (volatile uint32_t *)0xff804808
+//Bit 28:16 active_max_pix_cnt, readonly
+//Bit 12:0  active_max_pix_cnt_shadow, readonly
+#define P_VDIN_ACTIVE_MAX_PIX_CNT_STATUS           (volatile uint32_t *)0xff80480c
+//Bit 28:16 go_line_cnt, readonly
+//Bit 12:0  active_line_cnt, readonly
+#define P_VDIN_LCNT_STATUS                         (volatile uint32_t *)0xff804810
+//Readonly
+//Bit [14:3] lfifo_buf_cnt
+//Bit 2, vdin_direct_done status
+//Bit 1, vdin_nr_done status
+//Bit 0, field
+#define P_VDIN_COM_STATUS0                         (volatile uint32_t *)0xff804814
+//Readonly
+//Bit 31, vdi4 fifo overflow
+//Bit 29:24, vdi3_asfifo_cnt
+//Bit 23, vdi3 fifo overflow
+//Bit 21:16, vdi3_asfifo_cnt
+//Bit 15, vdi2 fifo overflow
+//Bit 13:8, vdi2_asfifo_cnt
+//Bit 7, vdi1 fifo overflow
+//Bit 5:0, vdi1_asfifo_cnt
+#define P_VDIN_COM_STATUS1                         (volatile uint32_t *)0xff804818
+//Bit 28:16 go_line_cnt_shadow, readonly
+//Bit 12:0  active_line_cnt_shadow, readonly
+#define P_VDIN_LCNT_SHADOW_STATUS                  (volatile uint32_t *)0xff80481c
+//each 8bit asfifo_ctrl is following:
+//Bit 7, DE  enable
+//Bit 6, go field enable
+//Bit 5, go line enable
+//Bit 4, if true, negative active input vsync
+//Bit 3, if true, negative active input hsync
+//Bit 2, vsync soft reset fifo enable
+//Bit 1, overflow status clear
+//Bit 0 asfifo soft reset, level signal
+//Bit 7:0 vdi1 asfifo_ctrl
+//Bit 23:16 vdi2 asfifo_ctrl
+#define P_VDIN_ASFIFO_CTRL0                        (volatile uint32_t *)0xff804820
+//Bit 7:0 vdi3 asfifo_ctrl
+//Bit 23:16 vdi4 asfifo_ctrl
+#define P_VDIN_ASFIFO_CTRL1                        (volatile uint32_t *)0xff804824
+//Bit 28:16 input width minus 1, after the window function
+//Bit 12:0  output width minus 1
+#define P_VDIN_WIDTHM1I_WIDTHM1O                   (volatile uint32_t *)0xff804828
+//Bit 20:17 prehsc_mode, bit 3:2, prehsc odd line interp mode, bit 1:0, prehsc even line interp mode,
+//           each 2bit, 00: pix0+pix1/2, average, 01: pix1, 10: pix0
+//Bit 16:15 sp422_mode, special mode for the component1 and component2, 00: normal case, 01: 32 64 32, 10: 0 64 64 0, 11: 16 96 16
+//Bit 14:8, hsc_ini_pixi_ptr, signed data, only useful when short_lineo_en is true
+//Bit 7, prehsc_en
+//Bit 6, hsc_en,
+//Bit 5, hsc_short_lineo_en, short line output enable
+//Bit 4, hsc_nearest_en
+//Bit 3, hsc_phase0_always_en
+//Bit 2:0, hsc_bank_length
+#define P_VDIN_SC_MISC_CTRL                        (volatile uint32_t *)0xff80482c
+//Bit 28:24, integer portion
+//Bit 23:0, fraction portion
+#define P_VDIN_HSC_PHASE_STEP                      (volatile uint32_t *)0xff804830
+//Bit 30:29    hscale rpt_p0_num
+//Bit 28:24    hscale ini_rcv_num
+//Bit 23:0     hscale ini_phase
+#define P_VDIN_HSC_INI_CTRL                        (volatile uint32_t *)0xff804834
+//Read only
+//Bit 23, vdi7 fifo overflow
+//Bit 21:16, vdi7_asfifo_cnt
+//Bit 15, vdi6 fifo overflow
+//Bit 13:8, vdi6_asfifo_cnt
+//Bit 7, vdi5 fifo overflow
+//Bit 5:0, vdi5_asfifo_cnt
+#define P_VDIN_COM_STATUS2                         (volatile uint32_t *)0xff804838
+//Bit 25:16 asfifo decimate control
+//Bit 25, if true, decimation counter sync with first valid DE in the field,
+//otherwise the decimation counter is not sync with external signal
+//Bit 24, decimation de enable
+//Bit 23:20, decimation phase, which counter value use to decimate,
+//Bit 19:16, decimation number, 0: not decimation, 1: decimation 2, 2: decimation 3 ....
+//Bit 7:0 vdi5 asfifo_ctrl
+#define P_VDIN_ASFIFO_CTRL2                        (volatile uint32_t *)0xff80483c
+//Bit 7,  highlight_en
+//Bit 6   probe_post, if true, probe pixel data after matrix, otherwise probe pixel data before matrix
+//Bit 5:4  probe_sel, 00: select matrix 0, 01: select matrix 1,  otherwise select nothing
+//Bit 3:2, matrix coef idx selection, 00: select mat0, 01: select mat1, otherwise slect nothing
+//Bit 1   mat1 conversion matrix enable
+//Bit 0   mat0 conversion matrix enable
+#define P_VDIN_MATRIX_CTRL                         (volatile uint32_t *)0xff804840
+//Bit 28:16 coef00
+//Bit 12:0  coef01
+#define P_VDIN_MATRIX_COEF00_01                    (volatile uint32_t *)0xff804844
+//Bit 28:16 coef02
+//Bit 12:0  coef10
+#define P_VDIN_MATRIX_COEF02_10                    (volatile uint32_t *)0xff804848
+//Bit 28:16 coef11
+//Bit 12:0  coef12
+#define P_VDIN_MATRIX_COEF11_12                    (volatile uint32_t *)0xff80484c
+//Bit 28:16 coef20
+//Bit 12:0  coef21
+#define P_VDIN_MATRIX_COEF20_21                    (volatile uint32_t *)0xff804850
+//BIt 18:16 conv_rs
+//Bit 12:0  coef22
+#define P_VDIN_MATRIX_COEF22                       (volatile uint32_t *)0xff804854
+//Bit 26:16 offset0
+//Bit 10:0  offset1
+#define P_VDIN_MATRIX_OFFSET0_1                    (volatile uint32_t *)0xff804858
+//Bit 10:0  offset2
+#define P_VDIN_MATRIX_OFFSET2                      (volatile uint32_t *)0xff80485c
+//Bit 26:16 pre_offset0
+//Bit 10:0  pre_offset1
+#define P_VDIN_MATRIX_PRE_OFFSET0_1                (volatile uint32_t *)0xff804860
+//Bit 10:0  pre_offset2
+#define P_VDIN_MATRIX_PRE_OFFSET2                  (volatile uint32_t *)0xff804864
+//12:0 lfifo_buf_size
+#define P_VDIN_LFIFO_CTRL                          (volatile uint32_t *)0xff804868
+#define P_VDIN_COM_GCLK_CTRL                       (volatile uint32_t *)0xff80486c
+//12:0 VDIN input interface width minus 1, before the window function, after the de decimation
+#define P_VDIN_INTF_WIDTHM1                        (volatile uint32_t *)0xff804870
+//Bit 15          //default== 0, urgent_ctrl_en
+//Bit 14          //default== 0, urgent_wr, if true for write buffer
+//Bit 13          //default== 0, out_inv_en
+//Bit 12          //default == 0, urgent_ini_value
+//Bit 11:6        //default == 0, up_th  up threshold
+//Bit 5:0         //default == 0, dn_th  dn threshold
+#define P_VDIN_LFIFO_URG_CTRL                      (volatile uint32_t *)0xff804878
+#define P_VDIN_HSC_MISC_CTRL                       (volatile uint32_t *)0xff80487c
+#define P_VDIN_HSC_REGION12_STARTP                 (volatile uint32_t *)0xff804880
+#define P_VDIN_HSC_REGION34_STARTP                 (volatile uint32_t *)0xff804884
+#define P_VDIN_DPSS_CTRL_MISC                      (volatile uint32_t *)0xff804888
+//Bit 24:20, integer portion
+//Bit 19:0, fraction portion
+#define P_VDIN_VSC_PHASE_STEP                      (volatile uint32_t *)0xff80488c
+//Bit 23, vsc_en, vertical scaler enable
+//Bit 22  if true, repeat last line while scaling, otherwise use the dummy data to extend the input picture
+//Bit 21 vsc_phase0_always_en, when scale up, you have to set it to 1
+//Bit 20:16 ini skip_line_num
+//Bit 15:0 vscaler ini_phase
+#define P_VDIN_VSC_INI_CTRL                        (volatile uint32_t *)0xff804890
+//Bit 28:16, vshrink input height minus 1
+//Bit 12:0, scaler input height minus 1
+#define P_VDIN_SCIN_HEIGHTM1                       (volatile uint32_t *)0xff804894
+//Bit 23:16, dummy component 0
+//Bit 15:8, dummy component 1
+//Bit 7:0, dummy component 2
+#define P_VDIN_DUMMY_DATA                          (volatile uint32_t *)0xff804898
+//Read only
+//Bit 29:20 component 0
+//Bit 19:10 component 1
+//Bit 9:0 component 2
+#define P_VDIN_MATRIX_PROBE_COLOR                  (volatile uint32_t *)0xff8048a0
+//Bit 23:16 component 0
+//Bit 15:8  component 1
+//Bit 7:0 component 2
+#define P_VDIN_MATRIX_HL_COLOR                     (volatile uint32_t *)0xff8048a4
+//28:16 probe x, position
+//12:0  probe y, position
+#define P_VDIN_MATRIX_PROBE_POS                    (volatile uint32_t *)0xff8048a8
+#define P_VDIN_CHROMA_ADDR_PORT                    (volatile uint32_t *)0xff8048ac
+#define P_VDIN_CHROMA_DATA_PORT                    (volatile uint32_t *)0xff8048b0
+//
+#define P_VDIN_CM_BRI_CON_CTRL                     (volatile uint32_t *)0xff8048b4
+#define P_VDIN_HDMIRX_CTRL                         (volatile uint32_t *)0xff8048b8
+//Bit 17  clk_cyc_cnt_clr, if true, clear this register
+//Bit 16 if true, use vpu clock to count one line, otherwise use actually hsync to count line_cnt
+//Bit 15:0   line width using vpu clk
+#define P_VDIN_GO_LINE_CTRL                        (volatile uint32_t *)0xff8048bc
+//Bit 31:24 hist_pix_white_th, larger than this th is counted as white pixel
+//Bit 23:16 hist_pix_black_th, less than this th is counted as black pixel
+//Bit 11    hist_34bin_only,   34 bin only mode, including white/black
+//Bit 10:9  ldim_stts_din_sel, 00: from matrix0 dout,  01: from vsc_dout, 10: from matrix1 dout, 11: form matrix1 din
+//Bit 8     ldim_stts_en
+//Bit 6:5   hist_dnlp_low   the real pixels in each bins got by VDIN_DNLP_HISTXX should multiple with 2^(dnlp_low+3)
+//Bit 3:2   hist_din_sel    the source used for hist statistics.  00: from matrix0 dout,  01: from vsc_dout, 10: from matrix1 dout, 11: form matrix1 din
+//Bit 1     hist_win_en     1'b0: hist used for full picture; 1'b1: hist used for pixels within hist window
+//Bit 0     hist_spl_en     1'b0: disable hist readback; 1'b1: enable hist readback
+#define P_VDIN_HIST_CTRL                           (volatile uint32_t *)0xff8048c0
+//Bit 28:16 hist_hstart  horizontal start value to define hist window
+//Bit 12:0  hist_hend    horizontal end value to define hist window
+#define P_VDIN_HIST_H_START_END                    (volatile uint32_t *)0xff8048c4
+//Bit 28:16 hist_vstart  vertical start value to define hist window
+//Bit 12:0  hist_vend    vertical end value to define hist window
+#define P_VDIN_HIST_V_START_END                    (volatile uint32_t *)0xff8048c8
+//Bit 15:8  hist_max    maximum value
+//Bit 7:0   hist_min    minimum value
+//read only
+#define P_VDIN_HIST_MAX_MIN                        (volatile uint32_t *)0xff8048cc
+//Bit 31:0  hist_spl_rd
+//counts for the total luma value
+//read only
+#define P_VDIN_HIST_SPL_VAL                        (volatile uint32_t *)0xff8048d0
+//Bit 21:0  hist_spl_pixel_count
+//counts for the total calculated pixels
+//read only
+#define P_VDIN_HIST_SPL_PIX_CNT                    (volatile uint32_t *)0xff8048d4
+//Bit 31:0  hist_chroma_sum
+//counts for the total chroma value
+//read only
+#define P_VDIN_HIST_CHROMA_SUM                     (volatile uint32_t *)0xff8048d8
+//Bit 31:16 higher hist bin
+//Bit 15:0  lower hist bin
+//0-255 are split to 64 bins evenly, and VDIN_DNLP_HISTXX
+//are the statistic number of pixels that within each bin.
+//VDIN_DNLP_HIST00[15:0]  counts for the first  bin
+//VDIN_DNLP_HIST00[31:16] counts for the second bin
+//VDIN_DNLP_HIST01[15:0]  counts for the third  bin
+//VDIN_DNLP_HIST01[31:16] counts for the fourth bin
+//etc...
+//read only
+#define P_VDIN_DNLP_HIST00                         (volatile uint32_t *)0xff8048dc
+#define P_VDIN_DNLP_HIST01                         (volatile uint32_t *)0xff8048e0
+#define P_VDIN_DNLP_HIST02                         (volatile uint32_t *)0xff8048e4
+#define P_VDIN_DNLP_HIST03                         (volatile uint32_t *)0xff8048e8
+#define P_VDIN_DNLP_HIST04                         (volatile uint32_t *)0xff8048ec
+#define P_VDIN_DNLP_HIST05                         (volatile uint32_t *)0xff8048f0
+#define P_VDIN_DNLP_HIST06                         (volatile uint32_t *)0xff8048f4
+#define P_VDIN_DNLP_HIST07                         (volatile uint32_t *)0xff8048f8
+#define P_VDIN_DNLP_HIST08                         (volatile uint32_t *)0xff8048fc
+#define P_VDIN_DNLP_HIST09                         (volatile uint32_t *)0xff804900
+#define P_VDIN_DNLP_HIST10                         (volatile uint32_t *)0xff804904
+#define P_VDIN_DNLP_HIST11                         (volatile uint32_t *)0xff804908
+#define P_VDIN_DNLP_HIST12                         (volatile uint32_t *)0xff80490c
+#define P_VDIN_DNLP_HIST13                         (volatile uint32_t *)0xff804910
+#define P_VDIN_DNLP_HIST14                         (volatile uint32_t *)0xff804914
+#define P_VDIN_DNLP_HIST15                         (volatile uint32_t *)0xff804918
+#define P_VDIN_DNLP_HIST16                         (volatile uint32_t *)0xff80491c
+#define P_VDIN_DNLP_HIST17                         (volatile uint32_t *)0xff804920
+#define P_VDIN_DNLP_HIST18                         (volatile uint32_t *)0xff804924
+#define P_VDIN_DNLP_HIST19                         (volatile uint32_t *)0xff804928
+#define P_VDIN_DNLP_HIST20                         (volatile uint32_t *)0xff80492c
+#define P_VDIN_DNLP_HIST21                         (volatile uint32_t *)0xff804930
+#define P_VDIN_DNLP_HIST22                         (volatile uint32_t *)0xff804934
+#define P_VDIN_DNLP_HIST23                         (volatile uint32_t *)0xff804938
+#define P_VDIN_DNLP_HIST24                         (volatile uint32_t *)0xff80493c
+#define P_VDIN_DNLP_HIST25                         (volatile uint32_t *)0xff804940
+#define P_VDIN_DNLP_HIST26                         (volatile uint32_t *)0xff804944
+#define P_VDIN_DNLP_HIST27                         (volatile uint32_t *)0xff804948
+#define P_VDIN_DNLP_HIST28                         (volatile uint32_t *)0xff80494c
+#define P_VDIN_DNLP_HIST29                         (volatile uint32_t *)0xff804950
+#define P_VDIN_DNLP_HIST30                         (volatile uint32_t *)0xff804954
+#define P_VDIN_DNLP_HIST31                         (volatile uint32_t *)0xff804958
+//Bit 31, local dimming statistic enable
+//Bit 28, eol enable
+//Bit 27:25, vertical line overlap number for max finding
+//Bit 24:22, horizontal pixel overlap number, 0: 17 pix, 1: 9 pix, 2: 5 pix, 3: 3 pix, 4: 0 pix
+//Bit 20, 1,2,1 low pass filter enable before max/hist statistic
+//Bit 19:16, region H/V position index, refer to VDIN_LDIM_STTS_HIST_SET_REGION
+//Bit 15, 1: region read index auto increase per read to VDIN_LDIM_STTS_HIST_READ_REGION
+//Bit 6:0, region read index
+//`define VDIN_LDIM_STTS_HIST_REGION_IDX       8'h57
+//Bit 28:0, if VDIN_LDIM_STTS_HIST_REGION_IDX[19:16] == 5'h0: read/write hvstart0
+//			if VDIN_LDIM_STTS_HIST_REGION_IDX[19:16] == 5'h1: read/write hend01
+//			if VDIN_LDIM_STTS_HIST_REGION_IDX[19:16] == 5'h2: read/write vend01
+//			if VDIN_LDIM_STTS_HIST_REGION_IDX[19:16] == 5'h3: read/write hend23
+//			if VDIN_LDIM_STTS_HIST_REGION_IDX[19:16] == 5'h4: read/write vend23
+//			if VDIN_LDIM_STTS_HIST_REGION_IDX[19:16] == 5'h5: read/write hend45
+//			if VDIN_LDIM_STTS_HIST_REGION_IDX[19:16] == 5'h6: read/write vend45
+//			if VDIN_LDIM_STTS_HIST_REGION_IDX[19:16] == 5'd7: read/write hend67
+//			if VDIN_LDIM_STTS_HIST_REGION_IDX[19:16] == 5'h8: read/write vend67
+//			if VDIN_LDIM_STTS_HIST_REGION_IDX[19:16] == 5'h9: read/write hend89
+//			if VDIN_LDIM_STTS_HIST_REGION_IDX[19:16] == 5'ha: read/write vend89
+//hvstart0, Bit 28:16 row0 vstart, Bit 12:0 col0 hstart
+//hend01, Bit 28:16 col1 hend, Bit 12:0 col0 hend
+//vend01, Bit 28:16 row1 vend, Bit 12:0 row0 vend
+//hend23, Bit 28:16 col3 hend, Bit 12:0 col2 hend
+//vend23, Bit 28:16 row3 vend, Bit 12:0 row2 vend
+//hend45, Bit 28:16 col5 hend, Bit 12:0 col4 hend
+//vend45, Bit 28:16 row5 vend, Bit 12:0 row4 vend
+//hend67, Bit 28:16 col7 hend, Bit 12:0 col6 hend
+//vend67, Bit 28:16 row7 vend, Bit 12:0 row6 vend
+//hend89, Bit 28:16 col9 hend, Bit 12:0 col8 hend
+//vend89, Bit 28:16 row9 vend, Bit 12:0 row8 vend
+//`define VDIN_LDIM_STTS_HIST_SET_REGION       8'h58
+//REGION STATISTIC DATA READ OUT PORT, bit 29:20 max_comp2, bit 19:10 max_comp1, bit 9:0 max_comp0
+//`define VDIN_LDIM_STTS_HIST_READ_REGION      8'h59
+//Bit 18, reset bit, high active
+//Bit 17, if true, widen hs/vs pulse
+//Bit 16  vsync total counter always accumulating enable
+//Bit 14:12, select hs/vs of video input channel to measure, 0: no selection, 1: vdi1, 2: vid2, 3: vid3, 4:vid4, 5:vdi5, 6:vid6, 7:vdi7, 8: vdi8
+//Bit 11:4, vsync_span, define how many vsync span need to measure
+//Bit 2:0  meas_hs_index, index to select which HS counter/range
+#define P_VDIN_MEAS_CTRL0                          (volatile uint32_t *)0xff804968
+//Read only
+//19:16     meas_ind_total_count_n, every number of sync_span vsyncs, this count add 1
+//15:0      high bit portion of vsync total counter
+#define P_VDIN_MEAS_VS_COUNT_HI                    (volatile uint32_t *)0xff80496c
+//Read only
+//31:0, low bit portion of vsync total counter
+#define P_VDIN_MEAS_VS_COUNT_LO                    (volatile uint32_t *)0xff804970
+//according to the meas_hs_index in register VDIN_MEAS_CTRL0
+//meas_hs_index == 0, first hs range
+//meas_hs_index == 1, second hs range
+//meas_hs_index == 2, third hs range
+//meas_hs_index == 3, fourth hs range
+//bit 28:16 count_start
+//bit 12:0 count_end
+#define P_VDIN_MEAS_HS_RANGE                       (volatile uint32_t *)0xff804974
+//Read only
+//according to the meas_hs_index in register VDIN_MEAS_CTRL0,
+//meas_hs_index == 0, first range hs counter,
+//meas_hs_index == 1, second range hs counter
+//meas_hs_index == 2, third range hs counter
+//meas_hs_index == 3, fourth range hs counter
+//23:0
+#define P_VDIN_MEAS_HS_COUNT                       (volatile uint32_t *)0xff804978
+//Bit 8      white_enable
+//Bit 7:0    blkbar_white_level
+#define P_VDIN_BLKBAR_CTRL1                        (volatile uint32_t *)0xff80497c
+// Bit 31:24 blkbar_black_level    threshold to judge a black point
+// Bit 23:21 Reserved
+// Bit 20:8  blkbar_hwidth         left and right region width
+// Bit 7:5   blkbar_comp_sel       select yin or uin or vin to be the valid input
+// Bit 4     blkbar_sw_statistic_en enable software statistic of each block black points number
+// Bit 3     blkbar_det_en
+// Bit 2:1   blkbar_din_sel
+// bit blkbar_det_top_en
+#define P_VDIN_BLKBAR_CTRL0                        (volatile uint32_t *)0xff804980
+// Bit 31:29 Reserved
+// Bit 28:16 blkbar_hstart.        Left region start
+// Bit 15:13 Reserved
+// Bit 12:0  blkbar_hend.          Right region end
+#define P_VDIN_BLKBAR_H_START_END                  (volatile uint32_t *)0xff804984
+// Bit 31:29 Reserved
+// Bit 28:16 blkbar_vstart
+// Bit 15:13 Reserved
+// Bit 12:0  blkbar_vend
+#define P_VDIN_BLKBAR_V_START_END                  (volatile uint32_t *)0xff804988
+// Bit 31:20 Reserved
+// Bit 19:0  blkbar_cnt_threshold. threshold to judge whether a block is totally black
+#define P_VDIN_BLKBAR_CNT_THRESHOLD                (volatile uint32_t *)0xff80498c
+// Bit 31:29 Reserved
+// Bit 28:16 blkbar_row_th1.       //threshold of the top blackbar
+// Bit 15:13 Reserved
+// bit 12:0  blkbar_row_th2        //threshold of the bottom blackbar
+#define P_VDIN_BLKBAR_ROW_TH1_TH2                  (volatile uint32_t *)0xff804990
+//Readonly
+// Bit 31:29 Reserved
+// Bit 28:16 blkbar_ind_left_start. horizontal start of the left region in the current searching
+// Bit 15:13 Reserved
+// Bit 12:0  blkbar_ind_left_end.   horizontal end of the left region in the current searching
+#define P_VDIN_BLKBAR_IND_LEFT_START_END           (volatile uint32_t *)0xff804994
+//Readonly
+// Bit 31:29 Reserved
+// Bit 28:16 blkbar_ind_right_start.horizontal start of the right region in the current searching
+// Bit 15:13 Reserved
+// Bit 12:0  blkbar_ind_right_end.  horizontal end of the right region in the current searching
+#define P_VDIN_BLKBAR_IND_RIGHT_START_END          (volatile uint32_t *)0xff804998
+//Readonly
+// Bit 31:20 Reserved
+// Bit 19:0  blkbar_ind_left1_cnt.  Black pixel counter. left part of the left region
+#define P_VDIN_BLKBAR_IND_LEFT1_CNT                (volatile uint32_t *)0xff80499c
+//Readonly
+// Bit 31:20 Reserved
+// Bit 19:0  blkbar_ind_left2_cnt.  Black pixel counter. right part of the left region
+#define P_VDIN_BLKBAR_IND_LEFT2_CNT                (volatile uint32_t *)0xff8049a0
+//Readonly
+// Bit 31:20 Reserved
+// Bit 19:0  blkbar_ind_right1_cnt. Black pixel counter. left part of the right region
+#define P_VDIN_BLKBAR_IND_RIGHT1_CNT               (volatile uint32_t *)0xff8049a4
+//Readonly
+// Bit 31:20 Reserved
+// Bit 19:0  blkbar_ind_right2_cnt. Black pixel counter. right part of the right region
+#define P_VDIN_BLKBAR_IND_RIGHT2_CNT               (volatile uint32_t *)0xff8049a8
+//Readonly
+// Bit 31:30 Reserved
+// Bit 29    blkbar_ind_black_det_done. LEFT/RIGHT Black detection done
+// Bit 28:16 blkbar_top_pos.            Top black bar position
+// Bit 15:13 Reserved.
+// Bit 12:0  blkbar_bot_pos.            Bottom black bar position
+#define P_VDIN_BLKBAR_STATUS0                      (volatile uint32_t *)0xff8049ac
+//Readonly
+// Bit 31:29 Reserved
+// Bit 28:16 blkbar_left_pos.       Left black bar position
+// Bit 15:13 Reserved
+// Bit 12:0  blkbar_right_pos.      Right black bar position
+#define P_VDIN_BLKBAR_STATUS1                      (volatile uint32_t *)0xff8049b0
+//Bit 28:16 input window H start
+//Bit 12:0  input window H end
+#define P_VDIN_WIN_H_START_END                     (volatile uint32_t *)0xff8049b4
+//Bit 28:16 input window H start
+//Bit 12:0  input window V start
+#define P_VDIN_WIN_V_START_END                     (volatile uint32_t *)0xff8049b8
+//Bit 23:16 vdi8 asfifo_ctrl
+//Bit 15:8 vdi7 asfifo_ctrl
+//Bit 7:0 vdi6 asfifo_ctrl
+#define P_VDIN_ASFIFO_CTRL3                        (volatile uint32_t *)0xff8049bc
+//Bit 3:2 vshrk_clk2_ctrl
+//Bit 1:0 vshrk_clk1_ctrl
+#define P_VDIN_COM_GCLK_CTRL2                      (volatile uint32_t *)0xff8049c0
+//Bit 27 vshrk_en
+//Bit 26:25 vshrk_mode
+//Bit 24 vshrk_lpf_mode
+//Bit 23:0 vshrk_dummy
+#define P_VDIN_VSHRK_CTRL                          (volatile uint32_t *)0xff8049c4
+#define P_VDIN_DNLP_HIST32                         (volatile uint32_t *)0xff8049c8
+//Read only
+//Bit 7, vdi9 fifo overflow
+//Bit 5:0, vdi9_asfifo_cnt
+#define P_VDIN_COM_STATUS3                         (volatile uint32_t *)0xff8049cc
+#define P_VDIN_SYNC_MASK                           (volatile uint32_t *)0xff8049d0
+//Bit 7:0,  hsync_mask_num
+//Bit 15:8, vsync_mask_num
+//Bit 16,   hsync_mask_enable
+//Bit 17,   vsync_mask_num
+//dolby vdin
+#define P_VDIN_DOLBY_DSC_CTRL0                     (volatile uint32_t *)0xff8049d4
+#define P_VDIN_DOLBY_DSC_CTRL1                     (volatile uint32_t *)0xff8049d8
+#define P_VDIN_DOLBY_DSC_CTRL2                     (volatile uint32_t *)0xff8049dc
+#define P_VDIN_DOLBY_DSC_CTRL3                     (volatile uint32_t *)0xff8049e0
+#define P_VDIN_DOLBY_AXI_CTRL0                     (volatile uint32_t *)0xff8049e4
+#define P_VDIN_DOLBY_AXI_CTRL1                     (volatile uint32_t *)0xff8049e8
+#define P_VDIN_DOLBY_AXI_CTRL2                     (volatile uint32_t *)0xff8049ec
+#define P_VDIN_DOLBY_AXI_CTRL3                     (volatile uint32_t *)0xff8049f0
+#define P_VDIN_DOLBY_DSC_STATUS0                   (volatile uint32_t *)0xff8049f4
+#define P_VDIN_DOLBY_DSC_STATUS1                   (volatile uint32_t *)0xff8049f8
+#define P_VDIN_DOLBY_DSC_STATUS2                   (volatile uint32_t *)0xff8049fc
+#define P_VDIN_DOLBY_DSC_STATUS3                   (volatile uint32_t *)0xff804874
+//bbd 0x80 - -0x8e
+#define P_VDIN_BLKBAR_CTRL                         (volatile uint32_t *)0xff804a00
+//Bit 31:30   reg_blkbar_gclk_ctrl              // unsigned , RW, default = 0
+//Bit 29:28   reg_blkbar_pat_gclk_ctrl          // unsigned , RW, default = 0
+//Bit 27:5    reserved
+//Bit 4:4     reg_blkbar_soft_rst               // unsigned , RW, default = 0
+//Bit 3:0     reg_blkbar_conv_num               // unsigned , RW, default = 9
+#define P_VDIN_BLKBAR_H_V_WIDTH                    (volatile uint32_t *)0xff804a04
+//Bit 31:29   reserved
+//Bit 28:16   reg_blkbar_hwidth                 // unsigned , RW, default = 512
+//Bit 15:13   reserved
+//Bit 12:0    reg_blkbar_vwidth                 // unsigned , RW, default = 360
+#define P_VDIN_BLKBAR_ROW_TOP_BOT                  (volatile uint32_t *)0xff804a08
+//Bit 31:29   reserved
+//Bit 28:16   reg_blkbar_row_top                // unsigned , RW, default = 1035
+//Bit 15:13   reserved
+//Bit 12:0    reg_blkbar_row_bot                // unsigned , RW, default = 383
+#define P_VDIN_BLKBAR_TOP_BOT_H_START_END          (volatile uint32_t *)0xff804a0c
+//Bit 31:29   reserved
+//Bit 28:16   reg_blkbar_top_bot_hstart         // unsigned , RW, default = 384
+//Bit 15:13   reserved
+//Bit 12:0    reg_blkbar_top_bot_hend           // unsigned , RW, default = 1536
+#define P_VDIN_BLKBAR_TOP_BOT_V_START_END          (volatile uint32_t *)0xff804a10
+//Bit 31:29   reserved
+//Bit 28:16   reg_blkbar_top_vstart             // unsigned , RW, default = 0
+//Bit 15:13   reserved
+//Bit 12:0    reg_blkbar_bot_vend               // unsigned , RW, default = 1079
+#define P_VDIN_BLKBAR_LEF_RIG_H_START_END          (volatile uint32_t *)0xff804a14
+//Bit 31:29   reserved
+//Bit 28:16   reg_blkbar_left_hstart            // unsigned , RW, default = 512
+//Bit 15:13   reserved
+//Bit 12:0    reg_blkbar_right_hend             // unsigned , RW, default = 1408
+#define P_VDIN_BLKBAR_LEF_RIG_V_START_END          (volatile uint32_t *)0xff804a18
+//Bit 31:29   reserved
+//Bit 28:16   reg_blkbar_lef_rig_vstart         // unsigned , RW, default = 216
+//Bit 15:13   reserved
+//Bit 12:0    reg_blkbar_lef_rig_vend           // unsigned , RW, default = 864
+#define P_VDIN_BLKBAR_BLK_WHT_LEVEL                (volatile uint32_t *)0xff804a1c
+//Bit 31:24   reg_blkbar_black_level            // unsigned , RW, default = 16
+//Bit 23:21   reserved
+//Bit 20:8    reg_blkbar_blk_col_th             // unsigned , RW, default = 576
+//Bit 7:0     reg_blkbar_white_level            // unsigned , RW, default = 16
+#define P_VDIN_BLKBAR_RO_TOP_BOT_POS               (volatile uint32_t *)0xff804a20
+//Bit 31:29   reserved
+//Bit 28:16   reg_blkbar_top_pos                // unsigned , RO, default = 0
+//Bit 15:13   reserved
+//Bit 12:0    reg_blkbar_bot_pos                // unsigned , RO, default = 0
+#define P_VDIN_BLKBAR_RO_LEF_RIG_POS               (volatile uint32_t *)0xff804a24
+//Bit 31:29   reserved
+//Bit 28:16   reg_blkbar_left_pos               // unsigned , RO, default = 0
+//Bit 15:13   reserved
+//Bit 12:0    reg_blkbar_right_pos              // unsigned , RO, default = 0
+#define P_VDIN_BLKBAR_RO_DEBUG_TOP_BOT_CNT         (volatile uint32_t *)0xff804a28
+//Bit 31:31   reg_blkbar_pat_bw_flag            // unsigned , RO, default = 0
+//Bit 30:29   reserved
+//Bit 28:16   reg_blkbar_debug_top_cnt          // unsigned , RO, default = 0
+//Bit 15:13   reserved
+//Bit 12:0    reg_blkbar_debug_bot_cnt          // unsigned , RO, default = 0
+#define P_VDIN_BLKBAR_RO_DEBUG_LEF_RIG_CNT         (volatile uint32_t *)0xff804a2c
+//Bit 31:29   reserved
+//Bit 28:16   reg_blkbar_debug_lef_cnt          // unsigned , RO, default = 0
+//Bit 15:13   reserved
+//Bit 12:0    reg_blkbar_debug_rig_cnt          // unsigned , RO, default = 0
+#define P_VDIN_BLKBAR_PAT_BLK_WHT_TH               (volatile uint32_t *)0xff804a30
+//Bit 31:29   reserved
+//Bit 28:16   reg_blkbar_blk_wht_th             // unsigned , RW, default = 1680
+//Bit 15:8    reg_blkbar_black_th               // unsigned , RW, default = 17
+//Bit 7:0     reg_blkbar_white_th               // unsigned , RW, default = 236
+#define P_VDIN_BLKBAR_PAT_H_START_END              (volatile uint32_t *)0xff804a34
+//Bit 31:31   reg_blkbar_win_en                 // unsigned , RW, default = 0
+//Bit 30:29   reserved
+//Bit 28:16   reg_blkbar_h_bgn                  // unsigned , RW, default = 0
+//Bit 15:13   reserved
+//Bit 12:0    reg_blkbar_h_end                  // unsigned , RW, default = 100
+#define P_VDIN_BLKBAR_PAT_V_START_END              (volatile uint32_t *)0xff804a38
+//Bit 31:29   reserved
+//Bit 28:16   reg_blkbar_v_bgn                  // unsigned , RW, default = 0
+//Bit 15:13   reserved
+//Bit 12:0    reg_blkbar_v_end                  // unsigned , RW, default = 10
+//luma_hist 0x90~0x9f
+#define P_VDIN_LUMA_HIST_GCLK_CTRL                 (volatile uint32_t *)0xff804a40
+//Bit 31: 2        reserved
+//Bit  1: 0        reg_luma_hist_gclk_ctrl     // unsigned , RW, default = 0
+#define P_VDIN_LUMA_HIST_CTRL                      (volatile uint32_t *)0xff804a44
+//Bit 31:24        reg_luma_hist_pix_white_th  // unsigned , RW, default = 0    larger than this th is counted as white pixel
+//Bit 23:16        reg_luma_hist_pix_black_th  // unsigned , RW, default = 0    less than this th is counted as black pixel
+//Bit 15:12        reserved
+//Bit 11           reg_luma_hist_only_34bin    // unsigned , RW, default = 0    34 bin only mode, including white/black
+//Bit 10:9         reg_luma_hist_spl_sft       // unsigned , RW, default = 0
+//Bit 8            reserved
+//Bit 7:5          reg_luma_hist_dnlp_low      // unsigned , RW, default = 0    the real pixels in each bins got by VDIN_DNLP_LUMA_HISTXX should multiple with 2^(dnlp_low+3)
+//Bit  4: 2        reserved
+//Bit  1           reg_luma_hist_win_en        // unsigned , RW, default = 0    1'b0: hist used for full picture; 1'b1: hist used for pixels within hist window
+//Bit  0           reserved
+#define P_VDIN_LUMA_HIST_H_START_END               (volatile uint32_t *)0xff804a48
+//Bit 31:29        reserved
+//Bit 28:16        reg_luma_hist_hstart        // unsigned , RW, default = 0    horizontal start value to define hist window
+//Bit 15:13        reserved
+//Bit 12:0         reg_luma_hist_hend          // unsigned , RW, default = 0    horizontal end value to define hist window
+#define P_VDIN_LUMA_HIST_V_START_END               (volatile uint32_t *)0xff804a4c
+//Bit 31:29        reserved
+//Bit 28:16        reg_luma_hist_vstart        // unsigned , RW, default = 0    vertical start value to define hist window
+//Bit 15:13        reserved
+//Bit 12:0         reg_luma_hist_vend          // unsigned , RW, default = 0    vertical end value to define hist window
+#define P_VDIN_LUMA_HIST_DNLP_IDX                  (volatile uint32_t *)0xff804a50
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_luma_hist_dnlp_index    // unsigned , RW, default = 0
+#define P_VDIN_LUMA_HIST_DNLP_GRP                  (volatile uint32_t *)0xff804a54
+//Bit 31:0         reg_luma_hist_dnlp_group    // unsigned , RO, default = 0
+#define P_VDIN_LUMA_HIST_MAX_MIN                   (volatile uint32_t *)0xff804a58
+//Bit 31:16        reserved
+//Bit 15: 8        reg_luma_hist_max           // unsigned , RO, default = 0        maximum value
+//Bit  7: 0        reg_luma_hist_min           // unsigned , RO, default = 8'hff    minimum value
+#define P_VDIN_LUMA_HIST_SPL_VAL                   (volatile uint32_t *)0xff804a5c
+//Bit 31:0         reg_luma_hist_spl_val       // unsigned , RO, default = 0    counts for the total luma value
+#define P_VDIN_LUMA_HIST_SPL_CNT                   (volatile uint32_t *)0xff804a60
+//Bit 31:24        reserved
+//Bit 23:0         reg_luma_hist_spl_cnt       // unsigned , RO, default = 0    counts for the total calculated pixels
+#define P_VDIN_LUMA_HIST_CHROMA_SUM                (volatile uint32_t *)0xff804a64
+//Bit 31:0         reg_luma_hist_chroma_sum    // unsigned , RO, default = 0    counts for the total chroma value
+#define P_VDIN_WRARB_MODE                          (volatile uint32_t *)0xff804b00
+#define P_VDIN_WRARB_REQEN_SLV                     (volatile uint32_t *)0xff804b04
+#define P_VDIN_WRARB_WEIGH0_SLV                    (volatile uint32_t *)0xff804b08
+#define P_VDIN_WRARB_WEIGH1_SLV                    (volatile uint32_t *)0xff804b0c
+#define P_VDIN_RDWR_ARB_STATUS                     (volatile uint32_t *)0xff804b10
+#define P_VDIN_ARB_DBG_CTRL                        (volatile uint32_t *)0xff804b14
+#define P_VDIN_ARB_DBG_STAT                        (volatile uint32_t *)0xff804b18
+#define P_VDIN_CRC_CTRL                            (volatile uint32_t *)0xff804b24
+#define P_VDIN_RO_CRC                              (volatile uint32_t *)0xff804b28
+#define P_VDIN_LINE_INT                            (volatile uint32_t *)0xff804b2c
+//for vdin dolby descramble start
+#define P_VDIN_DSC_CTRL                            (volatile uint32_t *)0xff804b40
+//Bit   31:10     reserved
+//Bit   9:4       reg_dithout_switch  ,uns, default = 36;//{2'h2,2'h1,2'h0}
+//Bit   3,        reg_detunnel_en     ,uns, default = 1;
+//Bit   2,        reg_detunnel_u_start,uns, default = 0;
+//Bit   1,        reg_vdin_dith_en    ,uns, default = 1;
+//Bit   0,        reg_descramble_en   ,uns, default = 1;
+#define P_VDIN_CFMT_CTRL                           (volatile uint32_t *)0xff804b44
+//Bit 31:9  reserved
+//Bit 8     reg_chfmt_rpt_pix          uns, default = 0    ; //  if true, horizontal formatter use repeating to generate pixel, otherwise use bilinear interpolation
+//Bit 7:4   reg_chfmt_ini_phase        uns, default = 0    ; //  horizontal formatter initial phase
+//Bit 3     reg_chfmt_rpt_p0_en        uns, default = 0    ; //  horizontal formatter repeat pixel 0 enable
+//Bit 2:1   reg_chfmt_yc_ratio         uns, default = 1    ; //  horizontal Y/C ratio, 00: 1:1, 01: 2:1, 10: 4:1
+//Bit 0     reg_chfmt_en               uns, default = 1    ; //  horizontal formatter enable
+#define P_VDIN_CFMT_W                              (volatile uint32_t *)0xff804b48
+//Bit 31:29 reserved
+//Bit 28:16 reg_chfmt_w                uns, default = 1920   ;horizontal formatter width
+//Bit 15:13 reserved
+//Bit 12:0  reg_cvfmt_w                uns, default = 960    ;vertical formatter width
+#define P_VDIN_SCB_CTRL0                           (volatile uint32_t *)0xff804b4c
+//Bit   31:24   reserved
+//Bit   28      reg_scb2_enable             uns, default = 0;
+//Bit   27      reg_scb2_444c422_gofield_en uns, default = 1;
+//Bit   26      reg_scb2_tunnel_en          uns, default = 1;
+//Bit   25:20   reg_scb2_tunnel_outswitch   uns, default = 36;//{2'h2,2'h1,2'h0}
+//Bit   19:18   reg_scb2_444c422_mode       uns, default = 0; //0:left 1:right 2,3:avg
+//Bit   17      reg_scb2_444c422_bypass     uns, default = 0; 1:bypass
+//Bit   16      reserved                    //pulse for frm_en
+//
+//Bit   11      reg_444c422_gofield_en     uns, default = 1;
+//Bit   10      reg_tunnel_en              uns, default = 1;
+//Bit   9:4     reg_tunnel_outswitch       uns, default = 36;//{2'h2,2'h1,2'h0}
+//Bit   3:2     reg_444c422_mode           uns, default = 0; //0:left 1:right 2,3:avg
+//Bit   1       reg_444c422_bypass         uns, default = 0; 1:bypass
+//Bit   0       reserved                   //pulse for frm_en
+#define P_VDIN_SCB_CTRL1                           (volatile uint32_t *)0xff804b50
+//Bit 31:29 reserved
+//Bit 28:16 reg_444c422_hsize    uns, default = 1920   ;horizontal size
+//Bit 15:13 reserved
+//Bit 12:0  reg_444c422_vsize    uns, default = 960    ;vertical size
+#define P_VDIN_DSC_HSIZE                           (volatile uint32_t *)0xff804b54
+//Bit 31:29 reserved
+//Bit 28:16 reg_detunnel_hsize uns, default = 1920   ;
+//Bit 15:13 reserved
+//Bit 12:0  reg_dither_hsize   uns, default = 1920   ;
+#define P_VDIN_DSC_DETUNNEL_SEL                    (volatile uint32_t *)0xff804b58
+//Bit 31:18 reserved
+//Bit 17:0  reg_detunnel_sel   uns, default = 34658;  //{3'h1,3'h0,3'h3  ,3'h5,3'h4,3'h2}
+#define P_VDIN_DSC_TUNNEL_SEL                      (volatile uint32_t *)0xff804b5c
+//Bit 31:18 reserved
+//Bit 17:0  reg_tunnel_sel   uns, default = 69868;  //= {3'h2,3'h1  ,3'h0,3'h3  ,3'h5,3'h4};
+#define P_VDIN_SCB_CTRL2                           (volatile uint32_t *)0xff804b68
+//Bit 31:29 reserved
+//Bit 28:16 reg_scb2_444c422_hsize    uns, default = 1920   ;horizontal size
+//Bit 15:13 reserved
+//Bit 12:0  reg_scb2_444c422_vsize    uns, default = 960    ;vertical size
+#define P_VDIN_HDR2_SIZE                           (volatile uint32_t *)0xff804b60
+#define P_VDIN_VSHRK_SIZE_M1                       (volatile uint32_t *)0xff804b64
+#define P_VDIN_MAT1_SIZE                           (volatile uint32_t *)0xff804b6c
+#define P_VDIN_MAT0_SIZE                           (volatile uint32_t *)0xff804b70
+#define P_VDIN_IN_SIZE                             (volatile uint32_t *)0xff804b74
+//dither
+#define P_VDIN_DITH_CTRL                           (volatile uint32_t *)0xff804b80
+#define P_VDIN_DITH_LUT_1                          (volatile uint32_t *)0xff804b84
+#define P_VDIN_DITH_LUT_2                          (volatile uint32_t *)0xff804b88
+#define P_VDIN_DITH_LUT_3                          (volatile uint32_t *)0xff804b8c
+#define P_VDIN_DITH_LUT_4                          (volatile uint32_t *)0xff804b90
+#define P_VDIN_DITH_LUT_5                          (volatile uint32_t *)0xff804b94
+#define P_VDIN_DITH_LUT_6                          (volatile uint32_t *)0xff804b98
+#define P_VDIN_DITH_LUT_7                          (volatile uint32_t *)0xff804b9c
+#define P_VDIN_DITH_LUT_8                          (volatile uint32_t *)0xff804ba0
+#define P_VDIN_DITH_LUT_9                          (volatile uint32_t *)0xff804ba4
+#define P_VDIN_DITH_LUT_10                         (volatile uint32_t *)0xff804ba8
+#define P_VDIN_DITH_LUT_11                         (volatile uint32_t *)0xff804bac
+#define P_VDIN_DITH_LUT_12                         (volatile uint32_t *)0xff804bb0
+//for vdin dolby descramble end
+#define P_VDIN_HSK_CTRL                            (volatile uint32_t *)0xff804bbc
+//Bit   31:23    reserved
+//Bit   22:16    reg_hsk_size  ,uns, default = 4;
+//Bit   15:13    reserved
+//Bit   12:0     reg_frm_hsize ,uns, default = 1920;
+#define P_VDIN_HSK_COEF_0                          (volatile uint32_t *)0xff804bc0
+//Bit  31:0   reg_hsk_coef00  ,uns, default = 0;//[29:24] [21:16] [13:8] [5:0] is used
+#define P_VDIN_HSK_COEF_1                          (volatile uint32_t *)0xff804bc4
+//Bit  31:0   reg_hsk_coef01  ,uns, default = 0;//[29:24] [21:16] [13:8] [5:0] is used
+#define P_VDIN_HSK_COEF_2                          (volatile uint32_t *)0xff804bc8
+//Bit  31:0   reg_hsk_coef02  ,uns, default = 0;//[29:24] [21:16] [13:8] [5:0] is used
+#define P_VDIN_HSK_COEF_3                          (volatile uint32_t *)0xff804bcc
+//Bit  31:0   reg_hsk_coef03  ,uns, default = 0;//[29:24] [21:16] [13:8] [5:0] is used
+//
+#define P_VDIN_HSK_COEF_4                          (volatile uint32_t *)0xff804bd0
+//Bit  31:0   reg_hsk_coef04  ,uns, default = 0;//[29:24] [21:16] [13:8] [5:0] is used
+#define P_VDIN_HSK_COEF_5                          (volatile uint32_t *)0xff804bd4
+//Bit  31:0   reg_hsk_coef05  ,uns, default = 0;//[29:24] [21:16] [13:8] [5:0] is used
+#define P_VDIN_HSK_COEF_6                          (volatile uint32_t *)0xff804bd8
+//Bit  31:0   reg_hsk_coef06  ,uns, default = 0;//[29:24] [21:16] [13:8] [5:0] is used
+#define P_VDIN_HSK_COEF_7                          (volatile uint32_t *)0xff804bdc
+//Bit  31:0   reg_hsk_coef07  ,uns, default = 0;//[29:24] [21:16] [13:8] [5:0] is used
+//
+#define P_VDIN_HSK_COEF_8                          (volatile uint32_t *)0xff804be0
+//Bit  31:0   reg_hsk_coef08  ,uns, default = 0;//[29:24] [21:16] [13:8] [5:0] is used
+#define P_VDIN_HSK_COEF_9                          (volatile uint32_t *)0xff804be4
+//Bit  31:0   reg_hsk_coef09  ,uns, default = 0;//[29:24] [21:16] [13:8] [5:0] is used
+#define P_VDIN_HSK_COEF_A                          (volatile uint32_t *)0xff804be8
+//Bit  31:0   reg_hsk_coef10  ,uns, default = 0;//[29:24] [21:16] [13:8] [5:0] is used
+#define P_VDIN_HSK_COEF_B                          (volatile uint32_t *)0xff804bec
+//Bit  31:0   reg_hsk_coef11  ,uns, default = 0;//[29:24] [21:16] [13:8] [5:0] is used
+//
+#define P_VDIN_HSK_COEF_C                          (volatile uint32_t *)0xff804bf0
+//Bit  31:0   reg_hsk_coef12  ,uns, default = 0;//[29:24] [21:16] [13:8] [5:0] is used
+#define P_VDIN_HSK_COEF_D                          (volatile uint32_t *)0xff804bf4
+//Bit  31:0   reg_hsk_coef13  ,uns, default = 0;//[29:24] [21:16] [13:8] [5:0] is used
+#define P_VDIN_HSK_COEF_E                          (volatile uint32_t *)0xff804bf8
+//Bit  31:0   reg_hsk_coef14  ,uns, default = 0;//[29:24] [21:16] [13:8] [5:0] is used
+#define P_VDIN_HSK_COEF_F                          (volatile uint32_t *)0xff804bfc
+//Bit  31:0   reg_hsk_coef15  ,uns, default = 0;//[29:24] [21:16] [13:8] [5:0] is used
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./vpu_vdin_regs.h
+//
+
+//8'h72 occupied by histogram 32
+//VDIN0        8'h00 - 8'h7f
+#define VDIN0_SCALE_COEF_IDX                    (VDIN_SCALE_COEF_IDX               )
+#define VDIN0_SCALE_COEF                        (VDIN_SCALE_COEF                   )
+#define VDIN0_COM_CTRL0                         (VDIN_COM_CTRL0                    )
+#define VDIN0_ACTIVE_MAX_PIX_CNT_STATUS         (VDIN_ACTIVE_MAX_PIX_CNT_STATUS    )
+#define VDIN0_LCNT_STATUS                       (VDIN_LCNT_STATUS                  )
+#define VDIN0_COM_STATUS0                       (VDIN_COM_STATUS0                  )
+#define VDIN0_COM_STATUS1                       (VDIN_COM_STATUS1                  )
+#define VDIN0_LCNT_SHADOW_STATUS                (VDIN_LCNT_SHADOW_STATUS           )
+#define VDIN0_ASFIFO_CTRL0                      (VDIN_ASFIFO_CTRL0                 )
+#define VDIN0_ASFIFO_CTRL1                      (VDIN_ASFIFO_CTRL1                 )
+#define VDIN0_WIDTHM1I_WIDTHM1O                 (VDIN_WIDTHM1I_WIDTHM1O            )
+#define VDIN0_SC_MISC_CTRL                      (VDIN_SC_MISC_CTRL                 )
+#define VDIN0_HSC_PHASE_STEP                    (VDIN_HSC_PHASE_STEP               )
+#define VDIN0_HSC_INI_CTRL                      (VDIN_HSC_INI_CTRL                 )
+#define VDIN0_COM_STATUS2                       (VDIN_COM_STATUS2                  )
+#define VDIN0_COM_STATUS3                       (VDIN_COM_STATUS3                  )
+#define VDIN0_ASFIFO_CTRL2                      (VDIN_ASFIFO_CTRL2                 )
+#define VDIN0_MATRIX_CTRL                       (VDIN_MATRIX_CTRL                  )
+#define VDIN0_MATRIX_COEF00_01                  (VDIN_MATRIX_COEF00_01             )
+#define VDIN0_MATRIX_COEF02_10                  (VDIN_MATRIX_COEF02_10             )
+#define VDIN0_MATRIX_COEF11_12                  (VDIN_MATRIX_COEF11_12             )
+#define VDIN0_MATRIX_COEF20_21                  (VDIN_MATRIX_COEF20_21             )
+#define VDIN0_MATRIX_COEF22                     (VDIN_MATRIX_COEF22                )
+#define VDIN0_MATRIX_OFFSET0_1                  (VDIN_MATRIX_OFFSET0_1             )
+#define VDIN0_MATRIX_OFFSET2                    (VDIN_MATRIX_OFFSET2               )
+#define VDIN0_MATRIX_PRE_OFFSET0_1              (VDIN_MATRIX_PRE_OFFSET0_1         )
+#define VDIN0_MATRIX_PRE_OFFSET2                (VDIN_MATRIX_PRE_OFFSET2           )
+#define VDIN0_LFIFO_CTRL                        (VDIN_LFIFO_CTRL                   )
+#define VDIN0_COM_GCLK_CTRL                     (VDIN_COM_GCLK_CTRL                )
+#define VDIN0_INTF_WIDTHM1                      (VDIN_INTF_WIDTHM1                 )
+//`define VDIN0_WRMIF_CTRL0                       (`VDIN_WRMIF_CTRL0                  )
+//`define VDIN0_WRMIF_CTRL1                       (`VDIN_WRMIF_CTRL1                  )
+//`define VDIN0_WRMIF_LUMA_CTRL0                  (`VDIN_WRMIF_LUMA_CTRL0             )
+//`define VDIN0_WRMIF_LUMA_BADDR                  (`VDIN_WRMIF_LUMA_BADDR             )
+#define VDIN0_VSC_PHASE_STEP                    (VDIN_VSC_PHASE_STEP               )
+#define VDIN0_VSC_INI_CTRL                      (VDIN_VSC_INI_CTRL                 )
+#define VDIN0_SCIN_HEIGHTM1                     (VDIN_SCIN_HEIGHTM1                )
+#define VDIN0_DUMMY_DATA                        (VDIN_DUMMY_DATA                   )
+#define VDIN0_MATRIX_PROBE_COLOR                (VDIN_MATRIX_PROBE_COLOR           )
+#define VDIN0_MATRIX_HL_COLOR                   (VDIN_MATRIX_HL_COLOR              )
+#define VDIN0_MATRIX_PROBE_POS                  (VDIN_MATRIX_PROBE_POS             )
+#define VDIN0_CHROMA_ADDR_PORT                  (VDIN_CHROMA_ADDR_PORT             )
+#define VDIN0_CHROMA_DATA_PORT                  (VDIN_CHROMA_DATA_PORT             )
+#define VDIN0_CM_BRI_CON_CTRL                   (VDIN_CM_BRI_CON_CTRL              )
+#define VDIN0_HDMIRX_CTRL                       (VDIN_HDMIRX_CTRL                  )
+#define VDIN0_GO_LINE_CTRL                      (VDIN_GO_LINE_CTRL                 )
+#define VDIN0_HIST_CTRL                         (VDIN_HIST_CTRL                    )
+#define VDIN0_HIST_H_START_END                  (VDIN_HIST_H_START_END             )
+#define VDIN0_HIST_V_START_END                  (VDIN_HIST_V_START_END             )
+#define VDIN0_HIST_MAX_MIN                      (VDIN_HIST_MAX_MIN                 )
+#define VDIN0_HIST_SPL_VAL                      (VDIN_HIST_SPL_VAL                 )
+#define VDIN0_HIST_SPL_PIX_CNT                  (VDIN_HIST_SPL_PIX_CNT             )
+#define VDIN0_HIST_CHROMA_SUM                   (VDIN_HIST_CHROMA_SUM              )
+#define VDIN0_DNLP_HIST00                       (VDIN_DNLP_HIST00                  )
+#define VDIN0_DNLP_HIST01                       (VDIN_DNLP_HIST01                  )
+#define VDIN0_DNLP_HIST02                       (VDIN_DNLP_HIST02                  )
+#define VDIN0_DNLP_HIST03                       (VDIN_DNLP_HIST03                  )
+#define VDIN0_DNLP_HIST04                       (VDIN_DNLP_HIST04                  )
+#define VDIN0_DNLP_HIST05                       (VDIN_DNLP_HIST05                  )
+#define VDIN0_DNLP_HIST06                       (VDIN_DNLP_HIST06                  )
+#define VDIN0_DNLP_HIST07                       (VDIN_DNLP_HIST07                  )
+#define VDIN0_DNLP_HIST08                       (VDIN_DNLP_HIST08                  )
+#define VDIN0_DNLP_HIST09                       (VDIN_DNLP_HIST09                  )
+#define VDIN0_DNLP_HIST10                       (VDIN_DNLP_HIST10                  )
+#define VDIN0_DNLP_HIST11                       (VDIN_DNLP_HIST11                  )
+#define VDIN0_DNLP_HIST12                       (VDIN_DNLP_HIST12                  )
+#define VDIN0_DNLP_HIST13                       (VDIN_DNLP_HIST13                  )
+#define VDIN0_DNLP_HIST14                       (VDIN_DNLP_HIST14                  )
+#define VDIN0_DNLP_HIST15                       (VDIN_DNLP_HIST15                  )
+#define VDIN0_DNLP_HIST16                       (VDIN_DNLP_HIST16                  )
+#define VDIN0_DNLP_HIST17                       (VDIN_DNLP_HIST17                  )
+#define VDIN0_DNLP_HIST18                       (VDIN_DNLP_HIST18                  )
+#define VDIN0_DNLP_HIST19                       (VDIN_DNLP_HIST19                  )
+#define VDIN0_DNLP_HIST20                       (VDIN_DNLP_HIST20                  )
+#define VDIN0_DNLP_HIST21                       (VDIN_DNLP_HIST21                  )
+#define VDIN0_DNLP_HIST22                       (VDIN_DNLP_HIST22                  )
+#define VDIN0_DNLP_HIST23                       (VDIN_DNLP_HIST23                  )
+#define VDIN0_DNLP_HIST24                       (VDIN_DNLP_HIST24                  )
+#define VDIN0_DNLP_HIST25                       (VDIN_DNLP_HIST25                  )
+#define VDIN0_DNLP_HIST26                       (VDIN_DNLP_HIST26                  )
+#define VDIN0_DNLP_HIST27                       (VDIN_DNLP_HIST27                  )
+#define VDIN0_DNLP_HIST28                       (VDIN_DNLP_HIST28                  )
+#define VDIN0_DNLP_HIST29                       (VDIN_DNLP_HIST29                  )
+#define VDIN0_DNLP_HIST30                       (VDIN_DNLP_HIST30                  )
+#define VDIN0_DNLP_HIST31                       (VDIN_DNLP_HIST31                  )
+#define VDIN0_DNLP_HIST32                       (VDIN_DNLP_HIST32                  )
+#define VDIN0_MEAS_CTRL0                        (VDIN_MEAS_CTRL0                   )
+#define VDIN0_MEAS_VS_COUNT_HI                  (VDIN_MEAS_VS_COUNT_HI             )
+#define VDIN0_MEAS_VS_COUNT_LO                  (VDIN_MEAS_VS_COUNT_LO             )
+#define VDIN0_MEAS_HS_RANGE                     (VDIN_MEAS_HS_RANGE                )
+#define VDIN0_MEAS_HS_COUNT                     (VDIN_MEAS_HS_COUNT                )
+#define VDIN0_BLKBAR_CTRL1                      (VDIN_BLKBAR_CTRL1                 )
+#define VDIN0_BLKBAR_CTRL0                      (VDIN_BLKBAR_CTRL0                 )
+#define VDIN0_BLKBAR_H_START_END                (VDIN_BLKBAR_H_START_END           )
+#define VDIN0_BLKBAR_V_START_END                (VDIN_BLKBAR_V_START_END           )
+#define VDIN0_BLKBAR_CNT_THRESHOLD              (VDIN_BLKBAR_CNT_THRESHOLD         )
+#define VDIN0_BLKBAR_ROW_TH1_TH2                (VDIN_BLKBAR_ROW_TH1_TH2           )
+#define VDIN0_BLKBAR_IND_LEFT_START_END         (VDIN_BLKBAR_IND_LEFT_START_END    )
+#define VDIN0_BLKBAR_IND_RIGHT_START_END        (VDIN_BLKBAR_IND_RIGHT_START_END   )
+#define VDIN0_BLKBAR_IND_LEFT1_CNT              (VDIN_BLKBAR_IND_LEFT1_CNT         )
+#define VDIN0_BLKBAR_IND_LEFT2_CNT              (VDIN_BLKBAR_IND_LEFT2_CNT         )
+#define VDIN0_BLKBAR_IND_RIGHT1_CNT             (VDIN_BLKBAR_IND_RIGHT1_CNT        )
+#define VDIN0_BLKBAR_IND_RIGHT2_CNT             (VDIN_BLKBAR_IND_RIGHT2_CNT        )
+#define VDIN0_BLKBAR_STATUS0                    (VDIN_BLKBAR_STATUS0               )
+#define VDIN0_BLKBAR_STATUS1                    (VDIN_BLKBAR_STATUS1               )
+#define VDIN0_WIN_H_START_END                   (VDIN_WIN_H_START_END              )
+#define VDIN0_WIN_V_START_END                   (VDIN_WIN_V_START_END              )
+#define VDIN0_ASFIFO_CTRL3                      (VDIN_ASFIFO_CTRL3                 )
+#define VDIN0_LFIFO_URG_CTRL                    (VDIN_LFIFO_URG_CTRL               )
+#define VDIN0_HSC_MISC_CTRL                     (VDIN_HSC_MISC_CTRL                )
+#define VDIN0_HSC_REGION12_STARTP               (VDIN_HSC_REGION12_STARTP          )
+#define VDIN0_HSC_REGION34_STARTP               (VDIN_HSC_REGION34_STARTP          )
+#define VDIN0_DPSS_CTRL_MISC                    (VDIN_DPSS_CTRL_MISC               )
+#define VDIN0_COM_GCLK_CTRL2                    (VDIN_COM_GCLK_CTRL2               )
+#define VDIN0_VSHRK_CTRL                        (VDIN_VSHRK_CTRL                   )
+#define VDIN0_SYNC_MASK                         (VDIN_SYNC_MASK                    )
+#define VDIN0_DOLBY_DSC_CTRL0                   (VDIN_DOLBY_DSC_CTRL0  )
+#define VDIN0_DOLBY_DSC_CTRL1                   (VDIN_DOLBY_DSC_CTRL1  )
+#define VDIN0_DOLBY_DSC_CTRL2                   (VDIN_DOLBY_DSC_CTRL2  )
+#define VDIN0_DOLBY_DSC_CTRL3                   (VDIN_DOLBY_DSC_CTRL3  )
+#define VDIN0_DOLBY_AXI_CTRL0                   (VDIN_DOLBY_AXI_CTRL0  )
+#define VDIN0_DOLBY_AXI_CTRL1                   (VDIN_DOLBY_AXI_CTRL1  )
+#define VDIN0_DOLBY_AXI_CTRL2                   (VDIN_DOLBY_AXI_CTRL2  )
+#define VDIN0_DOLBY_AXI_CTRL3                   (VDIN_DOLBY_AXI_CTRL3  )
+#define VDIN0_DOLBY_DSC_STATUS0                 (VDIN_DOLBY_DSC_STATUS0)
+#define VDIN0_DOLBY_DSC_STATUS1                 (VDIN_DOLBY_DSC_STATUS1)
+#define VDIN0_DOLBY_DSC_STATUS2                 (VDIN_DOLBY_DSC_STATUS2)
+#define VDIN0_DOLBY_DSC_STATUS3                 (VDIN_DOLBY_DSC_STATUS3)
+//`define VDIN0_HDR2_CTRL                           `VDIN_HDR2_CTRL
+//`define VDIN0_HDR2_CLK_GATE                       `VDIN_HDR2_CLK_GATE
+//`define VDIN0_HDR2_MATRIXI_COEF00_01              `VDIN_HDR2_MATRIXI_COEF00_01
+//`define VDIN0_HDR2_MATRIXI_COEF02_10              `VDIN_HDR2_MATRIXI_COEF02_10
+//`define VDIN0_HDR2_MATRIXI_COEF11_12              `VDIN_HDR2_MATRIXI_COEF11_12
+//`define VDIN0_HDR2_MATRIXI_COEF20_21              `VDIN_HDR2_MATRIXI_COEF20_21
+//`define VDIN0_HDR2_MATRIXI_COEF22                 `VDIN_HDR2_MATRIXI_COEF22
+//`define VDIN0_HDR2_MATRIXI_COEF30_31              `VDIN_HDR2_MATRIXI_COEF30_31
+//`define VDIN0_HDR2_MATRIXI_COEF32_40              `VDIN_HDR2_MATRIXI_COEF32_40
+//`define VDIN0_HDR2_MATRIXI_COEF41_42              `VDIN_HDR2_MATRIXI_COEF41_42
+//`define VDIN0_HDR2_MATRIXI_OFFSET0_1              `VDIN_HDR2_MATRIXI_OFFSET0_1
+//`define VDIN0_HDR2_MATRIXI_OFFSET2                `VDIN_HDR2_MATRIXI_OFFSET2
+//`define VDIN0_HDR2_MATRIXI_PRE_OFFSET0_1          `VDIN_HDR2_MATRIXI_PRE_OFFSET0_1
+//`define VDIN0_HDR2_MATRIXI_PRE_OFFSET2            `VDIN_HDR2_MATRIXI_PRE_OFFSET2
+//`define VDIN0_HDR2_MATRIXO_COEF00_01              `VDIN_HDR2_MATRIXO_COEF00_01
+//`define VDIN0_HDR2_MATRIXO_COEF02_10              `VDIN_HDR2_MATRIXO_COEF02_10
+//`define VDIN0_HDR2_MATRIXO_COEF11_12              `VDIN_HDR2_MATRIXO_COEF11_12
+//`define VDIN0_HDR2_MATRIXO_COEF20_21              `VDIN_HDR2_MATRIXO_COEF20_21
+//`define VDIN0_HDR2_MATRIXO_COEF22                 `VDIN_HDR2_MATRIXO_COEF22
+//`define VDIN0_HDR2_MATRIXO_COEF30_31              `VDIN_HDR2_MATRIXO_COEF30_31
+//`define VDIN0_HDR2_MATRIXO_COEF32_40              `VDIN_HDR2_MATRIXO_COEF32_40
+//`define VDIN0_HDR2_MATRIXO_COEF41_42              `VDIN_HDR2_MATRIXO_COEF41_42
+//`define VDIN0_HDR2_MATRIXO_OFFSET0_1              `VDIN_HDR2_MATRIXO_OFFSET0_1
+//`define VDIN0_HDR2_MATRIXO_OFFSET2                `VDIN_HDR2_MATRIXO_OFFSET2
+//`define VDIN0_HDR2_MATRIXO_PRE_OFFSET0_1          `VDIN_HDR2_MATRIXO_PRE_OFFSET0_1
+//`define VDIN0_HDR2_MATRIXO_PRE_OFFSET2            `VDIN_HDR2_MATRIXO_PRE_OFFSET2
+//`define VDIN0_HDR2_MATRIXI_CLIP                   `VDIN_HDR2_MATRIXI_CLIP
+//`define VDIN0_HDR2_MATRIXO_CLIP                   `VDIN_HDR2_MATRIXO_CLIP
+//`define VDIN0_HDR2_CGAIN_OFFT                     `VDIN_HDR2_CGAIN_OFFT
+//`define VDIN0_EOTF_LUT_ADDR_PORT                  `VDIN_EOTF_LUT_ADDR_PORT
+//`define VDIN0_EOTF_LUT_DATA_PORT                  `VDIN_EOTF_LUT_DATA_PORT
+//`define VDIN0_OETF_LUT_ADDR_PORT                  `VDIN_OETF_LUT_ADDR_PORT
+//`define VDIN0_OETF_LUT_DATA_PORT                  `VDIN_OETF_LUT_DATA_PORT
+//`define VDIN0_OGAIN_LUT_ADDR_PORT                 `VDIN_OGAIN_LUT_ADDR_PORT
+//`define VDIN0_OGAIN_LUT_DATA_PORT                 `VDIN_OGAIN_LUT_DATA_PORT
+//`define VDIN0_CGAIN_LUT_ADDR_PORT                 `VDIN_CGAIN_LUT_ADDR_PORT
+//`define VDIN0_CGAIN_LUT_DATA_PORT                 `VDIN_CGAIN_LUT_DATA_PORT
+//`define VDIN0_HDR2_CGAIN_COEF0                    `VDIN_HDR2_CGAIN_COEF0
+//`define VDIN0_HDR2_CGAIN_COEF1                    `VDIN_HDR2_CGAIN_COEF1
+//`define VDIN0_HDR2_ADPS_CTRL                      `VDIN_HDR2_ADPS_CTRL
+//`define VDIN0_HDR2_ADPS_ALPHA0                    `VDIN_HDR2_ADPS_ALPHA0
+//`define VDIN0_HDR2_ADPS_ALPHA1                    `VDIN_HDR2_ADPS_ALPHA1
+//`define VDIN0_HDR2_ADPS_BETA0                     `VDIN_HDR2_ADPS_BETA0
+//`define VDIN0_HDR2_ADPS_BETA1                     `VDIN_HDR2_ADPS_BETA1
+//`define VDIN0_HDR2_ADPS_BETA2                     `VDIN_HDR2_ADPS_BETA2
+//`define VDIN0_HDR2_ADPS_COEF0                     `VDIN_HDR2_ADPS_COEF0
+//`define VDIN0_HDR2_ADPS_COEF1                     `VDIN_HDR2_ADPS_COEF1
+//`define VDIN0_HDR2_GMUT_CTRL                      `VDIN_HDR2_GMUT_CTRL
+//`define VDIN0_HDR2_GMUT_COEF0                     `VDIN_HDR2_GMUT_COEF0
+//`define VDIN0_HDR2_GMUT_COEF1                     `VDIN_HDR2_GMUT_COEF1
+//`define VDIN0_HDR2_GMUT_COEF2                     `VDIN_HDR2_GMUT_COEF2
+//`define VDIN0_HDR2_GMUT_COEF3                     `VDIN_HDR2_GMUT_COEF3
+//`define VDIN0_HDR2_GMUT_COEF4                     `VDIN_HDR2_GMUT_COEF4
+//`define VDIN0_HDR2_PIPE_CTRL1                     `VDIN_HDR2_PIPE_CTRL1
+//`define VDIN0_HDR2_PIPE_CTRL2                     `VDIN_HDR2_PIPE_CTRL2
+//`define VDIN0_HDR2_PIPE_CTRL3                     `VDIN_HDR2_PIPE_CTRL3
+//`define VDIN0_HDR2_PROC_WIN1                      `VDIN_HDR2_PROC_WIN1
+//`define VDIN0_HDR2_PROC_WIN2                      `VDIN_HDR2_PROC_WIN2
+//`define VDIN0_HDR2_MATRIXI_EN_CTRL                `VDIN_HDR2_MATRIXI_EN_CTRL
+//`define VDIN0_HDR2_MATRIXO_EN_CTRL                `VDIN_HDR2_MATRIXO_EN_CTRL
+//`define VDIN0_HDR2_HIST_CTRL                      `VDIN_HDR2_HIST_CTRL
+//`define VDIN0_HDR2_HIST_H_START_END               `VDIN_HDR2_HIST_H_START_END
+//`define VDIN0_HDR2_HIST_V_START_END               `VDIN_HDR2_HIST_V_START_END
+//`define VDIN0_HDR2_HIST_RD                        `VDIN_HDR2_HIST_RD
+
+#define VDIN0_BLKBAR_CTRL                           (VDIN_BLKBAR_CTRL                 )
+#define VDIN0_BLKBAR_H_V_WIDTH                      (VDIN_BLKBAR_H_V_WIDTH            )
+#define VDIN0_BLKBAR_ROW_TOP_BOT                    (VDIN_BLKBAR_ROW_TOP_BOT          )
+#define VDIN0_BLKBAR_TOP_BOT_H_START_END            (VDIN_BLKBAR_TOP_BOT_H_START_END  )
+#define VDIN0_BLKBAR_TOP_BOT_V_START_END            (VDIN_BLKBAR_TOP_BOT_V_START_END  )
+#define VDIN0_BLKBAR_LEF_RIG_H_START_END            (VDIN_BLKBAR_LEF_RIG_H_START_END  )
+#define VDIN0_BLKBAR_LEF_RIG_V_START_END            (VDIN_BLKBAR_LEF_RIG_V_START_END  )
+#define VDIN0_BLKBAR_BLK_WHT_LEVEL                  (VDIN_BLKBAR_BLK_WHT_LEVEL        )
+#define VDIN0_BLKBAR_RO_TOP_BOT_POS                 (VDIN_BLKBAR_RO_TOP_BOT_POS       )
+#define VDIN0_BLKBAR_RO_LEF_RIG_POS                 (VDIN_BLKBAR_RO_LEF_RIG_POS       )
+#define VDIN0_BLKBAR_RO_DEBUG_TOP_BOT_CNT           (VDIN_BLKBAR_RO_DEBUG_TOP_BOT_CNT )
+#define VDIN0_BLKBAR_RO_DEBUG_LEF_RIG_CNT           (VDIN_BLKBAR_RO_DEBUG_LEF_RIG_CNT )
+#define VDIN0_BLKBAR_PAT_BLK_WHT_TH                 (VDIN_BLKBAR_PAT_BLK_WHT_TH       )
+#define VDIN0_BLKBAR_PAT_H_START_END                (VDIN_BLKBAR_PAT_H_START_END      )
+#define VDIN0_BLKBAR_PAT_V_START_END                (VDIN_BLKBAR_PAT_V_START_END      )
+
+#define VDIN0_LUMA_HIST_GCLK_CTRL                   (VDIN_LUMA_HIST_GCLK_CTRL         )
+#define VDIN0_LUMA_HIST_CTRL                        (VDIN_LUMA_HIST_CTRL              )
+#define VDIN0_LUMA_HIST_H_START_END                 (VDIN_LUMA_HIST_H_START_END       )
+#define VDIN0_LUMA_HIST_V_START_END                 (VDIN_LUMA_HIST_V_START_END       )
+#define VDIN0_LUMA_HIST_DNLP_IDX                    (VDIN_LUMA_HIST_DNLP_IDX          )
+#define VDIN0_LUMA_HIST_DNLP_GRP                    (VDIN_LUMA_HIST_DNLP_GRP          )
+#define VDIN0_LUMA_HIST_MAX_MIN                     (VDIN_LUMA_HIST_MAX_MIN           )
+#define VDIN0_LUMA_HIST_SPL_VAL                     (VDIN_LUMA_HIST_SPL_VAL           )
+#define VDIN0_LUMA_HIST_SPL_CNT                     (VDIN_LUMA_HIST_SPL_CNT           )
+#define VDIN0_LUMA_HIST_CHROMA_SUM                  (VDIN_LUMA_HIST_CHROMA_SUM        )
+
+#define VDIN0_CRC_CTRL                     (VDIN_CRC_CTRL)
+#define VDIN0_RO_CRC                       (VDIN_RO_CRC  )
+#define VDIN0_LINE_INT                     (VDIN_LINE_INT)
+
+//`define VDIN0_WRMIF_LUMA_CTRL1             (`VDIN_WRMIF_LUMA_CTRL1  )
+//`define VDIN0_WRMIF_CHRM_CTRL0             (`VDIN_WRMIF_CHRM_CTRL0  )
+//`define VDIN0_WRMIF_RGBA_CTRL              (`VDIN_WRMIF_RGBA_CTRL   )
+//`define VDIN0_WRMIF_LUMA_X                 (`VDIN_WRMIF_LUMA_X      )
+//`define VDIN0_WRMIF_LUMA_Y                 (`VDIN_WRMIF_LUMA_Y      )
+//`define VDIN0_WRMIF_CHRM_BADDR             (`VDIN_WRMIF_CHRM_BADDR  )
+//`define VDIN0_WRMIF_CHRM_X                 (`VDIN_WRMIF_CHRM_X      )
+//`define VDIN0_WRMIF_CHRM_Y                 (`VDIN_WRMIF_CHRM_Y      )
+//`define VDIN0_WRMIF_CHRM_CTRL1             (`VDIN_WRMIF_CHRM_CTRL1  )
+//`define VDIN0_WRMIF_FRM_EN_CTRL            (`VDIN_WRMIF_FRM_EN_CTRL )
+
+
+#define VDIN0_DSC_CTRL                      VDIN_DSC_CTRL
+#define VDIN0_CFMT_CTRL                     VDIN_CFMT_CTRL
+#define VDIN0_CFMT_W                        VDIN_CFMT_W
+#define VDIN0_SCB_CTRL0                     VDIN_SCB_CTRL0
+#define VDIN0_SCB_CTRL1                     VDIN_SCB_CTRL1
+#define VDIN0_SCB_CTRL2                     VDIN_SCB_CTRL2
+#define VDIN0_DSC_HSIZE                     VDIN_DSC_HSIZE
+#define VDIN0_DSC_DETUNNEL_SEL              VDIN_DSC_DETUNNEL_SEL
+#define VDIN0_DSC_TUNNEL_SEL                VDIN_DSC_TUNNEL_SEL
+#define VDIN0_DITH_CTRL                     VDIN_DITH_CTRL
+#define VDIN0_DITH_LUT_1                    VDIN_DITH_LUT_1
+#define VDIN0_DITH_LUT_2                    VDIN_DITH_LUT_2
+#define VDIN0_DITH_LUT_3                    VDIN_DITH_LUT_3
+#define VDIN0_DITH_LUT_4                    VDIN_DITH_LUT_4
+#define VDIN0_DITH_LUT_5                    VDIN_DITH_LUT_5
+#define VDIN0_DITH_LUT_6                    VDIN_DITH_LUT_6
+#define VDIN0_DITH_LUT_7                    VDIN_DITH_LUT_7
+#define VDIN0_DITH_LUT_8                    VDIN_DITH_LUT_8
+#define VDIN0_DITH_LUT_9                    VDIN_DITH_LUT_9
+#define VDIN0_DITH_LUT_10                   VDIN_DITH_LUT_10
+#define VDIN0_DITH_LUT_11                   VDIN_DITH_LUT_11
+#define VDIN0_DITH_LUT_12                   VDIN_DITH_LUT_12
+
+#define VDIN0_HSK_CTRL                      VDIN_HSK_CTRL
+#define VDIN0_HSK_COEF_0                    VDIN_HSK_COEF_0
+#define VDIN0_HSK_COEF_1                    VDIN_HSK_COEF_1
+#define VDIN0_HSK_COEF_2                    VDIN_HSK_COEF_2
+#define VDIN0_HSK_COEF_3                    VDIN_HSK_COEF_3
+#define VDIN0_HSK_COEF_4                    VDIN_HSK_COEF_4
+#define VDIN0_HSK_COEF_5                    VDIN_HSK_COEF_5
+#define VDIN0_HSK_COEF_6                    VDIN_HSK_COEF_6
+#define VDIN0_HSK_COEF_7                    VDIN_HSK_COEF_7
+#define VDIN0_HSK_COEF_8                    VDIN_HSK_COEF_8
+#define VDIN0_HSK_COEF_9                    VDIN_HSK_COEF_9
+#define VDIN0_HSK_COEF_A                    VDIN_HSK_COEF_A
+#define VDIN0_HSK_COEF_B                    VDIN_HSK_COEF_B
+#define VDIN0_HSK_COEF_C                    VDIN_HSK_COEF_C
+#define VDIN0_HSK_COEF_D                    VDIN_HSK_COEF_D
+#define VDIN0_HSK_COEF_E                    VDIN_HSK_COEF_E
+#define VDIN0_HSK_COEF_F                    VDIN_HSK_COEF_F
+
+#define VDIN0_HDR2_SIZE                     VDIN_HDR2_SIZE
+#define VDIN0_VSHRK_SIZE_M1                 VDIN_VSHRK_SIZE_M1
+
+#define VDIN0_MAT1_SIZE                     VDIN_MAT1_SIZE
+#define VDIN0_MAT0_SIZE                     VDIN_MAT0_SIZE
+#define VDIN0_IN_SIZE                       VDIN_IN_SIZE
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./vpu_vdin0_regs.h
+//
 //===========================================================================
 //===========================================================================
-//`include "vpu_vdin1_regs.h"
+//
+// Reading file:  ./vpu_vdin1_regs.h
+//
+// synopsys translate_off
+// synopsys translate_on
+//===========================================================================
+// VDIN
+//===========================================================================
+// -----------------------------------------------
+// REG_BASE:  VDIN1_VCBUS_BASE = 0x13
+// -----------------------------------------------
+#define  VDIN1_OFFSET   (0x100)
+// `include "vpu_vdin_regs.h"
+//8'h72 occupied by histogram 32
+//VDIN1        8'h00 - 8'h7f
+#define VDIN1_SCALE_COEF_IDX                    ((VDIN1_OFFSET << 2) + VDIN_SCALE_COEF_IDX               )
+#define VDIN1_SCALE_COEF                        ((VDIN1_OFFSET << 2) + VDIN_SCALE_COEF                   )
+#define VDIN1_COM_CTRL0                         ((VDIN1_OFFSET << 2) + VDIN_COM_CTRL0                    )
+#define VDIN1_ACTIVE_MAX_PIX_CNT_STATUS         ((VDIN1_OFFSET << 2) + VDIN_ACTIVE_MAX_PIX_CNT_STATUS    )
+#define VDIN1_LCNT_STATUS                       ((VDIN1_OFFSET << 2) + VDIN_LCNT_STATUS                  )
+#define VDIN1_COM_STATUS0                       ((VDIN1_OFFSET << 2) + VDIN_COM_STATUS0                  )
+#define VDIN1_COM_STATUS1                       ((VDIN1_OFFSET << 2) + VDIN_COM_STATUS1                  )
+#define VDIN1_LCNT_SHADOW_STATUS                ((VDIN1_OFFSET << 2) + VDIN_LCNT_SHADOW_STATUS           )
+#define VDIN1_ASFIFO_CTRL0                      ((VDIN1_OFFSET << 2) + VDIN_ASFIFO_CTRL0                 )
+#define VDIN1_ASFIFO_CTRL1                      ((VDIN1_OFFSET << 2) + VDIN_ASFIFO_CTRL1                 )
+#define VDIN1_WIDTHM1I_WIDTHM1O                 ((VDIN1_OFFSET << 2) + VDIN_WIDTHM1I_WIDTHM1O            )
+#define VDIN1_SC_MISC_CTRL                      ((VDIN1_OFFSET << 2) + VDIN_SC_MISC_CTRL                 )
+#define VDIN1_HSC_PHASE_STEP                    ((VDIN1_OFFSET << 2) + VDIN_HSC_PHASE_STEP               )
+#define VDIN1_HSC_INI_CTRL                      ((VDIN1_OFFSET << 2) + VDIN_HSC_INI_CTRL                 )
+#define VDIN1_COM_STATUS2                       ((VDIN1_OFFSET << 2) + VDIN_COM_STATUS2                  )
+#define VDIN1_COM_STATUS3                       ((VDIN1_OFFSET << 2) + VDIN_COM_STATUS3                  )
+#define VDIN1_ASFIFO_CTRL2                      ((VDIN1_OFFSET << 2) + VDIN_ASFIFO_CTRL2                 )
+#define VDIN1_MATRIX_CTRL                       ((VDIN1_OFFSET << 2) + VDIN_MATRIX_CTRL                  )
+#define VDIN1_MATRIX_COEF00_01                  ((VDIN1_OFFSET << 2) + VDIN_MATRIX_COEF00_01             )
+#define VDIN1_MATRIX_COEF02_10                  ((VDIN1_OFFSET << 2) + VDIN_MATRIX_COEF02_10             )
+#define VDIN1_MATRIX_COEF11_12                  ((VDIN1_OFFSET << 2) + VDIN_MATRIX_COEF11_12             )
+#define VDIN1_MATRIX_COEF20_21                  ((VDIN1_OFFSET << 2) + VDIN_MATRIX_COEF20_21             )
+#define VDIN1_MATRIX_COEF22                     ((VDIN1_OFFSET << 2) + VDIN_MATRIX_COEF22                )
+#define VDIN1_MATRIX_OFFSET0_1                  ((VDIN1_OFFSET << 2) + VDIN_MATRIX_OFFSET0_1             )
+#define VDIN1_MATRIX_OFFSET2                    ((VDIN1_OFFSET << 2) + VDIN_MATRIX_OFFSET2               )
+#define VDIN1_MATRIX_PRE_OFFSET0_1              ((VDIN1_OFFSET << 2) + VDIN_MATRIX_PRE_OFFSET0_1         )
+#define VDIN1_MATRIX_PRE_OFFSET2                ((VDIN1_OFFSET << 2) + VDIN_MATRIX_PRE_OFFSET2           )
+#define VDIN1_LFIFO_CTRL                        ((VDIN1_OFFSET << 2) + VDIN_LFIFO_CTRL                   )
+#define VDIN1_COM_GCLK_CTRL                     ((VDIN1_OFFSET << 2) + VDIN_COM_GCLK_CTRL                )
+#define VDIN1_INTF_WIDTHM1                      ((VDIN1_OFFSET << 2) + VDIN_INTF_WIDTHM1                 )
+//`define VDIN1_WRMIF_CTRL0                       (`VDIN1_OFFSET + `VDIN_WRMIF_CTRL0                  )
+//`define VDIN1_WRMIF_CTRL1                       (`VDIN1_OFFSET + `VDIN_WRMIF_CTRL1                  )
+//`define VDIN1_WRMIF_LUMA_CTRL0                  (`VDIN1_OFFSET + `VDIN_WRMIF_LUMA_CTRL0             )
+//`define VDIN1_WRMIF_LUMA_BADDR                  (`VDIN1_OFFSET + `VDIN_WRMIF_LUMA_BADDR             )
+#define VDIN1_VSC_PHASE_STEP                    ((VDIN1_OFFSET << 2) + VDIN_VSC_PHASE_STEP               )
+#define VDIN1_VSC_INI_CTRL                      ((VDIN1_OFFSET << 2) + VDIN_VSC_INI_CTRL                 )
+#define VDIN1_SCIN_HEIGHTM1                     ((VDIN1_OFFSET << 2) + VDIN_SCIN_HEIGHTM1                )
+#define VDIN1_DUMMY_DATA                        ((VDIN1_OFFSET << 2) + VDIN_DUMMY_DATA                   )
+#define VDIN1_MATRIX_PROBE_COLOR                ((VDIN1_OFFSET << 2) + VDIN_MATRIX_PROBE_COLOR           )
+#define VDIN1_MATRIX_HL_COLOR                   ((VDIN1_OFFSET << 2) + VDIN_MATRIX_HL_COLOR              )
+#define VDIN1_MATRIX_PROBE_POS                  ((VDIN1_OFFSET << 2) + VDIN_MATRIX_PROBE_POS             )
+#define VDIN1_CHROMA_ADDR_PORT                  ((VDIN1_OFFSET << 2) + VDIN_CHROMA_ADDR_PORT             )
+#define VDIN1_CHROMA_DATA_PORT                  ((VDIN1_OFFSET << 2) + VDIN_CHROMA_DATA_PORT             )
+#define VDIN1_CM_BRI_CON_CTRL                   ((VDIN1_OFFSET << 2) + VDIN_CM_BRI_CON_CTRL              )
+#define VDIN1_HDMIRX_CTRL                       ((VDIN1_OFFSET << 2) + VDIN_HDMIRX_CTRL                  )
+#define VDIN1_GO_LINE_CTRL                      ((VDIN1_OFFSET << 2) + VDIN_GO_LINE_CTRL                 )
+#define VDIN1_HIST_CTRL                         ((VDIN1_OFFSET << 2) + VDIN_HIST_CTRL                    )
+#define VDIN1_HIST_H_START_END                  ((VDIN1_OFFSET << 2) + VDIN_HIST_H_START_END             )
+#define VDIN1_HIST_V_START_END                  ((VDIN1_OFFSET << 2) + VDIN_HIST_V_START_END             )
+#define VDIN1_HIST_MAX_MIN                      ((VDIN1_OFFSET << 2) + VDIN_HIST_MAX_MIN                 )
+#define VDIN1_HIST_SPL_VAL                      ((VDIN1_OFFSET << 2) + VDIN_HIST_SPL_VAL                 )
+#define VDIN1_HIST_SPL_PIX_CNT                  ((VDIN1_OFFSET << 2) + VDIN_HIST_SPL_PIX_CNT             )
+#define VDIN1_HIST_CHROMA_SUM                   ((VDIN1_OFFSET << 2) + VDIN_HIST_CHROMA_SUM              )
+#define VDIN1_DNLP_HIST00                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST00                  )
+#define VDIN1_DNLP_HIST01                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST01                  )
+#define VDIN1_DNLP_HIST02                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST02                  )
+#define VDIN1_DNLP_HIST03                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST03                  )
+#define VDIN1_DNLP_HIST04                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST04                  )
+#define VDIN1_DNLP_HIST05                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST05                  )
+#define VDIN1_DNLP_HIST06                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST06                  )
+#define VDIN1_DNLP_HIST07                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST07                  )
+#define VDIN1_DNLP_HIST08                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST08                  )
+#define VDIN1_DNLP_HIST09                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST09                  )
+#define VDIN1_DNLP_HIST10                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST10                  )
+#define VDIN1_DNLP_HIST11                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST11                  )
+#define VDIN1_DNLP_HIST12                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST12                  )
+#define VDIN1_DNLP_HIST13                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST13                  )
+#define VDIN1_DNLP_HIST14                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST14                  )
+#define VDIN1_DNLP_HIST15                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST15                  )
+#define VDIN1_DNLP_HIST16                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST16                  )
+#define VDIN1_DNLP_HIST17                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST17                  )
+#define VDIN1_DNLP_HIST18                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST18                  )
+#define VDIN1_DNLP_HIST19                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST19                  )
+#define VDIN1_DNLP_HIST20                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST20                  )
+#define VDIN1_DNLP_HIST21                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST21                  )
+#define VDIN1_DNLP_HIST22                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST22                  )
+#define VDIN1_DNLP_HIST23                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST23                  )
+#define VDIN1_DNLP_HIST24                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST24                  )
+#define VDIN1_DNLP_HIST25                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST25                  )
+#define VDIN1_DNLP_HIST26                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST26                  )
+#define VDIN1_DNLP_HIST27                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST27                  )
+#define VDIN1_DNLP_HIST28                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST28                  )
+#define VDIN1_DNLP_HIST29                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST29                  )
+#define VDIN1_DNLP_HIST30                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST30                  )
+#define VDIN1_DNLP_HIST31                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST31                  )
+#define VDIN1_DNLP_HIST32                       ((VDIN1_OFFSET << 2) + VDIN_DNLP_HIST32                  )
+#define VDIN1_MEAS_CTRL0                        ((VDIN1_OFFSET << 2) + VDIN_MEAS_CTRL0                   )
+#define VDIN1_MEAS_VS_COUNT_HI                  ((VDIN1_OFFSET << 2) + VDIN_MEAS_VS_COUNT_HI             )
+#define VDIN1_MEAS_VS_COUNT_LO                  ((VDIN1_OFFSET << 2) + VDIN_MEAS_VS_COUNT_LO             )
+#define VDIN1_MEAS_HS_RANGE                     ((VDIN1_OFFSET << 2) + VDIN_MEAS_HS_RANGE                )
+#define VDIN1_MEAS_HS_COUNT                     ((VDIN1_OFFSET << 2) + VDIN_MEAS_HS_COUNT                )
+#define VDIN1_BLKBAR_CTRL1                      ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_CTRL1                 )
+#define VDIN1_BLKBAR_CTRL0                      ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_CTRL0                 )
+#define VDIN1_BLKBAR_H_START_END                ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_H_START_END           )
+#define VDIN1_BLKBAR_V_START_END                ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_V_START_END           )
+#define VDIN1_BLKBAR_CNT_THRESHOLD              ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_CNT_THRESHOLD         )
+#define VDIN1_BLKBAR_ROW_TH1_TH2                ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_ROW_TH1_TH2           )
+#define VDIN1_BLKBAR_IND_LEFT_START_END         ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_IND_LEFT_START_END    )
+#define VDIN1_BLKBAR_IND_RIGHT_START_END        ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_IND_RIGHT_START_END   )
+#define VDIN1_BLKBAR_IND_LEFT1_CNT              ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_IND_LEFT1_CNT         )
+#define VDIN1_BLKBAR_IND_LEFT2_CNT              ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_IND_LEFT2_CNT         )
+#define VDIN1_BLKBAR_IND_RIGHT1_CNT             ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_IND_RIGHT1_CNT        )
+#define VDIN1_BLKBAR_IND_RIGHT2_CNT             ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_IND_RIGHT2_CNT        )
+#define VDIN1_BLKBAR_STATUS0                    ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_STATUS0               )
+#define VDIN1_BLKBAR_STATUS1                    ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_STATUS1               )
+#define VDIN1_WIN_H_START_END                   ((VDIN1_OFFSET << 2) + VDIN_WIN_H_START_END              )
+#define VDIN1_WIN_V_START_END                   ((VDIN1_OFFSET << 2) + VDIN_WIN_V_START_END              )
+#define VDIN1_ASFIFO_CTRL3                      ((VDIN1_OFFSET << 2) + VDIN_ASFIFO_CTRL3                 )
+#define VDIN1_LFIFO_URG_CTRL                    ((VDIN1_OFFSET << 2) + VDIN_LFIFO_URG_CTRL               )
+#define VDIN1_HSC_MISC_CTRL                     ((VDIN1_OFFSET << 2) + VDIN_HSC_MISC_CTRL                )
+#define VDIN1_HSC_REGION12_STARTP               ((VDIN1_OFFSET << 2) + VDIN_HSC_REGION12_STARTP          )
+#define VDIN1_HSC_REGION34_STARTP               ((VDIN1_OFFSET << 2) + VDIN_HSC_REGION34_STARTP          )
+#define VDIN1_DPSS_CTRL_MISC                    ((VDIN1_OFFSET << 2) + VDIN_DPSS_CTRL_MISC               )
+#define VDIN1_COM_GCLK_CTRL2                    ((VDIN1_OFFSET << 2) + VDIN_COM_GCLK_CTRL2               )
+#define VDIN1_VSHRK_CTRL                        ((VDIN1_OFFSET << 2) + VDIN_VSHRK_CTRL                   )
+#define VDIN1_SYNC_MASK                         ((VDIN1_OFFSET << 2) + VDIN_SYNC_MASK                    )
+#define VDIN1_DOLBY_DSC_CTRL0                   ((VDIN1_OFFSET << 2) + VDIN_DOLBY_DSC_CTRL0  )
+#define VDIN1_DOLBY_DSC_CTRL1                   ((VDIN1_OFFSET << 2) + VDIN_DOLBY_DSC_CTRL1  )
+#define VDIN1_DOLBY_DSC_CTRL2                   ((VDIN1_OFFSET << 2) + VDIN_DOLBY_DSC_CTRL2  )
+#define VDIN1_DOLBY_DSC_CTRL3                   ((VDIN1_OFFSET << 2) + VDIN_DOLBY_DSC_CTRL3  )
+#define VDIN1_DOLBY_AXI_CTRL0                   ((VDIN1_OFFSET << 2) + VDIN_DOLBY_AXI_CTRL0  )
+#define VDIN1_DOLBY_AXI_CTRL1                   ((VDIN1_OFFSET << 2) + VDIN_DOLBY_AXI_CTRL1  )
+#define VDIN1_DOLBY_AXI_CTRL2                   ((VDIN1_OFFSET << 2) + VDIN_DOLBY_AXI_CTRL2  )
+#define VDIN1_DOLBY_AXI_CTRL3                   ((VDIN1_OFFSET << 2) + VDIN_DOLBY_AXI_CTRL3  )
+#define VDIN1_DOLBY_DSC_STATUS0                 ((VDIN1_OFFSET << 2) + VDIN_DOLBY_DSC_STATUS0)
+#define VDIN1_DOLBY_DSC_STATUS1                 ((VDIN1_OFFSET << 2) + VDIN_DOLBY_DSC_STATUS1)
+#define VDIN1_DOLBY_DSC_STATUS2                 ((VDIN1_OFFSET << 2) + VDIN_DOLBY_DSC_STATUS2)
+#define VDIN1_DOLBY_DSC_STATUS3                 ((VDIN1_OFFSET << 2) + VDIN_DOLBY_DSC_STATUS3)
+
+//`define VDIN1_HDR2_CTRL                         (`VDIN1_OFFSET + `VDIN_HDR2_CTRL                   )
+//`define VDIN1_HDR2_CLK_GATE                     (`VDIN1_OFFSET + `VDIN_HDR2_CLK_GATE               )
+//`define VDIN1_HDR2_MATRIXI_COEF00_01            (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXI_COEF00_01      )
+//`define VDIN1_HDR2_MATRIXI_COEF02_10            (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXI_COEF02_10      )
+//`define VDIN1_HDR2_MATRIXI_COEF11_12            (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXI_COEF11_12      )
+//`define VDIN1_HDR2_MATRIXI_COEF20_21            (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXI_COEF20_21      )
+//`define VDIN1_HDR2_MATRIXI_COEF22               (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXI_COEF22         )
+//`define VDIN1_HDR2_MATRIXI_COEF30_31            (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXI_COEF30_31      )
+//`define VDIN1_HDR2_MATRIXI_COEF32_40            (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXI_COEF32_40      )
+//`define VDIN1_HDR2_MATRIXI_COEF41_42            (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXI_COEF41_42      )
+//`define VDIN1_HDR2_MATRIXI_OFFSET0_1            (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXI_OFFSET0_1      )
+//`define VDIN1_HDR2_MATRIXI_OFFSET2              (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXI_OFFSET2        )
+//`define VDIN1_HDR2_MATRIXI_PRE_OFFSET0_1        (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXI_PRE_OFFSET0_1  )
+//`define VDIN1_HDR2_MATRIXI_PRE_OFFSET2          (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXI_PRE_OFFSET2    )
+//`define VDIN1_HDR2_MATRIXO_COEF00_01            (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXO_COEF00_01      )
+//`define VDIN1_HDR2_MATRIXO_COEF02_10            (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXO_COEF02_10      )
+//`define VDIN1_HDR2_MATRIXO_COEF11_12            (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXO_COEF11_12      )
+//`define VDIN1_HDR2_MATRIXO_COEF20_21            (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXO_COEF20_21      )
+//`define VDIN1_HDR2_MATRIXO_COEF22               (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXO_COEF22         )
+//`define VDIN1_HDR2_MATRIXO_COEF30_31            (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXO_COEF30_31      )
+//`define VDIN1_HDR2_MATRIXO_COEF32_40            (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXO_COEF32_40      )
+//`define VDIN1_HDR2_MATRIXO_COEF41_42            (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXO_COEF41_42      )
+//`define VDIN1_HDR2_MATRIXO_OFFSET0_1            (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXO_OFFSET0_1      )
+//`define VDIN1_HDR2_MATRIXO_OFFSET2              (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXO_OFFSET2        )
+//`define VDIN1_HDR2_MATRIXO_PRE_OFFSET0_1        (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXO_PRE_OFFSET0_1  )
+//`define VDIN1_HDR2_MATRIXO_PRE_OFFSET2          (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXO_PRE_OFFSET2    )
+//`define VDIN1_HDR2_MATRIXI_CLIP                 (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXI_CLIP           )
+//`define VDIN1_HDR2_MATRIXO_CLIP                 (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXO_CLIP           )
+//`define VDIN1_HDR2_CGAIN_OFFT                   (`VDIN1_OFFSET + `VDIN_HDR2_CGAIN_OFFT             )
+//`define VDIN1_EOTF_LUT_ADDR_PORT                (`VDIN1_OFFSET + `VDIN_EOTF_LUT_ADDR_PORT          )
+//`define VDIN1_EOTF_LUT_DATA_PORT                (`VDIN1_OFFSET + `VDIN_EOTF_LUT_DATA_PORT          )
+//`define VDIN1_OETF_LUT_ADDR_PORT                (`VDIN1_OFFSET + `VDIN_OETF_LUT_ADDR_PORT          )
+//`define VDIN1_OETF_LUT_DATA_PORT                (`VDIN1_OFFSET + `VDIN_OETF_LUT_DATA_PORT          )
+//`define VDIN1_OGAIN_LUT_ADDR_PORT               (`VDIN1_OFFSET + `VDIN_OGAIN_LUT_ADDR_PORT         )
+//`define VDIN1_OGAIN_LUT_DATA_PORT               (`VDIN1_OFFSET + `VDIN_OGAIN_LUT_DATA_PORT         )
+//`define VDIN1_CGAIN_LUT_ADDR_PORT               (`VDIN1_OFFSET + `VDIN_CGAIN_LUT_ADDR_PORT         )
+//`define VDIN1_CGAIN_LUT_DATA_PORT               (`VDIN1_OFFSET + `VDIN_CGAIN_LUT_DATA_PORT         )
+//`define VDIN1_HDR2_CGAIN_COEF0                  (`VDIN1_OFFSET + `VDIN_HDR2_CGAIN_COEF0            )
+//`define VDIN1_HDR2_CGAIN_COEF1                  (`VDIN1_OFFSET + `VDIN_HDR2_CGAIN_COEF1            )
+//`define VDIN1_HDR2_ADPS_CTRL                    (`VDIN1_OFFSET + `VDIN_HDR2_ADPS_CTRL              )
+//`define VDIN1_HDR2_ADPS_ALPHA0                  (`VDIN1_OFFSET + `VDIN_HDR2_ADPS_ALPHA0            )
+//`define VDIN1_HDR2_ADPS_ALPHA1                  (`VDIN1_OFFSET + `VDIN_HDR2_ADPS_ALPHA1            )
+//`define VDIN1_HDR2_ADPS_BETA0                   (`VDIN1_OFFSET + `VDIN_HDR2_ADPS_BETA0             )
+//`define VDIN1_HDR2_ADPS_BETA1                   (`VDIN1_OFFSET + `VDIN_HDR2_ADPS_BETA1             )
+//`define VDIN1_HDR2_ADPS_BETA2                   (`VDIN1_OFFSET + `VDIN_HDR2_ADPS_BETA2             )
+//`define VDIN1_HDR2_ADPS_COEF0                   (`VDIN1_OFFSET + `VDIN_HDR2_ADPS_COEF0             )
+//`define VDIN1_HDR2_ADPS_COEF1                   (`VDIN1_OFFSET + `VDIN_HDR2_ADPS_COEF1             )
+//`define VDIN1_HDR2_GMUT_CTRL                    (`VDIN1_OFFSET + `VDIN_HDR2_GMUT_CTRL              )
+//`define VDIN1_HDR2_GMUT_COEF0                   (`VDIN1_OFFSET + `VDIN_HDR2_GMUT_COEF0             )
+//`define VDIN1_HDR2_GMUT_COEF1                   (`VDIN1_OFFSET + `VDIN_HDR2_GMUT_COEF1             )
+//`define VDIN1_HDR2_GMUT_COEF2                   (`VDIN1_OFFSET + `VDIN_HDR2_GMUT_COEF2             )
+//`define VDIN1_HDR2_GMUT_COEF3                   (`VDIN1_OFFSET + `VDIN_HDR2_GMUT_COEF3             )
+//`define VDIN1_HDR2_GMUT_COEF4                   (`VDIN1_OFFSET + `VDIN_HDR2_GMUT_COEF4             )
+//`define VDIN1_HDR2_PIPE_CTRL1                   (`VDIN1_OFFSET + `VDIN_HDR2_PIPE_CTRL1 )
+//`define VDIN1_HDR2_PIPE_CTRL2                   (`VDIN1_OFFSET + `VDIN_HDR2_PIPE_CTRL2 )
+//`define VDIN1_HDR2_PIPE_CTRL3                   (`VDIN1_OFFSET + `VDIN_HDR2_PIPE_CTRL3 )
+//`define VDIN1_HDR2_PROC_WIN1                    (`VDIN1_OFFSET + `VDIN_HDR2_PROC_WIN1  )
+//`define VDIN1_HDR2_PROC_WIN2                    (`VDIN1_OFFSET + `VDIN_HDR2_PROC_WIN2  )
+//`define VDIN1_HDR2_MATRIXI_EN_CTRL              (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXI_EN_CTRL  )
+//`define VDIN1_HDR2_MATRIXO_EN_CTRL              (`VDIN1_OFFSET + `VDIN_HDR2_MATRIXO_EN_CTRL  )
+//`define VDIN1_HDR2_HIST_CTRL                    (`VDIN1_OFFSET + `VDIN_HDR2_HIST_CTRL        )
+//`define VDIN1_HDR2_HIST_H_START_END             (`VDIN1_OFFSET + `VDIN_HDR2_HIST_H_START_END )
+//`define VDIN1_HDR2_HIST_V_START_END             (`VDIN1_OFFSET + `VDIN_HDR2_HIST_V_START_END )
+//`define VDIN1_HDR2_HIST_RD                      (`VDIN1_OFFSET + `VDIN_HDR2_HIST_RD          )
+
+#define VDIN1_BLKBAR_CTRL                         ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_CTRL                 )
+#define VDIN1_BLKBAR_H_V_WIDTH                    ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_H_V_WIDTH            )
+#define VDIN1_BLKBAR_ROW_TOP_BOT                  ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_ROW_TOP_BOT          )
+#define VDIN1_BLKBAR_TOP_BOT_H_START_END          ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_TOP_BOT_H_START_END  )
+#define VDIN1_BLKBAR_TOP_BOT_V_START_END          ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_TOP_BOT_V_START_END  )
+#define VDIN1_BLKBAR_LEF_RIG_H_START_END          ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_LEF_RIG_H_START_END  )
+#define VDIN1_BLKBAR_LEF_RIG_V_START_END          ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_LEF_RIG_V_START_END  )
+#define VDIN1_BLKBAR_BLK_WHT_LEVEL                ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_BLK_WHT_LEVEL        )
+#define VDIN1_BLKBAR_RO_TOP_BOT_POS               ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_RO_TOP_BOT_POS       )
+#define VDIN1_BLKBAR_RO_LEF_RIG_POS               ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_RO_LEF_RIG_POS       )
+#define VDIN1_BLKBAR_RO_DEBUG_TOP_BOT_CNT         ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_RO_DEBUG_TOP_BOT_CNT )
+#define VDIN1_BLKBAR_RO_DEBUG_LEF_RIG_CNT         ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_RO_DEBUG_LEF_RIG_CNT )
+#define VDIN1_BLKBAR_PAT_BLK_WHT_TH               ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_PAT_BLK_WHT_TH       )
+#define VDIN1_BLKBAR_PAT_H_START_END              ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_PAT_H_START_END      )
+#define VDIN1_BLKBAR_PAT_V_START_END              ((VDIN1_OFFSET << 2) + VDIN_BLKBAR_PAT_V_START_END      )
+
+#define VDIN1_LUMA_HIST_GCLK_CTRL                 ((VDIN1_OFFSET << 2) + VDIN_LUMA_HIST_GCLK_CTRL         )
+#define VDIN1_LUMA_HIST_CTRL                      ((VDIN1_OFFSET << 2) + VDIN_LUMA_HIST_CTRL              )
+#define VDIN1_LUMA_HIST_H_START_END               ((VDIN1_OFFSET << 2) + VDIN_LUMA_HIST_H_START_END       )
+#define VDIN1_LUMA_HIST_V_START_END               ((VDIN1_OFFSET << 2) + VDIN_LUMA_HIST_V_START_END       )
+#define VDIN1_LUMA_HIST_DNLP_IDX                  ((VDIN1_OFFSET << 2) + VDIN_LUMA_HIST_DNLP_IDX          )
+#define VDIN1_LUMA_HIST_DNLP_GRP                  ((VDIN1_OFFSET << 2) + VDIN_LUMA_HIST_DNLP_GRP          )
+#define VDIN1_LUMA_HIST_MAX_MIN                   ((VDIN1_OFFSET << 2) + VDIN_LUMA_HIST_MAX_MIN           )
+#define VDIN1_LUMA_HIST_SPL_VAL                   ((VDIN1_OFFSET << 2) + VDIN_LUMA_HIST_SPL_VAL           )
+#define VDIN1_LUMA_HIST_SPL_CNT                   ((VDIN1_OFFSET << 2) + VDIN_LUMA_HIST_SPL_CNT           )
+#define VDIN1_LUMA_HIST_CHROMA_SUM                ((VDIN1_OFFSET << 2) + VDIN_LUMA_HIST_CHROMA_SUM        )
+
+#define VDIN1_CRC_CTRL                     ((VDIN1_OFFSET << 2) + VDIN_CRC_CTRL)
+#define VDIN1_RO_CRC                       ((VDIN1_OFFSET << 2) + VDIN_RO_CRC  )
+#define VDIN1_LINE_INT                     ((VDIN1_OFFSET << 2) + VDIN_LINE_INT)
+
+//`define VDIN1_WRMIF_LUMA_CTRL1             (`VDIN1_OFFSET + `VDIN_WRMIF_LUMA_CTRL1  )
+//`define VDIN1_WRMIF_CHRM_CTRL0             (`VDIN1_OFFSET + `VDIN_WRMIF_CHRM_CTRL0  )
+//`define VDIN1_WRMIF_RGBA_CTRL              (`VDIN1_OFFSET + `VDIN_WRMIF_RGBA_CTRL   )
+//`define VDIN1_WRMIF_LUMA_X                 (`VDIN1_OFFSET + `VDIN_WRMIF_LUMA_X      )
+//`define VDIN1_WRMIF_LUMA_Y                 (`VDIN1_OFFSET + `VDIN_WRMIF_LUMA_Y      )
+//`define VDIN1_WRMIF_CHRM_BADDR             (`VDIN1_OFFSET + `VDIN_WRMIF_CHRM_BADDR  )
+//`define VDIN1_WRMIF_CHRM_X                 (`VDIN1_OFFSET + `VDIN_WRMIF_CHRM_X      )
+//`define VDIN1_WRMIF_CHRM_Y                 (`VDIN1_OFFSET + `VDIN_WRMIF_CHRM_Y      )
+//`define VDIN1_WRMIF_CHRM_CTRL1             (`VDIN1_OFFSET + `VDIN_WRMIF_CHRM_CTRL1  )
+//`define VDIN1_WRMIF_FRM_EN_CTRL            (`VDIN1_OFFSET + `VDIN_WRMIF_FRM_EN_CTRL )
+
+#define VDIN1_DSC_CTRL                     ((VDIN1_OFFSET << 2) + VDIN_DSC_CTRL    )
+#define VDIN1_CFMT_CTRL                    ((VDIN1_OFFSET << 2) + VDIN_CFMT_CTRL   )
+#define VDIN1_CFMT_W                       ((VDIN1_OFFSET << 2) + VDIN_CFMT_W      )
+#define VDIN1_SCB_CTRL0                    ((VDIN1_OFFSET << 2) + VDIN_SCB_CTRL0   )
+#define VDIN1_SCB_CTRL1                    ((VDIN1_OFFSET << 2) + VDIN_SCB_CTRL1   )
+#define VDIN1_SCB_CTRL2                    ((VDIN1_OFFSET << 2) + VDIN_SCB_CTRL2   )
+#define VDIN1_DSC_HSIZE                    ((VDIN1_OFFSET << 2) + VDIN_DSC_HSIZE   )
+#define VDIN1_DSC_DETUNNEL_SEL             ((VDIN1_OFFSET << 2) + VDIN_DSC_DETUNNEL_SEL)
+#define VDIN1_DSC_TUNNEL_SEL               ((VDIN1_OFFSET << 2) + VDIN_DSC_TUNNEL_SEL)
+#define VDIN1_DITH_CTRL                    ((VDIN1_OFFSET << 2) + VDIN_DITH_CTRL   )
+#define VDIN1_DITH_LUT_1                   ((VDIN1_OFFSET << 2) + VDIN_DITH_LUT_1  )
+#define VDIN1_DITH_LUT_2                   ((VDIN1_OFFSET << 2) + VDIN_DITH_LUT_2  )
+#define VDIN1_DITH_LUT_3                   ((VDIN1_OFFSET << 2) + VDIN_DITH_LUT_3  )
+#define VDIN1_DITH_LUT_4                   ((VDIN1_OFFSET << 2) + VDIN_DITH_LUT_4  )
+#define VDIN1_DITH_LUT_5                   ((VDIN1_OFFSET << 2) + VDIN_DITH_LUT_5  )
+#define VDIN1_DITH_LUT_6                   ((VDIN1_OFFSET << 2) + VDIN_DITH_LUT_6  )
+#define VDIN1_DITH_LUT_7                   ((VDIN1_OFFSET << 2) + VDIN_DITH_LUT_7  )
+#define VDIN1_DITH_LUT_8                   ((VDIN1_OFFSET << 2) + VDIN_DITH_LUT_8  )
+#define VDIN1_DITH_LUT_9                   ((VDIN1_OFFSET << 2) + VDIN_DITH_LUT_9  )
+#define VDIN1_DITH_LUT_10                  ((VDIN1_OFFSET << 2) + VDIN_DITH_LUT_10 )
+#define VDIN1_DITH_LUT_11                  ((VDIN1_OFFSET << 2) + VDIN_DITH_LUT_11 )
+#define VDIN1_DITH_LUT_12                  ((VDIN1_OFFSET << 2) + VDIN_DITH_LUT_12 )
+
+#define VDIN1_HSK_CTRL                     ((VDIN1_OFFSET << 2) +  VDIN_HSK_CTRL   )
+#define VDIN1_HSK_COEF_0                   ((VDIN1_OFFSET << 2) +  VDIN_HSK_COEF_0 )
+#define VDIN1_HSK_COEF_1                   ((VDIN1_OFFSET << 2) +  VDIN_HSK_COEF_1 )
+#define VDIN1_HSK_COEF_2                   ((VDIN1_OFFSET << 2) +  VDIN_HSK_COEF_2 )
+#define VDIN1_HSK_COEF_3                   ((VDIN1_OFFSET << 2) +  VDIN_HSK_COEF_3 )
+#define VDIN1_HSK_COEF_4                   ((VDIN1_OFFSET << 2) +  VDIN_HSK_COEF_4 )
+#define VDIN1_HSK_COEF_5                   ((VDIN1_OFFSET << 2) +  VDIN_HSK_COEF_5 )
+#define VDIN1_HSK_COEF_6                   ((VDIN1_OFFSET << 2) +  VDIN_HSK_COEF_6 )
+#define VDIN1_HSK_COEF_7                   ((VDIN1_OFFSET << 2) +  VDIN_HSK_COEF_7 )
+#define VDIN1_HSK_COEF_8                   ((VDIN1_OFFSET << 2) +  VDIN_HSK_COEF_8 )
+#define VDIN1_HSK_COEF_9                   ((VDIN1_OFFSET << 2) +  VDIN_HSK_COEF_9 )
+#define VDIN1_HSK_COEF_A                   ((VDIN1_OFFSET << 2) +  VDIN_HSK_COEF_A )
+#define VDIN1_HSK_COEF_B                   ((VDIN1_OFFSET << 2) +  VDIN_HSK_COEF_B )
+#define VDIN1_HSK_COEF_C                   ((VDIN1_OFFSET << 2) +  VDIN_HSK_COEF_C )
+#define VDIN1_HSK_COEF_D                   ((VDIN1_OFFSET << 2) +  VDIN_HSK_COEF_D )
+#define VDIN1_HSK_COEF_E                   ((VDIN1_OFFSET << 2) +  VDIN_HSK_COEF_E )
+#define VDIN1_HSK_COEF_F                   ((VDIN1_OFFSET << 2) +  VDIN_HSK_COEF_F )
+
+#define VDIN1_HDR2_SIZE                    ((VDIN1_OFFSET << 2) +  VDIN_HDR2_SIZE    )
+#define VDIN1_VSHRK_SIZE_M1                ((VDIN1_OFFSET << 2) +  VDIN_VSHRK_SIZE_M1)
+
+#define VDIN1_MAT1_SIZE                    ((VDIN1_OFFSET << 2) +  VDIN_MAT1_SIZE    )
+#define VDIN1_MAT0_SIZE                    ((VDIN1_OFFSET << 2) +  VDIN_MAT0_SIZE    )
+#define VDIN1_IN_SIZE                      ((VDIN1_OFFSET << 2) +  VDIN_IN_SIZE      )
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./vpu_vdin1_regs.h
+//
 //===========================================================================
 // -----------------------------------------------
 // REG_BASE:  LCD0_VCBUS_BASE = 0x14
 // -----------------------------------------------
 //===========================================================================
-//
-// Reading file:  ./lcd_regs.h
-//
-// 0x00 - 0x9f
-//`include "ldc_cbus.h"  no use move out
-#define P_LCD_GAMMA_CNTL_PORT                      (volatile uint32_t *)0xff805280
-#define P_LCD_GAMMA_DATA_PORT                      (volatile uint32_t *)0xff805284
-#define P_LCD_GAMMA_ADDR_PORT                      (volatile uint32_t *)0xff805288
-#define P_LCD_GAMMA_VCOM_HSWITCH_ADDR              (volatile uint32_t *)0xff80528c
-#define P_LCD_RGB_BASE_ADDR                        (volatile uint32_t *)0xff805294
-#define P_LCD_RGB_COEFF_ADDR                       (volatile uint32_t *)0xff805298
-#define P_LCD_POL_CNTL_ADDR                        (volatile uint32_t *)0xff80529c
-#define P_LCD_DITH_CNTL_ADDR                       (volatile uint32_t *)0xff8052a0
-#define P_LCD_GAMMA_PROBE_CTRL                     (volatile uint32_t *)0xff8052a4
-//read only
-#define P_LCD_GAMMA_PROBE_COLOR_L                  (volatile uint32_t *)0xff8052a8
-#define P_LCD_GAMMA_PROBE_COLOR_H                  (volatile uint32_t *)0xff8052ac
-#define P_LCD_GAMMA_PROBE_HL_COLOR                 (volatile uint32_t *)0xff8052b0
-#define P_LCD_GAMMA_PROBE_POS_X                    (volatile uint32_t *)0xff8052b4
-#define P_LCD_GAMMA_PROBE_POS_Y                    (volatile uint32_t *)0xff8052b8
-#define P_LCD_LCD_MCU_CTL                          (volatile uint32_t *)0xff8052c0
-#define P_LCD_LCD_MCU_DATA_0                       (volatile uint32_t *)0xff8052c4
-#define P_LCD_LCD_MCU_DATA_1                       (volatile uint32_t *)0xff8052c8
-#define P_LCD_LCD_PORT_SWAP                        (volatile uint32_t *)0xff8052cc
-//`define LCD_GAMMA_CNTL_PORT0         8'hb4
-//`define LCD_GAMMA_DATA_PORT0         8'hb5
-//`define LCD_GAMMA_ADDR_PORT0         8'hb6
-#define P_LCD_LDC_AXI_UGT                          (volatile uint32_t *)0xff8052dc
-#define P_LCD_VAC9001_ADDR                         (volatile uint32_t *)0xff805300
-#define P_LCD_VAC9001_DATA                         (volatile uint32_t *)0xff805304
-#define P_LCD_VAC_CNTL                             (volatile uint32_t *)0xff805308
-#define P_LCD_VAC_DMA_H_BGN                        (volatile uint32_t *)0xff80530c
-#define P_LCD_VAC_DMA_V_BGN                        (volatile uint32_t *)0xff805310
-#define P_LCD_VAC9001_DBG_CTRL                     (volatile uint32_t *)0xff805314
-//ambight
-//`define LDC_AMBIGHT_HSIZE            8'hc6
-//`define LDC_AMBIGHT_VSIZE            8'hc7
-//`define LDC_AMBIGHT_STAT_NUM         8'hc8
-//`define LDC_INTP_CTRL                8'hc9
-//`define LDC_SPI_INTP_CTRL            8'hca
-//`define LDC_RO_TO_BCON               8'hcb
-//
-// Closing file:  ./lcd_regs.h
-//
+//`include "lcd_regs.h"
 //===========================================================================
 // -----------------------------------------------
 // REG_BASE:  LCD1_VCBUS_BASE = 0x15
@@ -17438,6 +13018,8 @@
 // Bit 15: 8 R, Cr or B
 // Bit  7: 0 R, Output Alpha[8:1]
 #define P_VIU_OSD1_TEST_RDDATA2                    (volatile uint32_t *)0xff806980
+#define P_VIU_OSD1_BG_ED_SEL                       (volatile uint32_t *)0xff80698c
+#define P_VIU_OSD1_WIN_SIZE                        (volatile uint32_t *)0xff8069a0
 // Bit    15 RW, prot_en: 1=Borrow PROT's FIFO storage, either for rotate or non-rotate.
 // Bit 12: 0 RW, effective FIFO size when prot_en=1.
 #define P_VIU_OSD1_PROT_CTRL                       (volatile uint32_t *)0xff8068b8
@@ -17577,6 +13159,8 @@
 // Bit 15: 8 R, Cr or B
 // Bit  7: 0 R, Output Alpha[8:1]
 #define P_VIU_OSD2_TEST_RDDATA2                    (volatile uint32_t *)0xff806984
+#define P_VIU_OSD2_BG_ED_SEL                       (volatile uint32_t *)0xff806988
+#define P_VIU_OSD2_WIN_SIZE                        (volatile uint32_t *)0xff8069a4
 // Bit    15 RW, prot_en: 1=Borrow PROT's FIFO storage, either for rotate or non-rotate.
 // Bit 12: 0 RW, effective FIFO size when prot_en=1.
 #define P_VIU_OSD2_PROT_CTRL                       (volatile uint32_t *)0xff806938
@@ -18910,6 +14494,9 @@
 #define P_VPU_VPU_PWM_H3                           (volatile uint32_t *)0xff80739c
 #define P_VPU_VPU_3D_SYNC1                         (volatile uint32_t *)0xff8073a0
 #define P_VPU_VPU_3D_SYNC2                         (volatile uint32_t *)0xff8073a4
+#define P_VPU_VPU_PWM_HS_REG0                      (volatile uint32_t *)0xff807368
+#define P_VPU_VPU_PWM_HS_REG1                      (volatile uint32_t *)0xff80736c
+#define P_VPU_VPU_PWM_HS_REG2                      (volatile uint32_t *)0xff807370
 #define P_VPU_VENC_DUMMY                           (volatile uint32_t *)0xff80737c
 #define P_VPU_VENC_ERROR                           (volatile uint32_t *)0xff8073a8
 #define P_VPU_VENCI_STAT                           (volatile uint32_t *)0xff8073ac
@@ -19037,6 +14624,7 @@
 //Bit 31:16  vertical scaler field initial phase for bottom field
 //Bit 15:0  vertical scaler field initial phase for top field
 #define P_VPP_VSC_INI_PHASE                        (volatile uint32_t *)0xff807438
+#define P_VPP_PATH_CTRL                            (volatile uint32_t *)0xff80743c
 //Bit 28:16 region1 startp
 //Bit 12:0 region2 startp
 #define P_VPP_HSC_REGION12_STARTP                  (volatile uint32_t *)0xff807440
@@ -19242,7 +14830,7 @@
 //Bit  4         reg_pst_hist_win_en             // unsigned , RW, default = 0, enable for post histogram sta window mode
 //Bit  3:2       reg_pst_hist_mode_sel           // unsigned , RW, default = 0, component selection for hist sta: 0~2 for data[cmp]; 3: max(dat[0],dat[1], dat[2])
 //Bit  1         reg_pst_hist_after_csc          // unsigned , RW, default = 0, hist_sta after CSC or NOT. 0: before CSC (YUV); 1: after CSC (R/G/B)
-//Bit  0         reg_pst_hist_sta_en             // unsigned , RW, default = 0, enable for post histogram sta
+//Bit  0         reg_pst_hist_sta_en             // unsigned , RW, default = 1, enable for post histogram sta
 #define P_VPP_PST_STA_WIN_X                        (volatile uint32_t *)0xff8074f0
 //Bit  31:30     reserved
 //Bit  29:16     reg_pst_hist_win_xed      //unsigned , RW, default = 1919
@@ -19452,7 +15040,7 @@
 
 
 
-//  for blowing each low, high, low_slope, high_slope group:
+//  for following each low, high, low_slope, high_slope group:
 //            a_____________b
 //            /             \               a = low  + 2^low_slope
 //           /               \              b = high - 2^high_slope
@@ -20618,6 +16206,8 @@
 //Bit 15:0        // default ==    0
 #define P_VPP_GCLK_CTRL2                           (volatile uint32_t *)0xff8077c8
 //`define VPP_BLEND_SRC_SEL               8'hf3
+//
+#define P_VPP_GCLK_CTRL3                           (volatile uint32_t *)0xff8077cc
 //`define VD2_PPS_DUMMY_DATA              8'hf4
 #define P_VPP_WRBAK_HOLD_CTRL                      (volatile uint32_t *)0xff8077d0
 #define P_VPP_OSD1_BLD_H_SCOPE                     (volatile uint32_t *)0xff8077d4
@@ -22075,6 +17665,7 @@
 //Bit 4       reg_vpu_lut_dma_rd_sec_timsplt
 //Bit 3:1     reserved
 //Bit 0       reg_vpu_lut_dma_rd_sec_in_t
+#define P_VPU_VIU2VDIN0_HALF_CTRL                  (volatile uint32_t *)0xff809cb4
 #define P_VPU_TOP_MISC                             (volatile uint32_t *)0xff809c24
 #define P_VPU_INTF_CTRL                            (volatile uint32_t *)0xff809c28
 #define P_VPU_APB_PROT_CTRL                        (volatile uint32_t *)0xff809c2c
@@ -22103,6 +17694,7 @@
 //Bit    9    vpu_dma_intr_sw1         //unsigned, W1T, sw trigger for lut_dma
 //Bit    8    vpu_dma_intr_sw0         //unsigned, W1T, sw trigger for lut_dma
 //Bit  7:0    vpu_dma_intr_sel0        //unsigned, RW, select dma interrupt 0:venc2_go_field 1:tcon_intr 2,3: reserved
+#define P_VPU_VDIN_DV_HOLD_CTRL                    (volatile uint32_t *)0xff809c60
 // [31:21] Reserved.
 // [20:18] cntl_encx_clk_sel
 // [17:16] cntl_vencl_dpi_sel_clk
@@ -22753,7 +18345,13 @@
 #define P_VPU_ARB_AXIWR0_PROT                      (volatile uint32_t *)0xff809f18
 #define P_VPU_ARB_AXIWR1_PROT                      (volatile uint32_t *)0xff809f1c
 #define P_VPU_ARB_AXIRD0_PROT                      (volatile uint32_t *)0xff809f20
-#define P_VPU_ARB_AXIRD1_PROT                      (volatile uint32_t *)0xff809cf0
+#define P_VPU_ARB_AXIRD1_PROT                      (volatile uint32_t *)0xff809ce4
+#define P_VPU_ARB_BRIDGE_CTRL                      (volatile uint32_t *)0xff809ce8
+#define P_VPU_ARB_CTRL0                            (volatile uint32_t *)0xff809cec
+#define P_VPU_ARB_CTRL1                            (volatile uint32_t *)0xff809cf0
+#define P_VPU_ARB_CTRL2                            (volatile uint32_t *)0xff809cf4
+#define P_VPU_ARB_CTRL3                            (volatile uint32_t *)0xff809cf8
+#define P_VPU_ARB_SW_RST                           (volatile uint32_t *)0xff809cfc
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -23705,7 +19303,7 @@
 #define P_VI_HIST_MAX_MIN                          (volatile uint32_t *)0xff80b80c
 //Bit 31:16  reserved
 //Bit 15:8  hist_max  // unsigned ,RO  , default = 0  maximum value
-//Bit 7:0   hist_min  // unsigned ,RO  , default = 0  minimum value
+//Bit 7:0   hist_min  // unsigned ,RO  , default = 8'hff  minimum value
 //read only
 #define P_VI_HIST_SPL_VAL                          (volatile uint32_t *)0xff80b810
 //Bit 31:0  hist_spl_rd     // unsigned ,RO  , default = 0
@@ -24153,23 +19751,23 @@
 //Bit 31:13        reserved
 //Bit 12: 0        reg_lcsta_csc_mat3x3_8    // signed ,    RW, default = 0  3x3 matrix coef
 #define P_DNLP_HIST_6BIN_MIN_0_1                   (volatile uint32_t *)0xff80ba64
-//Bit 31:16        reg_vpp_hist_min_1        // unsigned ,    RW, default = 0
-//Bit 15: 0        reg_vpp_hist_min_0        // unsigned ,    RW, default = 0
+//Bit 31:16        reg_vpp_hist_min_1        // unsigned ,    RO, default = 0
+//Bit 15: 0        reg_vpp_hist_min_0        // unsigned ,    RO, default = 0
 #define P_DNLP_HIST_6BIN_MIN_2_3                   (volatile uint32_t *)0xff80ba68
-//Bit 31:16        reg_vpp_hist_min_3        // unsigned ,    RW, default = 0
-//Bit 15: 0        reg_vpp_hist_min_2        // unsigned ,    RW, default = 0
+//Bit 31:16        reg_vpp_hist_min_3        // unsigned ,    RO, default = 0
+//Bit 15: 0        reg_vpp_hist_min_2        // unsigned ,    RO, default = 0
 #define P_DNLP_HIST_6BIN_MIN_4_5                   (volatile uint32_t *)0xff80ba6c
-//Bit 31:16        reg_vpp_hist_min_5        // unsigned ,    RW, default = 0
-//Bit 15: 0        reg_vpp_hist_min_4        // unsigned ,    RW, default = 0
+//Bit 31:16        reg_vpp_hist_min_5        // unsigned ,    RO, default = 0
+//Bit 15: 0        reg_vpp_hist_min_4        // unsigned ,    RO, default = 0
 #define P_DNLP_HIST_6BIN_MAX_0_1                   (volatile uint32_t *)0xff80ba70
-//Bit 31:16        reg_vpp_hist_max_1        // unsigned ,    RW, default = 0
-//Bit 15: 0        reg_vpp_hist_max_0        // unsigned ,    RW, default = 0
+//Bit 31:16        reg_vpp_hist_max_1        // unsigned ,    RO, default = 0
+//Bit 15: 0        reg_vpp_hist_max_0        // unsigned ,    RO, default = 0
 #define P_DNLP_HIST_6BIN_MAX_2_3                   (volatile uint32_t *)0xff80ba74
-//Bit 31:16        reg_vpp_hist_max_3        // unsigned ,    RW, default = 0
-//Bit 15: 0        reg_vpp_hist_max_2        // unsigned ,    RW, default = 0
+//Bit 31:16        reg_vpp_hist_max_3        // unsigned ,    RO, default = 0
+//Bit 15: 0        reg_vpp_hist_max_2        // unsigned ,    RO, default = 0
 #define P_DNLP_HIST_6BIN_MAX_4_5                   (volatile uint32_t *)0xff80ba78
-//Bit 31:16        reg_vpp_hist_max_5        // unsigned ,    RW, default = 0
-//Bit 15: 0        reg_vpp_hist_max_4        // unsigned ,    RW, default = 0
+//Bit 31:16        reg_vpp_hist_max_5        // unsigned ,    RO, default = 0
+//Bit 15: 0        reg_vpp_hist_max_4        // unsigned ,    RO, default = 0
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -25289,14 +20887,14 @@
 //Bit  31:16   mark_hsize				// unsigned, RW, default =1820
 //Bit  15:0    mark_vsize				// unsigned, RW, default =1820
 #define P_WM_FREQ_DIST_LEFT                        (volatile uint32_t *)0xff80c6d0
-//Bit  31:30  reserved
-//Bit  29:0  freq_dist_left				// unsigned, RW, default =21092          // frequency_distance [n][0]  each is 10bits, there is 3 dist
+//Bit  31:21  reserved
+//Bit  20:0  freq_dist_left				// unsigned, RW, default =21092          // frequency_distance [n][0]  each is 10bits, there is 3 dist
 #define P_WM_FREQ_DIST_RIGHT                       (volatile uint32_t *)0xff80c6d4
-//Bit  31:30  reserved
-//Bit  29:0  freq_dist_right			// unsigned, RW, default =21092          // frequency_distance [n][0]  each is 10bits, there is 3 dist
+//Bit  31:21  reserved
+//Bit  20:0  freq_dist_right			// unsigned, RW, default =21092          // frequency_distance [n][0]  each is 10bits, there is 3 dist
 #define P_WM_FREQ_DIST_TOP                         (volatile uint32_t *)0xff80c6d8
-//Bit  31:30  reserved
-//Bit  29:0  freq_dist_top				// unsigned, RW, default =21092          // frequency_distance [n][0]  each is 10bits, there is 3 dist
+//Bit  31:21  reserved
+//Bit  20:0  freq_dist_top				// unsigned, RW, default =21092          // frequency_distance [n][0]  each is 10bits, there is 3 dist
 #define P_WM_SYMBOLS_XPOS                          (volatile uint32_t *)0xff80c6dc
 //Bit  31:16  symbols_xpos_start		// unsigned, RW, default =1536      // SYMBOLS_XPOS * h_res
 //Bit  15:0   symbols_xpos_end			// unsigned, RW, default =3356        // SYMBOLS_XPOS * h_res + mark_hsize
@@ -25304,34 +20902,38 @@
 //Bit  31:16  symbols_ypos_start		// unsigned, RW, default =756      // SYMBOLS_yPOS * y_res
 //Bit  15:0   symbols_ypos_end			// unsigned, RW, default =1536        // SYMBOLS_yPOS * y_res + mark_vsize
 #define P_WM_STORAGE_SETTING                       (volatile uint32_t *)0xff80c6e4
-//Bit  31:16  direction_max				// unsigned, RW, default = 80
+//Bit  31:30  reserved
+//Bit  29:16  direction_max				// unsigned, RW, default = 80
 //Bit	  15  reserved
 //Bit   14:8  storage_s					// unsigned, RW, default =18    // biggest is 72      S
 //Bit      7  reserved
 //Bit    6:0  storage_max_distance		// unsigned, RW, default =36    // biggest is 72      max_distance
 #define P_WM_VIDEO_RESOLUTION                      (volatile uint32_t *)0xff80c6e8
-//Bit  31:16  h_res						// unsigned, RW, default =3840                   // video hsize
-//Bit  15:0   v_res						// unsigned, RW, default =2160                   // video vsize
+//Bit  31:16  h_res						// unsigned, RW, default =0                   // video hsize
+//Bit  15:0   v_res						// unsigned, RW, default =0                   // video vsize
+#define P_WM_NOISE_SHIFT                           (volatile uint32_t *)0xff80c6ec
+//Bit 31:13	reserved
+//Bit 12:0  end_pos_x_reg_rd			//unsigned, RW, default =0
 //-------- 0xbb -> 0xc6 RESERVED: Previously EMBEDDING_STRENGTH_THRESHOLD/BG
 //0xbb->0xbf in use. 0xc0 to 0xc6 not in use
-#define P_WM_SYM_8K_SHIFT                          (volatile uint32_t *)0xff80c6ec
+//`define WM_SYM_8K_SHIFT 8'hbb
 //Bit 31:12  reserved
 //Bit 11:8   ol_symbols_xed        		// unsigned, RW, default =15
 //Bit 7:4    reserved
 //Bit 3:0    ol_symbols_xst        		// unsigned, RW, default =0
-#define P_WM_SYM_SCALE_8K_SHIFT0                   (volatile uint32_t *)0xff80c6f0
+//`define WM_SYM_SCALE_8K_SHIFT0 8'hbc
 //Bit 31:27     reserved
 //Bit 26:20  step_line_start_ext    	// unsigned, RW, default =0
 //Bit 19:18  mark_stat_xed          	// unsigned, RW, default =3
 //Bit 17:16  mark_stat_xst          	// unsigned, RW, default =0
 //Bit 15:0   end_pos_x_storage_ext  	// unsigned, RW, default = 0
-#define P_WM_SYM_SCALE_8K_SHIFT1                   (volatile uint32_t *)0xff80c6f4
+//`define WM_SYM_SCALE_8K_SHIFT1 8'hbd
 //Bit 31:16   scale_hcnt_xed        	// unsigned, RW, default =63
 //Bit 15:0    scale_hcnt_xst        	// unsigned, RW, default =0
-#define P_WM_SYM_SCALE_8K_SHIFT2                   (volatile uint32_t *)0xff80c6f8
+//`define WM_SYM_SCALE_8K_SHIFT2 8'hbe
 //Bit 31:16  sym_hcnt_xed           	// unsigned, RW, default =31
 //Bit 15:0   sym_hcnt_xst           	// unsigned, RW, default =0
-#define P_WM_BLEND_8K_SHIFT                        (volatile uint32_t *)0xff80c6fc
+//`define WM_BLEND_8K_SHIFT 8'hbf
 //Bit 31:16  pic_ext_xed            	// unsigned, RW, default =65535
 //Bit 15:0   pic_ext_xst            	// unsigned, RW, default =0
 #define P_WM_AM_LUT_DATA_PORT                      (volatile uint32_t *)0xff80c71c
@@ -25344,8 +20946,9 @@
 //Bit  15:13  reserved
 //Bit  12:0    ro_vsize_in			// unsigned, RO, default = 0
 #define P_WM_STATUS_RAM_RO                         (volatile uint32_t *)0xff80c728
-//Bit  31:9   reserved
-//Bit  8:0    ro_ram_addr			// unsigned, RO, default = 0
+//Bit  31:19   reserved
+//Bit  18:9	  ro_sram1_addr			// unsigned, RO, default = 0
+//Bit  8:0    ro_sram0_addr			// unsigned, RO, default = 0
 #define P_WM_THRES_ADDR_PORT                       (volatile uint32_t *)0xff80c72c
 #define P_WM_THRES_DATA_PORT                       (volatile uint32_t *)0xff80c734
 //
@@ -27907,6 +23510,8 @@
 #define P_VIU_OSD3_FIFO_CTRL_STAT                  (volatile uint32_t *)0xff80f670
 #define P_VIU_OSD3_TEST_RDDATA                     (volatile uint32_t *)0xff80f674
 #define P_VIU_OSD3_TEST_RDDATA2                    (volatile uint32_t *)0xff80f688
+#define P_VIU_OSD3_BG_ED_SEL                       (volatile uint32_t *)0xff80f68c
+#define P_VIU_OSD3_WIN_SIZE                        (volatile uint32_t *)0xff80f690
 #define P_VIU_OSD3_PROT_CTRL                       (volatile uint32_t *)0xff80f678
 #define P_VIU_OSD3_MALI_UNPACK_CTRL                (volatile uint32_t *)0xff80f67c
 #define P_VIU_OSD3_DIMM_CTRL                       (volatile uint32_t *)0xff80f680
@@ -27956,6 +23561,8 @@
 #define P_VIU_OSD4_FIFO_CTRL_STAT                  (volatile uint32_t *)0xff80f770
 #define P_VIU_OSD4_TEST_RDDATA                     (volatile uint32_t *)0xff80f774
 #define P_VIU_OSD4_TEST_RDDATA2                    (volatile uint32_t *)0xff80f788
+#define P_VIU_OSD4_BG_ED_SEL                       (volatile uint32_t *)0xff80f78c
+#define P_VIU_OSD4_WIN_SIZE                        (volatile uint32_t *)0xff80f790
 #define P_VIU_OSD4_PROT_CTRL                       (volatile uint32_t *)0xff80f778
 #define P_VIU_OSD4_MALI_UNPACK_CTRL                (volatile uint32_t *)0xff80f77c
 #define P_VIU_OSD4_DIMM_CTRL                       (volatile uint32_t *)0xff80f780
@@ -28199,9 +23806,56 @@
 //
 // Closing file:  ./lc_stts_curve.h
 //
-//////===========================================================================
-//////===========================================================================
-////`include "vdin_afbce_regs.h"
+//===========================================================================
+// -----------------------------------------------
+// REG_BASE:  VDIN_MISC_VCBUS_BASE = 0x41
+// -----------------------------------------------
+//===========================================================================
+//
+// Reading file:  ./vdin_afbce_regs.h
+//
+// synopsys translate_off
+// synopsys translate_on
+//===========================================================================
+// VDIN
+//===========================================================================
+//`define VDIN2_WRMIF_CTRL0      8'h01
+//`define VDIN2_WRMIF_CTRL1      8'h02
+//`define VDIN2_WRMIF_LUMA_CTRL0 8'h03
+//`define VDIN2_WRMIF_LUMA_BADDR 8'h04
+//`define VDIN2_WRMIF_LUMA_X     8'h05
+//`define VDIN2_WRMIF_LUMA_Y     8'h06
+//`define VDIN2_WRMIF_LUMA_CTRL1 8'h07
+//`define VDIN2_WRMIF_CHRM_CTRL0 8'h08
+//`define VDIN2_WRMIF_CHRM_BADDR 8'h10
+//`define VDIN2_WRMIF_CHRM_X     8'h11
+//`define VDIN2_WRMIF_CHRM_Y     8'h12
+//`define VDIN2_WRMIF_CHRM_CTRL1 8'h13
+//`define VDIN2_WRMIF_RGBA_CTRL  8'h14
+#define P_VDIN_TOP_SECURE0_ST_RO                   (volatile uint32_t *)0xff810424
+#define P_VDIN_TOP_SECURE_DUMMY                    (volatile uint32_t *)0xff810428
+#define P_VDIN_TOP_DOUBLE_CTRL                     (volatile uint32_t *)0xff81042c
+#define P_VDIN_TOP_SECURE1_ST_RO                   (volatile uint32_t *)0xff810430
+#define P_VDIN_TOP_MISC                            (volatile uint32_t *)0xff810434
+#define P_VDIN_TOP_SECURE_REG0                     (volatile uint32_t *)0xff810438
+#define P_VDIN_TOP_SECURE_REG1                     (volatile uint32_t *)0xff81043c
+#define P_VDIN_SECURE_RXIN_DW                      (volatile uint32_t *)0xff810458
+#define P_VDIN_TOP_MEAS_RO_LINE                    (volatile uint32_t *)0xff81045c
+#define P_VDIN_TOP_MEAS_RO_PIXF                    (volatile uint32_t *)0xff810460
+#define P_VDIN_TOP_MEAS_RO_PIXB                    (volatile uint32_t *)0xff810464
+#define P_VDIN_TOP_SIZE                            (volatile uint32_t *)0xff810480
+#define P_VDIN_VFCE_TRIGGER                        (volatile uint32_t *)0xff810484
+#define P_VDIN_DETUNNEL_HSIZE                      (volatile uint32_t *)0xff810488
+#define P_VDIN_DETUNNEL_CTRL                       (volatile uint32_t *)0xff81048c
+#define P_VDIN_DV_HOLD_CTRL                        (volatile uint32_t *)0xff810490
+#define P_VDIN_WR_DONE_RO                          (volatile uint32_t *)0xff810494
+// 8'ha0 ~ 8'hc6
+//`include "vdin_afbc_enc_regs.h"
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./vdin_afbce_regs.h
+//
 //===========================================================================
 // -----------------------------------------------
 // REG_BASE:  VDIN_VFCE_VCBUS_BASE = 0x42
@@ -28869,7 +24523,8 @@
 //Bit  3: 2       reg_gclk_ctrl_core              // unsigned ,   RW,  default = 0  2'b11:always open, 2'b00:gating clock
 //Bit  1: 0       reg_gclk_ctrl_top               // unsigned ,   RW,  default = 0  2'b11:always open, 2'b00:gating clock
 #define P_VFCE_TOP0_CTRL_2                         (volatile uint32_t *)0xff8109c8
-//Bit 31: 4       reserved
+//Bit 31: 5       reserved
+//Bit  4          reg_ram_size_mode               // unsigned ,   RW,  default = 0  0:ram 4k 422 12bit, 1:ram 4k 444 10bit
 //Bit  3: 1       pls_ram_sw_rst                  // unsigned ,   W1T, default = 0  active high sync reset afrce by write a pulse
 //Bit  0          reg_ram_offset_mode             // unsigned ,   RW,  default = 0  0:ram offset use default, 1:ram offset use reg
 #define P_VFCE_TOP0_CTRL_3                         (volatile uint32_t *)0xff8109cc
@@ -28906,7 +24561,8 @@
 //Bit  3: 2       reg_gclk_ctrl_core              // unsigned ,   RW,  default = 0  2'b11:always open, 2'b00:gating clock
 //Bit  1: 0       reg_gclk_ctrl_top               // unsigned ,   RW,  default = 0  2'b11:always open, 2'b00:gating clock
 #define P_VFCE_TOP1_CTRL_2                         (volatile uint32_t *)0xff8109e8
-//Bit 31: 4       reserved
+//Bit 31: 5       reserved
+//Bit  4          reg_ram_size_mode               // unsigned ,   RW,  default = 0  0:ram 4k 422 12bit, 1:ram 4k 444 10bit
 //Bit  3: 1       pls_ram_sw_rst                  // unsigned ,   W1T, default = 0  active high sync reset afrce by write a pulse
 //Bit  0          reg_ram_offset_mode             // unsigned ,   RW,  default = 0  0:ram offset use default, 1:ram offset use reg
 #define P_VFCE_TOP1_CTRL_3                         (volatile uint32_t *)0xff8109ec
@@ -28925,18 +24581,2170 @@
 //
 // Closing file:  ././ip_inc/vfce/inc_reg/vfce_top_reg_1.h
 //
-////===========================================================================
-////===========================================================================
-//`include "vdin0_patg_reg.h"
-//`include "vdin0_hdr2_reg.h"
-//`include "vdin0_aads_reg.h"
-//`include "vdin0_wrmif_reg.h"
-////===========================================================================
-////===========================================================================
-//`include "vdin1_patg_reg.h"
-//`include "vdin1_hdr2_reg.h"
-//`include "vdin1_aads_reg.h"
-//`include "vdin1_wrmif_reg.h"
+//===========================================================================
+// -----------------------------------------------
+// REG_BASE:  VDIN0_MISC_VCBUS_BASE = 0x43
+// -----------------------------------------------
+//===========================================================================
+//
+// Reading file:  ./vdin0_patg_reg.h
+//
+// synopsys translate_off
+// synopsys translate_on
+#define P_VDIN0_IP_PAT_CTRL                        (volatile uint32_t *)0xff810c00
+//Bit 31: 9        reserved
+//Bit  8           reg_ip_pat_en             // unsigned ,    RW, default = 0  enable ip pattern generation
+//Bit  7            reserved
+//Bit  6            reserved
+//Bit  5: 4        reg_ip_pat_sel            // unsigned ,    RW, default = 2  selection ip pattern generation, 0: static dot-by-dot check pattern, 1: ramp or purely color, 2or3: moving blocks  with cadences;
+//Bit  3           reg_ip_pat_xrmp_mode      // unsigned ,    RW, default = 0  0: ramp-up; 1: 256 gain for this direction
+//Bit  2           reg_ip_pat_yrmp_mode      // unsigned ,    RW, default = 1  0: ramp-up; 1: 256 gain for this direction
+//Bit  1           reg_ip_pat_xinvt          // unsigned ,    RW, default = 0  enalbe x index invert
+//Bit  0           reg_ip_pat_yinvt          // unsigned ,    RW, default = 0  enable y index invert
+#define P_VDIN0_IP_PAT_XY_SCL                      (volatile uint32_t *)0xff810c04
+//Bit 31:29        reserved
+//Bit 28           reg_frame_hold            // unsigned ,    RW, default = 0
+//Bit 27:16        reg_ip_pat_xidx_scale     // unsigned ,    RW, default = 34  index scale
+//Bit 15:12        reserved
+//Bit 11: 0        reg_ip_pat_yidx_scale     // unsigned ,    RW, default = 30  index scale
+#define P_VDIN0_IP_PAT_XY_OF_SHFT                  (volatile uint32_t *)0xff810c08
+//Bit 31:28        reserved
+//Bit 27:16        reg_ip_pat_xidx_ofset     // unsigned ,    RW, default = 0  index offset
+//Bit 15: 4        reg_ip_pat_yidx_ofset     // unsigned ,    RW, default = 0  index offset
+//Bit  3: 2        reg_ip_pat_xidx_rshft     // unsigned ,    RW, default = 0  0~3
+//Bit  1: 0        reg_ip_pat_yidx_rshft     // unsigned ,    RW, default = 0  0~3
+#define P_VDIN0_IP_PAT_FG_XRMP_RGB                 (volatile uint32_t *)0xff810c0c
+//Bit 31:24        reserved
+//Bit 23:16        reg_ip_pat_fg_xrmp_rgb_0  // unsigned ,    RW, default = 255
+//Bit 15: 8        reg_ip_pat_fg_xrmp_rgb_1  // unsigned ,    RW, default = 255
+//Bit  7: 0        reg_ip_pat_fg_xrmp_rgb_2  // unsigned ,    RW, default = 255  ramp scale
+#define P_VDIN0_IP_PAT_BG_YRMP_RGB                 (volatile uint32_t *)0xff810c10
+//Bit 31:24        reserved
+//Bit 23:16        reg_ip_pat_bg_yrmp_rgb_0  // unsigned ,    RW, default = 255
+//Bit 15: 8        reg_ip_pat_bg_yrmp_rgb_1  // unsigned ,    RW, default = 255
+//Bit  7: 0        reg_ip_pat_bg_yrmp_rgb_2  // unsigned ,    RW, default = 255  ramp scale
+#define P_VDIN0_IP_PAT_RECT_LOCATION               (volatile uint32_t *)0xff810c14
+//Bit 31            reserved
+//Bit 30:16        reg_ip_pat_rect_xy_0      // unsigned ,    RW, default = 128  rectangle size x_st;
+//Bit 15            reserved
+//Bit 14: 0        reg_ip_pat_rect_xy_1      // unsigned ,    RW, default = 128  rectangle size y_st;
+#define P_VDIN0_IP_PAT_RECT_SIZE                   (volatile uint32_t *)0xff810c18
+//Bit 31            reserved
+//Bit 30:16        reg_ip_pat_rect_xsize     // unsigned ,    RW, default = 128  rectangle xsize width;
+//Bit 15            reserved
+//Bit 14: 0        reg_ip_pat_rect_ysize     // unsigned ,    RW, default = 128  rectangle ysize height;
+#define P_VDIN0_IP_PAT_RECT_MV                     (volatile uint32_t *)0xff810c1c
+//Bit 31:29        reserved
+//Bit 28:16        reg_ip_pat_rect_mvx       // signed ,    RW, default = 10  rectangle mvx;
+//Bit 15:12        reserved
+//Bit 11: 0        reg_ip_pat_rect_mvy       // signed ,    RW, default = 5  rectangle mvy;
+#define P_VDIN0_IP_PAT_RECT_CYCLE                  (volatile uint32_t *)0xff810c20
+//Bit 31: 9        reserved
+//Bit  8           reg_ip_pat_move_mode      // unsigned ,    RW, default = 0  rectangle move mode, 0:beyond rectangle no display; 1:beyond rectangle return
+//Bit  7: 5        reg_ip_pat_mode           // unsigned ,    RW, default = 0  0: video; 1:22; 2:32; 3: 3223; 4: 2224; 5:32322; 6:44; refer to reg_ip_pat_rect_cycle and reg_ip_pat_rect_flg.
+//Bit  4: 0        reg_ip_pat_rect_cycle     // unsigned ,    RW, default = 12  cycle of rectangle, work with rectangle flags, 0 or 1: video, 2: 22, 5: 32, 10: 4222, 12: 32322 ....
+#define P_VDIN0_IP_PAT_RECT_FLG                    (volatile uint32_t *)0xff810c24
+//Bit 31: 0        reg_ip_pat_rect_flg       // unsigned ,    RW, default = 2378  0x3e,0 or 1: video; 0x2: 22; 0x12: 32; 0xa94: 22323; 0x2a8: 2224 ...
+#define P_VDIN0_IP_PAT_GCLK_CTRL                   (volatile uint32_t *)0xff810c28
+//Bit 31: 4        reserved
+//Bit  3: 2        reg_reg_gclk_ctrl         // unsigned ,    RW, default = 0  reg clk gate ctrl;
+//Bit  1: 0        reg_ip_pat_gclk_ctrl      // unsigned ,    RW, default = 0  pat gen clk gate ctrl;
+#define P_VDIN0_HW_IP_PAT_TEST_BG                  (volatile uint32_t *)0xff810c2c
+//Bit  31:25       reserved
+//Bit  24          reg_hw_test_pat_en        // unsigned ,    RW, default = 0  reg_test_bg3_mv;
+//Bit  23:16       reg_test_bg3_mv           // unsigned ,    RW, default = 5  reg_test_bg3_mv;
+//Bit  15: 8       reg_test_bg2_mv           // unsigned ,    RW, default = 5  reg_test_bg2_mv;
+//Bit  7 : 0       reg_test_bg1_mv           // unsigned ,    RW, default = 5  reg_test_bg1_mv;
+#define P_VDIN0_HW_IP_PAT_TEST_GRID                (volatile uint32_t *)0xff810c30
+//Bit  31:24       reg_test_grid_w           // unsigned ,    RW, default = 5   reg_test_grid_w;
+//Bit  23:16       reg_test_grid_r           // unsigned ,    RW, default = 60  reg_test_grid_r;
+//Bit  15:8        reg_test_grid_g           // unsigned ,    RW, default = 70  reg_test_grid_g;
+//Bit  7: 0        reg_test_grid_b           // unsigned ,    RW, default = 80  reg_test_grid_b;
+#define P_VDIN0_HW_IP_PAT_TEST_BB0                 (volatile uint32_t *)0xff810c34
+//Bit  31:26       reserved
+//Bit  25:13       reg_test_bb0              // unsigned ,    RW, default = 0  reg_test_bb0;
+//Bit  12:0        reg_test_bb1              // unsigned ,    RW, default = 0  reg_test_bb1;
+#define P_VDIN0_HW_IP_PAT_TEST_BB1                 (volatile uint32_t *)0xff810c38
+//Bit  31:26       reserved
+//Bit  25:13       reg_test_bb2              // unsigned ,    RW, default = 4095  reg_test_bb2;
+//Bit  12:0        reg_test_bb3              // unsigned ,    RW, default = 4095  reg_test_bb3;
+#define P_VDIN0_HW_IP_PAT_TEST_LOGO0               (volatile uint32_t *)0xff810c3c
+//Bit  31:26       reserved
+//Bit  25:13       reg_test_logo0            // unsigned ,    RW, default = 0  reg_test_logo0;
+//Bit  12:0        reg_test_logo1            // unsigned ,    RW, default = 0  reg_test_logo1;
+#define P_VDIN0_HW_IP_PAT_TEST_LOGO1               (volatile uint32_t *)0xff810c40
+//Bit  31:26       reserved
+//Bit  25:13       reg_test_logo2            // unsigned ,    RW, default = 0  reg_test_logo2;
+//Bit  12:0        reg_test_logo3            // unsigned ,    RW, default = 0  reg_test_logo3;
+#define P_VDIN0_HW_IP_PAT_START_CTRL               (volatile uint32_t *)0xff810c44
+//Bit  31:17       reserved
+//Bit  16          reg_patg_start_sel         // unsigned ,    RW, default = 0  reg_inp_start_sel;
+//Bit  15:13       reserved
+//Bit  12:0        reg_patg_hold_num          // unsigned ,    RW, default = 5  reg_inp_hold_num;
+#define P_VDIN0_HW_IP_PAT_TRIGGLE                  (volatile uint32_t *)0xff810c48
+//Bit  31:1        reserved
+//Bit  0           pls_patg_frm_start         // unsigned ,    RW, default = 5  pls_inp_frm_start,need config when reg_inp_start_sel high;
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./vdin0_patg_reg.h
+//
+//
+// Reading file:  ./vdin0_hdr2_reg.h
+//
+// synopsys translate_off
+// synopsys translate_on
+#define P_VDIN0_HDR2_CTRL                          (volatile uint32_t *)0xff810c80
+//Bit 31:25        reserved
+//Bit 24           reg_ergb_sel_mode         // unsigned ,    RW, default = 0  hist input source select, 0: input rgb 1: output rgb
+//Bit 23:21        reserved
+//Bit 20:18        reg_din_swap              // unsigned ,    RW, default = 0  reg_din_swap, hw reg
+//Bit 17           reg_out_rgb               // unsigned ,    RW, default = 1  reg_out_fmt
+//Bit 16           reg_only_mat              // unsigned ,    RW, default = 0  reg_only_mat, hw reg
+//Bit 15           reg_mtrxo_en              // unsigned ,    RW, default = 1  mtrixo_en
+//Bit 14           reg_mtrxi_en              // unsigned ,    RW, default = 1  mtrixi_en
+//Bit 13           reg_hdr2_top_en           // unsigned ,    RW, default = 0  hdr2 top enable, hw reg
+//Bit 12           reg_c_gain_mode           // unsigned ,    RW, default = 1
+//Bit 11: 8        reserved
+//Bit  7: 6        reg_gmut_mode             // unsigned ,    RW, default = 1  gmut mode
+//Bit  5           reg_in_shift              // unsigned ,    RW, default = 0  0: use input U10 process,IE_BW=10; 1: use input u12 process
+//Bit  4           reg_in_fmt                // unsigned ,    RW, default = 1  20180719,input already RGB(2020),no need trans
+//Bit  3           reg_eo_enable             // unsigned ,    RW, default = 1
+//Bit  2           reg_oe_enable             // unsigned ,    RW, default = 1
+//Bit  1           reg_ogain_enable          // unsigned ,    RW, default = 1
+//Bit  0           reg_cgain_enable          // unsigned ,    RW, default = 0
+#define P_VDIN0_HDR2_CLK_GATE                      (volatile uint32_t *)0xff810c84
+//Bit 31: 0        reg_gclk_ctrl             // unsigned ,    RW, default = 0
+#define P_VDIN0_HDR2_MATRIXI_COEF00_01             (volatile uint32_t *)0xff810c88
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef00        // signed ,    RW, default = 1023  reg_mtrxi_coef_00
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef01        // signed ,    RW, default = 0  reg_mtrxi_coef_01
+#define P_VDIN0_HDR2_MATRIXI_COEF02_10             (volatile uint32_t *)0xff810c8c
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef02        // signed ,    RW, default = 1510  reg_mtrxi_coef_02
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef10        // signed ,    RW, default = 1023  reg_mtrxi_coef_10
+#define P_VDIN0_HDR2_MATRIXI_COEF11_12             (volatile uint32_t *)0xff810c90
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef11        // signed ,    RW, default = -168  reg_mtrxi_coef_11
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef12        // signed ,    RW, default = -585  reg_mtrxi_coef_12
+#define P_VDIN0_HDR2_MATRIXI_COEF20_21             (volatile uint32_t *)0xff810c94
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef20        // signed ,    RW, default = 1023  reg_mtrxi_coef_20
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef21        // signed ,    RW, default = 1926  reg_mtrxi_coef_21
+#define P_VDIN0_HDR2_MATRIXI_COEF22                (volatile uint32_t *)0xff810c98
+//Bit 31:13        reserved
+//Bit 12: 0        reg_mtrxi_coef22        // signed ,    RW, default = 0  reg_mtrxi_coef_22
+#define P_VDIN0_HDR2_MATRIXI_COEF30_31             (volatile uint32_t *)0xff810c9c
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef30        // signed ,    RW, default = 0  reg_mtrxi_coef_30
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef31        // signed ,    RW, default = 0  reg_mtrxi_coef_31
+#define P_VDIN0_HDR2_MATRIXI_COEF32_40             (volatile uint32_t *)0xff810ca0
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef32        // signed ,    RW, default = 0  reg_mtrxi_coef_32
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef40        // signed ,    RW, default = 0  reg_mtrxi_coef_40
+#define P_VDIN0_HDR2_MATRIXI_COEF41_42             (volatile uint32_t *)0xff810ca4
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef41        // signed ,    RW, default = 0  reg_mtrxi_coef_41
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef42        // signed ,    RW, default = 0  reg_mtrxi_coef_42
+#define P_VDIN0_HDR2_MATRIXI_OFFSET0_1             (volatile uint32_t *)0xff810ca8
+//Bit 31:27        reserved
+//Bit 26:16        reg_mtrxi_offst_oup0     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_0
+//Bit 15:11        reserved
+//Bit 10: 0        reg_mtrxi_offst_oup1     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_1
+#define P_VDIN0_HDR2_MATRIXI_OFFSET2               (volatile uint32_t *)0xff810cac
+//Bit 31:11        reserved
+//Bit 10: 0        reg_mtrxi_offst_oup2     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_2
+#define P_VDIN0_HDR2_MATRIXI_PRE_OFFSET0_1         (volatile uint32_t *)0xff810cb0
+//Bit 31:27        reserved
+//Bit 26:16        reg_mtrxi_offst_inp0     // signed ,    RW, default = 0
+//Bit 15:11        reserved
+//Bit 10: 0        reg_mtrxi_offst_inp1     // signed ,    RW, default = -512
+#define P_VDIN0_HDR2_MATRIXI_PRE_OFFSET2           (volatile uint32_t *)0xff810cb4
+//Bit 31:11        reserved
+//Bit 10: 0        reg_mtrxi_offst_inp2     // signed ,    RW, default = -512
+#define P_VDIN0_HDR2_MATRIXO_COEF00_01             (volatile uint32_t *)0xff810cb8
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef00        // signed ,    RW, default = 218
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef01        // signed ,    RW, default = 732
+#define P_VDIN0_HDR2_MATRIXO_COEF02_10             (volatile uint32_t *)0xff810cbc
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef02        // signed ,    RW, default = 74
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef10        // signed ,    RW, default = -117
+#define P_VDIN0_HDR2_MATRIXO_COEF11_12             (volatile uint32_t *)0xff810cc0
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef11        // signed ,    RW, default = -395
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef12        // signed ,    RW, default = 512
+#define P_VDIN0_HDR2_MATRIXO_COEF20_21             (volatile uint32_t *)0xff810cc4
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef20        // signed ,    RW, default = 512
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef21        // signed ,    RW, default = -465
+#define P_VDIN0_HDR2_MATRIXO_COEF22                (volatile uint32_t *)0xff810cc8
+//Bit 31:13        reserved
+//Bit 12: 0        reg_mtrxo_coef22        // signed ,    RW, default = -47
+#define P_VDIN0_HDR2_MATRIXO_COEF30_31             (volatile uint32_t *)0xff810ccc
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef30        // signed ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef31        // signed ,    RW, default = 0
+#define P_VDIN0_HDR2_MATRIXO_COEF32_40             (volatile uint32_t *)0xff810cd0
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef32        // signed ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef40        // signed ,    RW, default = 0
+#define P_VDIN0_HDR2_MATRIXO_COEF41_42             (volatile uint32_t *)0xff810cd4
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef41        // signed ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef42        // signed ,    RW, default = 0
+#define P_VDIN0_HDR2_MATRIXO_OFFSET0_1             (volatile uint32_t *)0xff810cd8
+//Bit 31:27        reserved
+//Bit 26:16        reg_mtrxo_offst_oup0     // signed ,    RW, default = 0  reg_mtrxo_offst_oup_0
+//Bit 15:11        reserved
+//Bit 10: 0        reg_mtrxo_offst_oup1     // signed ,    RW, default = 512  reg_mtrxo_offst_oup_1
+#define P_VDIN0_HDR2_MATRIXO_OFFSET2               (volatile uint32_t *)0xff810cdc
+//Bit 31:11        reserved
+//Bit 10: 0        reg_mtrxo_offst_oup2     // signed ,    RW, default = 512  reg_mtrxo_offst_oup_2
+#define P_VDIN0_HDR2_MATRIXO_PRE_OFFSET0_1         (volatile uint32_t *)0xff810ce0
+//Bit 31:27        reserved
+//Bit 26:16        reg_mtrxo_offst_inp0     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_0
+//Bit 15:11        reserved
+//Bit 10: 0        reg_mtrxo_offst_inp1     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_1
+#define P_VDIN0_HDR2_MATRIXO_PRE_OFFSET2           (volatile uint32_t *)0xff810ce4
+//Bit 31:11        reserved
+//Bit 10: 0        reg_mtrxo_offst_inp2     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_2
+#define P_VDIN0_HDR2_MATRIXI_CLIP                  (volatile uint32_t *)0xff810ce8
+//Bit 31:20        reserved
+//Bit 19: 8        reg_mtrxi_comp_thrd       // unsigned ,    RW, default = 0
+//Bit  7: 5        reg_mtrxi_rs              // signed ,    RW, default = 0  of the coef: -2: norm to 256; -1: norm to 512; 0: normalized to 1024 as 1; 1: norm to 2048; 2: norm to 4096;
+//Bit  4: 3        reg_mtrxi_clmod           // unsigned ,    RW, default = 0  luma mode of BT2020: 0: non-constant luma or none BT2020;  1: BT2020 CL Y'R'B'=>Y'Cb'Cr' (B'/R'-Y') sign; 2: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr' sign; 3: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr'- 2^(BL-1) sign;
+//Bit  2: 0        reserved
+#define P_VDIN0_HDR2_MATRIXO_CLIP                  (volatile uint32_t *)0xff810cec
+//Bit 31:20        reserved
+//Bit 19: 8        reg_mtrxo_comp_thrd       // unsigned ,    RW, default = 0
+//Bit  7: 5        reg_mtrxo_rs              // signed ,    RW, default = 0  of the coef: -2: norm to 256; -1: norm to 512; 0: normalized to 1024 as 1; 1: norm to 2048; 2: norm to 4096;
+//Bit  4: 3        reg_mtrxo_clmod           // unsigned ,    RW, default = 0  luma mode of BT2020: 0: non-constant luma or none BT2020;  1: BT2020 CL Y'R'B'=>Y'Cb'Cr' (B'/R'-Y') sign; 2: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr' sign; 3: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr'- 2^(BL-1) sign;
+//Bit  2: 0        reserved
+#define P_VDIN0_HDR2_CGAIN_OFFT                    (volatile uint32_t *)0xff810cf0
+//Bit 31:27        reserved
+//Bit 26:16        reg_cgain_oft2            // unsigned ,    RW, default = 512  hw reg
+//Bit 15:11        reserved
+//Bit 10: 0        reg_cgain_oft1            // unsigned ,    RW, default = 512  hw reg
+#define P_VDIN0_HDR2_HIST_RD                       (volatile uint32_t *)0xff810cf4
+//Bit 31:24        reserved
+//Bit 23: 0        reg_hist_status           // unsigned ,    RW, default = 0
+#define P_VDIN0_EOTF_LUT_ADDR_PORT                 (volatile uint32_t *)0xff810cf8
+#define P_VDIN0_EOTF_LUT_DATA_PORT                 (volatile uint32_t *)0xff810cfc
+#define P_VDIN0_OETF_LUT_ADDR_PORT                 (volatile uint32_t *)0xff810d00
+#define P_VDIN0_OETF_LUT_DATA_PORT                 (volatile uint32_t *)0xff810d04
+#define P_VDIN0_CGAIN_LUT_ADDR_PORT                (volatile uint32_t *)0xff810d08
+#define P_VDIN0_CGAIN_LUT_DATA_PORT                (volatile uint32_t *)0xff810d0c
+#define P_VDIN0_HDR2_CGAIN_COEF0                   (volatile uint32_t *)0xff810d10
+//Bit 31:28        reserved
+//Bit 27:16        reg_coef1                 // unsigned ,    RW, default = 2376  reg_c_gain_lim_coef1
+//Bit 15:12        reserved
+//Bit 11: 0        reg_coef0                 // unsigned ,    RW, default = 920  reg_c_gain_lim_coef0
+#define P_VDIN0_HDR2_CGAIN_COEF1                   (volatile uint32_t *)0xff810d14
+//Bit 31           reg_sel_opt               // unsigned ,    RW, default = 1
+//Bit 30:28        reserved
+//Bit 27:16        reg_maxrgb                // unsigned ,    RW, default = 1023  max rgb in nolinear domain
+//Bit 15:12        reserved
+//Bit 11: 0        reg_c_gain_lim_coef_2     // unsigned ,    RW, default = 208  reg_c_gain_lim_coef2
+#define P_VDIN0_OGAIN_LUT_ADDR_PORT                (volatile uint32_t *)0xff810d18
+#define P_VDIN0_OGAIN_LUT_DATA_PORT                (volatile uint32_t *)0xff810d1c
+#define P_VDIN0_HDR2_ADPS_CTRL                     (volatile uint32_t *)0xff810d20
+//Bit 31:24        reserved
+//Bit 23:20        reg_adpscl1_sft           // unsigned ,    RW, default = 5  adpscl shift
+//Bit 19:18        reserved
+//Bit 17           reg_ogain_blend_mode      // unsigned ,    RW, default = 0  adpscl and adpscl1 result blending or not
+//Bit 16           reg_adpscl_sel_opt        // unsigned ,    RW, default = 1  hw reg
+//Bit 15:14        reserved
+//Bit 13: 8        reg_adpscl_max            // unsigned ,    RW, default = 24
+//Bit  7           reg_adpscl_clip_en        // unsigned ,    RW, default = 0  clip enable
+//Bit  6           reg_adpscl_bypass2        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
+//Bit  5           reg_adpscl_bypass1        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
+//Bit  4           reg_adpscl_bypass0        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
+//Bit  3: 2        reg_adpscl1_mode          // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
+//Bit  1: 0        reg_adpscl_mode           // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
+#define P_VDIN0_HDR2_ADPS_ALPHA0                   (volatile uint32_t *)0xff810d24
+//Bit 31:30        reserved
+//Bit 29:16        reg_adpscl_alpha1        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
+//Bit 15:14        reserved
+//Bit 13: 0        reg_adpscl_alpha0        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
+#define P_VDIN0_HDR2_ADPS_ALPHA1                   (volatile uint32_t *)0xff810d28
+//Bit 31:28        reg_adpscl_shift0         // unsigned ,    RW, default = 12
+//Bit 27:25        reserved
+//Bit 24:20        reg_adpscl_shift1         // unsigned ,    RW, default = 14
+//Bit 19:16        reg_adpscl_shift2         // unsigned ,    RW, default = 12  hw no use
+//Bit 15:14        reserved
+//Bit 13: 0        reg_adpscl_alpha2        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
+#define P_VDIN0_HDR2_ADPS_BETA0                    (volatile uint32_t *)0xff810d2c
+//Bit 31:21        reserved
+//Bit 20: 0        reg_adpscl_beta0         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
+#define P_VDIN0_HDR2_ADPS_BETA1                    (volatile uint32_t *)0xff810d30
+//Bit 31:21        reserved
+//Bit 20: 0        reg_adpscl_beta1         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
+#define P_VDIN0_HDR2_ADPS_BETA2                    (volatile uint32_t *)0xff810d34
+//Bit 31:21        reserved
+//Bit 20: 0        reg_adpscl_beta2         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
+#define P_VDIN0_HDR2_ADPS_COEF0                    (volatile uint32_t *)0xff810d38
+//Bit 31:28        reserved
+//Bit 27:16        reg_adpscl_ys_coef1      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+//Bit 15:12        reserved
+//Bit 11: 0        reg_adpscl_ys_coef0      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+#define P_VDIN0_HDR2_ADPS_COEF1                    (volatile uint32_t *)0xff810d3c
+//Bit 31:12        reserved
+//Bit 11: 0        reg_adpscl_ys_coef2      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+#define P_VDIN0_HDR2_GMUT_CTRL                     (volatile uint32_t *)0xff810d40
+//Bit 31: 5        reserved
+//Bit  4           reg_new_mode              // unsigned ,    RW, default = 0
+//Bit  3: 0        reg_gmut_shift            // unsigned ,    RW, default = 8  mult shift  means, if shift = 14, coef = 0x4000; gain = 1
+#define P_VDIN0_HDR2_GMUT_COEF0                    (volatile uint32_t *)0xff810d44
+//Bit 31:16        reg_gmut_coef01         // signed ,    RW, default = -150
+//Bit 15: 0        reg_gmut_coef00         // signed ,    RW, default = 425
+#define P_VDIN0_HDR2_GMUT_COEF1                    (volatile uint32_t *)0xff810d48
+//Bit 31:16        reg_gmut_coef10         // signed ,    RW, default = -31
+//Bit 15: 0        reg_gmut_coef02         // signed ,    RW, default = -18
+#define P_VDIN0_HDR2_GMUT_COEF2                    (volatile uint32_t *)0xff810d4c
+//Bit 31:16        reg_gmut_coef12         // signed ,    RW, default = -2
+//Bit 15: 0        reg_gmut_coef11         // signed ,    RW, default = 290
+#define P_VDIN0_HDR2_GMUT_COEF3                    (volatile uint32_t *)0xff810d50
+//Bit 31:16        reg_gmut_coef21         // signed ,    RW, default = -25
+//Bit 15: 0        reg_gmut_coef20         // signed ,    RW, default = -5
+#define P_VDIN0_HDR2_GMUT_COEF4                    (volatile uint32_t *)0xff810d54
+//Bit 31:16        reserved
+//Bit 15: 0        reg_gmut_coef_2_2         // signed ,    RW, default = 286
+#define P_VDIN0_HDR2_PIPE_CTRL1                    (volatile uint32_t *)0xff810d58
+//Bit 31:24        reg_vblank_num_oetf       // unsigned ,    RW, default = 4
+//Bit 23:16        reg_hblank_num_oetf       // unsigned ,    RW, default = 4
+//Bit 15: 8        reg_vblank_num_eotf       // unsigned ,    RW, default = 10
+//Bit  7: 0        reg_hblank_num_eotf       // unsigned ,    RW, default = 10
+#define P_VDIN0_HDR2_PIPE_CTRL2                    (volatile uint32_t *)0xff810d5c
+//Bit 31:24        reg_vblank_num_cgain      // unsigned ,    RW, default = 10
+//Bit 23:16        reg_hblank_num_cgain      // unsigned ,    RW, default = 10
+//Bit 15: 8        reg_vblank_num_gmut       // unsigned ,    RW, default = 17
+//Bit  7: 0        reg_hblank_num_gmut       // unsigned ,    RW, default = 17
+#define P_VDIN0_HDR2_PIPE_CTRL3                    (volatile uint32_t *)0xff810d60
+//Bit 31:24        reg_vblank_num_adps       // unsigned ,    RW, default = 22
+//Bit 23:16        reg_hblank_num_adps       // unsigned ,    RW, default = 22
+//Bit 15: 8        reg_vblank_num_uv         // unsigned ,    RW, default = 4
+//Bit  7: 0        reg_hblank_num_uv         // unsigned ,    RW, default = 4
+#define P_VDIN0_HDR2_PROC_WIN1                     (volatile uint32_t *)0xff810d64
+//Bit 31           reg_proc_win_gmut_en      // unsigned ,    RW, default = 0  hw reg
+//Bit 30           reg_proc_win_adps_en      // unsigned ,    RW, default = 0  hw reg
+//Bit 29           reg_proc_win_cgain_en     // unsigned ,    RW, default = 0  hw reg
+//Bit 28:16        reg_proc_x_ed             // unsigned ,    RW, default = 99
+//Bit 15:13        reserved
+//Bit 12: 0        reg_proc_x_st             // unsigned ,    RW, default = 0
+#define P_VDIN0_HDR2_PROC_WIN2                     (volatile uint32_t *)0xff810d68
+//Bit 31:30        reserved
+//Bit 29           reg_proc_win_aicr_en      // unsigned ,    RW, default = 1  hw reg
+//Bit 28:16        reg_proc_y_ed             // unsigned ,    RW, default = 99
+//Bit 15:13        reserved
+//Bit 12: 0        reg_proc_y_st             // unsigned ,    RW, default = 0
+#define P_VDIN0_HDR2_MATRIXI_EN_CTRL               (volatile uint32_t *)0xff810d6c
+//Bit 31: 8        reserved
+//Bit  7: 0        reg_matrixi_en_ctrl       // unsigned ,    RW, default = 0
+#define P_VDIN0_HDR2_MATRIXO_EN_CTRL               (volatile uint32_t *)0xff810d70
+//Bit 31: 8        reserved
+//Bit  7: 0        reg_matrixo_en_ctrl       // unsigned ,    RW, default = 0
+#define P_VDIN0_HDR2_HIST_CTRL                     (volatile uint32_t *)0xff810d74
+//Bit 31:25        reserved
+//Bit 24:17        reg_vcbus_rd_idx          // unsigned ,    RW, default = 0  hw reg
+//Bit 16           reg_hist_enable           // unsigned ,    RW, default = 0  hw reg
+//Bit 15: 8        reg_gclk_ctrl0            // unsigned ,    RW, default = 20  hw reg
+//Bit  7: 6        reserved
+//Bit  5           reg_piecewise_mode        // unsigned ,    RW, default = 0  hist statistic mode select; 1 for piecewise,0 for equal step
+//Bit  4           reg_hist_win_mode         // unsigned ,    RW, default = 1  1 for doing hist statistic processing inside window; 0 for outside window
+//Bit  3           reg_maxRGB_rshift         // unsigned ,    RW, default = 0  o domain data (mainly sdr) shift
+//Bit  2: 0        reg_maxRGB_sel            // unsigned ,    RW, default = 0  hist statistic data select 0: non-linear MAX(R',G',B') before EOTF 2: non-linear Y' before EOTF 3:non-linear sat before EOTF; 4:   linear MAX(R,G,B) after EOTF, default 5~7:  linear Y after EOTF
+#define P_VDIN0_HDR2_HIST_H_START_END              (volatile uint32_t *)0xff810d78
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_proc_x_st        // unsigned ,    RW, default = 0  hist proc start x
+//Bit 15:13        reserved
+//Bit 12: 0        reg_hist_proc_x_ed        // unsigned ,    RW, default = 99  hist proc end x
+#define P_VDIN0_HDR2_HIST_V_START_END              (volatile uint32_t *)0xff810d7c
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_proc_y_st        // unsigned ,    RW, default = 0  hist proc start y
+//Bit 15:13        reserved
+//Bit 12: 0        reg_hist_proc_y_ed        // unsigned ,    RW, default = 99  hist proc end y
+#define P_VDIN0_OGAIN_LUT1_ADDR_PORT               (volatile uint32_t *)0xff810d80
+#define P_VDIN0_OGAIN_LUT1_DATA_PORT               (volatile uint32_t *)0xff810d84
+#define P_VDIN0_HDR2_CGAIN_VIVID                   (volatile uint32_t *)0xff810d88
+//Bit 31:30        reserved
+//Bit 29:26        reg_omax_sync_gain_sft    // unsigned ,    RW, default = 0
+//Bit 25:16        reg_omax_sync_gain        // unsigned ,    RW, default = 1
+//Bit 15: 4        reserved
+//Bit 3:2          reg_cgain_pos             // unsigned ,    RW, default = 0
+//Bit 1            reg_ogain_inser           // unsigned ,    RW, default = 0
+//Bit 0            reserved
+#define P_VDIN0_HDR2_GMUT_COMP0                    (volatile uint32_t *)0xff810d8c
+//Bit 31           reg_hdr2_gm_comp_en       // unsigned ,    RW, default = 1
+//Bit 30:28        reserved
+//Bit 27: 8        reg_hdr_comp_ofst_r       // unsigned ,    RW, default = 85900
+//Bit  7: 0        reserved
+#define P_VDIN0_HDR2_GMUT_COMP1                    (volatile uint32_t *)0xff810d90
+//Bit 31:28        reserved
+//Bit 27: 8        reg_hdr_comp_ofst_g       // unsigned ,    RW, default = 85900
+//Bit  7: 0        reserved
+#define P_VDIN0_HDR2_GMUT_COMP2                    (volatile uint32_t *)0xff810d94
+//Bit 31:28        reserved
+//Bit 27: 8        reg_hdr_comp_ofst_b       // unsigned ,    RW, default = 85900
+//Bit  7: 0        reserved
+#define P_VDIN0_HDR2_GMUT_COMP3                    (volatile uint32_t *)0xff810d98
+//Bit 31:28        reserved
+//Bit 27: 8        reg_hdr_comp_min_r        // unsigned ,    RW, default = 510025
+//Bit  7: 0        reserved
+#define P_VDIN0_HDR2_GMUT_COMP4                    (volatile uint32_t *)0xff810d9c
+//Bit 31:28        reserved
+//Bit 27: 8        reg_hdr_comp_min_g        // unsigned ,    RW, default = 472965
+//Bit  7: 0        reserved
+#define P_VDIN0_HDR2_GMUT_COMP5                    (volatile uint32_t *)0xff810da0
+//Bit 31:28        reserved
+//Bit 27: 8        reg_hdr_comp_min_b        // unsigned ,    RW, default = 467019
+//Bit  7: 0        reserved
+#define P_VDIN0_HDR2_GMUT_COMP6                    (volatile uint32_t *)0xff810da4
+//Bit 31:30        reserved
+//Bit 29: 8        reg_hdr_comp_rat_r        // unsigned ,    RW, default = 152108
+//Bit  7: 0        reserved
+#define P_VDIN0_HDR2_GMUT_COMP7                    (volatile uint32_t *)0xff810da8
+//Bit 31:30        reserved
+//Bit 29: 8        reg_hdr_comp_rat_g        // unsigned ,    RW, default = 472965
+//Bit  7: 0        reserved
+#define P_VDIN0_HDR2_GMUT_COMP8                    (volatile uint32_t *)0xff810dac
+//Bit 31:30        reserved
+//Bit 29: 8        reg_hdr_comp_rat_b        // unsigned ,    RW, default = 467019
+//Bit  7: 0        reserved
+#define P_VDIN0_HDR2_HIST_SLC_X_ST_ED_0            (volatile uint32_t *)0xff810db0
+//Bit 31:29        reg_hist_slc_num          // unsigned ,    RW, default = 1
+//Bit 28:16        reg_hist_slc0_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc0_x_ed        // unsigned ,    RW, default = 239
+#define P_VDIN0_HDR2_HIST_SLC_X_ST_ED_1            (volatile uint32_t *)0xff810db4
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_slc1_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc1_x_ed        // unsigned ,    RW, default = 239
+#define P_VDIN0_HDR2_HIST_SLC_X_ST_ED_2            (volatile uint32_t *)0xff810db8
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_slc2_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc2_x_ed        // unsigned ,    RW, default = 239
+#define P_VDIN0_HDR2_HIST_SLC_X_ST_ED_3            (volatile uint32_t *)0xff810dbc
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_slc3_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc3_x_ed        // unsigned ,    RW, default = 239
+#define P_VDIN0_HDR2_1_CTRL                        (volatile uint32_t *)0xff810dc0
+//Bit 31:25        reserved
+//Bit 24           reg_ergb_sel_mode         // unsigned ,    RW, default = 0  hist input source select, 0: input rgb 1: output rgb
+//Bit 23:21        reserved
+//Bit 20:18        reg_din_swap              // unsigned ,    RW, default = 0  reg_din_swap, hw reg
+//Bit 17           reg_out_rgb               // unsigned ,    RW, default = 1  reg_out_fmt
+//Bit 16           reg_only_mat              // unsigned ,    RW, default = 0  reg_only_mat, hw reg
+//Bit 15           reg_mtrxo_en              // unsigned ,    RW, default = 1  mtrixo_en
+//Bit 14           reg_mtrxi_en              // unsigned ,    RW, default = 1  mtrixi_en
+//Bit 13           reg_hdr2_top_en           // unsigned ,    RW, default = 0  hdr2 top enable, hw reg
+//Bit 12           reg_c_gain_mode           // unsigned ,    RW, default = 1
+//Bit 11: 8        reserved
+//Bit  7: 6        reg_gmut_mode             // unsigned ,    RW, default = 1  gmut mode
+//Bit  5           reg_in_shift              // unsigned ,    RW, default = 0  0: use input U10 process,IE_BW=10; 1: use input u12 process
+//Bit  4           reg_in_fmt                // unsigned ,    RW, default = 1  20180719,input already RGB(2020),no need trans
+//Bit  3           reg_eo_enable             // unsigned ,    RW, default = 1
+//Bit  2           reg_oe_enable             // unsigned ,    RW, default = 1
+//Bit  1           reg_ogain_enable          // unsigned ,    RW, default = 1
+//Bit  0           reg_cgain_enable          // unsigned ,    RW, default = 0
+#define P_VDIN0_HDR2_1_CLK_GATE                    (volatile uint32_t *)0xff810dc4
+//Bit 31: 0        reg_gclk_ctrl             // unsigned ,    RW, default = 0
+#define P_VDIN0_HDR2_1_MATRIXI_COEF00_01           (volatile uint32_t *)0xff810dc8
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef00        // signed ,    RW, default = 1023  reg_mtrxi_coef_00
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef01        // signed ,    RW, default = 0  reg_mtrxi_coef_01
+#define P_VDIN0_HDR2_1_MATRIXI_COEF02_10           (volatile uint32_t *)0xff810dcc
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef02        // signed ,    RW, default = 1510  reg_mtrxi_coef_02
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef10        // signed ,    RW, default = 1023  reg_mtrxi_coef_10
+#define P_VDIN0_HDR2_1_MATRIXI_COEF11_12           (volatile uint32_t *)0xff810dd0
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef11        // signed ,    RW, default = -168  reg_mtrxi_coef_11
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef12        // signed ,    RW, default = -585  reg_mtrxi_coef_12
+#define P_VDIN0_HDR2_1_MATRIXI_COEF20_21           (volatile uint32_t *)0xff810dd4
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef20        // signed ,    RW, default = 1023  reg_mtrxi_coef_20
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef21        // signed ,    RW, default = 1926  reg_mtrxi_coef_21
+#define P_VDIN0_HDR2_1_MATRIXI_COEF22              (volatile uint32_t *)0xff810dd8
+//Bit 31:13        reserved
+//Bit 12: 0        reg_mtrxi_coef22        // signed ,    RW, default = 0  reg_mtrxi_coef_22
+#define P_VDIN0_HDR2_1_MATRIXI_COEF30_31           (volatile uint32_t *)0xff810ddc
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef30        // signed ,    RW, default = 0  reg_mtrxi_coef_30
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef31        // signed ,    RW, default = 0  reg_mtrxi_coef_31
+#define P_VDIN0_HDR2_1_MATRIXI_COEF32_40           (volatile uint32_t *)0xff810de0
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef32        // signed ,    RW, default = 0  reg_mtrxi_coef_32
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef40        // signed ,    RW, default = 0  reg_mtrxi_coef_40
+#define P_VDIN0_HDR2_1_MATRIXI_COEF41_42           (volatile uint32_t *)0xff810de4
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef41        // signed ,    RW, default = 0  reg_mtrxi_coef_41
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef42        // signed ,    RW, default = 0  reg_mtrxi_coef_42
+#define P_VDIN0_HDR2_1_MATRIXI_OFFSET0_1           (volatile uint32_t *)0xff810de8
+//Bit 31:27        reserved
+//Bit 26:16        reg_mtrxi_offst_oup0     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_0
+//Bit 15:11        reserved
+//Bit 10: 0        reg_mtrxi_offst_oup1     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_1
+#define P_VDIN0_HDR2_1_MATRIXI_OFFSET2             (volatile uint32_t *)0xff810dec
+//Bit 31:11        reserved
+//Bit 10: 0        reg_mtrxi_offst_oup2     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_2
+#define P_VDIN0_HDR2_1_MATRIXI_PRE_OFFSET0_1       (volatile uint32_t *)0xff810df0
+//Bit 31:27        reserved
+//Bit 26:16        reg_mtrxi_offst_inp0     // signed ,    RW, default = 0
+//Bit 15:11        reserved
+//Bit 10: 0        reg_mtrxi_offst_inp1     // signed ,    RW, default = -512
+#define P_VDIN0_HDR2_1_MATRIXI_PRE_OFFSET2         (volatile uint32_t *)0xff810df4
+//Bit 31:11        reserved
+//Bit 10: 0        reg_mtrxi_offst_inp2     // signed ,    RW, default = -512
+#define P_VDIN0_HDR2_1_MATRIXO_COEF00_01           (volatile uint32_t *)0xff810df8
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef00        // signed ,    RW, default = 218
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef01        // signed ,    RW, default = 732
+#define P_VDIN0_HDR2_1_MATRIXO_COEF02_10           (volatile uint32_t *)0xff810dfc
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef02        // signed ,    RW, default = 74
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef10        // signed ,    RW, default = -117
+#define P_VDIN0_HDR2_1_MATRIXO_COEF11_12           (volatile uint32_t *)0xff810e00
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef11        // signed ,    RW, default = -395
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef12        // signed ,    RW, default = 512
+#define P_VDIN0_HDR2_1_MATRIXO_COEF20_21           (volatile uint32_t *)0xff810e04
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef20        // signed ,    RW, default = 512
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef21        // signed ,    RW, default = -465
+#define P_VDIN0_HDR2_1_MATRIXO_COEF22              (volatile uint32_t *)0xff810e08
+//Bit 31:13        reserved
+//Bit 12: 0        reg_mtrxo_coef22        // signed ,    RW, default = -47
+#define P_VDIN0_HDR2_1_MATRIXO_COEF30_31           (volatile uint32_t *)0xff810e0c
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef30        // signed ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef31        // signed ,    RW, default = 0
+#define P_VDIN0_HDR2_1_MATRIXO_COEF32_40           (volatile uint32_t *)0xff810e10
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef32        // signed ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef40        // signed ,    RW, default = 0
+#define P_VDIN0_HDR2_1_MATRIXO_COEF41_42           (volatile uint32_t *)0xff810e14
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef41        // signed ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef42        // signed ,    RW, default = 0
+#define P_VDIN0_HDR2_1_MATRIXO_OFFSET0_1           (volatile uint32_t *)0xff810e18
+//Bit 31:27        reserved
+//Bit 26:16        reg_mtrxo_offst_oup0     // signed ,    RW, default = 0  reg_mtrxo_offst_oup_0
+//Bit 15:11        reserved
+//Bit 10: 0        reg_mtrxo_offst_oup1     // signed ,    RW, default = 512  reg_mtrxo_offst_oup_1
+#define P_VDIN0_HDR2_1_MATRIXO_OFFSET2             (volatile uint32_t *)0xff810e1c
+//Bit 31:11        reserved
+//Bit 10: 0        reg_mtrxo_offst_oup2     // signed ,    RW, default = 512  reg_mtrxo_offst_oup_2
+#define P_VDIN0_HDR2_1_MATRIXO_PRE_OFFSET0_1       (volatile uint32_t *)0xff810e20
+//Bit 31:27        reserved
+//Bit 26:16        reg_mtrxo_offst_inp0     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_0
+//Bit 15:11        reserved
+//Bit 10: 0        reg_mtrxo_offst_inp1     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_1
+#define P_VDIN0_HDR2_1_MATRIXO_PRE_OFFSET2         (volatile uint32_t *)0xff810e24
+//Bit 31:11        reserved
+//Bit 10: 0        reg_mtrxo_offst_inp2     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_2
+#define P_VDIN0_HDR2_1_MATRIXI_CLIP                (volatile uint32_t *)0xff810e28
+//Bit 31:20        reserved
+//Bit 19: 8        reg_mtrxi_comp_thrd       // unsigned ,    RW, default = 0
+//Bit  7: 5        reg_mtrxi_rs              // signed ,    RW, default = 0  of the coef: -2: norm to 256; -1: norm to 512; 0: normalized to 1024 as 1; 1: norm to 2048; 2: norm to 4096;
+//Bit  4: 3        reg_mtrxi_clmod           // unsigned ,    RW, default = 0  luma mode of BT2020: 0: non-constant luma or none BT2020;  1: BT2020 CL Y'R'B'=>Y'Cb'Cr' (B'/R'-Y') sign; 2: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr' sign; 3: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr'- 2^(BL-1) sign;
+//Bit  2: 0        reserved
+#define P_VDIN0_HDR2_1_MATRIXO_CLIP                (volatile uint32_t *)0xff810e2c
+//Bit 31:20        reserved
+//Bit 19: 8        reg_mtrxo_comp_thrd       // unsigned ,    RW, default = 0
+//Bit  7: 5        reg_mtrxo_rs              // signed ,    RW, default = 0  of the coef: -2: norm to 256; -1: norm to 512; 0: normalized to 1024 as 1; 1: norm to 2048; 2: norm to 4096;
+//Bit  4: 3        reg_mtrxo_clmod           // unsigned ,    RW, default = 0  luma mode of BT2020: 0: non-constant luma or none BT2020;  1: BT2020 CL Y'R'B'=>Y'Cb'Cr' (B'/R'-Y') sign; 2: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr' sign; 3: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr'- 2^(BL-1) sign;
+//Bit  2: 0        reserved
+#define P_VDIN0_HDR2_1_CGAIN_OFFT                  (volatile uint32_t *)0xff810e30
+//Bit 31:27        reserved
+//Bit 26:16        reg_cgain_oft2            // unsigned ,    RW, default = 512  hw reg
+//Bit 15:11        reserved
+//Bit 10: 0        reg_cgain_oft1            // unsigned ,    RW, default = 512  hw reg
+#define P_VDIN0_HDR2_1_HIST_RD                     (volatile uint32_t *)0xff810e34
+//Bit 31:24        reserved
+//Bit 23: 0        reg_hist_status           // unsigned ,    RW, default = 0
+#define P_VDIN0_HDR2_1_EOTF_LUT_ADDR_PORT          (volatile uint32_t *)0xff810e38
+#define P_VDIN0_HDR2_1_EOTF_LUT_DATA_PORT          (volatile uint32_t *)0xff810e3c
+#define P_VDIN0_HDR2_1_OETF_LUT_ADDR_PORT          (volatile uint32_t *)0xff810e40
+#define P_VDIN0_HDR2_1_OETF_LUT_DATA_PORT          (volatile uint32_t *)0xff810e44
+#define P_VDIN0_HDR2_1_CGAIN_LUT_ADDR_PORT         (volatile uint32_t *)0xff810e48
+#define P_VDIN0_HDR2_1_CGAIN_LUT_DATA_PORT         (volatile uint32_t *)0xff810e4c
+#define P_VDIN0_HDR2_1_CGAIN_COEF0                 (volatile uint32_t *)0xff810e50
+//Bit 31:28        reserved
+//Bit 27:16        reg_coef1                 // unsigned ,    RW, default = 2376  reg_c_gain_lim_coef1
+//Bit 15:12        reserved
+//Bit 11: 0        reg_coef0                 // unsigned ,    RW, default = 920  reg_c_gain_lim_coef0
+#define P_VDIN0_HDR2_1_CGAIN_COEF1                 (volatile uint32_t *)0xff810e54
+//Bit 31           reg_sel_opt               // unsigned ,    RW, default = 1
+//Bit 30:28        reserved
+//Bit 27:16        reg_maxrgb                // unsigned ,    RW, default = 1023  max rgb in nolinear domain
+//Bit 15:12        reserved
+//Bit 11: 0        reg_c_gain_lim_coef_2     // unsigned ,    RW, default = 208  reg_c_gain_lim_coef2
+#define P_VDIN0_HDR2_1_OGAIN_LUT_ADDR_PORT         (volatile uint32_t *)0xff810e58
+#define P_VDIN0_HDR2_1_OGAIN_LUT_DATA_PORT         (volatile uint32_t *)0xff810e5c
+#define P_VDIN0_HDR2_1_ADPS_CTRL                   (volatile uint32_t *)0xff810e60
+//Bit 31:24        reserved
+//Bit 23:20        reg_adpscl1_sft           // unsigned ,    RW, default = 5  adpscl shift
+//Bit 19:18        reserved
+//Bit 17           reg_ogain_blend_mode      // unsigned ,    RW, default = 0  adpscl and adpscl1 result blending or not
+//Bit 16           reg_adpscl_sel_opt        // unsigned ,    RW, default = 1  hw reg
+//Bit 15:14        reserved
+//Bit 13: 8        reg_adpscl_max            // unsigned ,    RW, default = 24
+//Bit  7           reg_adpscl_clip_en        // unsigned ,    RW, default = 0  clip enable
+//Bit  6           reg_adpscl_bypass2        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
+//Bit  5           reg_adpscl_bypass1        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
+//Bit  4           reg_adpscl_bypass0        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
+//Bit  3: 2        reg_adpscl1_mode          // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
+//Bit  1: 0        reg_adpscl_mode           // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
+#define P_VDIN0_HDR2_1_ADPS_ALPHA0                 (volatile uint32_t *)0xff810e64
+//Bit 31:30        reserved
+//Bit 29:16        reg_adpscl_alpha1        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
+//Bit 15:14        reserved
+//Bit 13: 0        reg_adpscl_alpha0        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
+#define P_VDIN0_HDR2_1_ADPS_ALPHA1                 (volatile uint32_t *)0xff810e68
+//Bit 31:28        reg_adpscl_shift0         // unsigned ,    RW, default = 12
+//Bit 27:25        reserved
+//Bit 24:20        reg_adpscl_shift1         // unsigned ,    RW, default = 14
+//Bit 19:16        reg_adpscl_shift2         // unsigned ,    RW, default = 12  hw no use
+//Bit 15:14        reserved
+//Bit 13: 0        reg_adpscl_alpha2        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
+#define P_VDIN0_HDR2_1_ADPS_BETA0                  (volatile uint32_t *)0xff810e6c
+//Bit 31:21        reserved
+//Bit 20: 0        reg_adpscl_beta0         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
+#define P_VDIN0_HDR2_1_ADPS_BETA1                  (volatile uint32_t *)0xff810e70
+//Bit 31:21        reserved
+//Bit 20: 0        reg_adpscl_beta1         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
+#define P_VDIN0_HDR2_1_ADPS_BETA2                  (volatile uint32_t *)0xff810e74
+//Bit 31:21        reserved
+//Bit 20: 0        reg_adpscl_beta2         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
+#define P_VDIN0_HDR2_1_ADPS_COEF0                  (volatile uint32_t *)0xff810e78
+//Bit 31:28        reserved
+//Bit 27:16        reg_adpscl_ys_coef1      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+//Bit 15:12        reserved
+//Bit 11: 0        reg_adpscl_ys_coef0      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+#define P_VDIN0_HDR2_1_ADPS_COEF1                  (volatile uint32_t *)0xff810e7c
+//Bit 31:12        reserved
+//Bit 11: 0        reg_adpscl_ys_coef2      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+#define P_VDIN0_HDR2_1_GMUT_CTRL                   (volatile uint32_t *)0xff810e80
+//Bit 31: 5        reserved
+//Bit  4           reg_new_mode              // unsigned ,    RW, default = 0
+//Bit  3: 0        reg_gmut_shift            // unsigned ,    RW, default = 8  mult shift  means, if shift = 14, coef = 0x4000; gain = 1
+#define P_VDIN0_HDR2_1_GMUT_COEF0                  (volatile uint32_t *)0xff810e84
+//Bit 31:16        reg_gmut_coef01         // signed ,    RW, default = -150
+//Bit 15: 0        reg_gmut_coef00         // signed ,    RW, default = 425
+#define P_VDIN0_HDR2_1_GMUT_COEF1                  (volatile uint32_t *)0xff810e88
+//Bit 31:16        reg_gmut_coef10         // signed ,    RW, default = -31
+//Bit 15: 0        reg_gmut_coef02         // signed ,    RW, default = -18
+#define P_VDIN0_HDR2_1_GMUT_COEF2                  (volatile uint32_t *)0xff810e8c
+//Bit 31:16        reg_gmut_coef12         // signed ,    RW, default = -2
+//Bit 15: 0        reg_gmut_coef11         // signed ,    RW, default = 290
+#define P_VDIN0_HDR2_1_GMUT_COEF3                  (volatile uint32_t *)0xff810e90
+//Bit 31:16        reg_gmut_coef21         // signed ,    RW, default = -25
+//Bit 15: 0        reg_gmut_coef20         // signed ,    RW, default = -5
+#define P_VDIN0_HDR2_1_GMUT_COEF4                  (volatile uint32_t *)0xff810e94
+//Bit 31:16        reserved
+//Bit 15: 0        reg_gmut_coef_2_2         // signed ,    RW, default = 286
+#define P_VDIN0_HDR2_1_PIPE_CTRL1                  (volatile uint32_t *)0xff810e98
+//Bit 31:24        reg_vblank_num_oetf       // unsigned ,    RW, default = 4
+//Bit 23:16        reg_hblank_num_oetf       // unsigned ,    RW, default = 4
+//Bit 15: 8        reg_vblank_num_eotf       // unsigned ,    RW, default = 10
+//Bit  7: 0        reg_hblank_num_eotf       // unsigned ,    RW, default = 10
+#define P_VDIN0_HDR2_1_PIPE_CTRL2                  (volatile uint32_t *)0xff810e9c
+//Bit 31:24        reg_vblank_num_cgain      // unsigned ,    RW, default = 10
+//Bit 23:16        reg_hblank_num_cgain      // unsigned ,    RW, default = 10
+//Bit 15: 8        reg_vblank_num_gmut       // unsigned ,    RW, default = 17
+//Bit  7: 0        reg_hblank_num_gmut       // unsigned ,    RW, default = 17
+#define P_VDIN0_HDR2_1_PIPE_CTRL3                  (volatile uint32_t *)0xff810ea0
+//Bit 31:24        reg_vblank_num_adps       // unsigned ,    RW, default = 22
+//Bit 23:16        reg_hblank_num_adps       // unsigned ,    RW, default = 22
+//Bit 15: 8        reg_vblank_num_uv         // unsigned ,    RW, default = 4
+//Bit  7: 0        reg_hblank_num_uv         // unsigned ,    RW, default = 4
+#define P_VDIN0_HDR2_1_PROC_WIN1                   (volatile uint32_t *)0xff810ea4
+//Bit 31           reg_proc_win_gmut_en      // unsigned ,    RW, default = 0  hw reg
+//Bit 30           reg_proc_win_adps_en      // unsigned ,    RW, default = 0  hw reg
+//Bit 29           reg_proc_win_cgain_en     // unsigned ,    RW, default = 0  hw reg
+//Bit 28:16        reg_proc_x_ed             // unsigned ,    RW, default = 99
+//Bit 15:13        reserved
+//Bit 12: 0        reg_proc_x_st             // unsigned ,    RW, default = 0
+#define P_VDIN0_HDR2_1_PROC_WIN2                   (volatile uint32_t *)0xff810ea8
+//Bit 31:30        reserved
+//Bit 29           reg_proc_win_aicr_en      // unsigned ,    RW, default = 1  hw reg
+//Bit 28:16        reg_proc_y_ed             // unsigned ,    RW, default = 99
+//Bit 15:13        reserved
+//Bit 12: 0        reg_proc_y_st             // unsigned ,    RW, default = 0
+#define P_VDIN0_HDR2_1_MATRIXI_EN_CTRL             (volatile uint32_t *)0xff810eac
+//Bit 31: 8        reserved
+//Bit  7: 0        reg_matrixi_en_ctrl       // unsigned ,    RW, default = 0
+#define P_VDIN0_HDR2_1_MATRIXO_EN_CTRL             (volatile uint32_t *)0xff810eb0
+//Bit 31: 8        reserved
+//Bit  7: 0        reg_matrixo_en_ctrl       // unsigned ,    RW, default = 0
+#define P_VDIN0_HDR2_1_HIST_CTRL                   (volatile uint32_t *)0xff810eb4
+//Bit 31:25        reserved
+//Bit 24:17        reg_vcbus_rd_idx          // unsigned ,    RW, default = 0  hw reg
+//Bit 16           reg_hist_enable           // unsigned ,    RW, default = 0  hw reg
+//Bit 15: 8        reg_gclk_ctrl0            // unsigned ,    RW, default = 20  hw reg
+//Bit  7: 6        reserved
+//Bit  5           reg_piecewise_mode        // unsigned ,    RW, default = 0  hist statistic mode select; 1 for piecewise,0 for equal step
+//Bit  4           reg_hist_win_mode         // unsigned ,    RW, default = 1  1 for doing hist statistic processing inside window; 0 for outside window
+//Bit  3           reg_maxRGB_rshift         // unsigned ,    RW, default = 0  o domain data (mainly sdr) shift
+//Bit  2: 0        reg_maxRGB_sel            // unsigned ,    RW, default = 0  hist statistic data select 0: non-linear MAX(R',G',B') before EOTF 2: non-linear Y' before EOTF 3:non-linear sat before EOTF; 4:   linear MAX(R,G,B) after EOTF, default 5~7:  linear Y after EOTF
+#define P_VDIN0_HDR2_1_HIST_H_START_END            (volatile uint32_t *)0xff810eb8
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_proc_x_st        // unsigned ,    RW, default = 0  hist proc start x
+//Bit 15:13        reserved
+//Bit 12: 0        reg_hist_proc_x_ed        // unsigned ,    RW, default = 99  hist proc end x
+#define P_VDIN0_HDR2_1_HIST_V_START_END            (volatile uint32_t *)0xff810ebc
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_proc_y_st        // unsigned ,    RW, default = 0  hist proc start y
+//Bit 15:13        reserved
+//Bit 12: 0        reg_hist_proc_y_ed        // unsigned ,    RW, default = 99  hist proc end y
+#define P_VDIN0_HDR2_1_OGAIN_LUT1_ADDR_PORT        (volatile uint32_t *)0xff810ec0
+#define P_VDIN0_HDR2_1_OGAIN_LUT1_DATA_PORT        (volatile uint32_t *)0xff810ec4
+#define P_VDIN0_HDR2_1_CGAIN_VIVID                 (volatile uint32_t *)0xff810ec8
+//Bit 31:30        reserved
+//Bit 29:26        reg_omax_sync_gain_sft    // unsigned ,    RW, default = 0
+//Bit 25:16        reg_omax_sync_gain        // unsigned ,    RW, default = 1
+//Bit 15: 4        reserved
+//Bit 3:2          reg_cgain_pos             // unsigned ,    RW, default = 0
+//Bit 1            reg_ogain_inser           // unsigned ,    RW, default = 0
+//Bit 0            reserved
+#define P_VDIN0_HDR2_1_GMUT_COMP0                  (volatile uint32_t *)0xff810ecc
+//Bit 31           reg_hdr2_gm_comp_en       // unsigned ,    RW, default = 1
+//Bit 30:28        reserved
+//Bit 27: 8        reg_hdr_comp_ofst_r       // unsigned ,    RW, default = 85900
+//Bit  7: 0        reserved
+#define P_VDIN0_HDR2_1_GMUT_COMP1                  (volatile uint32_t *)0xff810ed0
+//Bit 31:28        reserved
+//Bit 27: 8        reg_hdr_comp_ofst_g       // unsigned ,    RW, default = 85900
+//Bit  7: 0        reserved
+#define P_VDIN0_HDR2_1_GMUT_COMP2                  (volatile uint32_t *)0xff810ed4
+//Bit 31:28        reserved
+//Bit 27: 8        reg_hdr_comp_ofst_b       // unsigned ,    RW, default = 85900
+//Bit  7: 0        reserved
+#define P_VDIN0_HDR2_1_GMUT_COMP3                  (volatile uint32_t *)0xff810ed8
+//Bit 31:28        reserved
+//Bit 27: 8        reg_hdr_comp_min_r        // unsigned ,    RW, default = 510025
+//Bit  7: 0        reserved
+#define P_VDIN0_HDR2_1_GMUT_COMP4                  (volatile uint32_t *)0xff810edc
+//Bit 31:28        reserved
+//Bit 27: 8        reg_hdr_comp_min_g        // unsigned ,    RW, default = 472965
+//Bit  7: 0        reserved
+#define P_VDIN0_HDR2_1_GMUT_COMP5                  (volatile uint32_t *)0xff810ee0
+//Bit 31:28        reserved
+//Bit 27: 8        reg_hdr_comp_min_b        // unsigned ,    RW, default = 467019
+//Bit  7: 0        reserved
+#define P_VDIN0_HDR2_1_GMUT_COMP6                  (volatile uint32_t *)0xff810ee4
+//Bit 31:30        reserved
+//Bit 29: 8        reg_hdr_comp_rat_r        // unsigned ,    RW, default = 152108
+//Bit  7: 0        reserved
+#define P_VDIN0_HDR2_1_GMUT_COMP7                  (volatile uint32_t *)0xff810ee8
+//Bit 31:30        reserved
+//Bit 29: 8        reg_hdr_comp_rat_g        // unsigned ,    RW, default = 472965
+//Bit  7: 0        reserved
+#define P_VDIN0_HDR2_1_GMUT_COMP8                  (volatile uint32_t *)0xff810eec
+//Bit 31:30        reserved
+//Bit 29: 8        reg_hdr_comp_rat_b        // unsigned ,    RW, default = 467019
+//Bit  7: 0        reserved
+#define P_VDIN0_HDR2_1_HIST_SLC_X_ST_ED_0          (volatile uint32_t *)0xff810ef0
+//Bit 31:29        reg_hist_slc_num          // unsigned ,    RW, default = 1
+//Bit 28:16        reg_hist_slc0_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc0_x_ed        // unsigned ,    RW, default = 239
+#define P_VDIN0_HDR2_1_HIST_SLC_X_ST_ED_1          (volatile uint32_t *)0xff810ef4
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_slc1_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc1_x_ed        // unsigned ,    RW, default = 239
+#define P_VDIN0_HDR2_1_HIST_SLC_X_ST_ED_2          (volatile uint32_t *)0xff810ef8
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_slc2_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc2_x_ed        // unsigned ,    RW, default = 239
+#define P_VDIN0_HDR2_1_HIST_SLC_X_ST_ED_3          (volatile uint32_t *)0xff810efc
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_slc3_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc3_x_ed        // unsigned ,    RW, default = 239
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./vdin0_hdr2_reg.h
+//
+//
+// Reading file:  ./vdin0_aads_reg.h
+//
+// synopsys translate_off
+// synopsys translate_on
+#define P_VDIN0_AA_DS_CTRL                         (volatile uint32_t *)0xff810f00
+//Bit 31:22        reserved
+//Bit 21           reg_aa_ds_buf_mode           // unsigned,   RW, default = 0  wbuf_mode
+//Bit 20           reg_aa_ds_ue_clr             // unsigned,   RW, default = 0  clr undone status
+//Bit 19:18        reserved
+//Bit 17:16        reg_gclk_ctrl                // unsigned,   RW, default = 0  gate clk ctrl
+//Bit 15:12        reg_aa_ds_dsx_ofst           // signed ,    RW, default = 0  horizontal pixel offset for the input pixel to downsample filter
+//Bit 11:8         reg_aa_ds_dsy_ofst           // signed ,    RW, default = 0  vertical pixel offset for the input pixel to downsample filter
+//Bit 7 :6         reg_aa_ds_h_step             // unsigned,   RW, default = 1  downscale mode of x direction for me input data; 0: no downscale; 1:1/2 downscale; 2:1/4 downscale
+//Bit 5 :4         reg_aa_ds_v_step             // unsigned,   RW, default = 1  downscale mode of y direction for me input data; 0: no downscale; 1:1/2 downscale; 2:1/4 downscale
+//Bit 3 :2         reserved
+//Bit 1            reg_aa_ds_hdsc_en            // unsigned,   RW, default = 1  downscale of x direction enable
+//Bit 0            reg_aa_ds_vdsc_en            // unsigned,   RW, default = 1  downscale of y direction enable
+#define P_VDIN0_AA_DS_COEF_0                       (volatile uint32_t *)0xff810f04
+//Bit 31:16        reserved
+//Bit 15: 8        reg_aa_ds_dsx_coef_0         // signed ,    RW, default = 24  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
+//Bit  7: 0        reg_aa_ds_dsy_coef_0         // signed ,    RW, default = 24  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
+#define P_VDIN0_AA_DS_COEF_1                       (volatile uint32_t *)0xff810f08
+//Bit 31:16        reserved
+//Bit 15: 8        reg_aa_ds_dsx_coef_1         // signed ,    RW, default = 20  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
+//Bit  7: 0        reg_aa_ds_dsy_coef_1         // signed ,    RW, default = 20  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
+#define P_VDIN0_AA_DS_COEF_2                       (volatile uint32_t *)0xff810f0c
+//Bit 31:16        reserved
+//Bit 15: 8        reg_aa_ds_dsx_coef_2         // signed ,    RW, default = 16  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
+//Bit  7: 0        reg_aa_ds_dsy_coef_2         // signed ,    RW, default = 16  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
+#define P_VDIN0_AA_DS_COEF_3                       (volatile uint32_t *)0xff810f10
+//Bit 31:16        reserved
+//Bit 15: 8        reg_aa_ds_dsx_coef_3         // signed ,    RW, default = 16  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
+//Bit  7: 0        reg_aa_ds_dsy_coef_3         // signed ,    RW, default = 16  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
+#define P_VDIN0_AA_DS_BB_SCP_H                     (volatile uint32_t *)0xff810f14
+//Bit 31:16        reg_aa_ds_bb_hscp0           // unsigned ,  RW, default = 0     ds lft posi, dft0
+//Bit 15: 0        reg_aa_ds_bb_hscp1           // unsigned ,  RW, default = 1919  ds rit posi, dft0
+#define P_VDIN0_AA_DS_BB_SCP_V                     (volatile uint32_t *)0xff810f18
+//Bit 31:16        reg_aa_ds_bb_vscp0           // unsigned ,  RW, default = 0     ds top posi, dft xsize-1
+//Bit 15: 0        reg_aa_ds_bb_vscp1           // unsigned ,  RW, default = 2159  ds bot posi, dft ysize-1
+#define P_VDIN0_AA_DS_RO_DBG                       (volatile uint32_t *)0xff810f1c
+//Bit 31:1         reserved
+//Bit 0            ro_undone_err                // unsigned ,  RO, default = 0
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./vdin0_aads_reg.h
+//
+//
+// Reading file:  ./vdin0_wrmif_reg.h
+//
+// synopsys translate_off
+// synopsys translate_on
+#define P_VDIN0_WRMIF_FRM_EN_CTRL                  (volatile uint32_t *)0xff810f40
+#define P_VDIN0_WRMIF_CTRL0                        (volatile uint32_t *)0xff810f44
+//Bit 31:18 reserved
+//Bit 17    reg_req_ctrl                //unsigned, RW, default=1
+//Bit 16    reg_420_p010                //unsigned, RW, default=0
+//Bit 15    reserved
+//Bit 14:13 reg_field_mode              //unsigned, RW, default=0
+//Bit 12    reg_eol_sel                 //unsigned, RW, default=0
+//Bit 11    reserved
+//Bit 10:8  reg_cmd_intr_len            //unsigned, RW, default=1
+//Bit 7:6   reg_cmd_req_size            //unsigned, RW, default=1
+//Bit 5:4   reg_burst_len               //unsigned, RW, default=1
+//Bit 3:2   reg_int_clr                 //unsigned, RW, default=0
+//Bit 1:0   ro_wrmif_abort              //unsigned, RO, default=0
+#define P_VDIN0_WRMIF_CTRL1                        (volatile uint32_t *)0xff810f48
+//Bit 31    reg_bubble                  //unsigned, RW, default=0
+//Bit 30    reg_swap_y                  //unsigned, RW, default=0
+//Bit 29:28 reg_pix_bits                //unsigned, RW, default=1 //0:8bit 1:10bit 2:12bit 3:16bit
+//Bit 27:26 reg_pix_fmt                 //unsigned, RW, default=0 //0:444 1:422 2:420 3:422(no bubble)
+//Bit 25    reg_pix_separate            //unsigned, RW, default=0
+//Bit 24    reg_uvswap                  //unsigned, RW, default=0
+//Bit 23:22 reg_vmode                   //unsigned, RW, default=2
+//Bit 21:20 reg_hmode                   //unsigned, RW, default=0
+//Bit 19    reserved
+//Bit 18:0  reg_descramble_ctrl         //unsigned, RW, default=0
+#define P_VDIN0_WRMIF_LUMA_CTRL0                   (volatile uint32_t *)0xff810f4c
+//Bit 31:30  reg_luma_sw_rst            //unsigned, RW, default=0
+//Bit 29:26  reserved
+//Bit 25     reg_luma_swap_64bit        //unsigned, RW, default=0
+//Bit 24     reg_luma_little_endian     //unsigned, RW, default=1
+//Bit 23     reg_luma_y_rev             //unsigned, RW, default=0
+//Bit 22     reg_luma_x_rev             //unsigned, RW, default=0
+//Bit 21:20  reg_luma_gclk_ctrl         //unsigned, RW, default=0
+//Bit 19:17  reserved
+//Bit 16:0   reg_luma_urgent_ctrl       //unsigned, RW, default=0
+#define P_VDIN0_WRMIF_LUMA_BADDR                   (volatile uint32_t *)0xff810f50
+//Bit 31:0   reg_luma_baddr             //unsigned, RW, default=0
+#define P_VDIN0_WRMIF_LUMA_X                       (volatile uint32_t *)0xff810f54
+//Bit 31:29 reserved
+//Bit 28:16 reg_luma_x_end0              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_luma_x_start0            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN0_WRMIF_LUMA_Y                       (volatile uint32_t *)0xff810f58
+//Bit 31:29 reserved
+//Bit 28:16 reg_luma_y_end0              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_luma_y_start0            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN0_WRMIF_LUMA_CTRL1                   (volatile uint32_t *)0xff810f5c
+//Bit 31:16 ro_luma_status              //unsigned, RO, default=0
+//Bit 15:14 ro_luma_abort               //unsigned, RO, default=0
+//Bit 13    reserved
+//Bit 12:0  reg_luma_stride             //unsigned, RW, default=4096
+#define P_VDIN0_WRMIF_CHRM_CTRL0                   (volatile uint32_t *)0xff810f60
+//Bit 31:30  reg_chrm_sw_rst            //unsigned, RW, default=0
+//Bit 29:26  reserved
+//Bit 25     reg_chrm_swap_64bit        //unsigned, RW, default=0
+//Bit 24     reg_chrm_little_endian     //unsigned, RW, default=1
+//Bit 23     reg_chrm_y_rev             //unsigned, RW, default=0
+//Bit 22     reg_chrm_x_rev             //unsigned, RW, default=0
+//Bit 21:20  reg_chrm_gclk_ctrl         //unsigned, RW, default=0
+//Bit 19:17  reserved
+//Bit 16:0   reg_chrm_urgent_ctrl       //unsigned, RW, default=0
+#define P_VDIN0_WRMIF_CHRM_BADDR                   (volatile uint32_t *)0xff810f64
+//Bit 31:0   reg_chrm_baddr             //unsigned, RW, default=0
+#define P_VDIN0_WRMIF_CHRM_X                       (volatile uint32_t *)0xff810f68
+//Bit 31:29 reserved
+//Bit 28:16 reg_chrm_x_end0              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_chrm_x_start0            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN0_WRMIF_CHRM_Y                       (volatile uint32_t *)0xff810f6c
+//Bit 31:29 reserved
+//Bit 28:16 reg_chrm_y_end0              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_chrm_y_start0            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN0_WRMIF_CHRM_CTRL1                   (volatile uint32_t *)0xff810f70
+//Bit 31:16 ro_chrm_status              //unsigned, RO, default=0
+//Bit 15:14 ro_chrm_abort               //unsigned, RO, default=0
+//Bit 13    reserved
+//Bit 12:0  reg_chrm_stride             //unsigned, RW, default=4096
+#define P_VDIN0_WRMIF_RGBA_CTRL                    (volatile uint32_t *)0xff810f74
+//Bit 31:12   reserved
+//Bit 11:4    reg_rgba_alp             //unsigned, RW, default=0
+//Bit 3       reserved
+//Bit 2:1     reg_rgba_mode            //unsigned, RW, default=0
+//Bit 0       reg_rgba_en              //unsigned, RW, default=0
+#define P_VDIN0_WRMIF_LUMA_X_SLC1                  (volatile uint32_t *)0xff810f78
+//Bit 31:29 reserved
+//Bit 28:16 reg_luma_x_end1              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_luma_x_start1            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN0_WRMIF_LUMA_Y_SLC1                  (volatile uint32_t *)0xff810f7c
+//Bit 31:29 reserved
+//Bit 28:16 reg_luma_y_end1              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_luma_y_start1            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN0_WRMIF_CHRM_X_SLC1                  (volatile uint32_t *)0xff810f80
+//Bit 31:29 reserved
+//Bit 28:16 reg_chrm_x_end1              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_chrm_x_start1            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN0_WRMIF_CHRM_Y_SLC1                  (volatile uint32_t *)0xff810f84
+//Bit 31:29 reserved
+//Bit 28:16 reg_chrm_y_end1              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_chrm_y_start1            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN0_WRMIF_LUMA_X_SLC2                  (volatile uint32_t *)0xff810f88
+//Bit 31:29 reserved
+//Bit 28:16 reg_luma_x_end2              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_luma_x_start2            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN0_WRMIF_LUMA_Y_SLC2                  (volatile uint32_t *)0xff810f8c
+//Bit 31:29 reserved
+//Bit 28:16 reg_luma_y_end2              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_luma_y_start2            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN0_WRMIF_CHRM_X_SLC2                  (volatile uint32_t *)0xff810f90
+//Bit 31:29 reserved
+//Bit 28:16 reg_chrm_x_end2              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_chrm_x_start2            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN0_WRMIF_CHRM_Y_SLC2                  (volatile uint32_t *)0xff810f94
+//Bit 31:29 reserved
+//Bit 28:16 reg_chrm_y_end2              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_chrm_y_start2            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN0_WRMIF_LUMA_X_SLC3                  (volatile uint32_t *)0xff810f98
+//Bit 31:29 reserved
+//Bit 28:16 reg_luma_x_end3              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_luma_x_start3            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN0_WRMIF_LUMA_Y_SLC3                  (volatile uint32_t *)0xff810f9c
+//Bit 31:29 reserved
+//Bit 28:16 reg_luma_y_end3              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_luma_y_start3            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN0_WRMIF_CHRM_X_SLC3                  (volatile uint32_t *)0xff810fa0
+//Bit 31:29 reserved
+//Bit 28:16 reg_chrm_x_end3              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_chrm_x_start3            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN0_WRMIF_CHRM_Y_SLC3                  (volatile uint32_t *)0xff810fa4
+//Bit 31:29 reserved
+//Bit 28:16 reg_chrm_y_end3              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_chrm_y_start3            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN0_WRMIF_MMU_CTRL                     (volatile uint32_t *)0xff810fa8
+//Bit 31:7  reserved
+//Bit 6:2   reg_mmu_pre_num         // unsigned , RW, default = 4,
+//Bit 1     reg_mmu_pg_mode         // unsigned , RW, default = 0,
+//Bit 0     reg_mmu_mode_en         // unsigned , RW, default = 0,
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./vdin0_wrmif_reg.h
+//
+//
+// Reading file:  ./vdin0_dolby_meta_reg.h
+//
+// synopsys translate_off
+// synopsys translate_on
+#define P_VDIN0_META_DSC_CTRL0                     (volatile uint32_t *)0xff810fc0
+//Bit 31           reg_meta_dolby_check_en          // unsigned ,    RW, default = 1
+//Bit 30           reg_meta_tunnel_swap_en          // unsigned ,    RW, default = 0
+//Bit 29:24        reg_meta_soft_rst                // unsigned ,    RW, default = 0
+//Bit 23:18        reserved
+//Bit 17           reg_meta_frame_rst               // unsigned ,    RW, default = 1
+//Bit 16           reg_meta_lsb                     // unsigned ,    RW, default = 1
+//Bit 15: 0        reg_meta_data_bytes              // unsigned ,    RW, default = 128
+#define P_VDIN0_META_DSC_CTRL1                     (volatile uint32_t *)0xff810fc4
+//Bit 31:16        reg_meta_data_start              // unsigned ,    RW, default = 0
+//Bit 15: 8        reserved
+//Bit  7: 0        reg_meta_crc_ctrl                // unsigned ,    RW, default = 3
+#define P_VDIN0_META_DSC_CTRL2                     (volatile uint32_t *)0xff810fc8
+//Bit 31           reserved
+//Bit 30           reg_meta_rd_mode                 // unsigned ,    RW, default = 0
+//Bit 29:20        reg_meta_wr_sum                  // unsigned ,    RW, default = 280
+//Bit 19:18        reserved
+//Bit 17: 0        reg_meta_tunnel_sel              // unsigned ,    RW, default = 18'h2c2d0
+#define P_VDIN0_META_DSC_CTRL3                     (volatile uint32_t *)0xff810fcc
+//Bit 31:16        reg_meta_start_addr              // unsigned ,    RW, default = 0
+//Bit 15: 0        reg_meta_byte_select             // unsigned ,    RW, default = 0
+#define P_VDIN0_META_AXI_CTRL0                     (volatile uint32_t *)0xff810fd0
+//Bit 31: 0        reg_meta_axi_ctrl0               // unsigned ,    RW, default = 32'h97181000
+#define P_VDIN0_META_AXI_CTRL1                     (volatile uint32_t *)0xff810fd4
+//Bit 31: 0        reg_meta_axi_ctrl1               // unsigned ,    RW, default = 32'h8000000
+#define P_VDIN0_META_AXI_CTRL2                     (volatile uint32_t *)0xff810fd8
+//Bit 31: 0        reg_meta_axi_ctrl2               // unsigned ,    RW, default = 32'h10001000
+#define P_VDIN0_META_AXI_CTRL3                     (volatile uint32_t *)0xff810fdc
+//Bit 31: 0        reg_meta_axi_ctrl3               // unsigned ,    RW, default = 32'h10
+#define P_VDIN0_META_DSC_STATUS0                   (volatile uint32_t *)0xff810fe0
+//Bit 31: 8        reg_meta_axi_status0             // unsigned ,    RO, default = 0
+//Bit  7: 0        reg_meta_byte                    // unsigned ,    RO, default = 0
+#define P_VDIN0_META_DSC_STATUS1                   (volatile uint32_t *)0xff810fe4
+//Bit 31:0         reg_meta_sram                    // unsigned ,    RO, default = 0
+#define P_VDIN0_META_DSC_STATUS2                   (volatile uint32_t *)0xff810fe8
+//Bit 31:28        reg_meta_axi_status1             // unsigned ,    RO, default = 0
+//Bit 27           reg_meta_valid                   // unsigned ,    RO, default = 0
+//Bit 26:21        reserved
+//Bit 20:19        reg_meta_crc_status              // unsigned ,    RO, default = 0
+//Bit 18:11        reg_meta_crc_count               // unsigned ,    RO, default = 0
+//Bit 10           reg_meta_crc_pass                // unsigned ,    RO, default = 0
+//Bit  9: 0        reg_meta_addr                    // unsigned ,    RO, default = 0
+#define P_VDIN0_META_DSC_STATUS3                   (volatile uint32_t *)0xff810fec
+//Bit 31: 0        reg_meta_axi_status2             // unsigned ,    RO, default = 0
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./vdin0_dolby_meta_reg.h
+//
+//===========================================================================
+// -----------------------------------------------
+// REG_BASE:  VDIN1_MISC_VCBUS_BASE = 0x44
+// -----------------------------------------------
+//===========================================================================
+//
+// Reading file:  ./vdin1_patg_reg.h
+//
+// synopsys translate_off
+// synopsys translate_on
+#define P_VDIN1_IP_PAT_CTRL                        (volatile uint32_t *)0xff811000
+//Bit 31: 9        reserved
+//Bit  8           reg_ip_pat_en             // unsigned ,    RW, default = 0  enable ip pattern generation
+//Bit  7            reserved
+//Bit  6            reserved
+//Bit  5: 4        reg_ip_pat_sel            // unsigned ,    RW, default = 2  selection ip pattern generation, 0: static dot-by-dot check pattern, 1: ramp or purely color, 2or3: moving blocks  with cadences;
+//Bit  3           reg_ip_pat_xrmp_mode      // unsigned ,    RW, default = 0  0: ramp-up; 1: 256 gain for this direction
+//Bit  2           reg_ip_pat_yrmp_mode      // unsigned ,    RW, default = 1  0: ramp-up; 1: 256 gain for this direction
+//Bit  1           reg_ip_pat_xinvt          // unsigned ,    RW, default = 0  enalbe x index invert
+//Bit  0           reg_ip_pat_yinvt          // unsigned ,    RW, default = 0  enable y index invert
+#define P_VDIN1_IP_PAT_XY_SCL                      (volatile uint32_t *)0xff811004
+//Bit 31:29        reserved
+//Bit 28           reg_frame_hold            // unsigned ,    RW, default = 0
+//Bit 27:16        reg_ip_pat_xidx_scale     // unsigned ,    RW, default = 34  index scale
+//Bit 15:12        reserved
+//Bit 11: 0        reg_ip_pat_yidx_scale     // unsigned ,    RW, default = 30  index scale
+#define P_VDIN1_IP_PAT_XY_OF_SHFT                  (volatile uint32_t *)0xff811008
+//Bit 31:28        reserved
+//Bit 27:16        reg_ip_pat_xidx_ofset     // unsigned ,    RW, default = 0  index offset
+//Bit 15: 4        reg_ip_pat_yidx_ofset     // unsigned ,    RW, default = 0  index offset
+//Bit  3: 2        reg_ip_pat_xidx_rshft     // unsigned ,    RW, default = 0  0~3
+//Bit  1: 0        reg_ip_pat_yidx_rshft     // unsigned ,    RW, default = 0  0~3
+#define P_VDIN1_IP_PAT_FG_XRMP_RGB                 (volatile uint32_t *)0xff81100c
+//Bit 31:24        reserved
+//Bit 23:16        reg_ip_pat_fg_xrmp_rgb_0  // unsigned ,    RW, default = 255
+//Bit 15: 8        reg_ip_pat_fg_xrmp_rgb_1  // unsigned ,    RW, default = 255
+//Bit  7: 0        reg_ip_pat_fg_xrmp_rgb_2  // unsigned ,    RW, default = 255  ramp scale
+#define P_VDIN1_IP_PAT_BG_YRMP_RGB                 (volatile uint32_t *)0xff811010
+//Bit 31:24        reserved
+//Bit 23:16        reg_ip_pat_bg_yrmp_rgb_0  // unsigned ,    RW, default = 255
+//Bit 15: 8        reg_ip_pat_bg_yrmp_rgb_1  // unsigned ,    RW, default = 255
+//Bit  7: 0        reg_ip_pat_bg_yrmp_rgb_2  // unsigned ,    RW, default = 255  ramp scale
+#define P_VDIN1_IP_PAT_RECT_LOCATION               (volatile uint32_t *)0xff811014
+//Bit 31            reserved
+//Bit 30:16        reg_ip_pat_rect_xy_0      // unsigned ,    RW, default = 128  rectangle size x_st;
+//Bit 15            reserved
+//Bit 14: 0        reg_ip_pat_rect_xy_1      // unsigned ,    RW, default = 128  rectangle size y_st;
+#define P_VDIN1_IP_PAT_RECT_SIZE                   (volatile uint32_t *)0xff811018
+//Bit 31            reserved
+//Bit 30:16        reg_ip_pat_rect_xsize     // unsigned ,    RW, default = 128  rectangle xsize width;
+//Bit 15            reserved
+//Bit 14: 0        reg_ip_pat_rect_ysize     // unsigned ,    RW, default = 128  rectangle ysize height;
+#define P_VDIN1_IP_PAT_RECT_MV                     (volatile uint32_t *)0xff81101c
+//Bit 31:29        reserved
+//Bit 28:16        reg_ip_pat_rect_mvx       // signed ,    RW, default = 10  rectangle mvx;
+//Bit 15:12        reserved
+//Bit 11: 0        reg_ip_pat_rect_mvy       // signed ,    RW, default = 5  rectangle mvy;
+#define P_VDIN1_IP_PAT_RECT_CYCLE                  (volatile uint32_t *)0xff811020
+//Bit 31: 9        reserved
+//Bit  8           reg_ip_pat_move_mode      // unsigned ,    RW, default = 0  rectangle move mode, 0:beyond rectangle no display; 1:beyond rectangle return
+//Bit  7: 5        reg_ip_pat_mode           // unsigned ,    RW, default = 0  0: video; 1:22; 2:32; 3: 3223; 4: 2224; 5:32322; 6:44; refer to reg_ip_pat_rect_cycle and reg_ip_pat_rect_flg.
+//Bit  4: 0        reg_ip_pat_rect_cycle     // unsigned ,    RW, default = 12  cycle of rectangle, work with rectangle flags, 0 or 1: video, 2: 22, 5: 32, 10: 4222, 12: 32322 ....
+#define P_VDIN1_IP_PAT_RECT_FLG                    (volatile uint32_t *)0xff811024
+//Bit 31: 0        reg_ip_pat_rect_flg       // unsigned ,    RW, default = 2378  0x3e,0 or 1: video; 0x2: 22; 0x12: 32; 0xa94: 22323; 0x2a8: 2224 ...
+#define P_VDIN1_IP_PAT_GCLK_CTRL                   (volatile uint32_t *)0xff811028
+//Bit 31: 4        reserved
+//Bit  3: 2        reg_reg_gclk_ctrl         // unsigned ,    RW, default = 0  reg clk gate ctrl;
+//Bit  1: 0        reg_ip_pat_gclk_ctrl      // unsigned ,    RW, default = 0  pat gen clk gate ctrl;
+#define P_VDIN1_HW_IP_PAT_TEST_BG                  (volatile uint32_t *)0xff81102c
+//Bit  31:25       reserved
+//Bit  24          reg_hw_test_pat_en        // unsigned ,    RW, default = 0  reg_test_bg3_mv;
+//Bit  23:16       reg_test_bg3_mv           // unsigned ,    RW, default = 5  reg_test_bg3_mv;
+//Bit  15: 8       reg_test_bg2_mv           // unsigned ,    RW, default = 5  reg_test_bg2_mv;
+//Bit  7 : 0       reg_test_bg1_mv           // unsigned ,    RW, default = 5  reg_test_bg1_mv;
+#define P_VDIN1_HW_IP_PAT_TEST_GRID                (volatile uint32_t *)0xff811030
+//Bit  31:24       reg_test_grid_w           // unsigned ,    RW, default = 5   reg_test_grid_w;
+//Bit  23:16       reg_test_grid_r           // unsigned ,    RW, default = 60  reg_test_grid_r;
+//Bit  15:8        reg_test_grid_g           // unsigned ,    RW, default = 70  reg_test_grid_g;
+//Bit  7: 0        reg_test_grid_b           // unsigned ,    RW, default = 80  reg_test_grid_b;
+#define P_VDIN1_HW_IP_PAT_TEST_BB0                 (volatile uint32_t *)0xff811034
+//Bit  31:26       reserved
+//Bit  25:13       reg_test_bb0              // unsigned ,    RW, default = 0  reg_test_bb0;
+//Bit  12:0        reg_test_bb1              // unsigned ,    RW, default = 0  reg_test_bb1;
+#define P_VDIN1_HW_IP_PAT_TEST_BB1                 (volatile uint32_t *)0xff811038
+//Bit  31:26       reserved
+//Bit  25:13       reg_test_bb2              // unsigned ,    RW, default = 4095  reg_test_bb2;
+//Bit  12:0        reg_test_bb3              // unsigned ,    RW, default = 4095  reg_test_bb3;
+#define P_VDIN1_HW_IP_PAT_TEST_LOGO0               (volatile uint32_t *)0xff81103c
+//Bit  31:26       reserved
+//Bit  25:13       reg_test_logo0            // unsigned ,    RW, default = 0  reg_test_logo0;
+//Bit  12:0        reg_test_logo1            // unsigned ,    RW, default = 0  reg_test_logo1;
+#define P_VDIN1_HW_IP_PAT_TEST_LOGO1               (volatile uint32_t *)0xff811040
+//Bit  31:26       reserved
+//Bit  25:13       reg_test_logo2            // unsigned ,    RW, default = 0  reg_test_logo2;
+//Bit  12:0        reg_test_logo3            // unsigned ,    RW, default = 0  reg_test_logo3;
+#define P_VDIN1_HW_IP_PAT_START_CTRL               (volatile uint32_t *)0xff811044
+//Bit  31:17       reserved
+//Bit  16          reg_patg_start_sel         // unsigned ,    RW, default = 0  reg_inp_start_sel;
+//Bit  15:13       reserved
+//Bit  12:0        reg_patg_hold_num          // unsigned ,    RW, default = 5  reg_inp_hold_num;
+#define P_VDIN1_HW_IP_PAT_TRIGGLE                  (volatile uint32_t *)0xff811048
+//Bit  31:1        reserved
+//Bit  0           pls_patg_frm_start         // unsigned ,    RW, default = 5  pls_inp_frm_start,need config when reg_inp_start_sel high;
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./vdin1_patg_reg.h
+//
+//
+// Reading file:  ./vdin1_hdr2_reg.h
+//
+// synopsys translate_off
+// synopsys translate_on
+#define P_VDIN1_HDR2_CTRL                          (volatile uint32_t *)0xff811080
+//Bit 31:25        reserved
+//Bit 24           reg_ergb_sel_mode         // unsigned ,    RW, default = 0  hist input source select, 0: input rgb 1: output rgb
+//Bit 23:21        reserved
+//Bit 20:18        reg_din_swap              // unsigned ,    RW, default = 0  reg_din_swap, hw reg
+//Bit 17           reg_out_rgb               // unsigned ,    RW, default = 1  reg_out_fmt
+//Bit 16           reg_only_mat              // unsigned ,    RW, default = 0  reg_only_mat, hw reg
+//Bit 15           reg_mtrxo_en              // unsigned ,    RW, default = 1  mtrixo_en
+//Bit 14           reg_mtrxi_en              // unsigned ,    RW, default = 1  mtrixi_en
+//Bit 13           reg_hdr2_top_en           // unsigned ,    RW, default = 0  hdr2 top enable, hw reg
+//Bit 12           reg_c_gain_mode           // unsigned ,    RW, default = 1
+//Bit 11: 8        reserved
+//Bit  7: 6        reg_gmut_mode             // unsigned ,    RW, default = 1  gmut mode
+//Bit  5           reg_in_shift              // unsigned ,    RW, default = 0  0: use input U10 process,IE_BW=10; 1: use input u12 process
+//Bit  4           reg_in_fmt                // unsigned ,    RW, default = 1  20180719,input already RGB(2020),no need trans
+//Bit  3           reg_eo_enable             // unsigned ,    RW, default = 1
+//Bit  2           reg_oe_enable             // unsigned ,    RW, default = 1
+//Bit  1           reg_ogain_enable          // unsigned ,    RW, default = 1
+//Bit  0           reg_cgain_enable          // unsigned ,    RW, default = 0
+#define P_VDIN1_HDR2_CLK_GATE                      (volatile uint32_t *)0xff811084
+//Bit 31: 0        reg_gclk_ctrl             // unsigned ,    RW, default = 0
+#define P_VDIN1_HDR2_MATRIXI_COEF00_01             (volatile uint32_t *)0xff811088
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef00        // signed ,    RW, default = 1023  reg_mtrxi_coef_00
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef01        // signed ,    RW, default = 0  reg_mtrxi_coef_01
+#define P_VDIN1_HDR2_MATRIXI_COEF02_10             (volatile uint32_t *)0xff81108c
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef02        // signed ,    RW, default = 1510  reg_mtrxi_coef_02
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef10        // signed ,    RW, default = 1023  reg_mtrxi_coef_10
+#define P_VDIN1_HDR2_MATRIXI_COEF11_12             (volatile uint32_t *)0xff811090
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef11        // signed ,    RW, default = -168  reg_mtrxi_coef_11
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef12        // signed ,    RW, default = -585  reg_mtrxi_coef_12
+#define P_VDIN1_HDR2_MATRIXI_COEF20_21             (volatile uint32_t *)0xff811094
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef20        // signed ,    RW, default = 1023  reg_mtrxi_coef_20
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef21        // signed ,    RW, default = 1926  reg_mtrxi_coef_21
+#define P_VDIN1_HDR2_MATRIXI_COEF22                (volatile uint32_t *)0xff811098
+//Bit 31:13        reserved
+//Bit 12: 0        reg_mtrxi_coef22        // signed ,    RW, default = 0  reg_mtrxi_coef_22
+#define P_VDIN1_HDR2_MATRIXI_COEF30_31             (volatile uint32_t *)0xff81109c
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef30        // signed ,    RW, default = 0  reg_mtrxi_coef_30
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef31        // signed ,    RW, default = 0  reg_mtrxi_coef_31
+#define P_VDIN1_HDR2_MATRIXI_COEF32_40             (volatile uint32_t *)0xff8110a0
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef32        // signed ,    RW, default = 0  reg_mtrxi_coef_32
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef40        // signed ,    RW, default = 0  reg_mtrxi_coef_40
+#define P_VDIN1_HDR2_MATRIXI_COEF41_42             (volatile uint32_t *)0xff8110a4
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef41        // signed ,    RW, default = 0  reg_mtrxi_coef_41
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef42        // signed ,    RW, default = 0  reg_mtrxi_coef_42
+#define P_VDIN1_HDR2_MATRIXI_OFFSET0_1             (volatile uint32_t *)0xff8110a8
+//Bit 31:27        reserved
+//Bit 26:16        reg_mtrxi_offst_oup0     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_0
+//Bit 15:11        reserved
+//Bit 10: 0        reg_mtrxi_offst_oup1     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_1
+#define P_VDIN1_HDR2_MATRIXI_OFFSET2               (volatile uint32_t *)0xff8110ac
+//Bit 31:11        reserved
+//Bit 10: 0        reg_mtrxi_offst_oup2     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_2
+#define P_VDIN1_HDR2_MATRIXI_PRE_OFFSET0_1         (volatile uint32_t *)0xff8110b0
+//Bit 31:27        reserved
+//Bit 26:16        reg_mtrxi_offst_inp0     // signed ,    RW, default = 0
+//Bit 15:11        reserved
+//Bit 10: 0        reg_mtrxi_offst_inp1     // signed ,    RW, default = -512
+#define P_VDIN1_HDR2_MATRIXI_PRE_OFFSET2           (volatile uint32_t *)0xff8110b4
+//Bit 31:11        reserved
+//Bit 10: 0        reg_mtrxi_offst_inp2     // signed ,    RW, default = -512
+#define P_VDIN1_HDR2_MATRIXO_COEF00_01             (volatile uint32_t *)0xff8110b8
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef00        // signed ,    RW, default = 218
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef01        // signed ,    RW, default = 732
+#define P_VDIN1_HDR2_MATRIXO_COEF02_10             (volatile uint32_t *)0xff8110bc
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef02        // signed ,    RW, default = 74
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef10        // signed ,    RW, default = -117
+#define P_VDIN1_HDR2_MATRIXO_COEF11_12             (volatile uint32_t *)0xff8110c0
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef11        // signed ,    RW, default = -395
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef12        // signed ,    RW, default = 512
+#define P_VDIN1_HDR2_MATRIXO_COEF20_21             (volatile uint32_t *)0xff8110c4
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef20        // signed ,    RW, default = 512
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef21        // signed ,    RW, default = -465
+#define P_VDIN1_HDR2_MATRIXO_COEF22                (volatile uint32_t *)0xff8110c8
+//Bit 31:13        reserved
+//Bit 12: 0        reg_mtrxo_coef22        // signed ,    RW, default = -47
+#define P_VDIN1_HDR2_MATRIXO_COEF30_31             (volatile uint32_t *)0xff8110cc
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef30        // signed ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef31        // signed ,    RW, default = 0
+#define P_VDIN1_HDR2_MATRIXO_COEF32_40             (volatile uint32_t *)0xff8110d0
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef32        // signed ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef40        // signed ,    RW, default = 0
+#define P_VDIN1_HDR2_MATRIXO_COEF41_42             (volatile uint32_t *)0xff8110d4
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef41        // signed ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef42        // signed ,    RW, default = 0
+#define P_VDIN1_HDR2_MATRIXO_OFFSET0_1             (volatile uint32_t *)0xff8110d8
+//Bit 31:27        reserved
+//Bit 26:16        reg_mtrxo_offst_oup0     // signed ,    RW, default = 0  reg_mtrxo_offst_oup_0
+//Bit 15:11        reserved
+//Bit 10: 0        reg_mtrxo_offst_oup1     // signed ,    RW, default = 512  reg_mtrxo_offst_oup_1
+#define P_VDIN1_HDR2_MATRIXO_OFFSET2               (volatile uint32_t *)0xff8110dc
+//Bit 31:11        reserved
+//Bit 10: 0        reg_mtrxo_offst_oup2     // signed ,    RW, default = 512  reg_mtrxo_offst_oup_2
+#define P_VDIN1_HDR2_MATRIXO_PRE_OFFSET0_1         (volatile uint32_t *)0xff8110e0
+//Bit 31:27        reserved
+//Bit 26:16        reg_mtrxo_offst_inp0     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_0
+//Bit 15:11        reserved
+//Bit 10: 0        reg_mtrxo_offst_inp1     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_1
+#define P_VDIN1_HDR2_MATRIXO_PRE_OFFSET2           (volatile uint32_t *)0xff8110e4
+//Bit 31:11        reserved
+//Bit 10: 0        reg_mtrxo_offst_inp2     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_2
+#define P_VDIN1_HDR2_MATRIXI_CLIP                  (volatile uint32_t *)0xff8110e8
+//Bit 31:20        reserved
+//Bit 19: 8        reg_mtrxi_comp_thrd       // unsigned ,    RW, default = 0
+//Bit  7: 5        reg_mtrxi_rs              // signed ,    RW, default = 0  of the coef: -2: norm to 256; -1: norm to 512; 0: normalized to 1024 as 1; 1: norm to 2048; 2: norm to 4096;
+//Bit  4: 3        reg_mtrxi_clmod           // unsigned ,    RW, default = 0  luma mode of BT2020: 0: non-constant luma or none BT2020;  1: BT2020 CL Y'R'B'=>Y'Cb'Cr' (B'/R'-Y') sign; 2: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr' sign; 3: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr'- 2^(BL-1) sign;
+//Bit  2: 0        reserved
+#define P_VDIN1_HDR2_MATRIXO_CLIP                  (volatile uint32_t *)0xff8110ec
+//Bit 31:20        reserved
+//Bit 19: 8        reg_mtrxo_comp_thrd       // unsigned ,    RW, default = 0
+//Bit  7: 5        reg_mtrxo_rs              // signed ,    RW, default = 0  of the coef: -2: norm to 256; -1: norm to 512; 0: normalized to 1024 as 1; 1: norm to 2048; 2: norm to 4096;
+//Bit  4: 3        reg_mtrxo_clmod           // unsigned ,    RW, default = 0  luma mode of BT2020: 0: non-constant luma or none BT2020;  1: BT2020 CL Y'R'B'=>Y'Cb'Cr' (B'/R'-Y') sign; 2: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr' sign; 3: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr'- 2^(BL-1) sign;
+//Bit  2: 0        reserved
+#define P_VDIN1_HDR2_CGAIN_OFFT                    (volatile uint32_t *)0xff8110f0
+//Bit 31:27        reserved
+//Bit 26:16        reg_cgain_oft2            // unsigned ,    RW, default = 512  hw reg
+//Bit 15:11        reserved
+//Bit 10: 0        reg_cgain_oft1            // unsigned ,    RW, default = 512  hw reg
+#define P_VDIN1_HDR2_HIST_RD                       (volatile uint32_t *)0xff8110f4
+//Bit 31:24        reserved
+//Bit 23: 0        reg_hist_status           // unsigned ,    RW, default = 0
+#define P_VDIN1_EOTF_LUT_ADDR_PORT                 (volatile uint32_t *)0xff8110f8
+#define P_VDIN1_EOTF_LUT_DATA_PORT                 (volatile uint32_t *)0xff8110fc
+#define P_VDIN1_OETF_LUT_ADDR_PORT                 (volatile uint32_t *)0xff811100
+#define P_VDIN1_OETF_LUT_DATA_PORT                 (volatile uint32_t *)0xff811104
+#define P_VDIN1_CGAIN_LUT_ADDR_PORT                (volatile uint32_t *)0xff811108
+#define P_VDIN1_CGAIN_LUT_DATA_PORT                (volatile uint32_t *)0xff81110c
+#define P_VDIN1_HDR2_CGAIN_COEF0                   (volatile uint32_t *)0xff811110
+//Bit 31:28        reserved
+//Bit 27:16        reg_coef1                 // unsigned ,    RW, default = 2376  reg_c_gain_lim_coef1
+//Bit 15:12        reserved
+//Bit 11: 0        reg_coef0                 // unsigned ,    RW, default = 920  reg_c_gain_lim_coef0
+#define P_VDIN1_HDR2_CGAIN_COEF1                   (volatile uint32_t *)0xff811114
+//Bit 31           reg_sel_opt               // unsigned ,    RW, default = 1
+//Bit 30:28        reserved
+//Bit 27:16        reg_maxrgb                // unsigned ,    RW, default = 1023  max rgb in nolinear domain
+//Bit 15:12        reserved
+//Bit 11: 0        reg_c_gain_lim_coef_2     // unsigned ,    RW, default = 208  reg_c_gain_lim_coef2
+#define P_VDIN1_OGAIN_LUT_ADDR_PORT                (volatile uint32_t *)0xff811118
+#define P_VDIN1_OGAIN_LUT_DATA_PORT                (volatile uint32_t *)0xff81111c
+#define P_VDIN1_HDR2_ADPS_CTRL                     (volatile uint32_t *)0xff811120
+//Bit 31:24        reserved
+//Bit 23:20        reg_adpscl1_sft           // unsigned ,    RW, default = 5  adpscl shift
+//Bit 19:18        reserved
+//Bit 17           reg_ogain_blend_mode      // unsigned ,    RW, default = 0  adpscl and adpscl1 result blending or not
+//Bit 16           reg_adpscl_sel_opt        // unsigned ,    RW, default = 1  hw reg
+//Bit 15:14        reserved
+//Bit 13: 8        reg_adpscl_max            // unsigned ,    RW, default = 24
+//Bit  7           reg_adpscl_clip_en        // unsigned ,    RW, default = 0  clip enable
+//Bit  6           reg_adpscl_bypass2        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
+//Bit  5           reg_adpscl_bypass1        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
+//Bit  4           reg_adpscl_bypass0        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
+//Bit  3: 2        reg_adpscl1_mode          // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
+//Bit  1: 0        reg_adpscl_mode           // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
+#define P_VDIN1_HDR2_ADPS_ALPHA0                   (volatile uint32_t *)0xff811124
+//Bit 31:30        reserved
+//Bit 29:16        reg_adpscl_alpha1        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
+//Bit 15:14        reserved
+//Bit 13: 0        reg_adpscl_alpha0        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
+#define P_VDIN1_HDR2_ADPS_ALPHA1                   (volatile uint32_t *)0xff811128
+//Bit 31:28        reg_adpscl_shift0         // unsigned ,    RW, default = 12
+//Bit 27:25        reserved
+//Bit 24:20        reg_adpscl_shift1         // unsigned ,    RW, default = 14
+//Bit 19:16        reg_adpscl_shift2         // unsigned ,    RW, default = 12  hw no use
+//Bit 15:14        reserved
+//Bit 13: 0        reg_adpscl_alpha2        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
+#define P_VDIN1_HDR2_ADPS_BETA0                    (volatile uint32_t *)0xff81112c
+//Bit 31:21        reserved
+//Bit 20: 0        reg_adpscl_beta0         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
+#define P_VDIN1_HDR2_ADPS_BETA1                    (volatile uint32_t *)0xff811130
+//Bit 31:21        reserved
+//Bit 20: 0        reg_adpscl_beta1         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
+#define P_VDIN1_HDR2_ADPS_BETA2                    (volatile uint32_t *)0xff811134
+//Bit 31:21        reserved
+//Bit 20: 0        reg_adpscl_beta2         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
+#define P_VDIN1_HDR2_ADPS_COEF0                    (volatile uint32_t *)0xff811138
+//Bit 31:28        reserved
+//Bit 27:16        reg_adpscl_ys_coef1      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+//Bit 15:12        reserved
+//Bit 11: 0        reg_adpscl_ys_coef0      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+#define P_VDIN1_HDR2_ADPS_COEF1                    (volatile uint32_t *)0xff81113c
+//Bit 31:12        reserved
+//Bit 11: 0        reg_adpscl_ys_coef2      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+#define P_VDIN1_HDR2_GMUT_CTRL                     (volatile uint32_t *)0xff811140
+//Bit 31: 5        reserved
+//Bit  4           reg_new_mode              // unsigned ,    RW, default = 0
+//Bit  3: 0        reg_gmut_shift            // unsigned ,    RW, default = 8  mult shift  means, if shift = 14, coef = 0x4000; gain = 1
+#define P_VDIN1_HDR2_GMUT_COEF0                    (volatile uint32_t *)0xff811144
+//Bit 31:16        reg_gmut_coef01         // signed ,    RW, default = -150
+//Bit 15: 0        reg_gmut_coef00         // signed ,    RW, default = 425
+#define P_VDIN1_HDR2_GMUT_COEF1                    (volatile uint32_t *)0xff811148
+//Bit 31:16        reg_gmut_coef10         // signed ,    RW, default = -31
+//Bit 15: 0        reg_gmut_coef02         // signed ,    RW, default = -18
+#define P_VDIN1_HDR2_GMUT_COEF2                    (volatile uint32_t *)0xff81114c
+//Bit 31:16        reg_gmut_coef12         // signed ,    RW, default = -2
+//Bit 15: 0        reg_gmut_coef11         // signed ,    RW, default = 290
+#define P_VDIN1_HDR2_GMUT_COEF3                    (volatile uint32_t *)0xff811150
+//Bit 31:16        reg_gmut_coef21         // signed ,    RW, default = -25
+//Bit 15: 0        reg_gmut_coef20         // signed ,    RW, default = -5
+#define P_VDIN1_HDR2_GMUT_COEF4                    (volatile uint32_t *)0xff811154
+//Bit 31:16        reserved
+//Bit 15: 0        reg_gmut_coef_2_2         // signed ,    RW, default = 286
+#define P_VDIN1_HDR2_PIPE_CTRL1                    (volatile uint32_t *)0xff811158
+//Bit 31:24        reg_vblank_num_oetf       // unsigned ,    RW, default = 4
+//Bit 23:16        reg_hblank_num_oetf       // unsigned ,    RW, default = 4
+//Bit 15: 8        reg_vblank_num_eotf       // unsigned ,    RW, default = 10
+//Bit  7: 0        reg_hblank_num_eotf       // unsigned ,    RW, default = 10
+#define P_VDIN1_HDR2_PIPE_CTRL2                    (volatile uint32_t *)0xff81115c
+//Bit 31:24        reg_vblank_num_cgain      // unsigned ,    RW, default = 10
+//Bit 23:16        reg_hblank_num_cgain      // unsigned ,    RW, default = 10
+//Bit 15: 8        reg_vblank_num_gmut       // unsigned ,    RW, default = 17
+//Bit  7: 0        reg_hblank_num_gmut       // unsigned ,    RW, default = 17
+#define P_VDIN1_HDR2_PIPE_CTRL3                    (volatile uint32_t *)0xff811160
+//Bit 31:24        reg_vblank_num_adps       // unsigned ,    RW, default = 22
+//Bit 23:16        reg_hblank_num_adps       // unsigned ,    RW, default = 22
+//Bit 15: 8        reg_vblank_num_uv         // unsigned ,    RW, default = 4
+//Bit  7: 0        reg_hblank_num_uv         // unsigned ,    RW, default = 4
+#define P_VDIN1_HDR2_PROC_WIN1                     (volatile uint32_t *)0xff811164
+//Bit 31           reg_proc_win_gmut_en      // unsigned ,    RW, default = 0  hw reg
+//Bit 30           reg_proc_win_adps_en      // unsigned ,    RW, default = 0  hw reg
+//Bit 29           reg_proc_win_cgain_en     // unsigned ,    RW, default = 0  hw reg
+//Bit 28:16        reg_proc_x_ed             // unsigned ,    RW, default = 99
+//Bit 15:13        reserved
+//Bit 12: 0        reg_proc_x_st             // unsigned ,    RW, default = 0
+#define P_VDIN1_HDR2_PROC_WIN2                     (volatile uint32_t *)0xff811168
+//Bit 31:30        reserved
+//Bit 29           reg_proc_win_aicr_en      // unsigned ,    RW, default = 1  hw reg
+//Bit 28:16        reg_proc_y_ed             // unsigned ,    RW, default = 99
+//Bit 15:13        reserved
+//Bit 12: 0        reg_proc_y_st             // unsigned ,    RW, default = 0
+#define P_VDIN1_HDR2_MATRIXI_EN_CTRL               (volatile uint32_t *)0xff81116c
+//Bit 31: 8        reserved
+//Bit  7: 0        reg_matrixi_en_ctrl       // unsigned ,    RW, default = 0
+#define P_VDIN1_HDR2_MATRIXO_EN_CTRL               (volatile uint32_t *)0xff811170
+//Bit 31: 8        reserved
+//Bit  7: 0        reg_matrixo_en_ctrl       // unsigned ,    RW, default = 0
+#define P_VDIN1_HDR2_HIST_CTRL                     (volatile uint32_t *)0xff811174
+//Bit 31:25        reserved
+//Bit 24:17        reg_vcbus_rd_idx          // unsigned ,    RW, default = 0  hw reg
+//Bit 16           reg_hist_enable           // unsigned ,    RW, default = 0  hw reg
+//Bit 15: 8        reg_gclk_ctrl0            // unsigned ,    RW, default = 20  hw reg
+//Bit  7: 6        reserved
+//Bit  5           reg_piecewise_mode        // unsigned ,    RW, default = 0  hist statistic mode select; 1 for piecewise,0 for equal step
+//Bit  4           reg_hist_win_mode         // unsigned ,    RW, default = 1  1 for doing hist statistic processing inside window; 0 for outside window
+//Bit  3           reg_maxRGB_rshift         // unsigned ,    RW, default = 0  o domain data (mainly sdr) shift
+//Bit  2: 0        reg_maxRGB_sel            // unsigned ,    RW, default = 0  hist statistic data select 0: non-linear MAX(R',G',B') before EOTF 2: non-linear Y' before EOTF 3:non-linear sat before EOTF; 4:   linear MAX(R,G,B) after EOTF, default 5~7:  linear Y after EOTF
+#define P_VDIN1_HDR2_HIST_H_START_END              (volatile uint32_t *)0xff811178
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_proc_x_st        // unsigned ,    RW, default = 0  hist proc start x
+//Bit 15:13        reserved
+//Bit 12: 0        reg_hist_proc_x_ed        // unsigned ,    RW, default = 99  hist proc end x
+#define P_VDIN1_HDR2_HIST_V_START_END              (volatile uint32_t *)0xff81117c
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_proc_y_st        // unsigned ,    RW, default = 0  hist proc start y
+//Bit 15:13        reserved
+//Bit 12: 0        reg_hist_proc_y_ed        // unsigned ,    RW, default = 99  hist proc end y
+#define P_VDIN1_OGAIN_LUT1_ADDR_PORT               (volatile uint32_t *)0xff811180
+#define P_VDIN1_OGAIN_LUT1_DATA_PORT               (volatile uint32_t *)0xff811184
+#define P_VDIN1_HDR2_CGAIN_VIVID                   (volatile uint32_t *)0xff811188
+//Bit 31:30        reserved
+//Bit 29:26        reg_omax_sync_gain_sft    // unsigned ,    RW, default = 0
+//Bit 25:16        reg_omax_sync_gain        // unsigned ,    RW, default = 1
+//Bit 15: 4        reserved
+//Bit 3:2          reg_cgain_pos             // unsigned ,    RW, default = 0
+//Bit 1            reg_ogain_inser           // unsigned ,    RW, default = 0
+//Bit 0            reserved
+#define P_VDIN1_HDR2_GMUT_COMP0                    (volatile uint32_t *)0xff81118c
+//Bit 31           reg_hdr2_gm_comp_en       // unsigned ,    RW, default = 1
+//Bit 30:28        reserved
+//Bit 27: 8        reg_hdr_comp_ofst_r       // unsigned ,    RW, default = 85900
+//Bit  7: 0        reserved
+#define P_VDIN1_HDR2_GMUT_COMP1                    (volatile uint32_t *)0xff811190
+//Bit 31:28        reserved
+//Bit 27: 8        reg_hdr_comp_ofst_g       // unsigned ,    RW, default = 85900
+//Bit  7: 0        reserved
+#define P_VDIN1_HDR2_GMUT_COMP2                    (volatile uint32_t *)0xff811194
+//Bit 31:28        reserved
+//Bit 27: 8        reg_hdr_comp_ofst_b       // unsigned ,    RW, default = 85900
+//Bit  7: 0        reserved
+#define P_VDIN1_HDR2_GMUT_COMP3                    (volatile uint32_t *)0xff811198
+//Bit 31:28        reserved
+//Bit 27: 8        reg_hdr_comp_min_r        // unsigned ,    RW, default = 510025
+//Bit  7: 0        reserved
+#define P_VDIN1_HDR2_GMUT_COMP4                    (volatile uint32_t *)0xff81119c
+//Bit 31:28        reserved
+//Bit 27: 8        reg_hdr_comp_min_g        // unsigned ,    RW, default = 472965
+//Bit  7: 0        reserved
+#define P_VDIN1_HDR2_GMUT_COMP5                    (volatile uint32_t *)0xff8111a0
+//Bit 31:28        reserved
+//Bit 27: 8        reg_hdr_comp_min_b        // unsigned ,    RW, default = 467019
+//Bit  7: 0        reserved
+#define P_VDIN1_HDR2_GMUT_COMP6                    (volatile uint32_t *)0xff8111a4
+//Bit 31:30        reserved
+//Bit 29: 8        reg_hdr_comp_rat_r        // unsigned ,    RW, default = 152108
+//Bit  7: 0        reserved
+#define P_VDIN1_HDR2_GMUT_COMP7                    (volatile uint32_t *)0xff8111a8
+//Bit 31:30        reserved
+//Bit 29: 8        reg_hdr_comp_rat_g        // unsigned ,    RW, default = 472965
+//Bit  7: 0        reserved
+#define P_VDIN1_HDR2_GMUT_COMP8                    (volatile uint32_t *)0xff8111ac
+//Bit 31:30        reserved
+//Bit 29: 8        reg_hdr_comp_rat_b        // unsigned ,    RW, default = 467019
+//Bit  7: 0        reserved
+#define P_VDIN1_HDR2_HIST_SLC_X_ST_ED_0            (volatile uint32_t *)0xff8111b0
+//Bit 31:29        reg_hist_slc_num          // unsigned ,    RW, default = 1
+//Bit 28:16        reg_hist_slc0_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc0_x_ed        // unsigned ,    RW, default = 239
+#define P_VDIN1_HDR2_HIST_SLC_X_ST_ED_1            (volatile uint32_t *)0xff8111b4
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_slc1_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc1_x_ed        // unsigned ,    RW, default = 239
+#define P_VDIN1_HDR2_HIST_SLC_X_ST_ED_2            (volatile uint32_t *)0xff8111b8
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_slc2_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc2_x_ed        // unsigned ,    RW, default = 239
+#define P_VDIN1_HDR2_HIST_SLC_X_ST_ED_3            (volatile uint32_t *)0xff8111bc
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_slc3_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc3_x_ed        // unsigned ,    RW, default = 239
+#define P_VDIN1_HDR2_1_CTRL                        (volatile uint32_t *)0xff8111c0
+//Bit 31:25        reserved
+//Bit 24           reg_ergb_sel_mode         // unsigned ,    RW, default = 0  hist input source select, 0: input rgb 1: output rgb
+//Bit 23:21        reserved
+//Bit 20:18        reg_din_swap              // unsigned ,    RW, default = 0  reg_din_swap, hw reg
+//Bit 17           reg_out_rgb               // unsigned ,    RW, default = 1  reg_out_fmt
+//Bit 16           reg_only_mat              // unsigned ,    RW, default = 0  reg_only_mat, hw reg
+//Bit 15           reg_mtrxo_en              // unsigned ,    RW, default = 1  mtrixo_en
+//Bit 14           reg_mtrxi_en              // unsigned ,    RW, default = 1  mtrixi_en
+//Bit 13           reg_hdr2_top_en           // unsigned ,    RW, default = 0  hdr2 top enable, hw reg
+//Bit 12           reg_c_gain_mode           // unsigned ,    RW, default = 1
+//Bit 11: 8        reserved
+//Bit  7: 6        reg_gmut_mode             // unsigned ,    RW, default = 1  gmut mode
+//Bit  5           reg_in_shift              // unsigned ,    RW, default = 0  0: use input U10 process,IE_BW=10; 1: use input u12 process
+//Bit  4           reg_in_fmt                // unsigned ,    RW, default = 1  20180719,input already RGB(2020),no need trans
+//Bit  3           reg_eo_enable             // unsigned ,    RW, default = 1
+//Bit  2           reg_oe_enable             // unsigned ,    RW, default = 1
+//Bit  1           reg_ogain_enable          // unsigned ,    RW, default = 1
+//Bit  0           reg_cgain_enable          // unsigned ,    RW, default = 0
+#define P_VDIN1_HDR2_1_CLK_GATE                    (volatile uint32_t *)0xff8111c4
+//Bit 31: 0        reg_gclk_ctrl             // unsigned ,    RW, default = 0
+#define P_VDIN1_HDR2_1_MATRIXI_COEF00_01           (volatile uint32_t *)0xff8111c8
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef00        // signed ,    RW, default = 1023  reg_mtrxi_coef_00
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef01        // signed ,    RW, default = 0  reg_mtrxi_coef_01
+#define P_VDIN1_HDR2_1_MATRIXI_COEF02_10           (volatile uint32_t *)0xff8111cc
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef02        // signed ,    RW, default = 1510  reg_mtrxi_coef_02
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef10        // signed ,    RW, default = 1023  reg_mtrxi_coef_10
+#define P_VDIN1_HDR2_1_MATRIXI_COEF11_12           (volatile uint32_t *)0xff8111d0
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef11        // signed ,    RW, default = -168  reg_mtrxi_coef_11
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef12        // signed ,    RW, default = -585  reg_mtrxi_coef_12
+#define P_VDIN1_HDR2_1_MATRIXI_COEF20_21           (volatile uint32_t *)0xff8111d4
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef20        // signed ,    RW, default = 1023  reg_mtrxi_coef_20
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef21        // signed ,    RW, default = 1926  reg_mtrxi_coef_21
+#define P_VDIN1_HDR2_1_MATRIXI_COEF22              (volatile uint32_t *)0xff8111d8
+//Bit 31:13        reserved
+//Bit 12: 0        reg_mtrxi_coef22        // signed ,    RW, default = 0  reg_mtrxi_coef_22
+#define P_VDIN1_HDR2_1_MATRIXI_COEF30_31           (volatile uint32_t *)0xff8111dc
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef30        // signed ,    RW, default = 0  reg_mtrxi_coef_30
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef31        // signed ,    RW, default = 0  reg_mtrxi_coef_31
+#define P_VDIN1_HDR2_1_MATRIXI_COEF32_40           (volatile uint32_t *)0xff8111e0
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef32        // signed ,    RW, default = 0  reg_mtrxi_coef_32
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef40        // signed ,    RW, default = 0  reg_mtrxi_coef_40
+#define P_VDIN1_HDR2_1_MATRIXI_COEF41_42           (volatile uint32_t *)0xff8111e4
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxi_coef41        // signed ,    RW, default = 0  reg_mtrxi_coef_41
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxi_coef42        // signed ,    RW, default = 0  reg_mtrxi_coef_42
+#define P_VDIN1_HDR2_1_MATRIXI_OFFSET0_1           (volatile uint32_t *)0xff8111e8
+//Bit 31:27        reserved
+//Bit 26:16        reg_mtrxi_offst_oup0     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_0
+//Bit 15:11        reserved
+//Bit 10: 0        reg_mtrxi_offst_oup1     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_1
+#define P_VDIN1_HDR2_1_MATRIXI_OFFSET2             (volatile uint32_t *)0xff8111ec
+//Bit 31:11        reserved
+//Bit 10: 0        reg_mtrxi_offst_oup2     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_2
+#define P_VDIN1_HDR2_1_MATRIXI_PRE_OFFSET0_1       (volatile uint32_t *)0xff8111f0
+//Bit 31:27        reserved
+//Bit 26:16        reg_mtrxi_offst_inp0     // signed ,    RW, default = 0
+//Bit 15:11        reserved
+//Bit 10: 0        reg_mtrxi_offst_inp1     // signed ,    RW, default = -512
+#define P_VDIN1_HDR2_1_MATRIXI_PRE_OFFSET2         (volatile uint32_t *)0xff8111f4
+//Bit 31:11        reserved
+//Bit 10: 0        reg_mtrxi_offst_inp2     // signed ,    RW, default = -512
+#define P_VDIN1_HDR2_1_MATRIXO_COEF00_01           (volatile uint32_t *)0xff8111f8
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef00        // signed ,    RW, default = 218
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef01        // signed ,    RW, default = 732
+#define P_VDIN1_HDR2_1_MATRIXO_COEF02_10           (volatile uint32_t *)0xff8111fc
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef02        // signed ,    RW, default = 74
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef10        // signed ,    RW, default = -117
+#define P_VDIN1_HDR2_1_MATRIXO_COEF11_12           (volatile uint32_t *)0xff811200
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef11        // signed ,    RW, default = -395
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef12        // signed ,    RW, default = 512
+#define P_VDIN1_HDR2_1_MATRIXO_COEF20_21           (volatile uint32_t *)0xff811204
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef20        // signed ,    RW, default = 512
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef21        // signed ,    RW, default = -465
+#define P_VDIN1_HDR2_1_MATRIXO_COEF22              (volatile uint32_t *)0xff811208
+//Bit 31:13        reserved
+//Bit 12: 0        reg_mtrxo_coef22        // signed ,    RW, default = -47
+#define P_VDIN1_HDR2_1_MATRIXO_COEF30_31           (volatile uint32_t *)0xff81120c
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef30        // signed ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef31        // signed ,    RW, default = 0
+#define P_VDIN1_HDR2_1_MATRIXO_COEF32_40           (volatile uint32_t *)0xff811210
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef32        // signed ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef40        // signed ,    RW, default = 0
+#define P_VDIN1_HDR2_1_MATRIXO_COEF41_42           (volatile uint32_t *)0xff811214
+//Bit 31:29        reserved
+//Bit 28:16        reg_mtrxo_coef41        // signed ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12: 0        reg_mtrxo_coef42        // signed ,    RW, default = 0
+#define P_VDIN1_HDR2_1_MATRIXO_OFFSET0_1           (volatile uint32_t *)0xff811218
+//Bit 31:27        reserved
+//Bit 26:16        reg_mtrxo_offst_oup0     // signed ,    RW, default = 0  reg_mtrxo_offst_oup_0
+//Bit 15:11        reserved
+//Bit 10: 0        reg_mtrxo_offst_oup1     // signed ,    RW, default = 512  reg_mtrxo_offst_oup_1
+#define P_VDIN1_HDR2_1_MATRIXO_OFFSET2             (volatile uint32_t *)0xff81121c
+//Bit 31:11        reserved
+//Bit 10: 0        reg_mtrxo_offst_oup2     // signed ,    RW, default = 512  reg_mtrxo_offst_oup_2
+#define P_VDIN1_HDR2_1_MATRIXO_PRE_OFFSET0_1       (volatile uint32_t *)0xff811220
+//Bit 31:27        reserved
+//Bit 26:16        reg_mtrxo_offst_inp0     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_0
+//Bit 15:11        reserved
+//Bit 10: 0        reg_mtrxo_offst_inp1     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_1
+#define P_VDIN1_HDR2_1_MATRIXO_PRE_OFFSET2         (volatile uint32_t *)0xff811224
+//Bit 31:11        reserved
+//Bit 10: 0        reg_mtrxo_offst_inp2     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_2
+#define P_VDIN1_HDR2_1_MATRIXI_CLIP                (volatile uint32_t *)0xff811228
+//Bit 31:20        reserved
+//Bit 19: 8        reg_mtrxi_comp_thrd       // unsigned ,    RW, default = 0
+//Bit  7: 5        reg_mtrxi_rs              // signed ,    RW, default = 0  of the coef: -2: norm to 256; -1: norm to 512; 0: normalized to 1024 as 1; 1: norm to 2048; 2: norm to 4096;
+//Bit  4: 3        reg_mtrxi_clmod           // unsigned ,    RW, default = 0  luma mode of BT2020: 0: non-constant luma or none BT2020;  1: BT2020 CL Y'R'B'=>Y'Cb'Cr' (B'/R'-Y') sign; 2: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr' sign; 3: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr'- 2^(BL-1) sign;
+//Bit  2: 0        reserved
+#define P_VDIN1_HDR2_1_MATRIXO_CLIP                (volatile uint32_t *)0xff81122c
+//Bit 31:20        reserved
+//Bit 19: 8        reg_mtrxo_comp_thrd       // unsigned ,    RW, default = 0
+//Bit  7: 5        reg_mtrxo_rs              // signed ,    RW, default = 0  of the coef: -2: norm to 256; -1: norm to 512; 0: normalized to 1024 as 1; 1: norm to 2048; 2: norm to 4096;
+//Bit  4: 3        reg_mtrxo_clmod           // unsigned ,    RW, default = 0  luma mode of BT2020: 0: non-constant luma or none BT2020;  1: BT2020 CL Y'R'B'=>Y'Cb'Cr' (B'/R'-Y') sign; 2: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr' sign; 3: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr'- 2^(BL-1) sign;
+//Bit  2: 0        reserved
+#define P_VDIN1_HDR2_1_CGAIN_OFFT                  (volatile uint32_t *)0xff811230
+//Bit 31:27        reserved
+//Bit 26:16        reg_cgain_oft2            // unsigned ,    RW, default = 512  hw reg
+//Bit 15:11        reserved
+//Bit 10: 0        reg_cgain_oft1            // unsigned ,    RW, default = 512  hw reg
+#define P_VDIN1_HDR2_1_HIST_RD                     (volatile uint32_t *)0xff811234
+//Bit 31:24        reserved
+//Bit 23: 0        reg_hist_status           // unsigned ,    RW, default = 0
+#define P_VDIN1_HDR2_1_EOTF_LUT_ADDR_PORT          (volatile uint32_t *)0xff811238
+#define P_VDIN1_HDR2_1_EOTF_LUT_DATA_PORT          (volatile uint32_t *)0xff81123c
+#define P_VDIN1_HDR2_1_OETF_LUT_ADDR_PORT          (volatile uint32_t *)0xff811240
+#define P_VDIN1_HDR2_1_OETF_LUT_DATA_PORT          (volatile uint32_t *)0xff811244
+#define P_VDIN1_HDR2_1_CGAIN_LUT_ADDR_PORT         (volatile uint32_t *)0xff811248
+#define P_VDIN1_HDR2_1_CGAIN_LUT_DATA_PORT         (volatile uint32_t *)0xff81124c
+#define P_VDIN1_HDR2_1_CGAIN_COEF0                 (volatile uint32_t *)0xff811250
+//Bit 31:28        reserved
+//Bit 27:16        reg_coef1                 // unsigned ,    RW, default = 2376  reg_c_gain_lim_coef1
+//Bit 15:12        reserved
+//Bit 11: 0        reg_coef0                 // unsigned ,    RW, default = 920  reg_c_gain_lim_coef0
+#define P_VDIN1_HDR2_1_CGAIN_COEF1                 (volatile uint32_t *)0xff811254
+//Bit 31           reg_sel_opt               // unsigned ,    RW, default = 1
+//Bit 30:28        reserved
+//Bit 27:16        reg_maxrgb                // unsigned ,    RW, default = 1023  max rgb in nolinear domain
+//Bit 15:12        reserved
+//Bit 11: 0        reg_c_gain_lim_coef_2     // unsigned ,    RW, default = 208  reg_c_gain_lim_coef2
+#define P_VDIN1_HDR2_1_OGAIN_LUT_ADDR_PORT         (volatile uint32_t *)0xff811258
+#define P_VDIN1_HDR2_1_OGAIN_LUT_DATA_PORT         (volatile uint32_t *)0xff81125c
+#define P_VDIN1_HDR2_1_ADPS_CTRL                   (volatile uint32_t *)0xff811260
+//Bit 31:24        reserved
+//Bit 23:20        reg_adpscl1_sft           // unsigned ,    RW, default = 5  adpscl shift
+//Bit 19:18        reserved
+//Bit 17           reg_ogain_blend_mode      // unsigned ,    RW, default = 0  adpscl and adpscl1 result blending or not
+//Bit 16           reg_adpscl_sel_opt        // unsigned ,    RW, default = 1  hw reg
+//Bit 15:14        reserved
+//Bit 13: 8        reg_adpscl_max            // unsigned ,    RW, default = 24
+//Bit  7           reg_adpscl_clip_en        // unsigned ,    RW, default = 0  clip enable
+//Bit  6           reg_adpscl_bypass2        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
+//Bit  5           reg_adpscl_bypass1        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
+//Bit  4           reg_adpscl_bypass0        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
+//Bit  3: 2        reg_adpscl1_mode          // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
+//Bit  1: 0        reg_adpscl_mode           // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
+#define P_VDIN1_HDR2_1_ADPS_ALPHA0                 (volatile uint32_t *)0xff811264
+//Bit 31:30        reserved
+//Bit 29:16        reg_adpscl_alpha1        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
+//Bit 15:14        reserved
+//Bit 13: 0        reg_adpscl_alpha0        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
+#define P_VDIN1_HDR2_1_ADPS_ALPHA1                 (volatile uint32_t *)0xff811268
+//Bit 31:28        reg_adpscl_shift0         // unsigned ,    RW, default = 12
+//Bit 27:25        reserved
+//Bit 24:20        reg_adpscl_shift1         // unsigned ,    RW, default = 14
+//Bit 19:16        reg_adpscl_shift2         // unsigned ,    RW, default = 12  hw no use
+//Bit 15:14        reserved
+//Bit 13: 0        reg_adpscl_alpha2        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
+#define P_VDIN1_HDR2_1_ADPS_BETA0                  (volatile uint32_t *)0xff81126c
+//Bit 31:21        reserved
+//Bit 20: 0        reg_adpscl_beta0         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
+#define P_VDIN1_HDR2_1_ADPS_BETA1                  (volatile uint32_t *)0xff811270
+//Bit 31:21        reserved
+//Bit 20: 0        reg_adpscl_beta1         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
+#define P_VDIN1_HDR2_1_ADPS_BETA2                  (volatile uint32_t *)0xff811274
+//Bit 31:21        reserved
+//Bit 20: 0        reg_adpscl_beta2         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
+#define P_VDIN1_HDR2_1_ADPS_COEF0                  (volatile uint32_t *)0xff811278
+//Bit 31:28        reserved
+//Bit 27:16        reg_adpscl_ys_coef1      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+//Bit 15:12        reserved
+//Bit 11: 0        reg_adpscl_ys_coef0      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+#define P_VDIN1_HDR2_1_ADPS_COEF1                  (volatile uint32_t *)0xff81127c
+//Bit 31:12        reserved
+//Bit 11: 0        reg_adpscl_ys_coef2      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+#define P_VDIN1_HDR2_1_GMUT_CTRL                   (volatile uint32_t *)0xff811280
+//Bit 31: 5        reserved
+//Bit  4           reg_new_mode              // unsigned ,    RW, default = 0
+//Bit  3: 0        reg_gmut_shift            // unsigned ,    RW, default = 8  mult shift  means, if shift = 14, coef = 0x4000; gain = 1
+#define P_VDIN1_HDR2_1_GMUT_COEF0                  (volatile uint32_t *)0xff811284
+//Bit 31:16        reg_gmut_coef01         // signed ,    RW, default = -150
+//Bit 15: 0        reg_gmut_coef00         // signed ,    RW, default = 425
+#define P_VDIN1_HDR2_1_GMUT_COEF1                  (volatile uint32_t *)0xff811288
+//Bit 31:16        reg_gmut_coef10         // signed ,    RW, default = -31
+//Bit 15: 0        reg_gmut_coef02         // signed ,    RW, default = -18
+#define P_VDIN1_HDR2_1_GMUT_COEF2                  (volatile uint32_t *)0xff81128c
+//Bit 31:16        reg_gmut_coef12         // signed ,    RW, default = -2
+//Bit 15: 0        reg_gmut_coef11         // signed ,    RW, default = 290
+#define P_VDIN1_HDR2_1_GMUT_COEF3                  (volatile uint32_t *)0xff811290
+//Bit 31:16        reg_gmut_coef21         // signed ,    RW, default = -25
+//Bit 15: 0        reg_gmut_coef20         // signed ,    RW, default = -5
+#define P_VDIN1_HDR2_1_GMUT_COEF4                  (volatile uint32_t *)0xff811294
+//Bit 31:16        reserved
+//Bit 15: 0        reg_gmut_coef_2_2         // signed ,    RW, default = 286
+#define P_VDIN1_HDR2_1_PIPE_CTRL1                  (volatile uint32_t *)0xff811298
+//Bit 31:24        reg_vblank_num_oetf       // unsigned ,    RW, default = 4
+//Bit 23:16        reg_hblank_num_oetf       // unsigned ,    RW, default = 4
+//Bit 15: 8        reg_vblank_num_eotf       // unsigned ,    RW, default = 10
+//Bit  7: 0        reg_hblank_num_eotf       // unsigned ,    RW, default = 10
+#define P_VDIN1_HDR2_1_PIPE_CTRL2                  (volatile uint32_t *)0xff81129c
+//Bit 31:24        reg_vblank_num_cgain      // unsigned ,    RW, default = 10
+//Bit 23:16        reg_hblank_num_cgain      // unsigned ,    RW, default = 10
+//Bit 15: 8        reg_vblank_num_gmut       // unsigned ,    RW, default = 17
+//Bit  7: 0        reg_hblank_num_gmut       // unsigned ,    RW, default = 17
+#define P_VDIN1_HDR2_1_PIPE_CTRL3                  (volatile uint32_t *)0xff8112a0
+//Bit 31:24        reg_vblank_num_adps       // unsigned ,    RW, default = 22
+//Bit 23:16        reg_hblank_num_adps       // unsigned ,    RW, default = 22
+//Bit 15: 8        reg_vblank_num_uv         // unsigned ,    RW, default = 4
+//Bit  7: 0        reg_hblank_num_uv         // unsigned ,    RW, default = 4
+#define P_VDIN1_HDR2_1_PROC_WIN1                   (volatile uint32_t *)0xff8112a4
+//Bit 31           reg_proc_win_gmut_en      // unsigned ,    RW, default = 0  hw reg
+//Bit 30           reg_proc_win_adps_en      // unsigned ,    RW, default = 0  hw reg
+//Bit 29           reg_proc_win_cgain_en     // unsigned ,    RW, default = 0  hw reg
+//Bit 28:16        reg_proc_x_ed             // unsigned ,    RW, default = 99
+//Bit 15:13        reserved
+//Bit 12: 0        reg_proc_x_st             // unsigned ,    RW, default = 0
+#define P_VDIN1_HDR2_1_PROC_WIN2                   (volatile uint32_t *)0xff8112a8
+//Bit 31:30        reserved
+//Bit 29           reg_proc_win_aicr_en      // unsigned ,    RW, default = 1  hw reg
+//Bit 28:16        reg_proc_y_ed             // unsigned ,    RW, default = 99
+//Bit 15:13        reserved
+//Bit 12: 0        reg_proc_y_st             // unsigned ,    RW, default = 0
+#define P_VDIN1_HDR2_1_MATRIXI_EN_CTRL             (volatile uint32_t *)0xff8112ac
+//Bit 31: 8        reserved
+//Bit  7: 0        reg_matrixi_en_ctrl       // unsigned ,    RW, default = 0
+#define P_VDIN1_HDR2_1_MATRIXO_EN_CTRL             (volatile uint32_t *)0xff8112b0
+//Bit 31: 8        reserved
+//Bit  7: 0        reg_matrixo_en_ctrl       // unsigned ,    RW, default = 0
+#define P_VDIN1_HDR2_1_HIST_CTRL                   (volatile uint32_t *)0xff8112b4
+//Bit 31:25        reserved
+//Bit 24:17        reg_vcbus_rd_idx          // unsigned ,    RW, default = 0  hw reg
+//Bit 16           reg_hist_enable           // unsigned ,    RW, default = 0  hw reg
+//Bit 15: 8        reg_gclk_ctrl0            // unsigned ,    RW, default = 20  hw reg
+//Bit  7: 6        reserved
+//Bit  5           reg_piecewise_mode        // unsigned ,    RW, default = 0  hist statistic mode select; 1 for piecewise,0 for equal step
+//Bit  4           reg_hist_win_mode         // unsigned ,    RW, default = 1  1 for doing hist statistic processing inside window; 0 for outside window
+//Bit  3           reg_maxRGB_rshift         // unsigned ,    RW, default = 0  o domain data (mainly sdr) shift
+//Bit  2: 0        reg_maxRGB_sel            // unsigned ,    RW, default = 0  hist statistic data select 0: non-linear MAX(R',G',B') before EOTF 2: non-linear Y' before EOTF 3:non-linear sat before EOTF; 4:   linear MAX(R,G,B) after EOTF, default 5~7:  linear Y after EOTF
+#define P_VDIN1_HDR2_1_HIST_H_START_END            (volatile uint32_t *)0xff8112b8
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_proc_x_st        // unsigned ,    RW, default = 0  hist proc start x
+//Bit 15:13        reserved
+//Bit 12: 0        reg_hist_proc_x_ed        // unsigned ,    RW, default = 99  hist proc end x
+#define P_VDIN1_HDR2_1_HIST_V_START_END            (volatile uint32_t *)0xff8112bc
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_proc_y_st        // unsigned ,    RW, default = 0  hist proc start y
+//Bit 15:13        reserved
+//Bit 12: 0        reg_hist_proc_y_ed        // unsigned ,    RW, default = 99  hist proc end y
+#define P_VDIN1_HDR2_1_OGAIN_LUT1_ADDR_PORT        (volatile uint32_t *)0xff8112c0
+#define P_VDIN1_HDR2_1_OGAIN_LUT1_DATA_PORT        (volatile uint32_t *)0xff8112c4
+#define P_VDIN1_HDR2_1_CGAIN_VIVID                 (volatile uint32_t *)0xff8112c8
+//Bit 31:30        reserved
+//Bit 29:26        reg_omax_sync_gain_sft    // unsigned ,    RW, default = 0
+//Bit 25:16        reg_omax_sync_gain        // unsigned ,    RW, default = 1
+//Bit 15: 4        reserved
+//Bit 3:2          reg_cgain_pos             // unsigned ,    RW, default = 0
+//Bit 1            reg_ogain_inser           // unsigned ,    RW, default = 0
+//Bit 0            reserved
+#define P_VDIN1_HDR2_1_GMUT_COMP0                  (volatile uint32_t *)0xff8112cc
+//Bit 31           reg_hdr2_gm_comp_en       // unsigned ,    RW, default = 1
+//Bit 30:28        reserved
+//Bit 27: 8        reg_hdr_comp_ofst_r       // unsigned ,    RW, default = 85900
+//Bit  7: 0        reserved
+#define P_VDIN1_HDR2_1_GMUT_COMP1                  (volatile uint32_t *)0xff8112d0
+//Bit 31:28        reserved
+//Bit 27: 8        reg_hdr_comp_ofst_g       // unsigned ,    RW, default = 85900
+//Bit  7: 0        reserved
+#define P_VDIN1_HDR2_1_GMUT_COMP2                  (volatile uint32_t *)0xff8112d4
+//Bit 31:28        reserved
+//Bit 27: 8        reg_hdr_comp_ofst_b       // unsigned ,    RW, default = 85900
+//Bit  7: 0        reserved
+#define P_VDIN1_HDR2_1_GMUT_COMP3                  (volatile uint32_t *)0xff8112d8
+//Bit 31:28        reserved
+//Bit 27: 8        reg_hdr_comp_min_r        // unsigned ,    RW, default = 510025
+//Bit  7: 0        reserved
+#define P_VDIN1_HDR2_1_GMUT_COMP4                  (volatile uint32_t *)0xff8112dc
+//Bit 31:28        reserved
+//Bit 27: 8        reg_hdr_comp_min_g        // unsigned ,    RW, default = 472965
+//Bit  7: 0        reserved
+#define P_VDIN1_HDR2_1_GMUT_COMP5                  (volatile uint32_t *)0xff8112e0
+//Bit 31:28        reserved
+//Bit 27: 8        reg_hdr_comp_min_b        // unsigned ,    RW, default = 467019
+//Bit  7: 0        reserved
+#define P_VDIN1_HDR2_1_GMUT_COMP6                  (volatile uint32_t *)0xff8112e4
+//Bit 31:30        reserved
+//Bit 29: 8        reg_hdr_comp_rat_r        // unsigned ,    RW, default = 152108
+//Bit  7: 0        reserved
+#define P_VDIN1_HDR2_1_GMUT_COMP7                  (volatile uint32_t *)0xff8112e8
+//Bit 31:30        reserved
+//Bit 29: 8        reg_hdr_comp_rat_g        // unsigned ,    RW, default = 472965
+//Bit  7: 0        reserved
+#define P_VDIN1_HDR2_1_GMUT_COMP8                  (volatile uint32_t *)0xff8112ec
+//Bit 31:30        reserved
+//Bit 29: 8        reg_hdr_comp_rat_b        // unsigned ,    RW, default = 467019
+//Bit  7: 0        reserved
+#define P_VDIN1_HDR2_1_HIST_SLC_X_ST_ED_0          (volatile uint32_t *)0xff8112f0
+//Bit 31:29        reg_hist_slc_num          // unsigned ,    RW, default = 1
+//Bit 28:16        reg_hist_slc0_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc0_x_ed        // unsigned ,    RW, default = 239
+#define P_VDIN1_HDR2_1_HIST_SLC_X_ST_ED_1          (volatile uint32_t *)0xff8112f4
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_slc1_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc1_x_ed        // unsigned ,    RW, default = 239
+#define P_VDIN1_HDR2_1_HIST_SLC_X_ST_ED_2          (volatile uint32_t *)0xff8112f8
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_slc2_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc2_x_ed        // unsigned ,    RW, default = 239
+#define P_VDIN1_HDR2_1_HIST_SLC_X_ST_ED_3          (volatile uint32_t *)0xff8112fc
+//Bit 31:29        reserved
+//Bit 28:16        reg_hist_slc3_x_st        // unsigned ,    RW, default = 0
+//Bit 15:13        reserved
+//Bit 12 :0        reg_hist_slc3_x_ed        // unsigned ,    RW, default = 239
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./vdin1_hdr2_reg.h
+//
+//
+// Reading file:  ./vdin1_aads_reg.h
+//
+// synopsys translate_off
+// synopsys translate_on
+#define P_VDIN1_AA_DS_CTRL                         (volatile uint32_t *)0xff811300
+//Bit 31:22        reserved
+//Bit 21           reg_aa_ds_buf_mode           // unsigned,   RW, default = 0  wbuf_mode
+//Bit 20           reg_aa_ds_ue_clr             // unsigned,   RW, default = 0  clr undone status
+//Bit 19:18        reserved
+//Bit 17:16        reg_gclk_ctrl                // unsigned,   RW, default = 0  gate clk ctrl
+//Bit 15:12        reg_aa_ds_dsx_ofst           // signed ,    RW, default = 0  horizontal pixel offset for the input pixel to downsample filter
+//Bit 11:8         reg_aa_ds_dsy_ofst           // signed ,    RW, default = 0  vertical pixel offset for the input pixel to downsample filter
+//Bit 7 :6         reg_aa_ds_h_step             // unsigned,   RW, default = 1  downscale mode of x direction for me input data; 0: no downscale; 1:1/2 downscale; 2:1/4 downscale
+//Bit 5 :4         reg_aa_ds_v_step             // unsigned,   RW, default = 1  downscale mode of y direction for me input data; 0: no downscale; 1:1/2 downscale; 2:1/4 downscale
+//Bit 3 :2         reserved
+//Bit 1            reg_aa_ds_hdsc_en            // unsigned,   RW, default = 1  downscale of x direction enable
+//Bit 0            reg_aa_ds_vdsc_en            // unsigned,   RW, default = 1  downscale of y direction enable
+#define P_VDIN1_AA_DS_COEF_0                       (volatile uint32_t *)0xff811304
+//Bit 31:16        reserved
+//Bit 15: 8        reg_aa_ds_dsx_coef_0         // signed ,    RW, default = 24  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
+//Bit  7: 0        reg_aa_ds_dsy_coef_0         // signed ,    RW, default = 24  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
+#define P_VDIN1_AA_DS_COEF_1                       (volatile uint32_t *)0xff811308
+//Bit 31:16        reserved
+//Bit 15: 8        reg_aa_ds_dsx_coef_1         // signed ,    RW, default = 20  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
+//Bit  7: 0        reg_aa_ds_dsy_coef_1         // signed ,    RW, default = 20  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
+#define P_VDIN1_AA_DS_COEF_2                       (volatile uint32_t *)0xff81130c
+//Bit 31:16        reserved
+//Bit 15: 8        reg_aa_ds_dsx_coef_2         // signed ,    RW, default = 16  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
+//Bit  7: 0        reg_aa_ds_dsy_coef_2         // signed ,    RW, default = 16  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
+#define P_VDIN1_AA_DS_COEF_3                       (volatile uint32_t *)0xff811310
+//Bit 31:16        reserved
+//Bit 15: 8        reg_aa_ds_dsx_coef_3         // signed ,    RW, default = 16  coef of AA filter for horizontal downsampling of blended data, normalized to 128 as 1
+//Bit  7: 0        reg_aa_ds_dsy_coef_3         // signed ,    RW, default = 16  coef of AA filter for vertical downsampling of blended data, normalized to 128 as 1
+#define P_VDIN1_AA_DS_BB_SCP_H                     (volatile uint32_t *)0xff811314
+//Bit 31:16        reg_aa_ds_bb_hscp0           // unsigned ,  RW, default = 0     ds lft posi, dft0
+//Bit 15: 0        reg_aa_ds_bb_hscp1           // unsigned ,  RW, default = 1919  ds rit posi, dft0
+#define P_VDIN1_AA_DS_BB_SCP_V                     (volatile uint32_t *)0xff811318
+//Bit 31:16        reg_aa_ds_bb_vscp0           // unsigned ,  RW, default = 0     ds top posi, dft xsize-1
+//Bit 15: 0        reg_aa_ds_bb_vscp1           // unsigned ,  RW, default = 2159  ds bot posi, dft ysize-1
+#define P_VDIN1_AA_DS_RO_DBG                       (volatile uint32_t *)0xff81131c
+//Bit 31:1         reserved
+//Bit 0            ro_undone_err                // unsigned ,  RO, default = 0
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./vdin1_aads_reg.h
+//
+//
+// Reading file:  ./vdin1_wrmif_reg.h
+//
+// synopsys translate_off
+// synopsys translate_on
+#define P_VDIN1_WRMIF_FRM_EN_CTRL                  (volatile uint32_t *)0xff811340
+#define P_VDIN1_WRMIF_CTRL0                        (volatile uint32_t *)0xff811344
+//Bit 31:18 reserved
+//Bit 17    reg_req_ctrl                //unsigned, RW, default=1
+//Bit 16    reg_420_p010                //unsigned, RW, default=0
+//Bit 15    reserved
+//Bit 14:13 reg_field_mode              //unsigned, RW, default=0
+//Bit 12    reg_eol_sel                 //unsigned, RW, default=0
+//Bit 11    reserved
+//Bit 10:8  reg_cmd_intr_len            //unsigned, RW, default=1
+//Bit 7:6   reg_cmd_req_size            //unsigned, RW, default=1
+//Bit 5:4   reg_burst_len               //unsigned, RW, default=1
+//Bit 3:2   reg_int_clr                 //unsigned, RW, default=0
+//Bit 1:0   ro_wrmif_abort              //unsigned, RO, default=0
+#define P_VDIN1_WRMIF_CTRL1                        (volatile uint32_t *)0xff811348
+//Bit 31    reg_bubble                  //unsigned, RW, default=0
+//Bit 30    reg_swap_y                  //unsigned, RW, default=0
+//Bit 29:28 reg_pix_bits                //unsigned, RW, default=1 //0:8bit 1:10bit 2:12bit 3:16bit
+//Bit 27:26 reg_pix_fmt                 //unsigned, RW, default=0 //0:444 1:422 2:420 3:422(no bubble)
+//Bit 25    reg_pix_separate            //unsigned, RW, default=0
+//Bit 24    reg_uvswap                  //unsigned, RW, default=0
+//Bit 23:22 reg_vmode                   //unsigned, RW, default=2
+//Bit 21:20 reg_hmode                   //unsigned, RW, default=0
+//Bit 19    reserved
+//Bit 18:0  reg_descramble_ctrl         //unsigned, RW, default=0
+#define P_VDIN1_WRMIF_LUMA_CTRL0                   (volatile uint32_t *)0xff81134c
+//Bit 31:30  reg_luma_sw_rst            //unsigned, RW, default=0
+//Bit 29:26  reserved
+//Bit 25     reg_luma_swap_64bit        //unsigned, RW, default=0
+//Bit 24     reg_luma_little_endian     //unsigned, RW, default=1
+//Bit 23     reg_luma_y_rev             //unsigned, RW, default=0
+//Bit 22     reg_luma_x_rev             //unsigned, RW, default=0
+//Bit 21:20  reg_luma_gclk_ctrl         //unsigned, RW, default=0
+//Bit 19:17  reserved
+//Bit 16:0   reg_luma_urgent_ctrl       //unsigned, RW, default=0
+#define P_VDIN1_WRMIF_LUMA_BADDR                   (volatile uint32_t *)0xff811350
+//Bit 31:0   reg_luma_baddr             //unsigned, RW, default=0
+#define P_VDIN1_WRMIF_LUMA_X                       (volatile uint32_t *)0xff811354
+//Bit 31:29 reserved
+//Bit 28:16 reg_luma_x_end0              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_luma_x_start0            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN1_WRMIF_LUMA_Y                       (volatile uint32_t *)0xff811358
+//Bit 31:29 reserved
+//Bit 28:16 reg_luma_y_end0              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_luma_y_start0            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN1_WRMIF_LUMA_CTRL1                   (volatile uint32_t *)0xff81135c
+//Bit 31:16 ro_luma_status              //unsigned, RO, default=0
+//Bit 15:14 ro_luma_abort               //unsigned, RO, default=0
+//Bit 13    reserved
+//Bit 12:0  reg_luma_stride             //unsigned, RW, default=4096
+#define P_VDIN1_WRMIF_CHRM_CTRL0                   (volatile uint32_t *)0xff811360
+//Bit 31:30  reg_chrm_sw_rst            //unsigned, RW, default=0
+//Bit 29:26  reserved
+//Bit 25     reg_chrm_swap_64bit        //unsigned, RW, default=0
+//Bit 24     reg_chrm_little_endian     //unsigned, RW, default=1
+//Bit 23     reg_chrm_y_rev             //unsigned, RW, default=0
+//Bit 22     reg_chrm_x_rev             //unsigned, RW, default=0
+//Bit 21:20  reg_chrm_gclk_ctrl         //unsigned, RW, default=0
+//Bit 19:17  reserved
+//Bit 16:0   reg_chrm_urgent_ctrl       //unsigned, RW, default=0
+#define P_VDIN1_WRMIF_CHRM_BADDR                   (volatile uint32_t *)0xff811364
+//Bit 31:0   reg_chrm_baddr             //unsigned, RW, default=0
+#define P_VDIN1_WRMIF_CHRM_X                       (volatile uint32_t *)0xff811368
+//Bit 31:29 reserved
+//Bit 28:16 reg_chrm_x_end0              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_chrm_x_start0            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN1_WRMIF_CHRM_Y                       (volatile uint32_t *)0xff81136c
+//Bit 31:29 reserved
+//Bit 28:16 reg_chrm_y_end0              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_chrm_y_start0            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN1_WRMIF_CHRM_CTRL1                   (volatile uint32_t *)0xff811370
+//Bit 31:16 ro_chrm_status              //unsigned, RO, default=0
+//Bit 15:14 ro_chrm_abort               //unsigned, RO, default=0
+//Bit 13    reserved
+//Bit 12:0  reg_chrm_stride             //unsigned, RW, default=4096
+#define P_VDIN1_WRMIF_RGBA_CTRL                    (volatile uint32_t *)0xff811374
+//Bit 31:12   reserved
+//Bit 11:4    reg_rgba_alp             //unsigned, RW, default=0
+//Bit 3       reserved
+//Bit 2:1     reg_rgba_mode            //unsigned, RW, default=0
+//Bit 0       reg_rgba_en              //unsigned, RW, default=0
+#define P_VDIN1_WRMIF_LUMA_X_SLC1                  (volatile uint32_t *)0xff811378
+//Bit 31:29 reserved
+//Bit 28:16 reg_luma_x_end1              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_luma_x_start1            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN1_WRMIF_LUMA_Y_SLC1                  (volatile uint32_t *)0xff81137c
+//Bit 31:29 reserved
+//Bit 28:16 reg_luma_y_end1              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_luma_y_start1            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN1_WRMIF_CHRM_X_SLC1                  (volatile uint32_t *)0xff811380
+//Bit 31:29 reserved
+//Bit 28:16 reg_chrm_x_end1              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_chrm_x_start1            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN1_WRMIF_CHRM_Y_SLC1                  (volatile uint32_t *)0xff811384
+//Bit 31:29 reserved
+//Bit 28:16 reg_chrm_y_end1              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_chrm_y_start1            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN1_WRMIF_LUMA_X_SLC2                  (volatile uint32_t *)0xff811388
+//Bit 31:29 reserved
+//Bit 28:16 reg_luma_x_end2              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_luma_x_start2            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN1_WRMIF_LUMA_Y_SLC2                  (volatile uint32_t *)0xff81138c
+//Bit 31:29 reserved
+//Bit 28:16 reg_luma_y_end2              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_luma_y_start2            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN1_WRMIF_CHRM_X_SLC2                  (volatile uint32_t *)0xff811390
+//Bit 31:29 reserved
+//Bit 28:16 reg_chrm_x_end2              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_chrm_x_start2            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN1_WRMIF_CHRM_Y_SLC2                  (volatile uint32_t *)0xff811394
+//Bit 31:29 reserved
+//Bit 28:16 reg_chrm_y_end2              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_chrm_y_start2            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN1_WRMIF_LUMA_X_SLC3                  (volatile uint32_t *)0xff811398
+//Bit 31:29 reserved
+//Bit 28:16 reg_luma_x_end3              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_luma_x_start3            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN1_WRMIF_LUMA_Y_SLC3                  (volatile uint32_t *)0xff81139c
+//Bit 31:29 reserved
+//Bit 28:16 reg_luma_y_end3              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_luma_y_start3            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN1_WRMIF_CHRM_X_SLC3                  (volatile uint32_t *)0xff8113a0
+//Bit 31:29 reserved
+//Bit 28:16 reg_chrm_x_end3              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_chrm_x_start3            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN1_WRMIF_CHRM_Y_SLC3                  (volatile uint32_t *)0xff8113a4
+//Bit 31:29 reserved
+//Bit 28:16 reg_chrm_y_end3              //unsigned , RW, default = 4095, the canvas hor end pixel position
+//Bit 15:13 reserved
+//Bit 12: 0 reg_chrm_y_start3            //unsigned , RW, default = 0, the canvas hor start pixel position
+#define P_VDIN1_WRMIF_MMU_CTRL                     (volatile uint32_t *)0xff8113a8
+//Bit 31:7  reserved
+//Bit 6:2   reg_mmu_pre_num         // unsigned , RW, default = 4,
+//Bit 1     reg_mmu_pg_mode         // unsigned , RW, default = 0,
+//Bit 0     reg_mmu_mode_en         // unsigned , RW, default = 0,
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./vdin1_wrmif_reg.h
+//
+//
+// Reading file:  ./vdin1_dolby_meta_reg.h
+//
+// synopsys translate_off
+// synopsys translate_on
+#define P_VDIN1_META_DSC_CTRL0                     (volatile uint32_t *)0xff8113c0
+//Bit 31           reg_meta_dolby_check_en          // unsigned ,    RW, default = 1
+//Bit 30           reg_meta_tunnel_swap_en          // unsigned ,    RW, default = 0
+//Bit 29:24        reg_meta_soft_rst                // unsigned ,    RW, default = 0
+//Bit 23:18        reserved
+//Bit 17           reg_meta_frame_rst               // unsigned ,    RW, default = 1
+//Bit 16           reg_meta_lsb                     // unsigned ,    RW, default = 1
+//Bit 15: 0        reg_meta_data_bytes              // unsigned ,    RW, default = 128
+#define P_VDIN1_META_DSC_CTRL1                     (volatile uint32_t *)0xff8113c4
+//Bit 31:16        reg_meta_data_start              // unsigned ,    RW, default = 0
+//Bit 15: 8        reserved
+//Bit  7: 0        reg_meta_crc_ctrl                // unsigned ,    RW, default = 3
+#define P_VDIN1_META_DSC_CTRL2                     (volatile uint32_t *)0xff8113c8
+//Bit 31           reserved
+//Bit 30           reg_meta_rd_mode                 // unsigned ,    RW, default = 0
+//Bit 29:20        reg_meta_wr_sum                  // unsigned ,    RW, default = 280
+//Bit 19:18        reserved
+//Bit 17: 0        reg_meta_tunnel_sel              // unsigned ,    RW, default = 18'h2c2d0
+#define P_VDIN1_META_DSC_CTRL3                     (volatile uint32_t *)0xff8113cc
+//Bit 31:16        reg_meta_start_addr              // unsigned ,    RW, default = 0
+//Bit 15: 0        reg_meta_byte_select             // unsigned ,    RW, default = 0
+#define P_VDIN1_META_AXI_CTRL0                     (volatile uint32_t *)0xff8113d0
+//Bit 31: 0        reg_meta_axi_ctrl0               // unsigned ,    RW, default = 32'h97181000
+#define P_VDIN1_META_AXI_CTRL1                     (volatile uint32_t *)0xff8113d4
+//Bit 31: 0        reg_meta_axi_ctrl1               // unsigned ,    RW, default = 32'h8000000
+#define P_VDIN1_META_AXI_CTRL2                     (volatile uint32_t *)0xff8113d8
+//Bit 31: 0        reg_meta_axi_ctrl2               // unsigned ,    RW, default = 32'h10001000
+#define P_VDIN1_META_AXI_CTRL3                     (volatile uint32_t *)0xff8113dc
+//Bit 31: 0        reg_meta_axi_ctrl3               // unsigned ,    RW, default = 32'h10
+#define P_VDIN1_META_DSC_STATUS0                   (volatile uint32_t *)0xff8113e0
+//Bit 31: 8        reg_meta_axi_status0             // unsigned ,    RO, default = 0
+//Bit  7: 0        reg_meta_byte                    // unsigned ,    RO, default = 0
+#define P_VDIN1_META_DSC_STATUS1                   (volatile uint32_t *)0xff8113e4
+//Bit 31:0         reg_meta_sram                    // unsigned ,    RO, default = 0
+#define P_VDIN1_META_DSC_STATUS2                   (volatile uint32_t *)0xff8113e8
+//Bit 31:28        reg_meta_axi_status1             // unsigned ,    RO, default = 0
+//Bit 27           reg_meta_valid                   // unsigned ,    RO, default = 0
+//Bit 26:21        reserved
+//Bit 20:19        reg_meta_crc_status              // unsigned ,    RO, default = 0
+//Bit 18:11        reg_meta_crc_count               // unsigned ,    RO, default = 0
+//Bit 10           reg_meta_crc_pass                // unsigned ,    RO, default = 0
+//Bit  9: 0        reg_meta_addr                    // unsigned ,    RO, default = 0
+#define P_VDIN1_META_DSC_STATUS3                   (volatile uint32_t *)0xff8113ec
+//Bit 31: 0        reg_meta_axi_status2             // unsigned ,    RO, default = 0
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./vdin1_dolby_meta_reg.h
+//
 //===========================================================================
 //===========================================================================
 //`include "dolby_tv_regs.h"
@@ -28961,10 +26769,14 @@
 //Bit 29            reg_dv_core1_byp                  // unsigned ,    RW, default = 0
 //Bit 28            reg_top2_slice_mode               // unsigned ,    RW, default = 0
 //Bit 27            reg_dv_core2_ppc_byp              // unsigned ,    RW, default = 0
-//Bit 26:23         reserved
+//Bit 26            reg_dv_rd_arb_sw_sel              // unsigned ,    RW, default = 1
+//Bit 25            pls_dv_rd_arb_sw_rst              // unsigned ,    W1T, default = 0
+//Bit 24            reg_dv_core1_done_sel             // unsigned ,    RW, default = 0
+//Bit 23            pls_dv_core1_sw_done              // unsigned ,    W1T, default = 0
 //Bit 22            reg_crc_en                        // unsigned ,    RW, default = 0
 //Bit 21:20         reg_dv_core1_sync_sel             // unsigned ,    RW, default = 0
-//Bit 19:4          reserved
+//Bit 19:5          reserved
+//Bit 4             reg_dv_core2_cfg_prl              // unsigned ,    RW, default = 0
 //Bit 3             reg_dv_eol_sel                    // unsigned ,    RW, default = 0
 //Bit 2             reg_hdr2_eol_sel                  // unsigned ,    RW, default = 0
 //Bit 1             reg_hdr2_latch_en                 // unsigned ,    RW, default = 0
@@ -28976,11 +26788,11 @@
 #define P_VPU_DOLBY_IRQ_CTRL0                      (volatile uint32_t *)0xff81140c
 //Bit 31:21         reserved
 //Bit 20            reg_irq0_flg_sel                  // unsigned ,  RW,  default = 0
-//Bit 19:18         reserved
-//Bit 17:0          reg_irq0_en                       // unsigned ,  RW,  default = 0
+//Bit 19            reserved
+//Bit 18:0          reg_irq0_en                       // unsigned ,  RW,  default = 0
 #define P_VPU_DOLBY_IRQ_CTRL1                      (volatile uint32_t *)0xff811410
-//Bit 31:18         reserved
-//Bit 17:0          reg_irq0_clr                      // unsigned ,  RW,  default = 0
+//Bit 31:19         reserved
+//Bit 18:0          reg_irq0_clr                      // unsigned ,  RW,  default = 0
 #define P_VPU_DOLBY_IRQ_CTRL2                      (volatile uint32_t *)0xff811414
 //Bit 31:21         reserved
 //Bit 20            reg_irq1_flg_sel                  // unsigned ,  RW,  default = 0
@@ -28994,7 +26806,8 @@
 //Bit 30:18         reg_detunnel_hsize                // unsigned ,  RW,  default = 1920
 //Bit 17:0          reg_detunnel_sel                  // unsigned ,  RW,  default = 34658
 #define P_VPU_DOLBY_WRAP_PROB_CTRL                 (volatile uint32_t *)0xff811420
-//Bit 31:8          reserved                        // unsigned
+//Bit 31:10         reserved                        // unsigned
+//Bit 9:8           reg_prob_slc_idx_sel            // unsigned ,  RW,  default = 0
 //Bit 7:2           reg_prob_sel                    // unsigned ,  RW,  default = 0
 //Bit 1:1           reg_prob_clr                    // unsigned ,  RW,  default = 0
 //Bit 0:0           reg_prob_en                     // unsigned ,  RW,  default = 0
@@ -29038,7 +26851,7 @@
 //Bit 15:13         reserved
 //Bit 12:0          reg_dolby_hsize_slc2             // unsigned ,  RW,  default = 320
 #define P_VPU_DOLBY_WRAP_CTRL1                     (volatile uint32_t *)0xff811448
-//Bit 31:29         reg_win_cut_en                   // unsigned ,  RW   default = 0
+//Bit 31:29         reg_win_cut_en                   // unsigned ,  RW,  default = 0
 //Bit 28:16         reg_dolby_vsize                  // unsigned ,  RW,  default = 320
 //Bit 15:13         reserved
 //Bit 12:0          reg_dolby_hsize                  // unsigned ,  RW,  default = 320
@@ -29177,8 +26990,8 @@
 //Bit 7:1           reserved
 //Bit 0             reg_hdr2_rdma_trig_sel            //unsigned, RW, default = 0
 #define P_VPU_DOLBY_WRAP_RO_IRQ0                   (volatile uint32_t *)0xff8114c0
-//Bit 31:18        reserved
-//Bit 17:0         ro_irq0_status                    // unsigned ,  RO,  default = 0
+//Bit 31:19        reserved
+//Bit 18:0         ro_irq0_status                    // unsigned ,  RO,  default = 0
 #define P_VPU_DOLBY_WRAP_RO_IRQ1                   (volatile uint32_t *)0xff8114c4
 //Bit 31:17        reserved
 //Bit 16:0         ro_irq1_status                    // unsigned ,  RO,  default = 0
@@ -29622,7 +27435,7 @@
 //Bit 6         reg_little_endian        //unsigned, RW, default=1
 //Bit 5         reg_y_rev                //unsigned, RW, default=0
 //Bit 4         reg_x_rev                //unsigned, RW, default=0
-//Bit 3         reserved
+//Bit 3         reg_ram_rst              //unsigned, RW, default=0
 //Bit 2:0       reg_pack_mode            //unsigned, RW, default=0
 #define P_DOLBY_TOP2_PYUP_RMIF_CTRL2               (volatile uint32_t *)0xff812048
 //Bit 31:30       reg_sw_rst            //unsigned, RW, default=0
@@ -30070,7 +27883,31 @@
 //Bit 28:16        reg_hist_slc3_x_st        // unsigned ,    RW, default = 0
 //Bit 15:13        reserved
 //Bit 12 :0        reg_hist_slc3_x_ed        // unsigned ,    RW, default = 239
-#define P_DOLBY_HDR2_1_CTRL                        (volatile uint32_t *)0xff8131c0
+#define P_DOLBY_HDR2_ADPSCL1_COEF0                 (volatile uint32_t *)0xff813140
+//Bit 31:28        reserved
+//Bit 27:16        reg_adpscl_ys_coef1_1     // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+//Bit 15:12        reserved
+//Bit 11: 0        reg_adpscl_ys_coef1_0     // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+#define P_DOLBY_HDR2_ADPSCL1_COEF1                 (volatile uint32_t *)0xff813144
+//Bit 31:16        reg_bypass_ootf2_gain     // unsigned ,    RW, default = 51200  reg_bypass_ootf2_gain
+//Bit 15:12        reserved
+//Bit 11: 0        reg_adpscl_ys_coef1_2     // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+#define P_DOLBY_HDR2_RGB_GM_CTRL                   (volatile uint32_t *)0xff813148
+//Bit 31: 3        reserved
+//Bit  2           reg_adpscl_mode_gm        // unsigned ,    RW, default = 1
+//Bit  1           reg_rgb_gm_mode           // unsigned ,    RW, default = 0
+//Bit  0           reg_rgb_gm_en             // unsigned ,    RW, default = 0
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./dolby5_inc/dolby_hdr2_reg.h
+//
+//
+// Reading file:  ./dolby5_inc/dolby_hdr2_1_reg.h
+//
+// synopsys translate_off
+// synopsys translate_on
+#define P_DOLBY_HDR2_1_CTRL                        (volatile uint32_t *)0xff813200
 //Bit 31:25        reserved
 //Bit 24           reg_ergb_sel_mode         // unsigned ,    RW, default = 0  hist input source select, 0: input rgb 1: output rgb
 //Bit 23:21        reserved
@@ -30089,156 +27926,156 @@
 //Bit  2           reg_oe_enable             // unsigned ,    RW, default = 1
 //Bit  1           reg_ogain_enable          // unsigned ,    RW, default = 1
 //Bit  0           reg_cgain_enable          // unsigned ,    RW, default = 0
-#define P_DOLBY_HDR2_1_CLK_GATE                    (volatile uint32_t *)0xff8131c4
+#define P_DOLBY_HDR2_1_CLK_GATE                    (volatile uint32_t *)0xff813204
 //Bit 31: 0        reg_gclk_ctrl             // unsigned ,    RW, default = 0
-#define P_DOLBY_HDR2_1_MATRIXI_COEF00_01           (volatile uint32_t *)0xff8131c8
+#define P_DOLBY_HDR2_1_MATRIXI_COEF00_01           (volatile uint32_t *)0xff813208
 //Bit 31:29        reserved
 //Bit 28:16        reg_mtrxi_coef00        // signed ,    RW, default = 1023  reg_mtrxi_coef_00
 //Bit 15:13        reserved
 //Bit 12: 0        reg_mtrxi_coef01        // signed ,    RW, default = 0  reg_mtrxi_coef_01
-#define P_DOLBY_HDR2_1_MATRIXI_COEF02_10           (volatile uint32_t *)0xff8131cc
+#define P_DOLBY_HDR2_1_MATRIXI_COEF02_10           (volatile uint32_t *)0xff81320c
 //Bit 31:29        reserved
 //Bit 28:16        reg_mtrxi_coef02        // signed ,    RW, default = 1510  reg_mtrxi_coef_02
 //Bit 15:13        reserved
 //Bit 12: 0        reg_mtrxi_coef10        // signed ,    RW, default = 1023  reg_mtrxi_coef_10
-#define P_DOLBY_HDR2_1_MATRIXI_COEF11_12           (volatile uint32_t *)0xff8131d0
+#define P_DOLBY_HDR2_1_MATRIXI_COEF11_12           (volatile uint32_t *)0xff813210
 //Bit 31:29        reserved
 //Bit 28:16        reg_mtrxi_coef11        // signed ,    RW, default = -168  reg_mtrxi_coef_11
 //Bit 15:13        reserved
 //Bit 12: 0        reg_mtrxi_coef12        // signed ,    RW, default = -585  reg_mtrxi_coef_12
-#define P_DOLBY_HDR2_1_MATRIXI_COEF20_21           (volatile uint32_t *)0xff8131d4
+#define P_DOLBY_HDR2_1_MATRIXI_COEF20_21           (volatile uint32_t *)0xff813214
 //Bit 31:29        reserved
 //Bit 28:16        reg_mtrxi_coef20        // signed ,    RW, default = 1023  reg_mtrxi_coef_20
 //Bit 15:13        reserved
 //Bit 12: 0        reg_mtrxi_coef21        // signed ,    RW, default = 1926  reg_mtrxi_coef_21
-#define P_DOLBY_HDR2_1_MATRIXI_COEF22              (volatile uint32_t *)0xff8131d8
+#define P_DOLBY_HDR2_1_MATRIXI_COEF22              (volatile uint32_t *)0xff813218
 //Bit 31:13        reserved
 //Bit 12: 0        reg_mtrxi_coef22        // signed ,    RW, default = 0  reg_mtrxi_coef_22
-#define P_DOLBY_HDR2_1_MATRIXI_COEF30_31           (volatile uint32_t *)0xff8131dc
+#define P_DOLBY_HDR2_1_MATRIXI_COEF30_31           (volatile uint32_t *)0xff81321c
 //Bit 31:29        reserved
 //Bit 28:16        reg_mtrxi_coef30        // signed ,    RW, default = 0  reg_mtrxi_coef_30
 //Bit 15:13        reserved
 //Bit 12: 0        reg_mtrxi_coef31        // signed ,    RW, default = 0  reg_mtrxi_coef_31
-#define P_DOLBY_HDR2_1_MATRIXI_COEF32_40           (volatile uint32_t *)0xff8131e0
+#define P_DOLBY_HDR2_1_MATRIXI_COEF32_40           (volatile uint32_t *)0xff813220
 //Bit 31:29        reserved
 //Bit 28:16        reg_mtrxi_coef32        // signed ,    RW, default = 0  reg_mtrxi_coef_32
 //Bit 15:13        reserved
 //Bit 12: 0        reg_mtrxi_coef40        // signed ,    RW, default = 0  reg_mtrxi_coef_40
-#define P_DOLBY_HDR2_1_MATRIXI_COEF41_42           (volatile uint32_t *)0xff8131e4
+#define P_DOLBY_HDR2_1_MATRIXI_COEF41_42           (volatile uint32_t *)0xff813224
 //Bit 31:29        reserved
 //Bit 28:16        reg_mtrxi_coef41        // signed ,    RW, default = 0  reg_mtrxi_coef_41
 //Bit 15:13        reserved
 //Bit 12: 0        reg_mtrxi_coef42        // signed ,    RW, default = 0  reg_mtrxi_coef_42
-#define P_DOLBY_HDR2_1_MATRIXI_OFFSET0_1           (volatile uint32_t *)0xff8131e8
+#define P_DOLBY_HDR2_1_MATRIXI_OFFSET0_1           (volatile uint32_t *)0xff813228
 //Bit 31:27        reserved
 //Bit 26:16        reg_mtrxi_offst_oup0     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_0
 //Bit 15:11        reserved
 //Bit 10: 0        reg_mtrxi_offst_oup1     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_1
-#define P_DOLBY_HDR2_1_MATRIXI_OFFSET2             (volatile uint32_t *)0xff8131ec
+#define P_DOLBY_HDR2_1_MATRIXI_OFFSET2             (volatile uint32_t *)0xff81322c
 //Bit 31:11        reserved
 //Bit 10: 0        reg_mtrxi_offst_oup2     // signed ,    RW, default = 0  reg_mtrxi_offst_oup_2
-#define P_DOLBY_HDR2_1_MATRIXI_PRE_OFFSET0_1       (volatile uint32_t *)0xff8131f0
+#define P_DOLBY_HDR2_1_MATRIXI_PRE_OFFSET0_1       (volatile uint32_t *)0xff813230
 //Bit 31:27        reserved
 //Bit 26:16        reg_mtrxi_offst_inp0     // signed ,    RW, default = 0
 //Bit 15:11        reserved
 //Bit 10: 0        reg_mtrxi_offst_inp1     // signed ,    RW, default = -512
-#define P_DOLBY_HDR2_1_MATRIXI_PRE_OFFSET2         (volatile uint32_t *)0xff8131f4
+#define P_DOLBY_HDR2_1_MATRIXI_PRE_OFFSET2         (volatile uint32_t *)0xff813234
 //Bit 31:11        reserved
 //Bit 10: 0        reg_mtrxi_offst_inp2     // signed ,    RW, default = -512
-#define P_DOLBY_HDR2_1_MATRIXO_COEF00_01           (volatile uint32_t *)0xff8131f8
+#define P_DOLBY_HDR2_1_MATRIXO_COEF00_01           (volatile uint32_t *)0xff813238
 //Bit 31:29        reserved
 //Bit 28:16        reg_mtrxo_coef00        // signed ,    RW, default = 218
 //Bit 15:13        reserved
 //Bit 12: 0        reg_mtrxo_coef01        // signed ,    RW, default = 732
-#define P_DOLBY_HDR2_1_MATRIXO_COEF02_10           (volatile uint32_t *)0xff8131fc
+#define P_DOLBY_HDR2_1_MATRIXO_COEF02_10           (volatile uint32_t *)0xff81323c
 //Bit 31:29        reserved
 //Bit 28:16        reg_mtrxo_coef02        // signed ,    RW, default = 74
 //Bit 15:13        reserved
 //Bit 12: 0        reg_mtrxo_coef10        // signed ,    RW, default = -117
-#define P_DOLBY_HDR2_1_MATRIXO_COEF11_12           (volatile uint32_t *)0xff813200
+#define P_DOLBY_HDR2_1_MATRIXO_COEF11_12           (volatile uint32_t *)0xff813240
 //Bit 31:29        reserved
 //Bit 28:16        reg_mtrxo_coef11        // signed ,    RW, default = -395
 //Bit 15:13        reserved
 //Bit 12: 0        reg_mtrxo_coef12        // signed ,    RW, default = 512
-#define P_DOLBY_HDR2_1_MATRIXO_COEF20_21           (volatile uint32_t *)0xff813204
+#define P_DOLBY_HDR2_1_MATRIXO_COEF20_21           (volatile uint32_t *)0xff813244
 //Bit 31:29        reserved
 //Bit 28:16        reg_mtrxo_coef20        // signed ,    RW, default = 512
 //Bit 15:13        reserved
 //Bit 12: 0        reg_mtrxo_coef21        // signed ,    RW, default = -465
-#define P_DOLBY_HDR2_1_MATRIXO_COEF22              (volatile uint32_t *)0xff813208
+#define P_DOLBY_HDR2_1_MATRIXO_COEF22              (volatile uint32_t *)0xff813248
 //Bit 31:13        reserved
 //Bit 12: 0        reg_mtrxo_coef22        // signed ,    RW, default = -47
-#define P_DOLBY_HDR2_1_MATRIXO_COEF30_31           (volatile uint32_t *)0xff81320c
+#define P_DOLBY_HDR2_1_MATRIXO_COEF30_31           (volatile uint32_t *)0xff81324c
 //Bit 31:29        reserved
 //Bit 28:16        reg_mtrxo_coef30        // signed ,    RW, default = 0
 //Bit 15:13        reserved
 //Bit 12: 0        reg_mtrxo_coef31        // signed ,    RW, default = 0
-#define P_DOLBY_HDR2_1_MATRIXO_COEF32_40           (volatile uint32_t *)0xff813210
+#define P_DOLBY_HDR2_1_MATRIXO_COEF32_40           (volatile uint32_t *)0xff813250
 //Bit 31:29        reserved
 //Bit 28:16        reg_mtrxo_coef32        // signed ,    RW, default = 0
 //Bit 15:13        reserved
 //Bit 12: 0        reg_mtrxo_coef40        // signed ,    RW, default = 0
-#define P_DOLBY_HDR2_1_MATRIXO_COEF41_42           (volatile uint32_t *)0xff813214
+#define P_DOLBY_HDR2_1_MATRIXO_COEF41_42           (volatile uint32_t *)0xff813254
 //Bit 31:29        reserved
 //Bit 28:16        reg_mtrxo_coef41        // signed ,    RW, default = 0
 //Bit 15:13        reserved
 //Bit 12: 0        reg_mtrxo_coef42        // signed ,    RW, default = 0
-#define P_DOLBY_HDR2_1_MATRIXO_OFFSET0_1           (volatile uint32_t *)0xff813218
+#define P_DOLBY_HDR2_1_MATRIXO_OFFSET0_1           (volatile uint32_t *)0xff813258
 //Bit 31:27        reserved
 //Bit 26:16        reg_mtrxo_offst_oup0     // signed ,    RW, default = 0  reg_mtrxo_offst_oup_0
 //Bit 15:11        reserved
 //Bit 10: 0        reg_mtrxo_offst_oup1     // signed ,    RW, default = 512  reg_mtrxo_offst_oup_1
-#define P_DOLBY_HDR2_1_MATRIXO_OFFSET2             (volatile uint32_t *)0xff81321c
+#define P_DOLBY_HDR2_1_MATRIXO_OFFSET2             (volatile uint32_t *)0xff81325c
 //Bit 31:11        reserved
 //Bit 10: 0        reg_mtrxo_offst_oup2     // signed ,    RW, default = 512  reg_mtrxo_offst_oup_2
-#define P_DOLBY_HDR2_1_MATRIXO_PRE_OFFSET0_1       (volatile uint32_t *)0xff813220
+#define P_DOLBY_HDR2_1_MATRIXO_PRE_OFFSET0_1       (volatile uint32_t *)0xff813260
 //Bit 31:27        reserved
 //Bit 26:16        reg_mtrxo_offst_inp0     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_0
 //Bit 15:11        reserved
 //Bit 10: 0        reg_mtrxo_offst_inp1     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_1
-#define P_DOLBY_HDR2_1_MATRIXO_PRE_OFFSET2         (volatile uint32_t *)0xff813224
+#define P_DOLBY_HDR2_1_MATRIXO_PRE_OFFSET2         (volatile uint32_t *)0xff813264
 //Bit 31:11        reserved
 //Bit 10: 0        reg_mtrxo_offst_inp2     // signed ,    RW, default = 0  reg_mtrxo_offst_inp_2
-#define P_DOLBY_HDR2_1_MATRIXI_CLIP                (volatile uint32_t *)0xff813228
+#define P_DOLBY_HDR2_1_MATRIXI_CLIP                (volatile uint32_t *)0xff813268
 //Bit 31:20        reserved
 //Bit 19: 8        reg_mtrxi_comp_thrd       // unsigned ,    RW, default = 0
 //Bit  7: 5        reg_mtrxi_rs              // signed ,    RW, default = 0  of the coef: -2: norm to 256; -1: norm to 512; 0: normalized to 1024 as 1; 1: norm to 2048; 2: norm to 4096;
 //Bit  4: 3        reg_mtrxi_clmod           // unsigned ,    RW, default = 0  luma mode of BT2020: 0: non-constant luma or none BT2020;  1: BT2020 CL Y'R'B'=>Y'Cb'Cr' (B'/R'-Y') sign; 2: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr' sign; 3: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr'- 2^(BL-1) sign;
 //Bit  2: 0        reserved
-#define P_DOLBY_HDR2_1_MATRIXO_CLIP                (volatile uint32_t *)0xff81322c
+#define P_DOLBY_HDR2_1_MATRIXO_CLIP                (volatile uint32_t *)0xff81326c
 //Bit 31:20        reserved
 //Bit 19: 8        reg_mtrxo_comp_thrd       // unsigned ,    RW, default = 0
 //Bit  7: 5        reg_mtrxo_rs              // signed ,    RW, default = 0  of the coef: -2: norm to 256; -1: norm to 512; 0: normalized to 1024 as 1; 1: norm to 2048; 2: norm to 4096;
 //Bit  4: 3        reg_mtrxo_clmod           // unsigned ,    RW, default = 0  luma mode of BT2020: 0: non-constant luma or none BT2020;  1: BT2020 CL Y'R'B'=>Y'Cb'Cr' (B'/R'-Y') sign; 2: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr' sign; 3: BT2020 CL: Y'Cb'Cr' =>Y;R'B', Cb'Cr'- 2^(BL-1) sign;
 //Bit  2: 0        reserved
-#define P_DOLBY_HDR2_1_CGAIN_OFFT                  (volatile uint32_t *)0xff813230
+#define P_DOLBY_HDR2_1_CGAIN_OFFT                  (volatile uint32_t *)0xff813270
 //Bit 31:27        reserved
 //Bit 26:16        reg_cgain_oft2            // unsigned ,    RW, default = 512  hw reg
 //Bit 15:11        reserved
 //Bit 10: 0        reg_cgain_oft1            // unsigned ,    RW, default = 512  hw reg
-#define P_DOLBY_HDR2_1_HIST_RD                     (volatile uint32_t *)0xff813234
+#define P_DOLBY_HDR2_1_HIST_RD                     (volatile uint32_t *)0xff813274
 //Bit 31:24        reserved
 //Bit 23: 0        reg_hist_status           // unsigned ,    RW, default = 0
-#define P_DOLBY_HDR2_1_EOTF_LUT_ADDR_PORT          (volatile uint32_t *)0xff813238
-#define P_DOLBY_HDR2_1_EOTF_LUT_DATA_PORT          (volatile uint32_t *)0xff81323c
-#define P_DOLBY_HDR2_1_OETF_LUT_ADDR_PORT          (volatile uint32_t *)0xff813240
-#define P_DOLBY_HDR2_1_OETF_LUT_DATA_PORT          (volatile uint32_t *)0xff813244
-#define P_DOLBY_HDR2_1_CGAIN_LUT_ADDR_PORT         (volatile uint32_t *)0xff813248
-#define P_DOLBY_HDR2_1_CGAIN_LUT_DATA_PORT         (volatile uint32_t *)0xff81324c
-#define P_DOLBY_HDR2_1_CGAIN_COEF0                 (volatile uint32_t *)0xff813250
+#define P_DOLBY_HDR2_1_EOTF_LUT_ADDR_PORT          (volatile uint32_t *)0xff813278
+#define P_DOLBY_HDR2_1_EOTF_LUT_DATA_PORT          (volatile uint32_t *)0xff81327c
+#define P_DOLBY_HDR2_1_OETF_LUT_ADDR_PORT          (volatile uint32_t *)0xff813280
+#define P_DOLBY_HDR2_1_OETF_LUT_DATA_PORT          (volatile uint32_t *)0xff813284
+#define P_DOLBY_HDR2_1_CGAIN_LUT_ADDR_PORT         (volatile uint32_t *)0xff813288
+#define P_DOLBY_HDR2_1_CGAIN_LUT_DATA_PORT         (volatile uint32_t *)0xff81328c
+#define P_DOLBY_HDR2_1_CGAIN_COEF0                 (volatile uint32_t *)0xff813290
 //Bit 31:28        reserved
 //Bit 27:16        reg_coef1                 // unsigned ,    RW, default = 2376  reg_c_gain_lim_coef1
 //Bit 15:12        reserved
 //Bit 11: 0        reg_coef0                 // unsigned ,    RW, default = 920  reg_c_gain_lim_coef0
-#define P_DOLBY_HDR2_1_CGAIN_COEF1                 (volatile uint32_t *)0xff813254
+#define P_DOLBY_HDR2_1_CGAIN_COEF1                 (volatile uint32_t *)0xff813294
 //Bit 31           reg_sel_opt               // unsigned ,    RW, default = 1
 //Bit 30:28        reserved
 //Bit 27:16        reg_maxrgb                // unsigned ,    RW, default = 1023  max rgb in nolinear domain
 //Bit 15:12        reserved
 //Bit 11: 0        reg_c_gain_lim_coef_2     // unsigned ,    RW, default = 208  reg_c_gain_lim_coef2
-#define P_DOLBY_HDR2_1_OGAIN_LUT_ADDR_PORT         (volatile uint32_t *)0xff813258
-#define P_DOLBY_HDR2_1_OGAIN_LUT_DATA_PORT         (volatile uint32_t *)0xff81325c
-#define P_DOLBY_HDR2_1_ADPS_CTRL                   (volatile uint32_t *)0xff813260
+#define P_DOLBY_HDR2_1_OGAIN_LUT_ADDR_PORT         (volatile uint32_t *)0xff813298
+#define P_DOLBY_HDR2_1_OGAIN_LUT_DATA_PORT         (volatile uint32_t *)0xff81329c
+#define P_DOLBY_HDR2_1_ADPS_CTRL                   (volatile uint32_t *)0xff8132a0
 //Bit 31:24        reserved
 //Bit 23:20        reg_adpscl1_sft           // unsigned ,    RW, default = 5  adpscl shift
 //Bit 19:18        reserved
@@ -30252,89 +28089,89 @@
 //Bit  4           reg_adpscl_bypass0        // unsigned ,    RW, default = 0  enable of adaptive scaling on linear RGB based on Ys, [0] for R, [1] for G and [2] for B;
 //Bit  3: 2        reg_adpscl1_mode          // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
 //Bit  1: 0        reg_adpscl_mode           // unsigned ,    RW, default = 1  0, nolinear input, 1, max linear, 2, adpscl mode
-#define P_DOLBY_HDR2_1_ADPS_ALPHA0                 (volatile uint32_t *)0xff813264
+#define P_DOLBY_HDR2_1_ADPS_ALPHA0                 (volatile uint32_t *)0xff8132a4
 //Bit 31:30        reserved
 //Bit 29:16        reg_adpscl_alpha1        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
 //Bit 15:14        reserved
 //Bit 13: 0        reg_adpscl_alpha0        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
-#define P_DOLBY_HDR2_1_ADPS_ALPHA1                 (volatile uint32_t *)0xff813268
+#define P_DOLBY_HDR2_1_ADPS_ALPHA1                 (volatile uint32_t *)0xff8132a8
 //Bit 31:28        reg_adpscl_shift0         // unsigned ,    RW, default = 12
 //Bit 27:25        reserved
 //Bit 24:20        reg_adpscl_shift1         // unsigned ,    RW, default = 14
 //Bit 19:16        reg_adpscl_shift2         // unsigned ,    RW, default = 12  hw no use
 //Bit 15:14        reserved
 //Bit 13: 0        reg_adpscl_alpha2        // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
-#define P_DOLBY_HDR2_1_ADPS_BETA0                  (volatile uint32_t *)0xff81326c
+#define P_DOLBY_HDR2_1_ADPS_BETA0                  (volatile uint32_t *)0xff8132ac
 //Bit 31:21        reserved
 //Bit 20: 0        reg_adpscl_beta0         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
-#define P_DOLBY_HDR2_1_ADPS_BETA1                  (volatile uint32_t *)0xff813270
+#define P_DOLBY_HDR2_1_ADPS_BETA1                  (volatile uint32_t *)0xff8132b0
 //Bit 31:21        reserved
 //Bit 20: 0        reg_adpscl_beta1         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
-#define P_DOLBY_HDR2_1_ADPS_BETA2                  (volatile uint32_t *)0xff813274
+#define P_DOLBY_HDR2_1_ADPS_BETA2                  (volatile uint32_t *)0xff8132b4
 //Bit 31:21        reserved
 //Bit 20: 0        reg_adpscl_beta2         // unsigned ,    RW, default = 0  offset(brightness) to linear RGB channel,  [0] for R, [1] for G and [2] for B;
-#define P_DOLBY_HDR2_1_ADPS_COEF0                  (volatile uint32_t *)0xff813278
+#define P_DOLBY_HDR2_1_ADPS_COEF0                  (volatile uint32_t *)0xff8132b8
 //Bit 31:28        reserved
 //Bit 27:16        reg_adpscl_ys_coef1      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
 //Bit 15:12        reserved
 //Bit 11: 0        reg_adpscl_ys_coef0      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
-#define P_DOLBY_HDR2_1_ADPS_COEF1                  (volatile uint32_t *)0xff81327c
+#define P_DOLBY_HDR2_1_ADPS_COEF1                  (volatile uint32_t *)0xff8132bc
 //Bit 31:12        reserved
 //Bit 11: 0        reg_adpscl_ys_coef2      // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
-#define P_DOLBY_HDR2_1_GMUT_CTRL                   (volatile uint32_t *)0xff813280
+#define P_DOLBY_HDR2_1_GMUT_CTRL                   (volatile uint32_t *)0xff8132c0
 //Bit 31: 5        reserved
 //Bit  4           reg_new_mode              // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_gmut_shift            // unsigned ,    RW, default = 8  mult shift  means, if shift = 14, coef = 0x4000; gain = 1
-#define P_DOLBY_HDR2_1_GMUT_COEF0                  (volatile uint32_t *)0xff813284
+#define P_DOLBY_HDR2_1_GMUT_COEF0                  (volatile uint32_t *)0xff8132c4
 //Bit 31:16        reg_gmut_coef01         // signed ,    RW, default = -150
 //Bit 15: 0        reg_gmut_coef00         // signed ,    RW, default = 425
-#define P_DOLBY_HDR2_1_GMUT_COEF1                  (volatile uint32_t *)0xff813288
+#define P_DOLBY_HDR2_1_GMUT_COEF1                  (volatile uint32_t *)0xff8132c8
 //Bit 31:16        reg_gmut_coef10         // signed ,    RW, default = -31
 //Bit 15: 0        reg_gmut_coef02         // signed ,    RW, default = -18
-#define P_DOLBY_HDR2_1_GMUT_COEF2                  (volatile uint32_t *)0xff81328c
+#define P_DOLBY_HDR2_1_GMUT_COEF2                  (volatile uint32_t *)0xff8132cc
 //Bit 31:16        reg_gmut_coef12         // signed ,    RW, default = -2
 //Bit 15: 0        reg_gmut_coef11         // signed ,    RW, default = 290
-#define P_DOLBY_HDR2_1_GMUT_COEF3                  (volatile uint32_t *)0xff813290
+#define P_DOLBY_HDR2_1_GMUT_COEF3                  (volatile uint32_t *)0xff8132d0
 //Bit 31:16        reg_gmut_coef21         // signed ,    RW, default = -25
 //Bit 15: 0        reg_gmut_coef20         // signed ,    RW, default = -5
-#define P_DOLBY_HDR2_1_GMUT_COEF4                  (volatile uint32_t *)0xff813294
+#define P_DOLBY_HDR2_1_GMUT_COEF4                  (volatile uint32_t *)0xff8132d4
 //Bit 31:16        reserved
 //Bit 15: 0        reg_gmut_coef_2_2         // signed ,    RW, default = 286
-#define P_DOLBY_HDR2_1_PIPE_CTRL1                  (volatile uint32_t *)0xff813298
+#define P_DOLBY_HDR2_1_PIPE_CTRL1                  (volatile uint32_t *)0xff8132d8
 //Bit 31:24        reg_vblank_num_oetf       // unsigned ,    RW, default = 4
 //Bit 23:16        reg_hblank_num_oetf       // unsigned ,    RW, default = 4
 //Bit 15: 8        reg_vblank_num_eotf       // unsigned ,    RW, default = 10
 //Bit  7: 0        reg_hblank_num_eotf       // unsigned ,    RW, default = 10
-#define P_DOLBY_HDR2_1_PIPE_CTRL2                  (volatile uint32_t *)0xff81329c
+#define P_DOLBY_HDR2_1_PIPE_CTRL2                  (volatile uint32_t *)0xff8132dc
 //Bit 31:24        reg_vblank_num_cgain      // unsigned ,    RW, default = 10
 //Bit 23:16        reg_hblank_num_cgain      // unsigned ,    RW, default = 10
 //Bit 15: 8        reg_vblank_num_gmut       // unsigned ,    RW, default = 17
 //Bit  7: 0        reg_hblank_num_gmut       // unsigned ,    RW, default = 17
-#define P_DOLBY_HDR2_1_PIPE_CTRL3                  (volatile uint32_t *)0xff8132a0
+#define P_DOLBY_HDR2_1_PIPE_CTRL3                  (volatile uint32_t *)0xff8132e0
 //Bit 31:24        reg_vblank_num_adps       // unsigned ,    RW, default = 22
 //Bit 23:16        reg_hblank_num_adps       // unsigned ,    RW, default = 22
 //Bit 15: 8        reg_vblank_num_uv         // unsigned ,    RW, default = 4
 //Bit  7: 0        reg_hblank_num_uv         // unsigned ,    RW, default = 4
-#define P_DOLBY_HDR2_1_PROC_WIN1                   (volatile uint32_t *)0xff8132a4
+#define P_DOLBY_HDR2_1_PROC_WIN1                   (volatile uint32_t *)0xff8132e4
 //Bit 31           reg_proc_win_gmut_en      // unsigned ,    RW, default = 0  hw reg
 //Bit 30           reg_proc_win_adps_en      // unsigned ,    RW, default = 0  hw reg
 //Bit 29           reg_proc_win_cgain_en     // unsigned ,    RW, default = 0  hw reg
 //Bit 28:16        reg_proc_x_ed             // unsigned ,    RW, default = 99
 //Bit 15:13        reserved
 //Bit 12: 0        reg_proc_x_st             // unsigned ,    RW, default = 0
-#define P_DOLBY_HDR2_1_PROC_WIN2                   (volatile uint32_t *)0xff8132a8
+#define P_DOLBY_HDR2_1_PROC_WIN2                   (volatile uint32_t *)0xff8132e8
 //Bit 31:30        reserved
 //Bit 29           reg_proc_win_aicr_en      // unsigned ,    RW, default = 1  hw reg
 //Bit 28:16        reg_proc_y_ed             // unsigned ,    RW, default = 99
 //Bit 15:13        reserved
 //Bit 12: 0        reg_proc_y_st             // unsigned ,    RW, default = 0
-#define P_DOLBY_HDR2_1_MATRIXI_EN_CTRL             (volatile uint32_t *)0xff8132ac
+#define P_DOLBY_HDR2_1_MATRIXI_EN_CTRL             (volatile uint32_t *)0xff8132ec
 //Bit 31: 8        reserved
 //Bit  7: 0        reg_matrixi_en_ctrl       // unsigned ,    RW, default = 0
-#define P_DOLBY_HDR2_1_MATRIXO_EN_CTRL             (volatile uint32_t *)0xff8132b0
+#define P_DOLBY_HDR2_1_MATRIXO_EN_CTRL             (volatile uint32_t *)0xff8132f0
 //Bit 31: 8        reserved
 //Bit  7: 0        reg_matrixo_en_ctrl       // unsigned ,    RW, default = 0
-#define P_DOLBY_HDR2_1_HIST_CTRL                   (volatile uint32_t *)0xff8132b4
+#define P_DOLBY_HDR2_1_HIST_CTRL                   (volatile uint32_t *)0xff8132f4
 //Bit 31:25        reserved
 //Bit 24:17        reg_vcbus_rd_idx          // unsigned ,    RW, default = 0  hw reg
 //Bit 16           reg_hist_enable           // unsigned ,    RW, default = 0  hw reg
@@ -30344,19 +28181,19 @@
 //Bit  4           reg_hist_win_mode         // unsigned ,    RW, default = 1  1 for doing hist statistic processing inside window; 0 for outside window
 //Bit  3           reg_maxRGB_rshift         // unsigned ,    RW, default = 0  o domain data (mainly sdr) shift
 //Bit  2: 0        reg_maxRGB_sel            // unsigned ,    RW, default = 0  hist statistic data select 0: non-linear MAX(R',G',B') before EOTF 2: non-linear Y' before EOTF 3:non-linear sat before EOTF; 4:   linear MAX(R,G,B) after EOTF, default 5~7:  linear Y after EOTF
-#define P_DOLBY_HDR2_1_HIST_H_START_END            (volatile uint32_t *)0xff8132b8
+#define P_DOLBY_HDR2_1_HIST_H_START_END            (volatile uint32_t *)0xff8132f8
 //Bit 31:29        reserved
 //Bit 28:16        reg_hist_proc_x_st        // unsigned ,    RW, default = 0  hist proc start x
 //Bit 15:13        reserved
 //Bit 12: 0        reg_hist_proc_x_ed        // unsigned ,    RW, default = 99  hist proc end x
-#define P_DOLBY_HDR2_1_HIST_V_START_END            (volatile uint32_t *)0xff8132bc
+#define P_DOLBY_HDR2_1_HIST_V_START_END            (volatile uint32_t *)0xff8132fc
 //Bit 31:29        reserved
 //Bit 28:16        reg_hist_proc_y_st        // unsigned ,    RW, default = 0  hist proc start y
 //Bit 15:13        reserved
 //Bit 12: 0        reg_hist_proc_y_ed        // unsigned ,    RW, default = 99  hist proc end y
-#define P_DOLBY_HDR2_1_OGAIN_LUT1_ADDR_PORT        (volatile uint32_t *)0xff8132c0
-#define P_DOLBY_HDR2_1_OGAIN_LUT1_DATA_PORT        (volatile uint32_t *)0xff8132c4
-#define P_DOLBY_HDR2_1_CGAIN_VIVID                 (volatile uint32_t *)0xff8132c8
+#define P_DOLBY_HDR2_1_OGAIN_LUT1_ADDR_PORT        (volatile uint32_t *)0xff813300
+#define P_DOLBY_HDR2_1_OGAIN_LUT1_DATA_PORT        (volatile uint32_t *)0xff813304
+#define P_DOLBY_HDR2_1_CGAIN_VIVID                 (volatile uint32_t *)0xff813308
 //Bit 31:30        reserved
 //Bit 29:26        reg_omax_sync_gain_sft    // unsigned ,    RW, default = 0
 //Bit 25:16        reg_omax_sync_gain        // unsigned ,    RW, default = 1
@@ -30364,67 +28201,81 @@
 //Bit 3:2          reg_cgain_pos             // unsigned ,    RW, default = 0
 //Bit 1            reg_ogain_inser           // unsigned ,    RW, default = 0
 //Bit 0            reserved
-#define P_DOLBY_HDR2_1_GMUT_COMP0                  (volatile uint32_t *)0xff8132cc
+#define P_DOLBY_HDR2_1_GMUT_COMP0                  (volatile uint32_t *)0xff81330c
 //Bit 31           reg_hdr2_gm_comp_en       // unsigned ,    RW, default = 1
 //Bit 30:28        reserved
 //Bit 27: 8        reg_hdr_comp_ofst_r       // unsigned ,    RW, default = 85900
 //Bit  7: 0        reserved
-#define P_DOLBY_HDR2_1_GMUT_COMP1                  (volatile uint32_t *)0xff8132d0
+#define P_DOLBY_HDR2_1_GMUT_COMP1                  (volatile uint32_t *)0xff813310
 //Bit 31:28        reserved
 //Bit 27: 8        reg_hdr_comp_ofst_g       // unsigned ,    RW, default = 85900
 //Bit  7: 0        reserved
-#define P_DOLBY_HDR2_1_GMUT_COMP2                  (volatile uint32_t *)0xff8132d4
+#define P_DOLBY_HDR2_1_GMUT_COMP2                  (volatile uint32_t *)0xff813314
 //Bit 31:28        reserved
 //Bit 27: 8        reg_hdr_comp_ofst_b       // unsigned ,    RW, default = 85900
 //Bit  7: 0        reserved
-#define P_DOLBY_HDR2_1_GMUT_COMP3                  (volatile uint32_t *)0xff8132d8
+#define P_DOLBY_HDR2_1_GMUT_COMP3                  (volatile uint32_t *)0xff813318
 //Bit 31:28        reserved
 //Bit 27: 8        reg_hdr_comp_min_r        // unsigned ,    RW, default = 510025
 //Bit  7: 0        reserved
-#define P_DOLBY_HDR2_1_GMUT_COMP4                  (volatile uint32_t *)0xff8132dc
+#define P_DOLBY_HDR2_1_GMUT_COMP4                  (volatile uint32_t *)0xff81331c
 //Bit 31:28        reserved
 //Bit 27: 8        reg_hdr_comp_min_g        // unsigned ,    RW, default = 472965
 //Bit  7: 0        reserved
-#define P_DOLBY_HDR2_1_GMUT_COMP5                  (volatile uint32_t *)0xff8132e0
+#define P_DOLBY_HDR2_1_GMUT_COMP5                  (volatile uint32_t *)0xff813320
 //Bit 31:28        reserved
 //Bit 27: 8        reg_hdr_comp_min_b        // unsigned ,    RW, default = 467019
 //Bit  7: 0        reserved
-#define P_DOLBY_HDR2_1_GMUT_COMP6                  (volatile uint32_t *)0xff8132e4
+#define P_DOLBY_HDR2_1_GMUT_COMP6                  (volatile uint32_t *)0xff813324
 //Bit 31:30        reserved
 //Bit 29: 8        reg_hdr_comp_rat_r        // unsigned ,    RW, default = 152108
 //Bit  7: 0        reserved
-#define P_DOLBY_HDR2_1_GMUT_COMP7                  (volatile uint32_t *)0xff8132e8
+#define P_DOLBY_HDR2_1_GMUT_COMP7                  (volatile uint32_t *)0xff813328
 //Bit 31:30        reserved
 //Bit 29: 8        reg_hdr_comp_rat_g        // unsigned ,    RW, default = 472965
 //Bit  7: 0        reserved
-#define P_DOLBY_HDR2_1_GMUT_COMP8                  (volatile uint32_t *)0xff8132ec
+#define P_DOLBY_HDR2_1_GMUT_COMP8                  (volatile uint32_t *)0xff81332c
 //Bit 31:30        reserved
 //Bit 29: 8        reg_hdr_comp_rat_b        // unsigned ,    RW, default = 467019
 //Bit  7: 0        reserved
-#define P_DOLBY_HDR2_1_HIST_SLC_X_ST_ED_0          (volatile uint32_t *)0xff8132f0
+#define P_DOLBY_HDR2_1_HIST_SLC_X_ST_ED_0          (volatile uint32_t *)0xff813330
 //Bit 31:29        reg_hist_slc_num          // unsigned ,    RW, default = 1
 //Bit 28:16        reg_hist_slc0_x_st        // unsigned ,    RW, default = 0
 //Bit 15:13        reserved
 //Bit 12 :0        reg_hist_slc0_x_ed        // unsigned ,    RW, default = 239
-#define P_DOLBY_HDR2_1_HIST_SLC_X_ST_ED_1          (volatile uint32_t *)0xff8132f4
+#define P_DOLBY_HDR2_1_HIST_SLC_X_ST_ED_1          (volatile uint32_t *)0xff813334
 //Bit 31:29        reserved
 //Bit 28:16        reg_hist_slc1_x_st        // unsigned ,    RW, default = 0
 //Bit 15:13        reserved
 //Bit 12 :0        reg_hist_slc1_x_ed        // unsigned ,    RW, default = 239
-#define P_DOLBY_HDR2_1_HIST_SLC_X_ST_ED_2          (volatile uint32_t *)0xff8132f8
+#define P_DOLBY_HDR2_1_HIST_SLC_X_ST_ED_2          (volatile uint32_t *)0xff813338
 //Bit 31:29        reserved
 //Bit 28:16        reg_hist_slc2_x_st        // unsigned ,    RW, default = 0
 //Bit 15:13        reserved
 //Bit 12 :0        reg_hist_slc2_x_ed        // unsigned ,    RW, default = 239
-#define P_DOLBY_HDR2_1_HIST_SLC_X_ST_ED_3          (volatile uint32_t *)0xff8132fc
+#define P_DOLBY_HDR2_1_HIST_SLC_X_ST_ED_3          (volatile uint32_t *)0xff81333c
 //Bit 31:29        reserved
 //Bit 28:16        reg_hist_slc3_x_st        // unsigned ,    RW, default = 0
 //Bit 15:13        reserved
 //Bit 12 :0        reg_hist_slc3_x_ed        // unsigned ,    RW, default = 239
+#define P_DOLBY_HDR2_1_ADPSCL1_COEF0               (volatile uint32_t *)0xff813340
+//Bit 31:28        reserved
+//Bit 27:16        reg_adpscl_ys_coef1_1     // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+//Bit 15:12        reserved
+//Bit 11: 0        reg_adpscl_ys_coef1_0     // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+#define P_DOLBY_HDR2_1_ADPSCL1_COEF1               (volatile uint32_t *)0xff813344
+//Bit 31:16        reg_bypass_ootf2_gain     // unsigned ,    RW, default = 51200  reg_bypass_ootf2_gain
+//Bit 15:12        reserved
+//Bit 11: 0        reg_adpscl_ys_coef1_2     // unsigned ,    RW, default = 1024  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+#define P_DOLBY_HDR2_1_RGB_GM_CTRL                 (volatile uint32_t *)0xff813348
+//Bit 31: 3        reserved
+//Bit  2           reg_adpscl_mode_gm        // unsigned ,    RW, default = 1
+//Bit  1           reg_rgb_gm_mode           // unsigned ,    RW, default = 0
+//Bit  0           reg_rgb_gm_en             // unsigned ,    RW, default = 0
 // synopsys translate_off
 // synopsys translate_on
 //
-// Closing file:  ./dolby5_inc/dolby_hdr2_reg.h
+// Closing file:  ./dolby5_inc/dolby_hdr2_1_reg.h
 //
 //===========================================================================
 // -----------------------------------------------
@@ -30852,8 +28703,7 @@
 //Bit 28          reg_ofifo_en               // unsigned ,    RW, default = 1
 //Bit 27:25       reserved
 //Bit 24:12       reg_ofifo_line_lenm1       // unsigned ,    RW, default = 2047
-//Bit 11          reserved
-//Bit 10: 0       reg_ofifo_buf_size         // unsigned ,    RW, default = 1024
+//Bit 11: 0       reg_ofifo_buf_size         // unsigned ,    RW, default = 1024
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -31261,8 +29111,8 @@
 //Bit 31: 6        reserved
 //Bit  5: 0        reg_pi_os_adp_lut_8       // unsigned ,    RW, default = 0
 #define P_VPP_PI_GLB_GAIN                          (volatile uint32_t *)0xff814220
-//Bit 31: 6        reserved
-//Bit  5: 0        reg_pi_glb_gain           // unsigned ,    RW, default = 63
+//Bit 31: 8        reserved
+//Bit  7: 0        reg_pi_glb_gain           // unsigned ,    RW, default = 63
 #define P_VPP_PI_OS_UP_DN_GAIN                     (volatile uint32_t *)0xff814224
 //Bit 31:14        reserved
 //Bit 13: 8        reg_pi_os_up_gain         // signed ,    RW, default = 0
@@ -31435,13 +29285,15 @@
 //Bit 15: 8        reserved
 //Bit  7: 4        reg_dir_cons_dif_th       // unsigned ,    RW, default = 15  the dir diff consistency threshold
 //Bit  3: 0        reg_pps_nor_rs_bits       // unsigned ,    RW, default = 9  default = 7, normalize right shift bits of hsc
-#define P_SAFA_PPS_BETA_HF_GAIN                    (volatile uint32_t *)0xff814464
-//Bit 31:20        reserved
-//Bit 19:16        reg_beta_hf_gain_4        // unsigned ,    RW, default = 0  the beta hf gain
-//Bit 15:12        reg_beta_hf_gain_3        // unsigned ,    RW, default = 0  the beta hf gain
-//Bit 11: 8        reg_beta_hf_gain_2        // unsigned ,    RW, default = 8  the beta hf gain
-//Bit  7: 4        reg_beta_hf_gain_1        // unsigned ,    RW, default = 14  the beta hf gain
-//Bit  3: 0        reg_beta_hf_gain_0        // unsigned ,    RW, default = 15  the beta hf gain
+#define P_SAFA_PPS_BETA_GAIN                       (volatile uint32_t *)0xff814464
+//Bit 31:28        reserved
+//Bit 27:24        reg_beta_hf_gain_4        // unsigned ,    RW, default = 0  the beta hf gain
+//Bit 23:20        reg_beta_hf_gain_3        // unsigned ,    RW, default = 0  the beta hf gain
+//Bit 19:16        reg_beta_hf_gain_2        // unsigned ,    RW, default = 8  the beta hf gain
+//Bit 15:12        reg_beta_hf_gain_1        // unsigned ,    RW, default = 14  the beta hf gain
+//Bit 11: 8        reg_beta_hf_gain_0        // unsigned ,    RW, default = 15  the beta hf gain
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_beta_glb_final_gain   // unsigned ,    RW, default = 32  the beta final gain
 #define P_SAFA_PPS_CHB_DET_DIFF_THD                (volatile uint32_t *)0xff814468
 //Bit 31:16        reserved
 //Bit 15: 8        reg_chb_det_diff_th1      // unsigned ,    RW, default = 5
@@ -31526,7 +29378,7 @@
 //Bit  7: 5        reserved
 //Bit  4           reg_dir_dif_chk_min_idx_valid // unsigned ,    RW, default = 1
 //Bit  3: 1        reserved
-//Bit  0           reg_beta_chk_min_idx_valid // unsigned ,    RW, default = 0
+//Bit  0           reg_beta_chk_min_idx_valid // unsigned ,    RW, default = 1
 #define P_SAFA_PPS_DIR_UP_EN                       (volatile uint32_t *)0xff8144a0
 //Bit 31: 9        reserved
 //Bit  8           reg_dir_up_cons_not_avg_en // unsigned ,    RW, default = 1
@@ -32230,7 +30082,7 @@
 //Bit  1: 0        reg_postsc_gclk_ctrl      // unsigned ,    RW, default = 0
 #define P_SAFA_PPS_UPSAP_BLANK_NUM                 (volatile uint32_t *)0xff814670
 //Bit 31:24        reg_psc_info_hblank_num   // unsigned ,    RW, default = 1
-//Bit 23:16        reg_psc_info_vblank_num   // unsigned ,    RW, default = 1
+//Bit 23:16        reg_psc_info_vblank_num   // unsigned ,    RW, default = 2
 //Bit 15: 8        reg_upsap_hblank_num      // unsigned ,    RW, default = 2
 //Bit  7: 0        reg_upsap_vblank_num      // unsigned ,    RW, default = 3
 #define P_SAFA_PPS_BLANK_NUM                       (volatile uint32_t *)0xff814674
@@ -32267,6 +30119,12 @@
 //Bit  2           reg_act_phs_mask          // unsigned ,    RW, default = 0
 //Bit  1           reg_hold_phs_mask         // unsigned ,    RW, default = 0
 //Bit  0           reg_frm_en_sel            // unsigned ,    RW, default = 0
+#define P_SAFA_PPS_DATA_FIFO                       (volatile uint32_t *)0xff81468c
+//Bit 31:30        reserved
+//Bit 29           reg_data_fifo_en          // unsigned ,    RW, default = 1
+//Bit 28:16        reg_chrm_buf_hsize        // unsigned ,    RW, default = 256
+//Bit 15:13        reserved
+//Bit 12: 0        reg_luma_buf_hsize        // unsigned ,    RW, default = 512
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -32275,8 +30133,9 @@
 // -----------------------------------------------
 // REG_BASE:  VPPG_VCBUS_BASE = 0x52
 // -----------------------------------------------
+//`include "vid_sharp_cd_regs.h"
 //
-// Reading file:  ./vid_sharp_cd_regs.h
+// Reading file:  ./vid_sharp_cd_page0_regs.h
 //
 // synopsys translate_off
 // synopsys translate_on
@@ -32578,19 +30437,212 @@
 //Bit 13: 8        reg_dir_mimaxerr2_lut2d_6_5 // unsigned ,    RW, default = 0
 //Bit  7: 6        reserved
 //Bit  5: 0        reg_dir_mimaxerr2_lut2d_6_4 // unsigned ,    RW, default = 0
-#define P_VPP_SR_DIR_MIN2SAD_GAMMA_THD             (volatile uint32_t *)0xff8148a4
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_0_0_0      (volatile uint32_t *)0xff8148a4
+//Bit 31:30        reserved
+//Bit 29:24        reg_maxsad_gamma_lut2d_0_8 // unsigned ,    RW, default = 48
+//Bit 23:22        reserved
+//Bit 21:16        reg_maxsad_gamma_lut2d_0_7 // unsigned ,    RW, default = 48
+//Bit 15:14        reserved
+//Bit 13: 8        reg_maxsad_gamma_lut2d_0_6 // unsigned ,    RW, default = 48
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_0_5 // unsigned ,    RW, default = 56
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_1_0_0      (volatile uint32_t *)0xff8148a8
+//Bit 31:30        reserved
+//Bit 29:24        reg_maxsad_gamma_lut2d_0_4 // unsigned ,    RW, default = 48
+//Bit 23:22        reserved
+//Bit 21:16        reg_maxsad_gamma_lut2d_0_3 // unsigned ,    RW, default = 26
+//Bit 15:14        reserved
+//Bit 13: 8        reg_maxsad_gamma_lut2d_0_2 // unsigned ,    RW, default = 8
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_0_1 // unsigned ,    RW, default = 0
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_2_0_0      (volatile uint32_t *)0xff8148ac
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_0_0 // unsigned ,    RW, default = 0
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_0_1_0      (volatile uint32_t *)0xff8148b0
+//Bit 31:30        reserved
+//Bit 29:24        reg_maxsad_gamma_lut2d_1_8 // unsigned ,    RW, default = 48
+//Bit 23:22        reserved
+//Bit 21:16        reg_maxsad_gamma_lut2d_1_7 // unsigned ,    RW, default = 48
+//Bit 15:14        reserved
+//Bit 13: 8        reg_maxsad_gamma_lut2d_1_6 // unsigned ,    RW, default = 48
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_1_5 // unsigned ,    RW, default = 56
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_1_1_0      (volatile uint32_t *)0xff8148b4
+//Bit 31:30        reserved
+//Bit 29:24        reg_maxsad_gamma_lut2d_1_4 // unsigned ,    RW, default = 48
+//Bit 23:22        reserved
+//Bit 21:16        reg_maxsad_gamma_lut2d_1_3 // unsigned ,    RW, default = 28
+//Bit 15:14        reserved
+//Bit 13: 8        reg_maxsad_gamma_lut2d_1_2 // unsigned ,    RW, default = 8
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_1_1 // unsigned ,    RW, default = 1
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_2_1_0      (volatile uint32_t *)0xff8148b8
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_1_0 // unsigned ,    RW, default = 0
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_0_2_0      (volatile uint32_t *)0xff8148bc
+//Bit 31:30        reserved
+//Bit 29:24        reg_maxsad_gamma_lut2d_2_8 // unsigned ,    RW, default = 56
+//Bit 23:22        reserved
+//Bit 21:16        reg_maxsad_gamma_lut2d_2_7 // unsigned ,    RW, default = 48
+//Bit 15:14        reserved
+//Bit 13: 8        reg_maxsad_gamma_lut2d_2_6 // unsigned ,    RW, default = 48
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_2_5 // unsigned ,    RW, default = 56
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_1_2_0      (volatile uint32_t *)0xff8148c0
+//Bit 31:30        reserved
+//Bit 29:24        reg_maxsad_gamma_lut2d_2_4 // unsigned ,    RW, default = 48
+//Bit 23:22        reserved
+//Bit 21:16        reg_maxsad_gamma_lut2d_2_3 // unsigned ,    RW, default = 36
+//Bit 15:14        reserved
+//Bit 13: 8        reg_maxsad_gamma_lut2d_2_2 // unsigned ,    RW, default = 8
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_2_1 // unsigned ,    RW, default = 2
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_2_2_0      (volatile uint32_t *)0xff8148c4
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_2_0 // unsigned ,    RW, default = 0
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_0_3_0      (volatile uint32_t *)0xff8148c8
+//Bit 31:30        reserved
+//Bit 29:24        reg_maxsad_gamma_lut2d_3_8 // unsigned ,    RW, default = 56
+//Bit 23:22        reserved
+//Bit 21:16        reg_maxsad_gamma_lut2d_3_7 // unsigned ,    RW, default = 56
+//Bit 15:14        reserved
+//Bit 13: 8        reg_maxsad_gamma_lut2d_3_6 // unsigned ,    RW, default = 48
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_3_5 // unsigned ,    RW, default = 56
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_1_3_0      (volatile uint32_t *)0xff8148cc
+//Bit 31:30        reserved
+//Bit 29:24        reg_maxsad_gamma_lut2d_3_4 // unsigned ,    RW, default = 48
+//Bit 23:22        reserved
+//Bit 21:16        reg_maxsad_gamma_lut2d_3_3 // unsigned ,    RW, default = 40
+//Bit 15:14        reserved
+//Bit 13: 8        reg_maxsad_gamma_lut2d_3_2 // unsigned ,    RW, default = 16
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_3_1 // unsigned ,    RW, default = 8
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_2_3_0      (volatile uint32_t *)0xff8148d0
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_3_0 // unsigned ,    RW, default = 0
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_0_4_0      (volatile uint32_t *)0xff8148d4
+//Bit 31:30        reserved
+//Bit 29:24        reg_maxsad_gamma_lut2d_4_8 // unsigned ,    RW, default = 56
+//Bit 23:22        reserved
+//Bit 21:16        reg_maxsad_gamma_lut2d_4_7 // unsigned ,    RW, default = 56
+//Bit 15:14        reserved
+//Bit 13: 8        reg_maxsad_gamma_lut2d_4_6 // unsigned ,    RW, default = 56
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_4_5 // unsigned ,    RW, default = 48
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_1_4_0      (volatile uint32_t *)0xff8148d8
+//Bit 31:30        reserved
+//Bit 29:24        reg_maxsad_gamma_lut2d_4_4 // unsigned ,    RW, default = 48
+//Bit 23:22        reserved
+//Bit 21:16        reg_maxsad_gamma_lut2d_4_3 // unsigned ,    RW, default = 44
+//Bit 15:14        reserved
+//Bit 13: 8        reg_maxsad_gamma_lut2d_4_2 // unsigned ,    RW, default = 40
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_4_1 // unsigned ,    RW, default = 40
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_2_4_0      (volatile uint32_t *)0xff8148dc
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_4_0 // unsigned ,    RW, default = 16
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_0_5_0      (volatile uint32_t *)0xff8148e0
+//Bit 31:30        reserved
+//Bit 29:24        reg_maxsad_gamma_lut2d_5_8 // unsigned ,    RW, default = 56
+//Bit 23:22        reserved
+//Bit 21:16        reg_maxsad_gamma_lut2d_5_7 // unsigned ,    RW, default = 56
+//Bit 15:14        reserved
+//Bit 13: 8        reg_maxsad_gamma_lut2d_5_6 // unsigned ,    RW, default = 56
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_5_5 // unsigned ,    RW, default = 48
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_1_5_0      (volatile uint32_t *)0xff8148e4
+//Bit 31:30        reserved
+//Bit 29:24        reg_maxsad_gamma_lut2d_5_4 // unsigned ,    RW, default = 48
+//Bit 23:22        reserved
+//Bit 21:16        reg_maxsad_gamma_lut2d_5_3 // unsigned ,    RW, default = 48
+//Bit 15:14        reserved
+//Bit 13: 8        reg_maxsad_gamma_lut2d_5_2 // unsigned ,    RW, default = 48
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_5_1 // unsigned ,    RW, default = 48
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_2_5_0      (volatile uint32_t *)0xff8148e8
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_5_0 // unsigned ,    RW, default = 40
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_0_6_0      (volatile uint32_t *)0xff8148ec
+//Bit 31:30        reserved
+//Bit 29:24        reg_maxsad_gamma_lut2d_6_8 // unsigned ,    RW, default = 56
+//Bit 23:22        reserved
+//Bit 21:16        reg_maxsad_gamma_lut2d_6_7 // unsigned ,    RW, default = 56
+//Bit 15:14        reserved
+//Bit 13: 8        reg_maxsad_gamma_lut2d_6_6 // unsigned ,    RW, default = 56
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_6_5 // unsigned ,    RW, default = 56
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_1_6_0      (volatile uint32_t *)0xff8148f0
+//Bit 31:30        reserved
+//Bit 29:24        reg_maxsad_gamma_lut2d_6_4 // unsigned ,    RW, default = 56
+//Bit 23:22        reserved
+//Bit 21:16        reg_maxsad_gamma_lut2d_6_3 // unsigned ,    RW, default = 52
+//Bit 15:14        reserved
+//Bit 13: 8        reg_maxsad_gamma_lut2d_6_2 // unsigned ,    RW, default = 48
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_6_1 // unsigned ,    RW, default = 48
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_2_6_0      (volatile uint32_t *)0xff8148f4
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_6_0 // unsigned ,    RW, default = 48
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_0_7_0      (volatile uint32_t *)0xff8148f8
+//Bit 31:30        reserved
+//Bit 29:24        reg_maxsad_gamma_lut2d_7_8 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_maxsad_gamma_lut2d_7_7 // unsigned ,    RW, default = 56
+//Bit 15:14        reserved
+//Bit 13: 8        reg_maxsad_gamma_lut2d_7_6 // unsigned ,    RW, default = 56
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_7_5 // unsigned ,    RW, default = 56
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_1_7_0      (volatile uint32_t *)0xff8148fc
+//Bit 31:30        reserved
+//Bit 29:24        reg_maxsad_gamma_lut2d_7_4 // unsigned ,    RW, default = 56
+//Bit 23:22        reserved
+//Bit 21:16        reg_maxsad_gamma_lut2d_7_3 // unsigned ,    RW, default = 56
+//Bit 15:14        reserved
+//Bit 13: 8        reg_maxsad_gamma_lut2d_7_2 // unsigned ,    RW, default = 56
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_7_1 // unsigned ,    RW, default = 56
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_2_7_0      (volatile uint32_t *)0xff814900
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_7_0 // unsigned ,    RW, default = 56
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_0_8_0      (volatile uint32_t *)0xff814904
+//Bit 31:30        reserved
+//Bit 29:24        reg_maxsad_gamma_lut2d_8_8 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_maxsad_gamma_lut2d_8_7 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_maxsad_gamma_lut2d_8_6 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_8_5 // unsigned ,    RW, default = 63
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_1_8_0      (volatile uint32_t *)0xff814908
+//Bit 31:30        reserved
+//Bit 29:24        reg_maxsad_gamma_lut2d_8_4 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_maxsad_gamma_lut2d_8_3 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_maxsad_gamma_lut2d_8_2 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_8_1 // unsigned ,    RW, default = 63
+#define P_VPP_SR_DIR_MAXSAD_GAMMA_LUT2D_2_8_0      (volatile uint32_t *)0xff81490c
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_maxsad_gamma_lut2d_8_0 // unsigned ,    RW, default = 63
+#define P_VPP_SR_DIR_MIN2SAD_GAMMA_THD             (volatile uint32_t *)0xff814910
 //Bit 31: 8        reserved
 //Bit  7: 0        reg_min2sad_dif_thd       // unsigned ,    RW, default = 24
-#define P_VPP_SR_DIR_PK_LA_ERR_DIS_RATE            (volatile uint32_t *)0xff8148a8
-//Bit 31:22        reserved
-//Bit 21:16        reg_dir_max_sad_gain      // unsigned ,    RW, default = 32
-//Bit 15:14        reserved
-//Bit 13:12        reg_dir_lpf_alp_sel       // unsigned ,    RW, default = 1  0: from talpha, 1: from tbeta, 2: from safa-delta, 3: from safa-gamma
-//Bit 11:10        reg_pk_dir_alp_sel        // unsigned ,    RW, default = 3  0: from talpha, 1: from tbeta, 2: from safa-delta, 3: from safa-gamma
-//Bit  9: 8        reg_ti_dir_alp_sel        // unsigned ,    RW, default = 2  0: from talpha, 1: from tbeta, 2: from safa-delta, 3: from safa-gamma
+#define P_VPP_SR_DIR_PK_LA_ERR_DIS_RATE            (volatile uint32_t *)0xff814914
+//Bit 31:30        reserved
+//Bit 29:24        reg_dir_max_sad_gain      // unsigned ,    RW, default = 32
+//Bit 23            reserved
+//Bit 22:20        reg_os2_alp_info_sel      // unsigned ,    RW, default = 2  0: from talpha, 1: from tbeta, 2: from safa-delta, 3: from safa-gamma, 4, sr delta
+//Bit 19            reserved
+//Bit 18:16        reg_dir_lpf_alp_sel       // unsigned ,    RW, default = 1  0: from talpha, 1: from tbeta, 2: from safa-delta, 3: from safa-gamma, 4, sr delta
+//Bit 15            reserved
+//Bit 14:12        reg_pk_dir_alp_sel        // unsigned ,    RW, default = 3  0: from talpha, 1: from tbeta, 2: from safa-delta, 3: from safa-gamma, 4, sr delta
+//Bit 11            reserved
+//Bit 10: 8        reg_ti_dir_alp_sel        // unsigned ,    RW, default = 2  0: from talpha, 1: from tbeta, 2: from safa-delta, 3: from safa-gamma, 4, sr delta
 //Bit  7: 6        reserved
 //Bit  5: 0        reg_dir_pk_la_err_dis_rate // unsigned ,    RW, default = 24  low angle and high angle error should not be no less than nearby_error*rate/64; default = 24; 0 same as before changes
-#define P_VPP_SR_DIR_SAD_PENALTY                   (volatile uint32_t *)0xff8148ac
+#define P_VPP_SR_DIR_SAD_PENALTY                   (volatile uint32_t *)0xff814918
 //Bit 31:30        reserved
 //Bit 29:28        reg_dir_sad_penalty_7     // unsigned ,    RW, default = 0
 //Bit 27:26        reserved
@@ -32607,7 +30659,7 @@
 //Bit  5: 4        reg_dir_sad_penalty_1     // unsigned ,    RW, default = 0
 //Bit  3: 2        reserved
 //Bit  1: 0        reg_dir_sad_penalty_0     // unsigned ,    RW, default = 2
-#define P_VPP_SR_DIR_HF_GAIN_ADJ                   (volatile uint32_t *)0xff8148b0
+#define P_VPP_SR_DIR_HF_GAIN_ADJ                   (volatile uint32_t *)0xff81491c
 //Bit 31:28        reg_dir_sad_h_win_x       // unsigned ,    RW, default = 5
 //Bit 27:26        reserved
 //Bit 25:20        reg_dir_hf_gain1          // unsigned ,    RW, default = 0
@@ -32615,34 +30667,34 @@
 //Bit 17:12        reg_dir_hf_gain0          // unsigned ,    RW, default = 63
 //Bit 11: 8        reg_dir_sad_h_thn         // unsigned ,    RW, default = 5
 //Bit  7: 0        reg_dir_sad_h_th0         // unsigned ,    RW, default = 80
-#define P_VPP_DERING_EN                            (volatile uint32_t *)0xff8148b4
+#define P_VPP_DERING_EN                            (volatile uint32_t *)0xff814920
 //Bit 31: 2        reserved
 //Bit  1           reg_input_422             // unsigned ,    RW, default = 1  sharpen input is 422 or not
 //Bit  0           reg_dering_en             // unsigned ,    RW, default = 1
-#define P_VPP_DERING_MED_LUT_0                     (volatile uint32_t *)0xff8148b8
+#define P_VPP_DERING_MED_LUT_0                     (volatile uint32_t *)0xff814924
 //Bit 31:24        reg_dering_med_lut_3      // unsigned ,    RW, default = 40
 //Bit 23:16        reg_dering_med_lut_2      // unsigned ,    RW, default = 36
 //Bit 15: 8        reg_dering_med_lut_1      // unsigned ,    RW, default = 32
 //Bit  7: 0        reg_dering_med_lut_0      // unsigned ,    RW, default = 20
-#define P_VPP_DERING_MED_LUT_1                     (volatile uint32_t *)0xff8148bc
+#define P_VPP_DERING_MED_LUT_1                     (volatile uint32_t *)0xff814928
 //Bit 31:24        reg_dering_med_lut_7      // unsigned ,    RW, default = 80
 //Bit 23:16        reg_dering_med_lut_6      // unsigned ,    RW, default = 80
 //Bit 15: 8        reg_dering_med_lut_5      // unsigned ,    RW, default = 72
 //Bit  7: 0        reg_dering_med_lut_4      // unsigned ,    RW, default = 56
-#define P_VPP_DERING_MED_LUT_F                     (volatile uint32_t *)0xff8148c0
+#define P_VPP_DERING_MED_LUT_F                     (volatile uint32_t *)0xff81492c
 //Bit 31: 8        reserved
 //Bit  7: 0        reg_dering_med_lut_8      // unsigned ,    RW, default = 80
-#define P_VPP_DERING_EDGE_CONF_GAIN                (volatile uint32_t *)0xff8148c4
+#define P_VPP_DERING_EDGE_CONF_GAIN                (volatile uint32_t *)0xff814930
 //Bit 31: 8        reserved
 //Bit  7: 4        reg_dering_sad_h_wind     // unsigned ,    RW, default = 4
 //Bit  3: 0        reg_dering_edge_conf_gain // unsigned ,    RW, default = 12  8 normalize as "1"
-#define P_VPP_DERING_RAMP_CNT_THD                  (volatile uint32_t *)0xff8148c8
+#define P_VPP_DERING_RAMP_CNT_THD                  (volatile uint32_t *)0xff814934
 //Bit 31:26        reserved
 //Bit 25:16        reg_sr_dering_ramp_v_diff_th // unsigned ,    RW, default = 15
 //Bit 15:14        reserved
 //Bit 13: 4        reg_sr_dering_ramp_h_diff_th // unsigned ,    RW, default = 15
 //Bit  3: 0        reg_sr_dering_cnt_num_th  // unsigned ,    RW, default = 3
-#define P_VPP_NR_LPF_EN                            (volatile uint32_t *)0xff8148cc
+#define P_VPP_NR_LPF_EN                            (volatile uint32_t *)0xff814938
 //Bit 31:25        reserved
 //Bit 24           reg_dir_lpf_y_en          // unsigned ,    RW, default = 1
 //Bit 23:21        reserved
@@ -32657,21 +30709,23 @@
 //Bit  4           reg_nr_gau_c_en           // unsigned ,    RW, default = 1
 //Bit  3: 2        reserved
 //Bit  1: 0        reg_nr_dir_gau_sel        // unsigned ,    RW, default = 0
-#define P_VPP_NR_DIR_LPF_GAIN                      (volatile uint32_t *)0xff8148d0
-//Bit 31:16        reserved
-//Bit 15:12        reg_dir_lpf_yc_gain_1     // unsigned ,    RW, default = 15
-//Bit 11: 8        reg_dir_lpf_yc_gain_0     // unsigned ,    RW, default = 15
+#define P_VPP_NR_DIR_LPF_GAIN                      (volatile uint32_t *)0xff81493c
+//Bit 31:24        reserved
+//Bit 23:22        reserved
+//Bit 21:16        reg_dir_lpf_yc_gain_1     // unsigned ,    RW, default = 16
+//Bit 15:14        reserved
+//Bit 13: 8        reg_dir_lpf_yc_gain_0     // unsigned ,    RW, default = 16
 //Bit  7: 6        reserved
 //Bit  5: 0        reg_dir_lpf_final_gain    // unsigned ,    RW, default = 16
-#define P_VPP_NR_DIR_DIFF_THD_MIN                  (volatile uint32_t *)0xff8148d4
+#define P_VPP_NR_DIR_DIFF_THD_MIN                  (volatile uint32_t *)0xff814940
 //Bit 31:24        reserved
 //Bit 23:12        reg_dir_diff_thd_min_1    // unsigned ,    RW, default = 0
 //Bit 11: 0        reg_dir_diff_thd_min_0    // unsigned ,    RW, default = 0
-#define P_VPP_NR_DIR_DIFF_THD_MAX                  (volatile uint32_t *)0xff8148d8
+#define P_VPP_NR_DIR_DIFF_THD_MAX                  (volatile uint32_t *)0xff814944
 //Bit 31:24        reserved
 //Bit 23:12        reg_dir_diff_thd_max_1    // unsigned ,    RW, default = 1023
 //Bit 11: 0        reg_dir_diff_thd_max_0    // unsigned ,    RW, default = 1023
-#define P_VPP_NR_DIR_DIFF_THD_RATIO_0_0            (volatile uint32_t *)0xff8148dc
+#define P_VPP_NR_DIR_DIFF_THD_RATIO_0_0            (volatile uint32_t *)0xff814948
 //Bit 31:30        reserved
 //Bit 29:24        reg_dir_diff_thd_ratio_0_3 // unsigned ,    RW, default = 32
 //Bit 23:22        reserved
@@ -32680,7 +30734,7 @@
 //Bit 13: 8        reg_dir_diff_thd_ratio_0_1 // unsigned ,    RW, default = 24
 //Bit  7: 6        reserved
 //Bit  5: 0        reg_dir_diff_thd_ratio_0_0 // unsigned ,    RW, default = 16
-#define P_VPP_NR_DIR_DIFF_THD_RATIO_0_1            (volatile uint32_t *)0xff8148e0
+#define P_VPP_NR_DIR_DIFF_THD_RATIO_0_1            (volatile uint32_t *)0xff81494c
 //Bit 31:30        reserved
 //Bit 29:24        reg_dir_diff_thd_ratio_0_7 // unsigned ,    RW, default = 48
 //Bit 23:22        reserved
@@ -32689,7 +30743,7 @@
 //Bit 13: 8        reg_dir_diff_thd_ratio_0_5 // unsigned ,    RW, default = 36
 //Bit  7: 6        reserved
 //Bit  5: 0        reg_dir_diff_thd_ratio_0_4 // unsigned ,    RW, default = 34
-#define P_VPP_NR_DIR_DIFF_THD_RATIO_1_0            (volatile uint32_t *)0xff8148e4
+#define P_VPP_NR_DIR_DIFF_THD_RATIO_1_0            (volatile uint32_t *)0xff814950
 //Bit 31:30        reserved
 //Bit 29:24        reg_dir_diff_thd_ratio_1_3 // unsigned ,    RW, default = 32
 //Bit 23:22        reserved
@@ -32698,7 +30752,7 @@
 //Bit 13: 8        reg_dir_diff_thd_ratio_1_1 // unsigned ,    RW, default = 16
 //Bit  7: 6        reserved
 //Bit  5: 0        reg_dir_diff_thd_ratio_1_0 // unsigned ,    RW, default = 8
-#define P_VPP_NR_DIR_DIFF_THD_RATIO_1_1            (volatile uint32_t *)0xff8148e8
+#define P_VPP_NR_DIR_DIFF_THD_RATIO_1_1            (volatile uint32_t *)0xff814954
 //Bit 31:30        reserved
 //Bit 29:24        reg_dir_diff_thd_ratio_1_7 // unsigned ,    RW, default = 48
 //Bit 23:22        reserved
@@ -32707,12 +30761,12 @@
 //Bit 13: 8        reg_dir_diff_thd_ratio_1_5 // unsigned ,    RW, default = 36
 //Bit  7: 6        reserved
 //Bit  5: 0        reg_dir_diff_thd_ratio_1_4 // unsigned ,    RW, default = 36
-#define P_VPP_NR_DIR_DIFF_THD_RATIO_F_0            (volatile uint32_t *)0xff8148ec
+#define P_VPP_NR_DIR_DIFF_THD_RATIO_F_0            (volatile uint32_t *)0xff814958
 //Bit 31:14        reserved
 //Bit 13: 8        reg_dir_diff_thd_ratio_1_8 // unsigned ,    RW, default = 56
 //Bit  7: 6        reserved
 //Bit  5: 0        reg_dir_diff_thd_ratio_0_8 // unsigned ,    RW, default = 56
-#define P_VPP_GAU_LPF_ALP_VSSAD_LUT_0              (volatile uint32_t *)0xff8148f0
+#define P_VPP_GAU_LPF_ALP_VSSAD_LUT_0              (volatile uint32_t *)0xff81495c
 //Bit 31:30        reserved
 //Bit 29:24        reg_gau_lpf_alp_vssad_lut_3 // unsigned ,    RW, default = 63
 //Bit 23:22        reserved
@@ -32721,7 +30775,7 @@
 //Bit 13: 8        reg_gau_lpf_alp_vssad_lut_1 // unsigned ,    RW, default = 63
 //Bit  7: 6        reserved
 //Bit  5: 0        reg_gau_lpf_alp_vssad_lut_0 // unsigned ,    RW, default = 63
-#define P_VPP_GAU_LPF_ALP_VSSAD_LUT_1              (volatile uint32_t *)0xff8148f4
+#define P_VPP_GAU_LPF_ALP_VSSAD_LUT_1              (volatile uint32_t *)0xff814960
 //Bit 31:30        reserved
 //Bit 29:24        reg_gau_lpf_alp_vssad_lut_7 // unsigned ,    RW, default = 63
 //Bit 23:22        reserved
@@ -32730,13 +30784,13 @@
 //Bit 13: 8        reg_gau_lpf_alp_vssad_lut_5 // unsigned ,    RW, default = 63
 //Bit  7: 6        reserved
 //Bit  5: 0        reg_gau_lpf_alp_vssad_lut_4 // unsigned ,    RW, default = 63
-#define P_VPP_GAU_LPF_ALP_VSSAD_LUT_F              (volatile uint32_t *)0xff8148f8
+#define P_VPP_GAU_LPF_ALP_VSSAD_LUT_F              (volatile uint32_t *)0xff814964
 //Bit 31: 6        reserved
 //Bit  5: 0        reg_gau_lpf_alp_vssad_lut_8 // unsigned ,    RW, default = 63
-#define P_VPP_NR_DIR_GAU_BLD_GAIN                  (volatile uint32_t *)0xff8148fc
+#define P_VPP_NR_DIR_GAU_BLD_GAIN                  (volatile uint32_t *)0xff814968
 //Bit 31: 6        reserved
 //Bit  5: 0        reg_nr_dir_gau_bld_gain   // unsigned ,    RW, default = 0  the horizontal lpf tap mode, 0: with coef [1 2 1], 1: with coef [1, 2, 2, 2, 1]
-#define P_VPP_HTI_EN_MODE                          (volatile uint32_t *)0xff814900
+#define P_VPP_HTI_EN_MODE                          (volatile uint32_t *)0xff81496c
 //Bit 31:29        reserved
 //Bit 28           reg_hti_os_adp_lpf_en     // unsigned ,    RW, default = 1
 //Bit 27:25        reserved
@@ -32753,7 +30807,7 @@
 //Bit  4           reg_hcti_en               // unsigned ,    RW, default = 1
 //Bit  3: 1        reserved
 //Bit  0           reg_hcti_clp_mode         // unsigned ,    RW, default = 1  0: hard clip, 1: adaptive clip
-#define P_VPP_HTI_INVT_EN                          (volatile uint32_t *)0xff814904
+#define P_VPP_HTI_INVT_EN                          (volatile uint32_t *)0xff814970
 //Bit 31:24        reserved
 //Bit 23:21        reserved
 //Bit 20           reg_hlti_invt_en          // unsigned ,    RW, default = 0
@@ -32766,421 +30820,509 @@
 //Bit  7: 4        reg_hti_invt_zeros_th     // unsigned ,    RW, default = 2
 //Bit  3: 1        reserved
 //Bit  0           reg_hti_invt_edge_flag_up_en // unsigned ,    RW, default = 1
-#define P_VPP_HLTI_BP0_COEF                        (volatile uint32_t *)0xff814908
+#define P_VPP_HLTI_BP0_COEF                        (volatile uint32_t *)0xff814974
 //Bit 31:24        reg_hlti_bp0_7t_coef_3    // signed ,    RW, default = -1  symmetric coef,
 //Bit 23:16        reg_hlti_bp0_7t_coef_2    // signed ,    RW, default = -63  symmetric coef,
 //Bit 15: 8        reg_hlti_bp0_7t_coef_1    // signed ,    RW, default = 9  symmetric coef,
 //Bit  7: 0        reg_hlti_bp0_7t_coef_0    // signed ,    RW, default = 110  symmetric coef,
-#define P_VPP_HLTI_BP1_COEF                        (volatile uint32_t *)0xff81490c
+#define P_VPP_HLTI_BP1_COEF                        (volatile uint32_t *)0xff814978
 //Bit 31:24        reg_hlti_bp1_11t_coef_5   // signed ,    RW, default = -3  symmetric coef,
 //Bit 23:16        reg_hlti_bp1_11t_coef_4   // signed ,    RW, default = -17  symmetric coef,
 //Bit 15: 8        reg_hlti_bp1_11t_coef_3   // signed ,    RW, default = 1  symmetric coef,
 //Bit  7: 0        reg_hlti_bp1_11t_coef_2   // signed ,    RW, default = -44  symmetric coef,
-#define P_VPP_HLTI_BP1_COEF_F                      (volatile uint32_t *)0xff814910
+#define P_VPP_HLTI_BP1_COEF_F                      (volatile uint32_t *)0xff81497c
 //Bit 31:16        reserved
 //Bit 15: 8        reg_hlti_bp1_11t_coef_1   // signed ,    RW, default = 7  symmetric coef,
 //Bit  7: 0        reg_hlti_bp1_11t_coef_0   // signed ,    RW, default = 112  symmetric coef,
-#define P_VPP_HLTI_BP2_COEF_0                      (volatile uint32_t *)0xff814914
+#define P_VPP_HLTI_BP2_COEF_0                      (volatile uint32_t *)0xff814980
 //Bit 31:24        reg_hlti_bp2_15t_coef_3   // signed ,    RW, default = 3  symmetric coef,
 //Bit 23:16        reg_hlti_bp2_15t_coef_2   // signed ,    RW, default = -33  symmetric coef,
 //Bit 15: 8        reg_hlti_bp2_15t_coef_1   // signed ,    RW, default = 10  symmetric coef,
 //Bit  7: 0        reg_hlti_bp2_15t_coef_0   // signed ,    RW, default = 102  symmetric coef,
-#define P_VPP_HLTI_BP2_COEF_1                      (volatile uint32_t *)0xff814918
+#define P_VPP_HLTI_BP2_COEF_1                      (volatile uint32_t *)0xff814984
 //Bit 31:24        reg_hlti_bp2_15t_coef_7   // signed ,    RW, default = -6  symmetric coef,
 //Bit 23:16        reg_hlti_bp2_15t_coef_6   // signed ,    RW, default = -3  symmetric coef,
 //Bit 15: 8        reg_hlti_bp2_15t_coef_5   // signed ,    RW, default = -5  symmetric coef,
 //Bit  7: 0        reg_hlti_bp2_15t_coef_4   // signed ,    RW, default = -17  symmetric coef,
-#define P_VPP_HLTI_BP3_COEF_0                      (volatile uint32_t *)0xff81491c
+#define P_VPP_HLTI_BP3_COEF_0                      (volatile uint32_t *)0xff814988
 //Bit 31:24        reg_hlti_bp3_19t_coef_3   // signed ,    RW, default = 5  symmetric coef,
 //Bit 23:16        reg_hlti_bp3_19t_coef_2   // signed ,    RW, default = -26  symmetric coef,
 //Bit 15: 8        reg_hlti_bp3_19t_coef_1   // signed ,    RW, default = 10  symmetric coef,
 //Bit  7: 0        reg_hlti_bp3_19t_coef_0   // signed ,    RW, default = 98  symmetric coef,
-#define P_VPP_HLTI_BP3_COEF_1                      (volatile uint32_t *)0xff814920
+#define P_VPP_HLTI_BP3_COEF_1                      (volatile uint32_t *)0xff81498c
 //Bit 31:24        reg_hlti_bp3_19t_coef_7   // signed ,    RW, default = -7  symmetric coef,
 //Bit 23:16        reg_hlti_bp3_19t_coef_6   // signed ,    RW, default = -6  symmetric coef,
 //Bit 15: 8        reg_hlti_bp3_19t_coef_5   // signed ,    RW, default = -2  symmetric coef,
 //Bit  7: 0        reg_hlti_bp3_19t_coef_4   // signed ,    RW, default = -16  symmetric coef,
-#define P_VPP_HLTI_BP3_COEF_F                      (volatile uint32_t *)0xff814924
+#define P_VPP_HLTI_BP3_COEF_F                      (volatile uint32_t *)0xff814990
 //Bit 31:16        reserved
 //Bit 15: 8        reg_hlti_bp3_19t_coef_9   // signed ,    RW, default = -7  symmetric coef,
 //Bit  7: 0        reg_hlti_bp3_19t_coef_8   // signed ,    RW, default = 0  symmetric coef,
-#define P_VPP_HLTI_BST_GAIN                        (volatile uint32_t *)0xff814928
+#define P_VPP_HLTI_BST_GAIN                        (volatile uint32_t *)0xff814994
 //Bit 31:24        reg_hlti_bst_gain_3       // unsigned ,    RW, default = 32
 //Bit 23:16        reg_hlti_bst_gain_2       // unsigned ,    RW, default = 32
 //Bit 15: 8        reg_hlti_bst_gain_1       // unsigned ,    RW, default = 32
 //Bit  7: 0        reg_hlti_bst_gain_0       // unsigned ,    RW, default = 32
-#define P_VPP_HLTI_BST_CORE                        (volatile uint32_t *)0xff81492c
+#define P_VPP_HLTI_BST_CORE                        (volatile uint32_t *)0xff814998
 //Bit 31:16        reserved
 //Bit 15:12        reg_hlti_bst_core_3       // unsigned ,    RW, default = 4
 //Bit 11: 8        reg_hlti_bst_core_2       // unsigned ,    RW, default = 4
 //Bit  7: 4        reg_hlti_bst_core_1       // unsigned ,    RW, default = 4
 //Bit  3: 0        reg_hlti_bst_core_0       // unsigned ,    RW, default = 4
-#define P_VPP_HLTI_WIN                             (volatile uint32_t *)0xff814930
+#define P_VPP_HLTI_WIN                             (volatile uint32_t *)0xff81499c
 //Bit 31:12        reserved
 //Bit 11: 8        reg_hlti_hard_clp_win     // unsigned ,    RW, default = 6  window size, 0);
 //Bit  7: 4        reg_hlti_adp_clp_win      // unsigned ,    RW, default = 15
 //Bit  3: 0        reg_hlti_adp_win_min      // unsigned ,    RW, default = 8  min window size, 0);
-#define P_VPP_HLTI_ADP_THD                         (volatile uint32_t *)0xff814934
+#define P_VPP_HLTI_ADP_THD                         (volatile uint32_t *)0xff8149a0
 //Bit 31:22        reserved
 //Bit 21:12        reg_hlti_adp_trans_thd    // unsigned ,    RW, default = 40
 //Bit 11:10        reserved
 //Bit  9: 0        reg_hlti_adp_xerr_thd     // unsigned ,    RW, default = 90
-#define P_VPP_HLTI_INVT_THD                        (volatile uint32_t *)0xff814938
+#define P_VPP_HLTI_INVT_THD                        (volatile uint32_t *)0xff8149a4
 //Bit 31:16        reserved
 //Bit 15:12        reg_hlti_invt_idx_ofst    // unsigned ,    RW, default = 0
 //Bit 11:10        reserved
 //Bit  9: 0        reg_hlti_invt_flag_th     // unsigned ,    RW, default = 15
-#define P_VPP_HLTI_BST_GAIN_LUT_0                  (volatile uint32_t *)0xff81493c
+#define P_VPP_HLTI_BST_GAIN_LUT_0                  (volatile uint32_t *)0xff8149a8
 //Bit 31:24        reg_hlti_bst_gain_lut_3   // unsigned ,    RW, default = 56  normalize as "1"
 //Bit 23:16        reg_hlti_bst_gain_lut_2   // unsigned ,    RW, default = 32  normalize as "1"
 //Bit 15: 8        reg_hlti_bst_gain_lut_1   // unsigned ,    RW, default = 24  normalize as "1"
 //Bit  7: 0        reg_hlti_bst_gain_lut_0   // unsigned ,    RW, default = 16  normalize as "1"
-#define P_VPP_HLTI_BST_GAIN_LUT_1                  (volatile uint32_t *)0xff814940
+#define P_VPP_HLTI_BST_GAIN_LUT_1                  (volatile uint32_t *)0xff8149ac
 //Bit 31:24        reg_hlti_bst_gain_lut_7   // unsigned ,    RW, default = 32  normalize as "1"
 //Bit 23:16        reg_hlti_bst_gain_lut_6   // unsigned ,    RW, default = 64  normalize as "1"
 //Bit 15: 8        reg_hlti_bst_gain_lut_5   // unsigned ,    RW, default = 80  normalize as "1"
 //Bit  7: 0        reg_hlti_bst_gain_lut_4   // unsigned ,    RW, default = 64  normalize as "1"
-#define P_VPP_HLTI_BST_GAIN_LUT_F                  (volatile uint32_t *)0xff814944
+#define P_VPP_HLTI_BST_GAIN_LUT_F                  (volatile uint32_t *)0xff8149b0
 //Bit 31:22        reserved
 //Bit 21:16        reg_hti_max_sad_gain      // unsigned ,    RW, default = 16  8 normalize as "1"
 //Bit 15: 8        reserved
 //Bit  7: 0        reg_hlti_bst_gain_lut_8   // unsigned ,    RW, default = 4  normalize as "1"
-#define P_VPP_HLTI_OS_ADP_LUT_0                    (volatile uint32_t *)0xff814948
+#define P_VPP_HLTI_OS_ADP_LUT_0                    (volatile uint32_t *)0xff8149b4
 //Bit 31:24        reg_hlti_os_adp_lut_3     // unsigned ,    RW, default = 64
 //Bit 23:16        reg_hlti_os_adp_lut_2     // unsigned ,    RW, default = 24
 //Bit 15: 8        reg_hlti_os_adp_lut_1     // unsigned ,    RW, default = 16
 //Bit  7: 0        reg_hlti_os_adp_lut_0     // unsigned ,    RW, default = 8
-#define P_VPP_HLTI_OS_ADP_LUT_1                    (volatile uint32_t *)0xff81494c
+#define P_VPP_HLTI_OS_ADP_LUT_1                    (volatile uint32_t *)0xff8149b8
 //Bit 31:24        reg_hlti_os_adp_lut_7     // unsigned ,    RW, default = 64
 //Bit 23:16        reg_hlti_os_adp_lut_6     // unsigned ,    RW, default = 80
 //Bit 15: 8        reg_hlti_os_adp_lut_5     // unsigned ,    RW, default = 96
 //Bit  7: 0        reg_hlti_os_adp_lut_4     // unsigned ,    RW, default = 80
-#define P_VPP_HLTI_OS_ADP_LUT_F                    (volatile uint32_t *)0xff814950
+#define P_VPP_HLTI_OS_ADP_LUT_F                    (volatile uint32_t *)0xff8149bc
 //Bit 31: 8        reserved
 //Bit  7: 0        reg_hlti_os_adp_lut_8     // unsigned ,    RW, default = 16
-#define P_VPP_HTI_OS_UP_DN_GAIN                    (volatile uint32_t *)0xff814954
+#define P_VPP_HLTI_TRANS_GAIN_0                    (volatile uint32_t *)0xff8149c0
+//Bit 31:30        reserved
+//Bit 29:24        reg_hlti_trans_gain_lut_3 // unsigned ,    RW, default = 16
+//Bit 23:22        reserved
+//Bit 21:16        reg_hlti_trans_gain_lut_2 // unsigned ,    RW, default = 16
+//Bit 15:14        reserved
+//Bit 13: 8        reg_hlti_trans_gain_lut_1 // unsigned ,    RW, default = 16
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_hlti_trans_gain_lut_0 // unsigned ,    RW, default = 16
+#define P_VPP_HLTI_TRANS_GAIN_1                    (volatile uint32_t *)0xff8149c4
+//Bit 31:30        reserved
+//Bit 29:24        reg_hlti_trans_gain_lut_7 // unsigned ,    RW, default = 16
+//Bit 23:22        reserved
+//Bit 21:16        reg_hlti_trans_gain_lut_6 // unsigned ,    RW, default = 16
+//Bit 15:14        reserved
+//Bit 13: 8        reg_hlti_trans_gain_lut_5 // unsigned ,    RW, default = 16
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_hlti_trans_gain_lut_4 // unsigned ,    RW, default = 16
+#define P_VPP_HLTI_TRANS_GAIN_F                    (volatile uint32_t *)0xff8149c8
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_hlti_trans_gain_lut_8 // unsigned ,    RW, default = 16
+#define P_VPP_HTI_OS_UP_DN_GAIN                    (volatile uint32_t *)0xff8149cc
 //Bit 31:16        reserved
 //Bit 15:12        reg_hlti_os_up_gain       // unsigned ,    RW, default = 8  gain of os up, 8 normalize as "1"
-//Bit 11: 8        reg_hlti_os_dn_gain       // unsigned ,    RW, default = 8  gain of os dn, 8 normalize as "1
+//Bit 11: 8        reg_hlti_os_dn_gain       // unsigned ,    RW, default = 12  gain of os dn, 8 normalize as "1
 //Bit  7: 4        reg_hcti_os_up_gain       // unsigned ,    RW, default = 8  gain of os up, 8 normalize as "1"
 //Bit  3: 0        reg_hcti_os_dn_gain       // unsigned ,    RW, default = 8  gain of os dn, 8 normalize as "1
-#define P_VPP_HCTI_BP_3TAP_COEF                    (volatile uint32_t *)0xff814958
+#define P_VPP_HCTI_BP_3TAP_COEF                    (volatile uint32_t *)0xff8149d0
 //Bit 31:16        reserved
 //Bit 15: 8        reg_hcti_bp_3t_coef_1     // signed ,    RW, default = -64  symmetric coef,
 //Bit  7: 0        reg_hcti_bp_3t_coef_0     // signed ,    RW, default = 127  symmetric coef,
-#define P_VPP_HCTI_BP_5TAP_COEF                    (volatile uint32_t *)0xff81495c
+#define P_VPP_HCTI_BP_5TAP_COEF                    (volatile uint32_t *)0xff8149d4
 //Bit 31:24        reserved
 //Bit 23:16        reg_hcti_bp_5t_coef_2     // signed ,    RW, default = -64  symmetric coef,
 //Bit 15: 8        reg_hcti_bp_5t_coef_1     // signed ,    RW, default = 11  symmetric coef,
 //Bit  7: 0        reg_hcti_bp_5t_coef_0     // signed ,    RW, default = 106  symmetric coef,
-#define P_VPP_HCTI_BP_7TAP_COEF                    (volatile uint32_t *)0xff814960
+#define P_VPP_HCTI_BP_7TAP_COEF                    (volatile uint32_t *)0xff8149d8
 //Bit 31:24        reg_hcti_bp_7t_coef_3     // signed ,    RW, default = -1  symmetric coef,
 //Bit 23:16        reg_hcti_bp_7t_coef_2     // signed ,    RW, default = -63  symmetric coef,
 //Bit 15: 8        reg_hcti_bp_7t_coef_1     // signed ,    RW, default = 9  symmetric coef,
 //Bit  7: 0        reg_hcti_bp_7t_coef_0     // signed ,    RW, default = 110  symmetric coef,
-#define P_VPP_HCTI_BP_9TAP_COEF                    (volatile uint32_t *)0xff814964
+#define P_VPP_HCTI_BP_9TAP_COEF                    (volatile uint32_t *)0xff8149dc
 //Bit 31:24        reg_hcti_bp_9t_coef_4     // signed ,    RW, default = -15  symmetric coef,
 //Bit 23:16        reg_hcti_bp_9t_coef_3     // signed ,    RW, default = 3  symmetric coef,
 //Bit 15: 8        reg_hcti_bp_9t_coef_2     // signed ,    RW, default = -49  symmetric coef,
 //Bit  7: 0        reg_hcti_bp_9t_coef_1     // signed ,    RW, default = 3  symmetric coef,
-#define P_VPP_HCTI_BP_9TAP_COEF_F                  (volatile uint32_t *)0xff814968
+#define P_VPP_HCTI_BP_9TAP_COEF_F                  (volatile uint32_t *)0xff8149e0
 //Bit 31: 8        reserved
 //Bit  7: 0        reg_hcti_bp_9t_coef_0     // signed ,    RW, default = 116  symmetric coef,
-#define P_VPP_HCTI_BP_11TAP_COEF                   (volatile uint32_t *)0xff81496c
+#define P_VPP_HCTI_BP_11TAP_COEF                   (volatile uint32_t *)0xff8149e4
 //Bit 31:24        reg_hcti_bp_11t_coef_5    // signed ,    RW, default = -3  symmetric coef,
 //Bit 23:16        reg_hcti_bp_11t_coef_4    // signed ,    RW, default = -17  symmetric coef,
 //Bit 15: 8        reg_hcti_bp_11t_coef_3    // signed ,    RW, default = 1  symmetric coef,
 //Bit  7: 0        reg_hcti_bp_11t_coef_2    // signed ,    RW, default = -44  symmetric coef,
-#define P_VPP_HCTI_BP_11TAP_COEF_F                 (volatile uint32_t *)0xff814970
+#define P_VPP_HCTI_BP_11TAP_COEF_F                 (volatile uint32_t *)0xff8149e8
 //Bit 31:16        reserved
 //Bit 15: 8        reg_hcti_bp_11t_coef_1    // signed ,    RW, default = 7  symmetric coef,
 //Bit  7: 0        reg_hcti_bp_11t_coef_0    // signed ,    RW, default = 112  symmetric coef,
-#define P_VPP_HCTI_BP_15TAP_COEF_0                 (volatile uint32_t *)0xff814974
+#define P_VPP_HCTI_BP_15TAP_COEF_0                 (volatile uint32_t *)0xff8149ec
 //Bit 31:24        reg_hcti_bp_15t_coef_3    // signed ,    RW, default = 3  symmetric coef,
 //Bit 23:16        reg_hcti_bp_15t_coef_2    // signed ,    RW, default = -33  symmetric coef,
 //Bit 15: 8        reg_hcti_bp_15t_coef_1    // signed ,    RW, default = 10  symmetric coef,
 //Bit  7: 0        reg_hcti_bp_15t_coef_0    // signed ,    RW, default = 102  symmetric coef,
-#define P_VPP_HCTI_BP_15TAP_COEF_1                 (volatile uint32_t *)0xff814978
+#define P_VPP_HCTI_BP_15TAP_COEF_1                 (volatile uint32_t *)0xff8149f0
 //Bit 31:24        reg_hcti_bp_15t_coef_7    // signed ,    RW, default = -6  symmetric coef,
 //Bit 23:16        reg_hcti_bp_15t_coef_6    // signed ,    RW, default = -3  symmetric coef,
 //Bit 15: 8        reg_hcti_bp_15t_coef_5    // signed ,    RW, default = -5  symmetric coef,
 //Bit  7: 0        reg_hcti_bp_15t_coef_4    // signed ,    RW, default = -17  symmetric coef,
-#define P_VPP_HCTI_BP_19TAP_COEF_0                 (volatile uint32_t *)0xff81497c
+#define P_VPP_HCTI_BP_19TAP_COEF_0                 (volatile uint32_t *)0xff8149f4
 //Bit 31:24        reg_hcti_bp_19t_coef_3    // signed ,    RW, default = 5  symmetric coef,
 //Bit 23:16        reg_hcti_bp_19t_coef_2    // signed ,    RW, default = -26  symmetric coef,
 //Bit 15: 8        reg_hcti_bp_19t_coef_1    // signed ,    RW, default = 10  symmetric coef,
 //Bit  7: 0        reg_hcti_bp_19t_coef_0    // signed ,    RW, default = 98  symmetric coef,
-#define P_VPP_HCTI_BP_19TAP_COEF_1                 (volatile uint32_t *)0xff814980
+#define P_VPP_HCTI_BP_19TAP_COEF_1                 (volatile uint32_t *)0xff8149f8
 //Bit 31:24        reg_hcti_bp_19t_coef_7    // signed ,    RW, default = -7  symmetric coef,
 //Bit 23:16        reg_hcti_bp_19t_coef_6    // signed ,    RW, default = -6  symmetric coef,
 //Bit 15: 8        reg_hcti_bp_19t_coef_5    // signed ,    RW, default = -2  symmetric coef,
 //Bit  7: 0        reg_hcti_bp_19t_coef_4    // signed ,    RW, default = -16  symmetric coef,
-#define P_VPP_HCTI_BP_19TAP_COEF_F                 (volatile uint32_t *)0xff814984
+#define P_VPP_HCTI_BP_19TAP_COEF_F                 (volatile uint32_t *)0xff8149fc
 //Bit 31:16        reserved
 //Bit 15: 8        reg_hcti_bp_19t_coef_9    // signed ,    RW, default = -7  symmetric coef,
 //Bit  7: 0        reg_hcti_bp_19t_coef_8    // signed ,    RW, default = 0  symmetric coef,
-#define P_VPP_HCTI_BST_GAIN                        (volatile uint32_t *)0xff814988
-//Bit 31:24        reg_hcti_bst_gain_3       // unsigned ,    RW, default = 32
-//Bit 23:16        reg_hcti_bst_gain_2       // unsigned ,    RW, default = 32
-//Bit 15: 8        reg_hcti_bst_gain_1       // unsigned ,    RW, default = 32
-//Bit  7: 0        reg_hcti_bst_gain_0       // unsigned ,    RW, default = 32
-#define P_VPP_HCTI_BST_CORE                        (volatile uint32_t *)0xff81498c
+#define P_VPP_HCTI_BST_GAIN                        (volatile uint32_t *)0xff814a00
+//Bit 31:24        reg_hcti_bst_gain_3       // unsigned ,    RW, default = 40
+//Bit 23:16        reg_hcti_bst_gain_2       // unsigned ,    RW, default = 40
+//Bit 15: 8        reg_hcti_bst_gain_1       // unsigned ,    RW, default = 40
+//Bit  7: 0        reg_hcti_bst_gain_0       // unsigned ,    RW, default = 40
+#define P_VPP_HCTI_BST_CORE                        (volatile uint32_t *)0xff814a04
 //Bit 31:16        reserved
 //Bit 15:12        reg_hcti_bst_core_3       // unsigned ,    RW, default = 4
 //Bit 11: 8        reg_hcti_bst_core_2       // unsigned ,    RW, default = 4
 //Bit  7: 4        reg_hcti_bst_core_1       // unsigned ,    RW, default = 4
 //Bit  3: 0        reg_hcti_bst_core_0       // unsigned ,    RW, default = 4
-#define P_VPP_HCTI_WIN                             (volatile uint32_t *)0xff814990
+#define P_VPP_HCTI_WIN                             (volatile uint32_t *)0xff814a08
 //Bit 31:12        reserved
 //Bit 11: 8        reg_hcti_hard_clp_win     // unsigned ,    RW, default = 6  window size, 0);
 //Bit  7: 4        reg_hcti_adp_clp_win      // unsigned ,    RW, default = 7
 //Bit  3: 0        reg_hcti_adp_win_min      // unsigned ,    RW, default = 6  min window size, 0);
-#define P_VPP_HCTI_ADP_THD                         (volatile uint32_t *)0xff814994
+#define P_VPP_HCTI_ADP_THD                         (volatile uint32_t *)0xff814a0c
 //Bit 31:22        reserved
 //Bit 21:12        reg_hcti_adp_trans_thd    // unsigned ,    RW, default = 40
 //Bit 11:10        reserved
 //Bit  9: 0        reg_hcti_adp_xerr_thd     // unsigned ,    RW, default = 90
-#define P_VPP_HCTI_INVT_THD                        (volatile uint32_t *)0xff814998
+#define P_VPP_HCTI_INVT_THD                        (volatile uint32_t *)0xff814a10
 //Bit 31:16        reserved
 //Bit 15:12        reg_hcti_invt_idx_ofst    // unsigned ,    RW, default = 0
 //Bit 11:10        reserved
 //Bit  9: 0        reg_hcti_invt_flag_th     // unsigned ,    RW, default = 15
-#define P_VPP_HCTI_BST_GAIN_LUT_0                  (volatile uint32_t *)0xff81499c
+#define P_VPP_HCTI_BST_GAIN_LUT_0                  (volatile uint32_t *)0xff814a14
 //Bit 31:24        reg_hcti_bst_gain_lut_3   // unsigned ,    RW, default = 56
 //Bit 23:16        reg_hcti_bst_gain_lut_2   // unsigned ,    RW, default = 32
 //Bit 15: 8        reg_hcti_bst_gain_lut_1   // unsigned ,    RW, default = 24
 //Bit  7: 0        reg_hcti_bst_gain_lut_0   // unsigned ,    RW, default = 16
-#define P_VPP_HCTI_BST_GAIN_LUT_1                  (volatile uint32_t *)0xff8149a0
+#define P_VPP_HCTI_BST_GAIN_LUT_1                  (volatile uint32_t *)0xff814a18
 //Bit 31:24        reg_hcti_bst_gain_lut_7   // unsigned ,    RW, default = 32
 //Bit 23:16        reg_hcti_bst_gain_lut_6   // unsigned ,    RW, default = 64
-//Bit 15: 8        reg_hcti_bst_gain_lut_5   // unsigned ,    RW, default = 80
-//Bit  7: 0        reg_hcti_bst_gain_lut_4   // unsigned ,    RW, default = 64
-#define P_VPP_HCTI_BST_GAIN_LUT_F                  (volatile uint32_t *)0xff8149a4
+//Bit 15: 8        reg_hcti_bst_gain_lut_5   // unsigned ,    RW, default = 86
+//Bit  7: 0        reg_hcti_bst_gain_lut_4   // unsigned ,    RW, default = 70
+#define P_VPP_HCTI_BST_GAIN_LUT_F                  (volatile uint32_t *)0xff814a1c
 //Bit 31: 8        reserved
 //Bit  7: 0        reg_hcti_bst_gain_lut_8   // unsigned ,    RW, default = 4
-#define P_VPP_HCTI_OS_ADP_LUT_0                    (volatile uint32_t *)0xff8149a8
+#define P_VPP_HCTI_OS_ADP_LUT_0                    (volatile uint32_t *)0xff814a20
 //Bit 31:24        reg_hcti_os_adp_lut_3     // unsigned ,    RW, default = 64
 //Bit 23:16        reg_hcti_os_adp_lut_2     // unsigned ,    RW, default = 24
 //Bit 15: 8        reg_hcti_os_adp_lut_1     // unsigned ,    RW, default = 16
 //Bit  7: 0        reg_hcti_os_adp_lut_0     // unsigned ,    RW, default = 8
-#define P_VPP_HCTI_OS_ADP_LUT_1                    (volatile uint32_t *)0xff8149ac
+#define P_VPP_HCTI_OS_ADP_LUT_1                    (volatile uint32_t *)0xff814a24
 //Bit 31:24        reg_hcti_os_adp_lut_7     // unsigned ,    RW, default = 64
 //Bit 23:16        reg_hcti_os_adp_lut_6     // unsigned ,    RW, default = 80
 //Bit 15: 8        reg_hcti_os_adp_lut_5     // unsigned ,    RW, default = 96
 //Bit  7: 0        reg_hcti_os_adp_lut_4     // unsigned ,    RW, default = 80
-#define P_VPP_HCTI_OS_ADP_LUT_F                    (volatile uint32_t *)0xff8149b0
+#define P_VPP_HCTI_OS_ADP_LUT_F                    (volatile uint32_t *)0xff814a28
 //Bit 31: 8        reserved
 //Bit  7: 0        reg_hcti_os_adp_lut_8     // unsigned ,    RW, default = 16
-#define P_VPP_HTI_FINAL_GAIN                       (volatile uint32_t *)0xff8149b4
+#define P_VPP_HCTI_TRANS_GAIN_0                    (volatile uint32_t *)0xff814a2c
+//Bit 31:30        reserved
+//Bit 29:24        reg_hcti_trans_gain_lut_3 // unsigned ,    RW, default = 24
+//Bit 23:22        reserved
+//Bit 21:16        reg_hcti_trans_gain_lut_2 // unsigned ,    RW, default = 20
+//Bit 15:14        reserved
+//Bit 13: 8        reg_hcti_trans_gain_lut_1 // unsigned ,    RW, default = 16
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_hcti_trans_gain_lut_0 // unsigned ,    RW, default = 16
+#define P_VPP_HCTI_TRANS_GAIN_1                    (volatile uint32_t *)0xff814a30
+//Bit 31:30        reserved
+//Bit 29:24        reg_hcti_trans_gain_lut_7 // unsigned ,    RW, default = 48
+//Bit 23:22        reserved
+//Bit 21:16        reg_hcti_trans_gain_lut_6 // unsigned ,    RW, default = 48
+//Bit 15:14        reserved
+//Bit 13: 8        reg_hcti_trans_gain_lut_5 // unsigned ,    RW, default = 48
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_hcti_trans_gain_lut_4 // unsigned ,    RW, default = 36
+#define P_VPP_HCTI_TRANS_GAIN_F                    (volatile uint32_t *)0xff814a34
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_hcti_trans_gain_lut_8 // unsigned ,    RW, default = 48
+#define P_VPP_HTI_FINAL_GAIN                       (volatile uint32_t *)0xff814a38
 //Bit 31:16        reserved
 //Bit 15: 8        reg_hti_final_pgain       // unsigned ,    RW, default = 64  hti final positive gain, 64 normalize as "1"
 //Bit  7: 0        reg_hti_final_ngain       // unsigned ,    RW, default = 64  hti final negative gain, 64 normalize as "1"
-#define P_VPP_VTI_EN                               (volatile uint32_t *)0xff8149b8
-//Bit 31:13        reserved
-//Bit 12           reg_vti_os_adp_lpf_en     // unsigned ,    RW, default = 1
-//Bit 11: 9        reserved
-//Bit  8           reg_vlti_en               // unsigned ,    RW, default = 1
-//Bit  7: 5        reserved
-//Bit  4           reg_vcti_en               // unsigned ,    RW, default = 1
-//Bit  3: 1        reserved
-//Bit  0           reg_hvti_blend_use_max_delta // unsigned ,    RW, default = 0
-#define P_VPP_VTI_MAX_SAD_GAIN                     (volatile uint32_t *)0xff8149bc
+#define P_VPP_VTI_EN                               (volatile uint32_t *)0xff814a3c
+//Bit 31:25        reserved
+//Bit 24           reg_vti_os_adp_lpf_en     // unsigned ,    RW, default = 1
+//Bit 23:21        reserved
+//Bit 20           reg_vlti_en               // unsigned ,    RW, default = 1
+//Bit 19:17        reserved
+//Bit 16           reg_vcti_en               // unsigned ,    RW, default = 1
+//Bit 15:13        reserved
+//Bit 12           reg_hvti_blend_use_max_delta // unsigned ,    RW, default = 0
+//Bit 11:10        reg_hvti_trans_blend_mode_0 // unsigned ,    RW, default = 1  0:min,  1:max   2:avg  fw: if have ti enable off, blend mode > 0
+//Bit  9: 8        reg_hvti_trans_blend_mode_1 // unsigned ,    RW, default = 1  0:min,  1:max   2:avg
+//Bit  7: 4        reg_hvti_trans_blend_alpha_1 // unsigned ,    RW, default = 8
+//Bit  3: 0        reg_hvti_trans_blend_alpha_0 // unsigned ,    RW, default = 8
+#define P_VPP_VTI_MAX_SAD_GAIN                     (volatile uint32_t *)0xff814a40
 //Bit 31: 6        reserved
 //Bit  5: 0        reg_vti_max_sad_gain      // unsigned ,    RW, default = 16  8 normalize as "1"
-#define P_VPP_VLTI_BP0_COEF                        (volatile uint32_t *)0xff8149c0
+#define P_VPP_VLTI_BP0_COEF                        (volatile uint32_t *)0xff814a44
 //Bit 31:24        reserved
 //Bit 23:16        reg_vlti_bp0_5t_coef_2    // signed ,    RW, default = -64  symmetric coef,
 //Bit 15: 8        reg_vlti_bp0_5t_coef_1    // signed ,    RW, default = 11  symmetric coef,
 //Bit  7: 0        reg_vlti_bp0_5t_coef_0    // signed ,    RW, default = 106  symmetric coef,
-#define P_VPP_VLTI_BP1_COEF                        (volatile uint32_t *)0xff8149c4
+#define P_VPP_VLTI_BP1_COEF                        (volatile uint32_t *)0xff814a48
 //Bit 31:24        reg_vlti_bp1_7t_coef_3    // signed ,    RW, default = -1  symmetric coef,
 //Bit 23:16        reg_vlti_bp1_7t_coef_2    // signed ,    RW, default = -63  symmetric coef,
 //Bit 15: 8        reg_vlti_bp1_7t_coef_1    // signed ,    RW, default = 9  symmetric coef,
 //Bit  7: 0        reg_vlti_bp1_7t_coef_0    // signed ,    RW, default = 110  symmetric coef,
-#define P_VPP_VLTI_BST_GAIN_LUT_0                  (volatile uint32_t *)0xff8149c8
+#define P_VPP_VLTI_BST_GAIN_LUT_0                  (volatile uint32_t *)0xff814a4c
 //Bit 31:24        reg_vlti_bst_gain_lut_3   // unsigned ,    RW, default = 28  normalize as "1"
 //Bit 23:16        reg_vlti_bst_gain_lut_2   // unsigned ,    RW, default = 16  normalize as "1"
 //Bit 15: 8        reg_vlti_bst_gain_lut_1   // unsigned ,    RW, default = 12  normalize as "1"
 //Bit  7: 0        reg_vlti_bst_gain_lut_0   // unsigned ,    RW, default = 8  normalize as "1"
-#define P_VPP_VLTI_BST_GAIN_LUT_1                  (volatile uint32_t *)0xff8149cc
+#define P_VPP_VLTI_BST_GAIN_LUT_1                  (volatile uint32_t *)0xff814a50
 //Bit 31:24        reg_vlti_bst_gain_lut_7   // unsigned ,    RW, default = 16  normalize as "1"
 //Bit 23:16        reg_vlti_bst_gain_lut_6   // unsigned ,    RW, default = 32  normalize as "1"
 //Bit 15: 8        reg_vlti_bst_gain_lut_5   // unsigned ,    RW, default = 40  normalize as "1"
 //Bit  7: 0        reg_vlti_bst_gain_lut_4   // unsigned ,    RW, default = 32  normalize as "1"
-#define P_VPP_VLTI_BST_GAIN_LUT_F                  (volatile uint32_t *)0xff8149d0
+#define P_VPP_VLTI_BST_GAIN_LUT_F                  (volatile uint32_t *)0xff814a54
 //Bit 31: 8        reserved
 //Bit  7: 0        reg_vlti_bst_gain_lut_8   // unsigned ,    RW, default = 2  normalize as "1"
-#define P_VPP_VLTI_OS_ADP_LUT_0                    (volatile uint32_t *)0xff8149d4
+#define P_VPP_VLTI_OS_ADP_LUT_0                    (volatile uint32_t *)0xff814a58
 //Bit 31:24        reg_vlti_os_adp_lut_3     // unsigned ,    RW, default = 64
 //Bit 23:16        reg_vlti_os_adp_lut_2     // unsigned ,    RW, default = 24
 //Bit 15: 8        reg_vlti_os_adp_lut_1     // unsigned ,    RW, default = 16
 //Bit  7: 0        reg_vlti_os_adp_lut_0     // unsigned ,    RW, default = 8
-#define P_VPP_VLTI_OS_ADP_LUT_1                    (volatile uint32_t *)0xff8149d8
+#define P_VPP_VLTI_OS_ADP_LUT_1                    (volatile uint32_t *)0xff814a5c
 //Bit 31:24        reg_vlti_os_adp_lut_7     // unsigned ,    RW, default = 64
 //Bit 23:16        reg_vlti_os_adp_lut_6     // unsigned ,    RW, default = 80
 //Bit 15: 8        reg_vlti_os_adp_lut_5     // unsigned ,    RW, default = 96
 //Bit  7: 0        reg_vlti_os_adp_lut_4     // unsigned ,    RW, default = 80
-#define P_VPP_VLTI_OS_ADP_LUT_F                    (volatile uint32_t *)0xff8149dc
+#define P_VPP_VLTI_OS_ADP_LUT_F                    (volatile uint32_t *)0xff814a60
 //Bit 31: 8        reserved
 //Bit  7: 0        reg_vlti_os_adp_lut_8     // unsigned ,    RW, default = 16
-#define P_VPP_VTI_OS_UP_DN_GAIN                    (volatile uint32_t *)0xff8149e0
+#define P_VPP_VLTI_TRANS_GAIN_0                    (volatile uint32_t *)0xff814a64
+//Bit 31:30        reserved
+//Bit 29:24        reg_vlti_trans_gain_lut_3 // unsigned ,    RW, default = 16
+//Bit 23:22        reserved
+//Bit 21:16        reg_vlti_trans_gain_lut_2 // unsigned ,    RW, default = 16
+//Bit 15:14        reserved
+//Bit 13: 8        reg_vlti_trans_gain_lut_1 // unsigned ,    RW, default = 16
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_vlti_trans_gain_lut_0 // unsigned ,    RW, default = 16
+#define P_VPP_VLTI_TRANS_GAIN_1                    (volatile uint32_t *)0xff814a68
+//Bit 31:30        reserved
+//Bit 29:24        reg_vlti_trans_gain_lut_7 // unsigned ,    RW, default = 16
+//Bit 23:22        reserved
+//Bit 21:16        reg_vlti_trans_gain_lut_6 // unsigned ,    RW, default = 16
+//Bit 15:14        reserved
+//Bit 13: 8        reg_vlti_trans_gain_lut_5 // unsigned ,    RW, default = 16
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_vlti_trans_gain_lut_4 // unsigned ,    RW, default = 16
+#define P_VPP_VLTI_TRANS_GAIN_F                    (volatile uint32_t *)0xff814a6c
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_vlti_trans_gain_lut_8 // unsigned ,    RW, default = 16
+#define P_VPP_VTI_OS_UP_DN_GAIN                    (volatile uint32_t *)0xff814a70
 //Bit 31:16        reserved
 //Bit 15:12        reg_vlti_os_up_gain       // unsigned ,    RW, default = 8  gain of os up, 8 normalize as "1"
 //Bit 11: 8        reg_vlti_os_dn_gain       // unsigned ,    RW, default = 8  gain of os dn, 8 normalize as "1
 //Bit  7: 4        reg_vcti_os_up_gain       // unsigned ,    RW, default = 8  gain of os up, 8 normalize as "1"
 //Bit  3: 0        reg_vcti_os_dn_gain       // unsigned ,    RW, default = 8  gain of os dn, 8 normalize as "1
-#define P_VPP_VLTI_BST_GAIN_CORE                   (volatile uint32_t *)0xff8149e4
+#define P_VPP_VLTI_BST_GAIN_CORE                   (volatile uint32_t *)0xff814a74
 //Bit 31:24        reserved
 //Bit 23:16        reg_vlti_bst_gain_1       // unsigned ,    RW, default = 48
 //Bit 15: 8        reg_vlti_bst_gain_0       // unsigned ,    RW, default = 48
 //Bit  7: 4        reg_vlti_bst_core_1       // unsigned ,    RW, default = 4
 //Bit  3: 0        reg_vlti_bst_core_0       // unsigned ,    RW, default = 4
-#define P_VPP_VCTI_BP0_COEF                        (volatile uint32_t *)0xff8149e8
+#define P_VPP_VCTI_BP0_COEF                        (volatile uint32_t *)0xff814a78
 //Bit 31:24        reserved
 //Bit 23:16        reg_vcti_bp0_5t_coef_2    // signed ,    RW, default = -64  symmetric coef,u8,
 //Bit 15: 8        reg_vcti_bp0_5t_coef_1    // signed ,    RW, default = 11  symmetric coef,u8,
 //Bit  7: 0        reg_vcti_bp0_5t_coef_0    // signed ,    RW, default = 106  symmetric coef,u8,
-#define P_VPP_VCTI_BP1_COEF                        (volatile uint32_t *)0xff8149ec
+#define P_VPP_VCTI_BP1_COEF                        (volatile uint32_t *)0xff814a7c
 //Bit 31:24        reg_vcti_bp1_7t_coef_3    // signed ,    RW, default = -1  symmetric coef,u8,
 //Bit 23:16        reg_vcti_bp1_7t_coef_2    // signed ,    RW, default = -63  symmetric coef,u8,
 //Bit 15: 8        reg_vcti_bp1_7t_coef_1    // signed ,    RW, default = 9  symmetric coef,u8,
 //Bit  7: 0        reg_vcti_bp1_7t_coef_0    // signed ,    RW, default = 110  symmetric coef,u8,
-#define P_VPP_VCTI_BST_GAIN_LUT_0                  (volatile uint32_t *)0xff8149f0
+#define P_VPP_VCTI_BST_GAIN_LUT_0                  (volatile uint32_t *)0xff814a80
 //Bit 31:24        reg_vcti_bst_gain_lut_3   // unsigned ,    RW, default = 56  normalize as "1"
 //Bit 23:16        reg_vcti_bst_gain_lut_2   // unsigned ,    RW, default = 32  normalize as "1"
 //Bit 15: 8        reg_vcti_bst_gain_lut_1   // unsigned ,    RW, default = 24  normalize as "1"
 //Bit  7: 0        reg_vcti_bst_gain_lut_0   // unsigned ,    RW, default = 16  normalize as "1"
-#define P_VPP_VCTI_BST_GAIN_LUT_1                  (volatile uint32_t *)0xff8149f4
+#define P_VPP_VCTI_BST_GAIN_LUT_1                  (volatile uint32_t *)0xff814a84
 //Bit 31:24        reg_vcti_bst_gain_lut_7   // unsigned ,    RW, default = 32  normalize as "1"
 //Bit 23:16        reg_vcti_bst_gain_lut_6   // unsigned ,    RW, default = 64  normalize as "1"
 //Bit 15: 8        reg_vcti_bst_gain_lut_5   // unsigned ,    RW, default = 80  normalize as "1"
 //Bit  7: 0        reg_vcti_bst_gain_lut_4   // unsigned ,    RW, default = 64  normalize as "1"
-#define P_VPP_VCTI_BST_GAIN_LUT_F                  (volatile uint32_t *)0xff8149f8
+#define P_VPP_VCTI_BST_GAIN_LUT_F                  (volatile uint32_t *)0xff814a88
 //Bit 31: 8        reserved
 //Bit  7: 0        reg_vcti_bst_gain_lut_8   // unsigned ,    RW, default = 4  normalize as "1"
-#define P_VPP_VCTI_OS_ADP_LUT_0                    (volatile uint32_t *)0xff8149fc
+#define P_VPP_VCTI_OS_ADP_LUT_0                    (volatile uint32_t *)0xff814a8c
 //Bit 31:24        reg_vcti_os_adp_lut_3     // unsigned ,    RW, default = 64
 //Bit 23:16        reg_vcti_os_adp_lut_2     // unsigned ,    RW, default = 24
 //Bit 15: 8        reg_vcti_os_adp_lut_1     // unsigned ,    RW, default = 16
 //Bit  7: 0        reg_vcti_os_adp_lut_0     // unsigned ,    RW, default = 8
-#define P_VPP_VCTI_OS_ADP_LUT_1                    (volatile uint32_t *)0xff814a00
+#define P_VPP_VCTI_OS_ADP_LUT_1                    (volatile uint32_t *)0xff814a90
 //Bit 31:24        reg_vcti_os_adp_lut_7     // unsigned ,    RW, default = 64
 //Bit 23:16        reg_vcti_os_adp_lut_6     // unsigned ,    RW, default = 80
 //Bit 15: 8        reg_vcti_os_adp_lut_5     // unsigned ,    RW, default = 96
 //Bit  7: 0        reg_vcti_os_adp_lut_4     // unsigned ,    RW, default = 80
-#define P_VPP_VCTI_OS_ADP_LUT_F                    (volatile uint32_t *)0xff814a04
+#define P_VPP_VCTI_OS_ADP_LUT_F                    (volatile uint32_t *)0xff814a94
 //Bit 31: 8        reserved
 //Bit  7: 0        reg_vcti_os_adp_lut_8     // unsigned ,    RW, default = 16
-#define P_VPP_VCTI_BST_GAIN_CORE                   (volatile uint32_t *)0xff814a08
+#define P_VPP_VCTI_BST_GAIN_CORE                   (volatile uint32_t *)0xff814a98
 //Bit 31:24        reserved
 //Bit 23:16        reg_vcti_bst_gain_1       // unsigned ,    RW, default = 48
 //Bit 15: 8        reg_vcti_bst_gain_0       // unsigned ,    RW, default = 48
 //Bit  7: 4        reg_vcti_bst_core_1       // unsigned ,    RW, default = 4
 //Bit  3: 0        reg_vcti_bst_core_0       // unsigned ,    RW, default = 4
-#define P_VPP_HVTI_BLEND_ALPHA_0                   (volatile uint32_t *)0xff814a0c
+#define P_VPP_VCTI_TRANS_GAIN_0                    (volatile uint32_t *)0xff814a9c
+//Bit 31:30        reserved
+//Bit 29:24        reg_vcti_trans_gain_lut_3 // unsigned ,    RW, default = 16
+//Bit 23:22        reserved
+//Bit 21:16        reg_vcti_trans_gain_lut_2 // unsigned ,    RW, default = 16
+//Bit 15:14        reserved
+//Bit 13: 8        reg_vcti_trans_gain_lut_1 // unsigned ,    RW, default = 16
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_vcti_trans_gain_lut_0 // unsigned ,    RW, default = 16
+#define P_VPP_VCTI_TRANS_GAIN_1                    (volatile uint32_t *)0xff814aa0
+//Bit 31:30        reserved
+//Bit 29:24        reg_vcti_trans_gain_lut_7 // unsigned ,    RW, default = 16
+//Bit 23:22        reserved
+//Bit 21:16        reg_vcti_trans_gain_lut_6 // unsigned ,    RW, default = 16
+//Bit 15:14        reserved
+//Bit 13: 8        reg_vcti_trans_gain_lut_5 // unsigned ,    RW, default = 16
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_vcti_trans_gain_lut_4 // unsigned ,    RW, default = 16
+#define P_VPP_VCTI_TRANS_GAIN_F                    (volatile uint32_t *)0xff814aa4
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_vcti_trans_gain_lut_8 // unsigned ,    RW, default = 16
+#define P_VPP_HVTI_BLEND_ALPHA_0                   (volatile uint32_t *)0xff814aa8
 //Bit 31:16        reserved
 //Bit 15:12        reg_hvti_blend_alpha_3    // unsigned ,    RW, default = 14  //0, 8, 10, 12, 15, 12, 10, 8,
 //Bit 11: 8        reg_hvti_blend_alpha_2    // unsigned ,    RW, default = 12  //0, 8, 10, 12, 15, 12, 10, 8,
 //Bit  7: 4        reg_hvti_blend_alpha_1    // unsigned ,    RW, default = 10  //0, 8, 10, 12, 15, 12, 10, 8,
 //Bit  3: 0        reg_hvti_blend_alpha_0    // unsigned ,    RW, default = 0  //0, 8, 10, 12, 15, 12, 10, 8,
-#define P_VPP_HVTI_BLEND_ALPHA_1                   (volatile uint32_t *)0xff814a10
+#define P_VPP_HVTI_BLEND_ALPHA_1                   (volatile uint32_t *)0xff814aac
 //Bit 31:16        reserved
 //Bit 15:12        reg_hvti_blend_alpha_7    // unsigned ,    RW, default = 10  //0, 8, 10, 12, 15, 12, 10, 8,
 //Bit 11: 8        reg_hvti_blend_alpha_6    // unsigned ,    RW, default = 12  //0, 8, 10, 12, 15, 12, 10, 8,
 //Bit  7: 4        reg_hvti_blend_alpha_5    // unsigned ,    RW, default = 14  //0, 8, 10, 12, 15, 12, 10, 8,
 //Bit  3: 0        reg_hvti_blend_alpha_4    // unsigned ,    RW, default = 15  //0, 8, 10, 12, 15, 12, 10, 8,
-#define P_VPP_VTI_FINAL_GAIN                       (volatile uint32_t *)0xff814a14
+#define P_VPP_VTI_FINAL_GAIN                       (volatile uint32_t *)0xff814ab0
 //Bit 31:16        reserved
 //Bit 15: 8        reg_vti_final_pgain       // unsigned ,    RW, default = 64  vti final positive gain, 64 normalize as "1"
 //Bit  7: 0        reg_vti_final_ngain       // unsigned ,    RW, default = 64  vti final negative gain, 64 normalize as "1"
-#define P_VPP_PK_EN                                (volatile uint32_t *)0xff814a18
+#define P_VPP_PK_EN                                (volatile uint32_t *)0xff814ab4
 //Bit 31: 1        reserved
 //Bit  0           reg_pk_en                 // unsigned ,    RW, default = 1
-#define P_VPP_PK_DIR0_HP_COEF                      (volatile uint32_t *)0xff814a1c
+#define P_VPP_PK_DIR0_HP_COEF                      (volatile uint32_t *)0xff814ab8
 //Bit 31:24        reg_pk_dir0_hp_7t_coef_3  // signed ,    RW, default = -6  9tap, only store half of the filter normalized to 256 as 1.0
 //Bit 23:16        reg_pk_dir0_hp_7t_coef_2  // signed ,    RW, default = -21  9tap, only store half of the filter normalized to 256 as 1.0
 //Bit 15: 8        reg_pk_dir0_hp_7t_coef_1  // signed ,    RW, default = -37  9tap, only store half of the filter normalized to 256 as 1.0
 //Bit  7: 0        reg_pk_dir0_hp_7t_coef_0  // signed ,    RW, default = 127  9tap, only store half of the filter normalized to 256 as 1.0
-#define P_VPP_PK_DIR1_HP_COEF                      (volatile uint32_t *)0xff814a20
+#define P_VPP_PK_DIR1_HP_COEF                      (volatile uint32_t *)0xff814abc
 //Bit 31:16        reserved
 //Bit 15: 8        reg_pk_dir1_hp_3t_coef_1  // signed ,    RW, default = -64  5tap, only store half of the filter normalized to 256 as 1.0
 //Bit  7: 0        reg_pk_dir1_hp_3t_coef_0  // signed ,    RW, default = 127  5tap, only store half of the filter normalized to 256 as 1.0
-#define P_VPP_PK_DIR2_HP_COEF                      (volatile uint32_t *)0xff814a24
+#define P_VPP_PK_DIR2_HP_COEF                      (volatile uint32_t *)0xff814ac0
 //Bit 31:24        reg_pk_dir2_hp_7t_coef_3  // signed ,    RW, default = -6  9tap, only store half of the filter normalized to 256 as 1.0
 //Bit 23:16        reg_pk_dir2_hp_7t_coef_2  // signed ,    RW, default = -21  9tap, only store half of the filter normalized to 256 as 1.0
 //Bit 15: 8        reg_pk_dir2_hp_7t_coef_1  // signed ,    RW, default = -37  9tap, only store half of the filter normalized to 256 as 1.0
 //Bit  7: 0        reg_pk_dir2_hp_7t_coef_0  // signed ,    RW, default = 127  9tap, only store half of the filter normalized to 256 as 1.0
-#define P_VPP_PK_DIR3_HP_COEF                      (volatile uint32_t *)0xff814a28
+#define P_VPP_PK_DIR3_HP_COEF                      (volatile uint32_t *)0xff814ac4
 //Bit 31:24        reg_pk_dir3_hp_7t_coef_3  // signed ,    RW, default = -6  7tap, only store half of the filter normalized to 256 as 1.0
 //Bit 23:16        reg_pk_dir3_hp_7t_coef_2  // signed ,    RW, default = -21  7tap, only store half of the filter normalized to 256 as 1.0
 //Bit 15: 8        reg_pk_dir3_hp_7t_coef_1  // signed ,    RW, default = -37  7tap, only store half of the filter normalized to 256 as 1.0
 //Bit  7: 0        reg_pk_dir3_hp_7t_coef_0  // signed ,    RW, default = 127  7tap, only store half of the filter normalized to 256 as 1.0
-#define P_VPP_PK_DIR4_HP_COEF                      (volatile uint32_t *)0xff814a2c
+#define P_VPP_PK_DIR4_HP_COEF                      (volatile uint32_t *)0xff814ac8
 //Bit 31:24        reg_pk_dir4_hp_11t_coef_5 // signed ,    RW, default = -1  15tap, only store half of the filter normalized to 256 as 1.0
 //Bit 23:16        reg_pk_dir4_hp_11t_coef_4 // signed ,    RW, default = -4  15tap, only store half of the filter normalized to 256 as 1.0
 //Bit 15: 8        reg_pk_dir4_hp_11t_coef_3 // signed ,    RW, default = -10  15tap, only store half of the filter normalized to 256 as 1.0
 //Bit  7: 0        reg_pk_dir4_hp_11t_coef_2 // signed ,    RW, default = -20  15tap, only store half of the filter normalized to 256 as 1.0
-#define P_VPP_PK_DIR4_HP_COEF_F                    (volatile uint32_t *)0xff814a30
+#define P_VPP_PK_DIR4_HP_COEF_F                    (volatile uint32_t *)0xff814acc
 //Bit 31:16        reserved
 //Bit 15: 8        reg_pk_dir4_hp_11t_coef_1 // signed ,    RW, default = -29  15tap, only store half of the filter normalized to 256 as 1.0
 //Bit  7: 0        reg_pk_dir4_hp_11t_coef_0 // signed ,    RW, default = 127  15tap, only store half of the filter normalized to 256 as 1.0
-#define P_VPP_PK_DIR5_HP_COEF                      (volatile uint32_t *)0xff814a34
+#define P_VPP_PK_DIR5_HP_COEF                      (volatile uint32_t *)0xff814ad0
 //Bit 31:24        reg_pk_dir5_hp_7t_coef_3  // signed ,    RW, default = -6  7tap, only store half of the filter normalized to 256 as 1.0
 //Bit 23:16        reg_pk_dir5_hp_7t_coef_2  // signed ,    RW, default = -21  7tap, only store half of the filter normalized to 256 as 1.0
 //Bit 15: 8        reg_pk_dir5_hp_7t_coef_1  // signed ,    RW, default = -37  7tap, only store half of the filter normalized to 256 as 1.0
 //Bit  7: 0        reg_pk_dir5_hp_7t_coef_0  // signed ,    RW, default = 127  7tap, only store half of the filter normalized to 256 as 1.0
-#define P_VPP_PK_DIR6_HP_COEF                      (volatile uint32_t *)0xff814a38
+#define P_VPP_PK_DIR6_HP_COEF                      (volatile uint32_t *)0xff814ad4
 //Bit 31:24        reg_pk_dir6_hp_7t_coef_3  // signed ,    RW, default = -6  9tap, only store half of the filter normalized to 256 as 1.0
 //Bit 23:16        reg_pk_dir6_hp_7t_coef_2  // signed ,    RW, default = -21  9tap, only store half of the filter normalized to 256 as 1.0
 //Bit 15: 8        reg_pk_dir6_hp_7t_coef_1  // signed ,    RW, default = -37  9tap, only store half of the filter normalized to 256 as 1.0
 //Bit  7: 0        reg_pk_dir6_hp_7t_coef_0  // signed ,    RW, default = 127  9tap, only store half of the filter normalized to 256 as 1.0
-#define P_VPP_PK_DIR7_HP_COEF                      (volatile uint32_t *)0xff814a3c
+#define P_VPP_PK_DIR7_HP_COEF                      (volatile uint32_t *)0xff814ad8
 //Bit 31:16        reserved
 //Bit 15: 8        reg_pk_dir7_hp_3t_coef_1  // signed ,    RW, default = -64  5tap, only store half of the filter normalized to 256 as 1.0
 //Bit  7: 0        reg_pk_dir7_hp_3t_coef_0  // signed ,    RW, default = 127  5tap, only store half of the filter normalized to 256 as 1.0
-#define P_VPP_PK_DIR0_BP_COEF                      (volatile uint32_t *)0xff814a40
+#define P_VPP_PK_DIR0_BP_COEF                      (volatile uint32_t *)0xff814adc
 //Bit 31:24        reg_pk_dir0_bp_7t_coef_3  // signed ,    RW, default = -1  9tap, only store half of the filter normalized to 256 as 1.0
 //Bit 23:16        reg_pk_dir0_bp_7t_coef_2  // signed ,    RW, default = -63  9tap, only store half of the filter normalized to 256 as 1.0
 //Bit 15: 8        reg_pk_dir0_bp_7t_coef_1  // signed ,    RW, default = 9  9tap, only store half of the filter normalized to 256 as 1.0
 //Bit  7: 0        reg_pk_dir0_bp_7t_coef_0  // signed ,    RW, default = 110  9tap, only store half of the filter normalized to 256 as 1.0
-#define P_VPP_PK_DIR1_BP_COEF                      (volatile uint32_t *)0xff814a44
+#define P_VPP_PK_DIR1_BP_COEF                      (volatile uint32_t *)0xff814ae0
 //Bit 31:16        reserved
 //Bit 15: 8        reg_pk_dir1_bp_3t_coef_1  // signed ,    RW, default = -64  5tap, only store half of the filter normalized to 256 as 1.0
 //Bit  7: 0        reg_pk_dir1_bp_3t_coef_0  // signed ,    RW, default = 127  5tap, only store half of the filter normalized to 256 as 1.0
-#define P_VPP_PK_DIR2_BP_COEF                      (volatile uint32_t *)0xff814a48
+#define P_VPP_PK_DIR2_BP_COEF                      (volatile uint32_t *)0xff814ae4
 //Bit 31:24        reg_pk_dir2_bp_7t_coef_3  // signed ,    RW, default = -1  9tap, only store half of the filter normalized to 256 as 1.0
 //Bit 23:16        reg_pk_dir2_bp_7t_coef_2  // signed ,    RW, default = -63  9tap, only store half of the filter normalized to 256 as 1.0
 //Bit 15: 8        reg_pk_dir2_bp_7t_coef_1  // signed ,    RW, default = 9  9tap, only store half of the filter normalized to 256 as 1.0
 //Bit  7: 0        reg_pk_dir2_bp_7t_coef_0  // signed ,    RW, default = 110  9tap, only store half of the filter normalized to 256 as 1.0
-#define P_VPP_PK_DIR3_BP_COEF                      (volatile uint32_t *)0xff814a4c
+#define P_VPP_PK_DIR3_BP_COEF                      (volatile uint32_t *)0xff814ae8
 //Bit 31:24        reg_pk_dir3_bp_7t_coef_3  // signed ,    RW, default = -1  7tap, only store half of the filter normalized to 256 as 1.0
 //Bit 23:16        reg_pk_dir3_bp_7t_coef_2  // signed ,    RW, default = -63  7tap, only store half of the filter normalized to 256 as 1.0
 //Bit 15: 8        reg_pk_dir3_bp_7t_coef_1  // signed ,    RW, default = 9  7tap, only store half of the filter normalized to 256 as 1.0
 //Bit  7: 0        reg_pk_dir3_bp_7t_coef_0  // signed ,    RW, default = 110  7tap, only store half of the filter normalized to 256 as 1.0
-#define P_VPP_PK_DIR4_BP_COEF                      (volatile uint32_t *)0xff814a50
+#define P_VPP_PK_DIR4_BP_COEF                      (volatile uint32_t *)0xff814aec
 //Bit 31:24        reg_pk_dir4_bp_11t_coef_5 // signed ,    RW, default = -3  15tap, only store half of the filter normalized to 256 as 1.0
 //Bit 23:16        reg_pk_dir4_bp_11t_coef_4 // signed ,    RW, default = -17  15tap, only store half of the filter normalized to 256 as 1.0
 //Bit 15: 8        reg_pk_dir4_bp_11t_coef_3 // signed ,    RW, default = 1  15tap, only store half of the filter normalized to 256 as 1.0
 //Bit  7: 0        reg_pk_dir4_bp_11t_coef_2 // signed ,    RW, default = -44  15tap, only store half of the filter normalized to 256 as 1.0
-#define P_VPP_PK_DIR4_BP_COEF_F                    (volatile uint32_t *)0xff814a54
+#define P_VPP_PK_DIR4_BP_COEF_F                    (volatile uint32_t *)0xff814af0
 //Bit 31:16        reserved
 //Bit 15: 8        reg_pk_dir4_bp_11t_coef_1 // signed ,    RW, default = 7  15tap, only store half of the filter normalized to 256 as 1.0
 //Bit  7: 0        reg_pk_dir4_bp_11t_coef_0 // signed ,    RW, default = 112  15tap, only store half of the filter normalized to 256 as 1.0
-#define P_VPP_PK_DIR5_BP_COEF                      (volatile uint32_t *)0xff814a58
+#define P_VPP_PK_DIR5_BP_COEF                      (volatile uint32_t *)0xff814af4
 //Bit 31:24        reg_pk_dir5_bp_7t_coef_3  // signed ,    RW, default = -1  7tap, only store half of the filter normalized to 256 as 1.0
 //Bit 23:16        reg_pk_dir5_bp_7t_coef_2  // signed ,    RW, default = -63  7tap, only store half of the filter normalized to 256 as 1.0
 //Bit 15: 8        reg_pk_dir5_bp_7t_coef_1  // signed ,    RW, default = 9  7tap, only store half of the filter normalized to 256 as 1.0
 //Bit  7: 0        reg_pk_dir5_bp_7t_coef_0  // signed ,    RW, default = 110  7tap, only store half of the filter normalized to 256 as 1.0
-#define P_VPP_PK_DIR6_BP_COEF                      (volatile uint32_t *)0xff814a5c
+#define P_VPP_PK_DIR6_BP_COEF                      (volatile uint32_t *)0xff814af8
 //Bit 31:24        reg_pk_dir6_bp_7t_coef_3  // signed ,    RW, default = -1  9tap, only store half of the filter normalized to 256 as 1.0
 //Bit 23:16        reg_pk_dir6_bp_7t_coef_2  // signed ,    RW, default = -63  9tap, only store half of the filter normalized to 256 as 1.0
 //Bit 15: 8        reg_pk_dir6_bp_7t_coef_1  // signed ,    RW, default = 9  9tap, only store half of the filter normalized to 256 as 1.0
 //Bit  7: 0        reg_pk_dir6_bp_7t_coef_0  // signed ,    RW, default = 110  9tap, only store half of the filter normalized to 256 as 1.0
-#define P_VPP_PK_DIR7_BP_COEF                      (volatile uint32_t *)0xff814a60
+#define P_VPP_PK_DIR7_BP_COEF                      (volatile uint32_t *)0xff814afc
 //Bit 31:16        reserved
 //Bit 15: 8        reg_pk_dir7_bp_3t_coef_1  // signed ,    RW, default = -64  5tap, only store half of the filter normalized to 256 as 1.0
 //Bit  7: 0        reg_pk_dir7_bp_3t_coef_0  // signed ,    RW, default = 127  5tap, only store half of the filter normalized to 256 as 1.0
-#define P_VPP_PK_DIR_HP_GAIN                       (volatile uint32_t *)0xff814a64
+#define P_VPP_PK_DIR_HP_GAIN                       (volatile uint32_t *)0xff814b00
 //Bit 31:30        reserved
 //Bit 29:24        reg_pk_dir_hp_gain_3      // unsigned ,    RW, default = 16  the gain of dir_hp, 0: dir0, 1: dir4, 2: dir 2/6, 3: dir1/3/5/7, 16 normalize as "1"
 //Bit 23:22        reserved
@@ -33189,7 +31331,7 @@
 //Bit 13: 8        reg_pk_dir_hp_gain_1      // unsigned ,    RW, default = 16  the gain of dir_hp, 0: dir0, 1: dir4, 2: dir 2/6, 3: dir1/3/5/7, 16 normalize as "1"
 //Bit  7: 6        reserved
 //Bit  5: 0        reg_pk_dir_hp_gain_0      // unsigned ,    RW, default = 16  the gain of dir_hp, 0: dir0, 1: dir4, 2: dir 2/6, 3: dir1/3/5/7, 16 normalize as "1"
-#define P_VPP_PK_DIR_HP_CORE                       (volatile uint32_t *)0xff814a68
+#define P_VPP_PK_DIR_HP_CORE                       (volatile uint32_t *)0xff814b04
 //Bit 31:30        reserved
 //Bit 29:24        reg_pk_dir_hp_core_3      // unsigned ,    RW, default = 2  0); coring of HP for dir, 0: dir0, 1: dir4, 2: dir 2/6, 3: dir1/3/5/7
 //Bit 23:22        reserved
@@ -33198,7 +31340,7 @@
 //Bit 13: 8        reg_pk_dir_hp_core_1      // unsigned ,    RW, default = 2  0); coring of HP for dir, 0: dir0, 1: dir4, 2: dir 2/6, 3: dir1/3/5/7
 //Bit  7: 6        reserved
 //Bit  5: 0        reg_pk_dir_hp_core_0      // unsigned ,    RW, default = 2  0); coring of HP for dir, 0: dir0, 1: dir4, 2: dir 2/6, 3: dir1/3/5/7
-#define P_VPP_PK_DIR_BP_GAIN                       (volatile uint32_t *)0xff814a6c
+#define P_VPP_PK_DIR_BP_GAIN                       (volatile uint32_t *)0xff814b08
 //Bit 31:30        reserved
 //Bit 29:24        reg_pk_dir_bp_gain_3      // unsigned ,    RW, default = 16  the gain of dir_bp, 0: dir0, 1: dir4, 2: dir 2/6, 3: dir1/3/5/7, 16 normalize as "1"
 //Bit 23:22        reserved
@@ -33207,7 +31349,7 @@
 //Bit 13: 8        reg_pk_dir_bp_gain_1      // unsigned ,    RW, default = 16  the gain of dir_bp, 0: dir0, 1: dir4, 2: dir 2/6, 3: dir1/3/5/7, 16 normalize as "1"
 //Bit  7: 6        reserved
 //Bit  5: 0        reg_pk_dir_bp_gain_0      // unsigned ,    RW, default = 16  the gain of dir_bp, 0: dir0, 1: dir4, 2: dir 2/6, 3: dir1/3/5/7, 16 normalize as "1"
-#define P_VPP_PK_DIR_BP_CORE                       (volatile uint32_t *)0xff814a70
+#define P_VPP_PK_DIR_BP_CORE                       (volatile uint32_t *)0xff814b0c
 //Bit 31:30        reserved
 //Bit 29:24        reg_pk_dir_bp_core_3      // unsigned ,    RW, default = 2  0); coring of BP for dir, 0: dir0, 1: dir4, 2: dir 2/6, 3: dir1/3/5/7
 //Bit 23:22        reserved
@@ -33216,7 +31358,7 @@
 //Bit 13: 8        reg_pk_dir_bp_core_1      // unsigned ,    RW, default = 2  0); coring of BP for dir, 0: dir0, 1: dir4, 2: dir 2/6, 3: dir1/3/5/7
 //Bit  7: 6        reserved
 //Bit  5: 0        reg_pk_dir_bp_core_0      // unsigned ,    RW, default = 2  0); coring of BP for dir, 0: dir0, 1: dir4, 2: dir 2/6, 3: dir1/3/5/7
-#define P_VPP_PK_MODE                              (volatile uint32_t *)0xff814a74
+#define P_VPP_PK_MODE                              (volatile uint32_t *)0xff814b10
 //Bit 31:30        reserved
 //Bit 29:28        reg_pk_nor_rsft_mode      // unsigned ,    RW, default = 3  the mode of normalize pk dir-out right shift bitwidth, 0: 5bits (32), 1: 6bits(64), 2:7bits(128), 3:8bits(256)
 //Bit 27:21        reserved
@@ -33231,95 +31373,143 @@
 //Bit  5: 4        reg_pk_dir2_hp_bld_mode   // unsigned ,    RW, default = 0  0: use dir0, 1: blend dir0/dir1 with consideration of the same sign, 2: use max delta, 3: use min delta
 //Bit  3: 2        reserved
 //Bit  1: 0        reg_pk_dir2_bp_bld_mode   // unsigned ,    RW, default = 0  0: use dir0, 1: blend dir0/dir1 with consideration of the same sign, 2: use max delta, 3: use min delta
-#define P_VPP_PK_CIR_HP_GAIN                       (volatile uint32_t *)0xff814a78
+#define P_VPP_PK_CIR_HP_GAIN                       (volatile uint32_t *)0xff814b14
 //Bit 31:16        reserved
 //Bit 15:12        reg_pk_cir_hp_hgain       // unsigned ,    RW, default = 12  normalized 8 as '1'
 //Bit 11: 8        reg_pk_cir_hp_d0gain      // unsigned ,    RW, default = 12  normalized 8 as '1'
 //Bit  7: 4        reg_pk_cir_hp_d1gain      // unsigned ,    RW, default = 8  normalized 8 as '1'
 //Bit  3: 0        reg_pk_cir_hp_vgain       // unsigned ,    RW, default = 12  normalized 8 as '1'
-#define P_VPP_PK_CIR_BP_GAIN                       (volatile uint32_t *)0xff814a7c
+#define P_VPP_PK_CIR_BP_GAIN                       (volatile uint32_t *)0xff814b18
 //Bit 31:16        reserved
 //Bit 15:12        reg_pk_cir_bp_hgain       // unsigned ,    RW, default = 12  normalized 8 as '1'
 //Bit 11: 8        reg_pk_cir_bp_d0gain      // unsigned ,    RW, default = 12  normalized 8 as '1'
 //Bit  7: 4        reg_pk_cir_bp_d1gain      // unsigned ,    RW, default = 8  normalized 8 as '1'
 //Bit  3: 0        reg_pk_cir_bp_vgain       // unsigned ,    RW, default = 12  normalized 8 as '1'
-#define P_VPP_PK_DIR_HBP_BLD_ALP_LUT_0             (volatile uint32_t *)0xff814a80
+#define P_VPP_PK_DIR_HBP_BLD_ALP_LUT_0             (volatile uint32_t *)0xff814b1c
 //Bit 31:30        reserved
-//Bit 29:24        reg_pk_dir_hbp_bld_alp_lut_3 // unsigned ,    RW, default = 56
+//Bit 29:24        reg_pk_dir_hp_bld_alp_lut_3 // unsigned ,    RW, default = 56
 //Bit 23:22        reserved
-//Bit 21:16        reg_pk_dir_hbp_bld_alp_lut_2 // unsigned ,    RW, default = 60
+//Bit 21:16        reg_pk_dir_hp_bld_alp_lut_2 // unsigned ,    RW, default = 60
 //Bit 15:14        reserved
-//Bit 13: 8        reg_pk_dir_hbp_bld_alp_lut_1 // unsigned ,    RW, default = 63
+//Bit 13: 8        reg_pk_dir_hp_bld_alp_lut_1 // unsigned ,    RW, default = 63
 //Bit  7: 6        reserved
-//Bit  5: 0        reg_pk_dir_hbp_bld_alp_lut_0 // unsigned ,    RW, default = 63
-#define P_VPP_PK_DIR_HBP_BLD_ALP_LUT_1             (volatile uint32_t *)0xff814a84
+//Bit  5: 0        reg_pk_dir_hp_bld_alp_lut_0 // unsigned ,    RW, default = 63
+#define P_VPP_PK_DIR_HBP_BLD_ALP_LUT_1             (volatile uint32_t *)0xff814b20
 //Bit 31:30        reserved
-//Bit 29:24        reg_pk_dir_hbp_bld_alp_lut_7 // unsigned ,    RW, default = 32
+//Bit 29:24        reg_pk_dir_hp_bld_alp_lut_7 // unsigned ,    RW, default = 32
 //Bit 23:22        reserved
-//Bit 21:16        reg_pk_dir_hbp_bld_alp_lut_6 // unsigned ,    RW, default = 40
+//Bit 21:16        reg_pk_dir_hp_bld_alp_lut_6 // unsigned ,    RW, default = 40
 //Bit 15:14        reserved
-//Bit 13: 8        reg_pk_dir_hbp_bld_alp_lut_5 // unsigned ,    RW, default = 48
+//Bit 13: 8        reg_pk_dir_hp_bld_alp_lut_5 // unsigned ,    RW, default = 48
 //Bit  7: 6        reserved
-//Bit  5: 0        reg_pk_dir_hbp_bld_alp_lut_4 // unsigned ,    RW, default = 52
-#define P_VPP_PK_DIR_HBP_BLD_ALP_LUT_F             (volatile uint32_t *)0xff814a88
+//Bit  5: 0        reg_pk_dir_hp_bld_alp_lut_4 // unsigned ,    RW, default = 52
+#define P_VPP_PK_DIR_HBP_BLD_ALP_LUT_F             (volatile uint32_t *)0xff814b24
 //Bit 31: 6        reserved
-//Bit  5: 0        reg_pk_dir_hbp_bld_alp_lut_8 // unsigned ,    RW, default = 24
-#define P_VPP_PK_CIR_HBP_BLD_ALP_LUT_0             (volatile uint32_t *)0xff814a8c
+//Bit  5: 0        reg_pk_dir_hp_bld_alp_lut_8 // unsigned ,    RW, default = 24
+#define P_VPP_PK_DIR_BP_ALP_LUT_0                  (volatile uint32_t *)0xff814b28
 //Bit 31:30        reserved
-//Bit 29:24        reg_pk_cir_hbp_bld_alp_lut_3 // unsigned ,    RW, default = 52
+//Bit 29:24        reg_pk_dir_bp_bld_alp_lut_3 // unsigned ,    RW, default = 8
 //Bit 23:22        reserved
-//Bit 21:16        reg_pk_cir_hbp_bld_alp_lut_2 // unsigned ,    RW, default = 56
+//Bit 21:16        reg_pk_dir_bp_bld_alp_lut_2 // unsigned ,    RW, default = 4
 //Bit 15:14        reserved
-//Bit 13: 8        reg_pk_cir_hbp_bld_alp_lut_1 // unsigned ,    RW, default = 60
+//Bit 13: 8        reg_pk_dir_bp_bld_alp_lut_1 // unsigned ,    RW, default = 0
 //Bit  7: 6        reserved
-//Bit  5: 0        reg_pk_cir_hbp_bld_alp_lut_0 // unsigned ,    RW, default = 63
-#define P_VPP_PK_CIR_HBP_BLD_ALP_LUT_1             (volatile uint32_t *)0xff814a90
+//Bit  5: 0        reg_pk_dir_bp_bld_alp_lut_0 // unsigned ,    RW, default = 0
+#define P_VPP_PK_DIR_BP_ALP_LUT_1                  (volatile uint32_t *)0xff814b2c
 //Bit 31:30        reserved
-//Bit 29:24        reg_pk_cir_hbp_bld_alp_lut_7 // unsigned ,    RW, default = 32
+//Bit 29:24        reg_pk_dir_bp_bld_alp_lut_7 // unsigned ,    RW, default = 32
 //Bit 23:22        reserved
-//Bit 21:16        reg_pk_cir_hbp_bld_alp_lut_6 // unsigned ,    RW, default = 40
+//Bit 21:16        reg_pk_dir_bp_bld_alp_lut_6 // unsigned ,    RW, default = 24
 //Bit 15:14        reserved
-//Bit 13: 8        reg_pk_cir_hbp_bld_alp_lut_5 // unsigned ,    RW, default = 46
+//Bit 13: 8        reg_pk_dir_bp_bld_alp_lut_5 // unsigned ,    RW, default = 16
 //Bit  7: 6        reserved
-//Bit  5: 0        reg_pk_cir_hbp_bld_alp_lut_4 // unsigned ,    RW, default = 48
-#define P_VPP_PK_CIR_HBP_BLD_ALP_LUT_F             (volatile uint32_t *)0xff814a94
+//Bit  5: 0        reg_pk_dir_bp_bld_alp_lut_4 // unsigned ,    RW, default = 12
+#define P_VPP_PK_DIR_BP_ALP_LUT_F                  (volatile uint32_t *)0xff814b30
 //Bit 31: 6        reserved
-//Bit  5: 0        reg_pk_cir_hbp_bld_alp_lut_8 // unsigned ,    RW, default = 24
-#define P_VPP_PK_DIR_GAIN_LUT_0                    (volatile uint32_t *)0xff814a98
+//Bit  5: 0        reg_pk_dir_bp_bld_alp_lut_8 // unsigned ,    RW, default = 40
+#define P_VPP_PK_CIR_HBP_BLD_ALP_LUT_0             (volatile uint32_t *)0xff814b34
+//Bit 31:30        reserved
+//Bit 29:24        reg_pk_cir_hp_bld_alp_lut_3 // unsigned ,    RW, default = 52
+//Bit 23:22        reserved
+//Bit 21:16        reg_pk_cir_hp_bld_alp_lut_2 // unsigned ,    RW, default = 56
+//Bit 15:14        reserved
+//Bit 13: 8        reg_pk_cir_hp_bld_alp_lut_1 // unsigned ,    RW, default = 60
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_pk_cir_hp_bld_alp_lut_0 // unsigned ,    RW, default = 63
+#define P_VPP_PK_CIR_HBP_BLD_ALP_LUT_1             (volatile uint32_t *)0xff814b38
+//Bit 31:30        reserved
+//Bit 29:24        reg_pk_cir_hp_bld_alp_lut_7 // unsigned ,    RW, default = 32
+//Bit 23:22        reserved
+//Bit 21:16        reg_pk_cir_hp_bld_alp_lut_6 // unsigned ,    RW, default = 40
+//Bit 15:14        reserved
+//Bit 13: 8        reg_pk_cir_hp_bld_alp_lut_5 // unsigned ,    RW, default = 46
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_pk_cir_hp_bld_alp_lut_4 // unsigned ,    RW, default = 48
+#define P_VPP_PK_CIR_HBP_BLD_ALP_LUT_F             (volatile uint32_t *)0xff814b3c
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_pk_cir_hp_bld_alp_lut_8 // unsigned ,    RW, default = 24
+#define P_VPP_PK_CIR_BP_ALP_LUT_0                  (volatile uint32_t *)0xff814b40
+//Bit 31:30        reserved
+//Bit 29:24        reg_pk_cir_bp_bld_alp_lut_3 // unsigned ,    RW, default = 12
+//Bit 23:22        reserved
+//Bit 21:16        reg_pk_cir_bp_bld_alp_lut_2 // unsigned ,    RW, default = 8
+//Bit 15:14        reserved
+//Bit 13: 8        reg_pk_cir_bp_bld_alp_lut_1 // unsigned ,    RW, default = 4
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_pk_cir_bp_bld_alp_lut_0 // unsigned ,    RW, default = 0
+#define P_VPP_PK_CIR_BP_ALP_LUT_1                  (volatile uint32_t *)0xff814b44
+//Bit 31:30        reserved
+//Bit 29:24        reg_pk_cir_bp_bld_alp_lut_7 // unsigned ,    RW, default = 32
+//Bit 23:22        reserved
+//Bit 21:16        reg_pk_cir_bp_bld_alp_lut_6 // unsigned ,    RW, default = 24
+//Bit 15:14        reserved
+//Bit 13: 8        reg_pk_cir_bp_bld_alp_lut_5 // unsigned ,    RW, default = 18
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_pk_cir_bp_bld_alp_lut_4 // unsigned ,    RW, default = 16
+#define P_VPP_PK_CIR_BP_ALP_LUT_F                  (volatile uint32_t *)0xff814b48
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_pk_cir_bp_bld_alp_lut_8 // unsigned ,    RW, default = 40
+#define P_VPP_PK_DIR_GAIN_LUT_0                    (volatile uint32_t *)0xff814b4c
 //Bit 31:24        reg_pk_dir_gain_lut_3     // unsigned ,    RW, default = 64
 //Bit 23:16        reg_pk_dir_gain_lut_2     // unsigned ,    RW, default = 64
 //Bit 15: 8        reg_pk_dir_gain_lut_1     // unsigned ,    RW, default = 32
 //Bit  7: 0        reg_pk_dir_gain_lut_0     // unsigned ,    RW, default = 16
-#define P_VPP_PK_DIR_GAIN_LUT_1                    (volatile uint32_t *)0xff814a9c
+#define P_VPP_PK_DIR_GAIN_LUT_1                    (volatile uint32_t *)0xff814b50
 //Bit 31:24        reg_pk_dir_gain_lut_7     // unsigned ,    RW, default = 32
 //Bit 23:16        reg_pk_dir_gain_lut_6     // unsigned ,    RW, default = 48
 //Bit 15: 8        reg_pk_dir_gain_lut_5     // unsigned ,    RW, default = 60
 //Bit  7: 0        reg_pk_dir_gain_lut_4     // unsigned ,    RW, default = 64
-#define P_VPP_PK_DIR_GAIN_LUT_F                    (volatile uint32_t *)0xff814aa0
+#define P_VPP_PK_DIR_GAIN_LUT_F                    (volatile uint32_t *)0xff814b54
 //Bit 31: 8        reserved
 //Bit  7: 0        reg_pk_dir_gain_lut_8     // unsigned ,    RW, default = 16
-#define P_VPP_PK_CIR_GAIN_LUT_0                    (volatile uint32_t *)0xff814aa4
+#define P_VPP_PK_CIR_GAIN_LUT_0                    (volatile uint32_t *)0xff814b58
 //Bit 31:24        reg_pk_cir_gain_lut_3     // unsigned ,    RW, default = 64
 //Bit 23:16        reg_pk_cir_gain_lut_2     // unsigned ,    RW, default = 64
 //Bit 15: 8        reg_pk_cir_gain_lut_1     // unsigned ,    RW, default = 32
 //Bit  7: 0        reg_pk_cir_gain_lut_0     // unsigned ,    RW, default = 16
-#define P_VPP_PK_CIR_GAIN_LUT_1                    (volatile uint32_t *)0xff814aa8
+#define P_VPP_PK_CIR_GAIN_LUT_1                    (volatile uint32_t *)0xff814b5c
 //Bit 31:24        reg_pk_cir_gain_lut_7     // unsigned ,    RW, default = 8
 //Bit 23:16        reg_pk_cir_gain_lut_6     // unsigned ,    RW, default = 16
 //Bit 15: 8        reg_pk_cir_gain_lut_5     // unsigned ,    RW, default = 32
 //Bit  7: 0        reg_pk_cir_gain_lut_4     // unsigned ,    RW, default = 56
-#define P_VPP_PK_CIR_GAIN_LUT_F                    (volatile uint32_t *)0xff814aac
+#define P_VPP_PK_CIR_GAIN_LUT_F                    (volatile uint32_t *)0xff814b60
 //Bit 31: 8        reserved
 //Bit  7: 0        reg_pk_cir_gain_lut_8     // unsigned ,    RW, default = 4
-#define P_VPP_PK_FINAL_GAIN                        (volatile uint32_t *)0xff814ab0
+#define P_VPP_PK_FINAL_GAIN                        (volatile uint32_t *)0xff814b64
 //Bit 31:24        reg_pk_dir_final_gain     // unsigned ,    RW, default = 64  64 normalize as "1"
 //Bit 23:16        reg_pk_cir_final_gain     // unsigned ,    RW, default = 64  64 normalize as "1"
 //Bit 15: 8        reg_pk_final_pgain        // unsigned ,    RW, default = 64  pk final positive gain, 64 normalize as "1"
 //Bit  7: 0        reg_pk_final_ngain        // unsigned ,    RW, default = 64  pk final negative gain, 64 normalize as "1"
-#define P_VPP_PK_DIR_CIR_BLD_ALP_GAIN              (volatile uint32_t *)0xff814ab4
+#define P_VPP_PK_DIR_CIR_BLD_ALP_GAIN              (volatile uint32_t *)0xff814b68
 //Bit 31: 6        reserved
 //Bit  5: 0        reg_pk_dir_cir_bld_alp_gain // unsigned ,    RW, default = 48  the gain of the alpha blend with pk_dir and pk_cir, 32 normalize as "1"
-#define P_VPP_PK_GAIN_VSLUMA_LUT_0                 (volatile uint32_t *)0xff814ab8
+#define P_VPP_PK_DIR_CIR_HP_BP_BLD_MOD             (volatile uint32_t *)0xff814b6c
+//Bit 31: 8        reserved
+//Bit  7: 5        reserved
+//Bit  4           reg_pk_dir_hpbp_blend_mode // unsigned ,    RW, default = 0  dir hp bp blend mode
+//Bit  3: 1        reserved
+//Bit  0           reg_pk_cir_hpbp_blend_mode // unsigned ,    RW, default = 0  hp bp blend mode
+#define P_VPP_PK_GAIN_VSLUMA_LUT_0                 (volatile uint32_t *)0xff814b70
 //Bit 31:30        reserved
 //Bit 29:24        reg_pk_gain_vsluma_lut_3  // unsigned ,    RW, default = 63
 //Bit 23:22        reserved
@@ -33328,7 +31518,7 @@
 //Bit 13: 8        reg_pk_gain_vsluma_lut_1  // unsigned ,    RW, default = 63
 //Bit  7: 6        reserved
 //Bit  5: 0        reg_pk_gain_vsluma_lut_0  // unsigned ,    RW, default = 63
-#define P_VPP_PK_GAIN_VSLUMA_LUT_1                 (volatile uint32_t *)0xff814abc
+#define P_VPP_PK_GAIN_VSLUMA_LUT_1                 (volatile uint32_t *)0xff814b74
 //Bit 31:30        reserved
 //Bit 29:24        reg_pk_gain_vsluma_lut_7  // unsigned ,    RW, default = 63
 //Bit 23:22        reserved
@@ -33337,7 +31527,7 @@
 //Bit 13: 8        reg_pk_gain_vsluma_lut_5  // unsigned ,    RW, default = 63
 //Bit  7: 6        reserved
 //Bit  5: 0        reg_pk_gain_vsluma_lut_4  // unsigned ,    RW, default = 63
-#define P_VPP_PK_GAIN_VSLUMA_LUT_2                 (volatile uint32_t *)0xff814ac0
+#define P_VPP_PK_GAIN_VSLUMA_LUT_2                 (volatile uint32_t *)0xff814b78
 //Bit 31:30        reserved
 //Bit 29:24        reg_pk_gain_vsluma_lut_11 // unsigned ,    RW, default = 63
 //Bit 23:22        reserved
@@ -33346,7 +31536,7 @@
 //Bit 13: 8        reg_pk_gain_vsluma_lut_9  // unsigned ,    RW, default = 63
 //Bit  7: 6        reserved
 //Bit  5: 0        reg_pk_gain_vsluma_lut_8  // unsigned ,    RW, default = 63
-#define P_VPP_PK_GAIN_VSLUMA_LUT_3                 (volatile uint32_t *)0xff814ac4
+#define P_VPP_PK_GAIN_VSLUMA_LUT_3                 (volatile uint32_t *)0xff814b7c
 //Bit 31:30        reserved
 //Bit 29:24        reg_pk_gain_vsluma_lut_15 // unsigned ,    RW, default = 63
 //Bit 23:22        reserved
@@ -33355,10 +31545,10 @@
 //Bit 13: 8        reg_pk_gain_vsluma_lut_13 // unsigned ,    RW, default = 63
 //Bit  7: 6        reserved
 //Bit  5: 0        reg_pk_gain_vsluma_lut_12 // unsigned ,    RW, default = 63
-#define P_VPP_PK_GAIN_VSLUMA_LUT_F                 (volatile uint32_t *)0xff814ac8
+#define P_VPP_PK_GAIN_VSLUMA_LUT_F                 (volatile uint32_t *)0xff814b80
 //Bit 31: 6        reserved
 //Bit  5: 0        reg_pk_gain_vsluma_lut_16 // unsigned ,    RW, default = 63
-#define P_VPP_PK_COLOR_PRCT_LUT_0                  (volatile uint32_t *)0xff814acc
+#define P_VPP_PK_COLOR_PRCT_LUT_0                  (volatile uint32_t *)0xff814b84
 //Bit 31:28        reg_pk_color_prct_lut_7   // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_6   // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_5   // unsigned ,    RW, default = 0
@@ -33367,7 +31557,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_2   // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_1   // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_0   // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_1                  (volatile uint32_t *)0xff814ad0
+#define P_VPP_PK_COLOR_PRCT_LUT_1                  (volatile uint32_t *)0xff814b88
 //Bit 31:28        reg_pk_color_prct_lut_15  // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_14  // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_13  // unsigned ,    RW, default = 0
@@ -33376,7 +31566,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_10  // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_9   // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_8   // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_2                  (volatile uint32_t *)0xff814ad4
+#define P_VPP_PK_COLOR_PRCT_LUT_2                  (volatile uint32_t *)0xff814b8c
 //Bit 31:28        reg_pk_color_prct_lut_23  // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_22  // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_21  // unsigned ,    RW, default = 0
@@ -33385,7 +31575,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_18  // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_17  // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_16  // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_3                  (volatile uint32_t *)0xff814ad8
+#define P_VPP_PK_COLOR_PRCT_LUT_3                  (volatile uint32_t *)0xff814b90
 //Bit 31:28        reg_pk_color_prct_lut_31  // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_30  // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_29  // unsigned ,    RW, default = 0
@@ -33394,7 +31584,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_26  // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_25  // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_24  // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_4                  (volatile uint32_t *)0xff814adc
+#define P_VPP_PK_COLOR_PRCT_LUT_4                  (volatile uint32_t *)0xff814b94
 //Bit 31:28        reg_pk_color_prct_lut_39  // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_38  // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_37  // unsigned ,    RW, default = 0
@@ -33403,7 +31593,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_34  // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_33  // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_32  // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_5                  (volatile uint32_t *)0xff814ae0
+#define P_VPP_PK_COLOR_PRCT_LUT_5                  (volatile uint32_t *)0xff814b98
 //Bit 31:28        reg_pk_color_prct_lut_47  // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_46  // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_45  // unsigned ,    RW, default = 0
@@ -33412,7 +31602,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_42  // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_41  // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_40  // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_6                  (volatile uint32_t *)0xff814ae4
+#define P_VPP_PK_COLOR_PRCT_LUT_6                  (volatile uint32_t *)0xff814b9c
 //Bit 31:28        reg_pk_color_prct_lut_55  // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_54  // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_53  // unsigned ,    RW, default = 0
@@ -33421,7 +31611,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_50  // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_49  // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_48  // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_7                  (volatile uint32_t *)0xff814ae8
+#define P_VPP_PK_COLOR_PRCT_LUT_7                  (volatile uint32_t *)0xff814ba0
 //Bit 31:28        reg_pk_color_prct_lut_63  // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_62  // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_61  // unsigned ,    RW, default = 0
@@ -33430,7 +31620,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_58  // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_57  // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_56  // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_8                  (volatile uint32_t *)0xff814aec
+#define P_VPP_PK_COLOR_PRCT_LUT_8                  (volatile uint32_t *)0xff814ba4
 //Bit 31:28        reg_pk_color_prct_lut_71  // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_70  // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_69  // unsigned ,    RW, default = 0
@@ -33439,7 +31629,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_66  // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_65  // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_64  // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_9                  (volatile uint32_t *)0xff814af0
+#define P_VPP_PK_COLOR_PRCT_LUT_9                  (volatile uint32_t *)0xff814ba8
 //Bit 31:28        reg_pk_color_prct_lut_79  // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_78  // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_77  // unsigned ,    RW, default = 0
@@ -33448,7 +31638,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_74  // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_73  // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_72  // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_10                 (volatile uint32_t *)0xff814af4
+#define P_VPP_PK_COLOR_PRCT_LUT_10                 (volatile uint32_t *)0xff814bac
 //Bit 31:28        reg_pk_color_prct_lut_87  // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_86  // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_85  // unsigned ,    RW, default = 0
@@ -33457,7 +31647,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_82  // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_81  // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_80  // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_11                 (volatile uint32_t *)0xff814af8
+#define P_VPP_PK_COLOR_PRCT_LUT_11                 (volatile uint32_t *)0xff814bb0
 //Bit 31:28        reg_pk_color_prct_lut_95  // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_94  // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_93  // unsigned ,    RW, default = 0
@@ -33466,7 +31656,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_90  // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_89  // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_88  // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_12                 (volatile uint32_t *)0xff814afc
+#define P_VPP_PK_COLOR_PRCT_LUT_12                 (volatile uint32_t *)0xff814bb4
 //Bit 31:28        reg_pk_color_prct_lut_103 // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_102 // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_101 // unsigned ,    RW, default = 0
@@ -33475,7 +31665,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_98  // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_97  // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_96  // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_13                 (volatile uint32_t *)0xff814b00
+#define P_VPP_PK_COLOR_PRCT_LUT_13                 (volatile uint32_t *)0xff814bb8
 //Bit 31:28        reg_pk_color_prct_lut_111 // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_110 // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_109 // unsigned ,    RW, default = 0
@@ -33484,7 +31674,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_106 // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_105 // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_104 // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_14                 (volatile uint32_t *)0xff814b04
+#define P_VPP_PK_COLOR_PRCT_LUT_14                 (volatile uint32_t *)0xff814bbc
 //Bit 31:28        reg_pk_color_prct_lut_119 // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_118 // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_117 // unsigned ,    RW, default = 0
@@ -33493,7 +31683,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_114 // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_113 // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_112 // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_15                 (volatile uint32_t *)0xff814b08
+#define P_VPP_PK_COLOR_PRCT_LUT_15                 (volatile uint32_t *)0xff814bc0
 //Bit 31:28        reg_pk_color_prct_lut_127 // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_126 // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_125 // unsigned ,    RW, default = 0
@@ -33502,7 +31692,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_122 // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_121 // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_120 // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_16                 (volatile uint32_t *)0xff814b0c
+#define P_VPP_PK_COLOR_PRCT_LUT_16                 (volatile uint32_t *)0xff814bc4
 //Bit 31:28        reg_pk_color_prct_lut_135 // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_134 // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_133 // unsigned ,    RW, default = 0
@@ -33511,7 +31701,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_130 // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_129 // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_128 // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_17                 (volatile uint32_t *)0xff814b10
+#define P_VPP_PK_COLOR_PRCT_LUT_17                 (volatile uint32_t *)0xff814bc8
 //Bit 31:28        reg_pk_color_prct_lut_143 // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_142 // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_141 // unsigned ,    RW, default = 0
@@ -33520,7 +31710,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_138 // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_137 // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_136 // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_18                 (volatile uint32_t *)0xff814b14
+#define P_VPP_PK_COLOR_PRCT_LUT_18                 (volatile uint32_t *)0xff814bcc
 //Bit 31:28        reg_pk_color_prct_lut_151 // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_150 // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_149 // unsigned ,    RW, default = 0
@@ -33529,7 +31719,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_146 // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_145 // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_144 // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_19                 (volatile uint32_t *)0xff814b18
+#define P_VPP_PK_COLOR_PRCT_LUT_19                 (volatile uint32_t *)0xff814bd0
 //Bit 31:28        reg_pk_color_prct_lut_159 // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_158 // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_157 // unsigned ,    RW, default = 0
@@ -33538,7 +31728,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_154 // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_153 // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_152 // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_20                 (volatile uint32_t *)0xff814b1c
+#define P_VPP_PK_COLOR_PRCT_LUT_20                 (volatile uint32_t *)0xff814bd4
 //Bit 31:28        reg_pk_color_prct_lut_167 // unsigned ,    RW, default = 15
 //Bit 27:24        reg_pk_color_prct_lut_166 // unsigned ,    RW, default = 12
 //Bit 23:20        reg_pk_color_prct_lut_165 // unsigned ,    RW, default = 0
@@ -33547,7 +31737,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_162 // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_161 // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_160 // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_21                 (volatile uint32_t *)0xff814b20
+#define P_VPP_PK_COLOR_PRCT_LUT_21                 (volatile uint32_t *)0xff814bd8
 //Bit 31:28        reg_pk_color_prct_lut_175 // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_174 // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_173 // unsigned ,    RW, default = 0
@@ -33556,7 +31746,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_170 // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_169 // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_168 // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_22                 (volatile uint32_t *)0xff814b24
+#define P_VPP_PK_COLOR_PRCT_LUT_22                 (volatile uint32_t *)0xff814bdc
 //Bit 31:28        reg_pk_color_prct_lut_183 // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_182 // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_181 // unsigned ,    RW, default = 0
@@ -33565,7 +31755,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_178 // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_177 // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_176 // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_23                 (volatile uint32_t *)0xff814b28
+#define P_VPP_PK_COLOR_PRCT_LUT_23                 (volatile uint32_t *)0xff814be0
 //Bit 31:28        reg_pk_color_prct_lut_191 // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_190 // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_189 // unsigned ,    RW, default = 0
@@ -33574,7 +31764,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_186 // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_185 // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_184 // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_24                 (volatile uint32_t *)0xff814b2c
+#define P_VPP_PK_COLOR_PRCT_LUT_24                 (volatile uint32_t *)0xff814be4
 //Bit 31:28        reg_pk_color_prct_lut_199 // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_198 // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_197 // unsigned ,    RW, default = 0
@@ -33583,7 +31773,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_194 // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_193 // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_192 // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_25                 (volatile uint32_t *)0xff814b30
+#define P_VPP_PK_COLOR_PRCT_LUT_25                 (volatile uint32_t *)0xff814be8
 //Bit 31:28        reg_pk_color_prct_lut_207 // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_206 // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_205 // unsigned ,    RW, default = 0
@@ -33592,7 +31782,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_202 // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_201 // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_200 // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_26                 (volatile uint32_t *)0xff814b34
+#define P_VPP_PK_COLOR_PRCT_LUT_26                 (volatile uint32_t *)0xff814bec
 //Bit 31:28        reg_pk_color_prct_lut_215 // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_214 // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_213 // unsigned ,    RW, default = 0
@@ -33601,7 +31791,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_210 // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_209 // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_208 // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_27                 (volatile uint32_t *)0xff814b38
+#define P_VPP_PK_COLOR_PRCT_LUT_27                 (volatile uint32_t *)0xff814bf0
 //Bit 31:28        reg_pk_color_prct_lut_223 // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_222 // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_221 // unsigned ,    RW, default = 0
@@ -33610,7 +31800,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_218 // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_217 // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_216 // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_28                 (volatile uint32_t *)0xff814b3c
+#define P_VPP_PK_COLOR_PRCT_LUT_28                 (volatile uint32_t *)0xff814bf4
 //Bit 31:28        reg_pk_color_prct_lut_231 // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_230 // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_229 // unsigned ,    RW, default = 0
@@ -33619,7 +31809,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_226 // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_225 // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_224 // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_29                 (volatile uint32_t *)0xff814b40
+#define P_VPP_PK_COLOR_PRCT_LUT_29                 (volatile uint32_t *)0xff814bf8
 //Bit 31:28        reg_pk_color_prct_lut_239 // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_238 // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_237 // unsigned ,    RW, default = 0
@@ -33628,7 +31818,7 @@
 //Bit 11: 8        reg_pk_color_prct_lut_234 // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_233 // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_232 // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_30                 (volatile uint32_t *)0xff814b44
+#define P_VPP_PK_COLOR_PRCT_LUT_30                 (volatile uint32_t *)0xff814bfc
 //Bit 31:28        reg_pk_color_prct_lut_247 // unsigned ,    RW, default = 0
 //Bit 27:24        reg_pk_color_prct_lut_246 // unsigned ,    RW, default = 0
 //Bit 23:20        reg_pk_color_prct_lut_245 // unsigned ,    RW, default = 0
@@ -33637,194 +31827,10 @@
 //Bit 11: 8        reg_pk_color_prct_lut_242 // unsigned ,    RW, default = 0
 //Bit  7: 4        reg_pk_color_prct_lut_241 // unsigned ,    RW, default = 0
 //Bit  3: 0        reg_pk_color_prct_lut_240 // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_LUT_31                 (volatile uint32_t *)0xff814b48
-//Bit 31:28        reg_pk_color_prct_lut_255 // unsigned ,    RW, default = 0
-//Bit 27:24        reg_pk_color_prct_lut_254 // unsigned ,    RW, default = 0
-//Bit 23:20        reg_pk_color_prct_lut_253 // unsigned ,    RW, default = 0
-//Bit 19:16        reg_pk_color_prct_lut_252 // unsigned ,    RW, default = 0
-//Bit 15:12        reg_pk_color_prct_lut_251 // unsigned ,    RW, default = 0
-//Bit 11: 8        reg_pk_color_prct_lut_250 // unsigned ,    RW, default = 0
-//Bit  7: 4        reg_pk_color_prct_lut_249 // unsigned ,    RW, default = 0
-//Bit  3: 0        reg_pk_color_prct_lut_248 // unsigned ,    RW, default = 0
-#define P_VPP_PK_COLOR_PRCT_GAIN                   (volatile uint32_t *)0xff814b4c
-//Bit 31:30        reg_pk_color_prct_in_sel  // unsigned ,    RW, default = 1
-//Bit 29: 8        reserved
-//Bit  7: 0        reg_pk_color_prct_gain    // unsigned ,    RW, default = 0  gain to de-boost of peak_dlt base on color region, norm to 64 as 1.0, set to 0 as disable
-#define P_VPP_PK_OS_EN_SEL_MODE                    (volatile uint32_t *)0xff814b50
-//Bit 31:13        reserved
-//Bit 12           reg_pk_os_en              // unsigned ,    RW, default = 1
-//Bit 11: 8        reserved
-//Bit  7: 6        reserved
-//Bit  5: 4        reg_pk_os_win_h_mode      // unsigned ,    RW, default = 1  the mode of overshoot window h, 0: 5, 1: 7, 2: 9, 3:11
-//Bit  3: 2        reserved
-//Bit  1: 0        reg_pk_os_win_v_mode      // unsigned ,    RW, default = 1  the mode of overshoot window h, 0: 3, 1: 5, 2: 7, 3:9
-#define P_VPP_PK_OS_ADP_LUT_0                      (volatile uint32_t *)0xff814b54
-//Bit 31:30        reserved
-//Bit 29:24        reg_pk_os_adp_lut_3       // unsigned ,    RW, default = 20
-//Bit 23:22        reserved
-//Bit 21:16        reg_pk_os_adp_lut_2       // unsigned ,    RW, default = 16
-//Bit 15:14        reserved
-//Bit 13: 8        reg_pk_os_adp_lut_1       // unsigned ,    RW, default = 12
-//Bit  7: 6        reserved
-//Bit  5: 0        reg_pk_os_adp_lut_0       // unsigned ,    RW, default = 8
-#define P_VPP_PK_OS_ADP_LUT_1                      (volatile uint32_t *)0xff814b58
-//Bit 31:30        reserved
-//Bit 29:24        reg_pk_os_adp_lut_7       // unsigned ,    RW, default = 12
-//Bit 23:22        reserved
-//Bit 21:16        reg_pk_os_adp_lut_6       // unsigned ,    RW, default = 16
-//Bit 15:14        reserved
-//Bit 13: 8        reg_pk_os_adp_lut_5       // unsigned ,    RW, default = 20
-//Bit  7: 6        reserved
-//Bit  5: 0        reg_pk_os_adp_lut_4       // unsigned ,    RW, default = 24
-#define P_VPP_PK_OS_ADP_LUT_F                      (volatile uint32_t *)0xff814b5c
-//Bit 31: 6        reserved
-//Bit  5: 0        reg_pk_os_adp_lut_8       // unsigned ,    RW, default = 8
-#define P_VPP_PK_OS_EDGE_GAIN_THD                  (volatile uint32_t *)0xff814b60
-//Bit 31:28        reserved
-//Bit 27:24        reg_pk_os_edge_gain_thn   // unsigned ,    RW, default = 5
-//Bit 23:16        reg_pk_os_edge_gain_th0   // unsigned ,    RW, default = 8
-//Bit 15:14        reserved
-//Bit 13: 8        reg_pk_os_edge_gain1      // unsigned ,    RW, default = 32  32
-//Bit  7: 6        reserved
-//Bit  5: 0        reg_pk_os_edge_gain0      // unsigned ,    RW, default = 63
-#define P_VPP_PK_OS_GAIN_VSLUMA_LUT_0              (volatile uint32_t *)0xff814b64
-//Bit 31:30        reserved
-//Bit 29:24        reg_pk_os_gain_vsluma_lut_3 // unsigned ,    RW, default = 63
-//Bit 23:22        reserved
-//Bit 21:16        reg_pk_os_gain_vsluma_lut_2 // unsigned ,    RW, default = 63
-//Bit 15:14        reserved
-//Bit 13: 8        reg_pk_os_gain_vsluma_lut_1 // unsigned ,    RW, default = 63
-//Bit  7: 6        reserved
-//Bit  5: 0        reg_pk_os_gain_vsluma_lut_0 // unsigned ,    RW, default = 63
-#define P_VPP_PK_OS_GAIN_VSLUMA_LUT_1              (volatile uint32_t *)0xff814b68
-//Bit 31:30        reserved
-//Bit 29:24        reg_pk_os_gain_vsluma_lut_7 // unsigned ,    RW, default = 63
-//Bit 23:22        reserved
-//Bit 21:16        reg_pk_os_gain_vsluma_lut_6 // unsigned ,    RW, default = 63
-//Bit 15:14        reserved
-//Bit 13: 8        reg_pk_os_gain_vsluma_lut_5 // unsigned ,    RW, default = 63
-//Bit  7: 6        reserved
-//Bit  5: 0        reg_pk_os_gain_vsluma_lut_4 // unsigned ,    RW, default = 63
-#define P_VPP_PK_OS_GAIN_VSLUMA_LUT_2              (volatile uint32_t *)0xff814b6c
-//Bit 31:30        reserved
-//Bit 29:24        reg_pk_os_gain_vsluma_lut_11 // unsigned ,    RW, default = 63
-//Bit 23:22        reserved
-//Bit 21:16        reg_pk_os_gain_vsluma_lut_10 // unsigned ,    RW, default = 63
-//Bit 15:14        reserved
-//Bit 13: 8        reg_pk_os_gain_vsluma_lut_9 // unsigned ,    RW, default = 63
-//Bit  7: 6        reserved
-//Bit  5: 0        reg_pk_os_gain_vsluma_lut_8 // unsigned ,    RW, default = 63
-#define P_VPP_PK_OS_GAIN_VSLUMA_LUT_3              (volatile uint32_t *)0xff814b70
-//Bit 31:30        reserved
-//Bit 29:24        reg_pk_os_gain_vsluma_lut_15 // unsigned ,    RW, default = 63
-//Bit 23:22        reserved
-//Bit 21:16        reg_pk_os_gain_vsluma_lut_14 // unsigned ,    RW, default = 63
-//Bit 15:14        reserved
-//Bit 13: 8        reg_pk_os_gain_vsluma_lut_13 // unsigned ,    RW, default = 63
-//Bit  7: 6        reserved
-//Bit  5: 0        reg_pk_os_gain_vsluma_lut_12 // unsigned ,    RW, default = 63
-#define P_VPP_PK_OS_GAIN_VSLUMA_LUT_F              (volatile uint32_t *)0xff814b74
-//Bit 31: 6        reserved
-//Bit  5: 0        reg_pk_os_gain_vsluma_lut_16 // unsigned ,    RW, default = 63
-#define P_VPP_PK_OS_UP_DN                          (volatile uint32_t *)0xff814b78
-//Bit 31:24        reserved
-//Bit 23:20        reg_pk_os_up_gain         // unsigned ,    RW, default = 8  0); gain of os up, 8 normalize as "1"
-//Bit 19:16        reg_pk_os_dn_gain         // unsigned ,    RW, default = 8  0); gain of os dn, 8 normalize as "1"
-//Bit 15:14        reserved
-//Bit 13: 8        reg_pk_os_min             // unsigned ,    RW, default = 0  <<2
-//Bit  7: 6        reserved
-//Bit  5: 0        reg_pk_os_max             // unsigned ,    RW, default = 32  <<2
-#define P_VPP_PKTI_EDGE_STR_GAIN_0                 (volatile uint32_t *)0xff814b7c
-//Bit 31:30        reserved
-//Bit 29:24        reg_pkti_edge_str_gain_3  // unsigned ,    RW, default = 20  the gain of the alpha blend with pk and ti, 16 normalize as "1"
-//Bit 23:22        reserved
-//Bit 21:16        reg_pkti_edge_str_gain_2  // unsigned ,    RW, default = 16  the gain of the alpha blend with pk and ti, 16 normalize as "1"
-//Bit 15:14        reserved
-//Bit 13: 8        reg_pkti_edge_str_gain_1  // unsigned ,    RW, default = 16  the gain of the alpha blend with pk and ti, 16 normalize as "1"
-//Bit  7: 6        reserved
-//Bit  5: 0        reg_pkti_edge_str_gain_0  // unsigned ,    RW, default = 16  the gain of the alpha blend with pk and ti, 16 normalize as "1"
-#define P_VPP_PKTI_EDGE_STR_GAIN_1                 (volatile uint32_t *)0xff814b80
-//Bit 31:30        reserved
-//Bit 29:24        reg_pkti_edge_str_gain_7  // unsigned ,    RW, default = 28  the gain of the alpha blend with pk and ti, 16 normalize as "1"
-//Bit 23:22        reserved
-//Bit 21:16        reg_pkti_edge_str_gain_6  // unsigned ,    RW, default = 24  the gain of the alpha blend with pk and ti, 16 normalize as "1"
-//Bit 15:14        reserved
-//Bit 13: 8        reg_pkti_edge_str_gain_5  // unsigned ,    RW, default = 24  the gain of the alpha blend with pk and ti, 16 normalize as "1"
-//Bit  7: 6        reserved
-//Bit  5: 0        reg_pkti_edge_str_gain_4  // unsigned ,    RW, default = 20  the gain of the alpha blend with pk and ti, 16 normalize as "1"
-#define P_VPP_PKTI_EDGE_STR_GAIN_F                 (volatile uint32_t *)0xff814b84
-//Bit 31: 6        reserved
-//Bit  5: 0        reg_pkti_edge_str_gain_8  // unsigned ,    RW, default = 28  the gain of the alpha blend with pk and ti, 16 normalize as "1"
-#define P_VPP_SR_CC_EN                             (volatile uint32_t *)0xff814b88
-//Bit 31: 1        reserved
-//Bit  0           reg_sr_cc_en              // unsigned ,    RW, default = 1  sr color compensation enable
-#define P_VPP_SR_CC_YUV2RGB_OFSET                  (volatile uint32_t *)0xff814b8c
-//Bit 31:24        reserved
-//Bit 23:12        reg_sr_cc_yuv2rgb_ofset_0 // unsigned ,    RW, default = 0  yuv2rgb pre-offset to yuv,
-//Bit 11: 0        reg_sr_cc_yuv2rgb_ofset_1 // unsigned ,    RW, default = 512  yuv2rgb pre-offset to yuv,
-#define P_VPP_SR_CC_YUV2RGB_MAT_0                  (volatile uint32_t *)0xff814b90
-//Bit 31:29        reserved
-//Bit 28:16        reg_sr_cc_yuv2rgb_mat3x3_1 // signed ,    RW, default = 0  yuv2rgb 3x3 matrix
-//Bit 15:13        reserved
-//Bit 12: 0        reg_sr_cc_yuv2rgb_mat3x3_0 // signed ,    RW, default = 1192  yuv2rgb 3x3 matrix
-#define P_VPP_SR_CC_YUV2RGB_MAT_1                  (volatile uint32_t *)0xff814b94
-//Bit 31:29        reserved
-//Bit 28:16        reg_sr_cc_yuv2rgb_mat3x3_3 // signed ,    RW, default = 1192  yuv2rgb 3x3 matrix
-//Bit 15:13        reserved
-//Bit 12: 0        reg_sr_cc_yuv2rgb_mat3x3_2 // signed ,    RW, default = 1836  yuv2rgb 3x3 matrix
-#define P_VPP_SR_CC_YUV2RGB_MAT_2                  (volatile uint32_t *)0xff814b98
-//Bit 31:29        reserved
-//Bit 28:16        reg_sr_cc_yuv2rgb_mat3x3_5 // signed ,    RW, default = -547  yuv2rgb 3x3 matrix
-//Bit 15:13        reserved
-//Bit 12: 0        reg_sr_cc_yuv2rgb_mat3x3_4 // signed ,    RW, default = -218  yuv2rgb 3x3 matrix
-#define P_VPP_SR_CC_YUV2RGB_MAT_3                  (volatile uint32_t *)0xff814b9c
-//Bit 31:29        reserved
-//Bit 28:16        reg_sr_cc_yuv2rgb_mat3x3_7 // signed ,    RW, default = 2166  yuv2rgb 3x3 matrix
-//Bit 15:13        reserved
-//Bit 12: 0        reg_sr_cc_yuv2rgb_mat3x3_6 // signed ,    RW, default = 1192  yuv2rgb 3x3 matrix
-#define P_VPP_SR_CC_YUV2RGB_MAT_F                  (volatile uint32_t *)0xff814ba0
-//Bit 31:13        reserved
-//Bit 12: 0        reg_sr_cc_yuv2rgb_mat3x3_8 // signed ,    RW, default = 0  yuv2rgb 3x3 matrix
-#define P_VPP_SR_CC_YUV2RGB_CLIP_RS                (volatile uint32_t *)0xff814ba4
-//Bit 31:28        reserved
-//Bit 27:16        reg_sr_cc_yuv2rgb_clip_0  // unsigned ,    RW, default = 0  yuv2rgb converted RGB clipping range
-//Bit 15: 4        reg_sr_cc_yuv2rgb_clip_1  // unsigned ,    RW, default = 1023  yuv2rgb converted RGB clipping range
-//Bit  3: 2        reserved
-//Bit  1: 0        reg_sr_cc_yuv2rgb_rs      // unsigned ,    RW, default = 0  matrix normalization right shift extra bits, norm= (1<<(10+rs))
-#define P_VPP_SR_CC_C_GAIN                         (volatile uint32_t *)0xff814ba8
-//Bit 31:16        reserved
-//Bit 15: 8        reg_sr_cc_low_c_gain      // unsigned ,    RW, default = 0  64 normalize as "1", dft=0
-//Bit  7: 0        reg_sr_cc_high_c_gain     // unsigned ,    RW, default = 32  64 normalize as "1", dft=32
-#define P_VPP_SR_CC_ADP_YWT_THD_GAIN               (volatile uint32_t *)0xff814bac
-//Bit 31:24        reg_sr_cc_adp_ywt_th1     // unsigned ,    RW, default = 220  th1 of adaptive luma weighting, dft = 220
-//Bit 23:16        reg_sr_cc_adp_ywt_th0     // unsigned ,    RW, default = 32  th0 of adaptive luma weighting, dft = 32
-//Bit 15: 8        reg_sr_cc_adp_ywt_gain1   // unsigned ,    RW, default = 64  gain1 of adaptive luma weighting, 16 normalize as "1", dft = 64
-//Bit  7: 0        reg_sr_cc_adp_ywt_gain0   // unsigned ,    RW, default = 32  gain0 of adaptive luma weighting, 16 normalize as "1", dft = 32
-#define P_VPP_SR_CC_ADP_CWT_THD_GAIN               (volatile uint32_t *)0xff814bb0
-//Bit 31:24        reg_sr_cc_adp_cwt_th1     // unsigned ,    RW, default = 220  th1 of adaptive chroma weighting, dft = 220
-//Bit 23:16        reg_sr_cc_adp_cwt_th0     // unsigned ,    RW, default = 32  th0 of adaptive chroma weighting, dft = 32
-//Bit 15: 8        reg_sr_cc_adp_cwt_gain1   // unsigned ,    RW, default = 64  gain1 of adaptive chroma weighting, 16 normalize as "1", dft = 64
-//Bit  7: 0        reg_sr_cc_adp_cwt_gain0   // unsigned ,    RW, default = 32  gain0 of adaptive chroma weighting, 16 normalize as "1", dft = 32
-#define P_VPP_SR_DEBUG_DEMO_WND_EN                 (volatile uint32_t *)0xff814bb4
-//Bit 31: 8        reserved
-//Bit  7: 5        reserved
-//Bit  4           reg_sr_debug_demo_en      // unsigned ,    RW, default = 0
-//Bit  3: 1        reserved
-//Bit  0           reg_sr_debug_demo_inverse // unsigned ,    RW, default = 0
-#define P_VPP_SR_DEBUG_DEMO_WND_COEF_1             (volatile uint32_t *)0xff814bb8
-//Bit 31:28        reserved
-//Bit 27:16        reg_debug_demo_wnd_3      // unsigned ,    RW, default = 2160  control debug window row size
-//Bit 15:12        reserved
-//Bit 11: 0        reg_debug_demo_wnd_2      // unsigned ,    RW, default = 1920  ontrol debug window col size
-#define P_VPP_SR_DEBUG_DEMO_WND_COEF_0             (volatile uint32_t *)0xff814bbc
-//Bit 31:28        reserved
-//Bit 27:16        reg_debug_demo_wnd_1      // unsigned ,    RW, default = 0  control debug window row size
-//Bit 15:12        reserved
-//Bit 11: 0        reg_debug_demo_wnd_0      // unsigned ,    RW, default = 0  control debug window col size
 // synopsys translate_off
 // synopsys translate_on
 //
-// Closing file:  ./vid_sharp_cd_regs.h
+// Closing file:  ./vid_sharp_cd_page0_regs.h
 //
 // -----------------------------------------------
 // REG_BASE:  VPPH_VCBUS_BASE = 0x53
@@ -35813,6 +33819,10 @@
 //Bit 5:4 reg_alp_map_mode
 //Bit 2:1 reg_div_gclk_en
 //Bit 0   reg_div_alpha_en
+#define P_VPP_OSD_SC_BUF_SIZE                      (volatile uint32_t *)0xff81683c
+//Bit 10:0   reg_buf_size         //unsigned, RW, default=128
+//Bit 23:11  reg_fifo_line        //unsigned, RW, default=1919
+///Bit 24    osd_sc_fifo_force    //unsigned, RW, default=0
  // synopsys translate_off
 // synopsys translate_on
 //
@@ -35987,6 +33997,10 @@
 //Bit 5:4 reg_alp_map_mode
 //Bit 2:1 reg_div_gclk_en
 //Bit 0   reg_div_alpha_en
+#define P_OSD2_SC_BUF_SIZE                         (volatile uint32_t *)0xff81693c
+//Bit 10:0   reg_buf_size         //unsigned, RW, default=128
+//Bit 23:11  reg_fifo_line        //unsigned, RW, default=1919
+///Bit 24    osd_sc_fifo_force    //unsigned, RW, default=0
  // synopsys translate_off
 // synopsys translate_on
 //
@@ -38171,16 +36185,16 @@
 #define P_LDC_RO_POWER_SUM_DUTY_3                  (volatile uint32_t *)0xff8175d0
 //Bit 31:26        reserved
 //Bit 25: 0        ro_ldc_power_sum_duty_3   // unsigned ,    RO, default = 0  the sum_duty of power_post_mapping_bl
-#define P_LDC_RW_POWER_SUM_DUTY_0                  (volatile uint32_t *)0xff8175d4
+#define P_LDC_REG_POWER_SUM_DUTY_0                 (volatile uint32_t *)0xff8175d4
 //Bit 31:26        reserved
 //Bit 25: 0        reg_ldc_power_sum_duty_0   // unsigned ,    RW, default = 0  the sum_duty of power_post_mapping_bl
-#define P_LDC_RW_POWER_SUM_DUTY_1                  (volatile uint32_t *)0xff8175d8
+#define P_LDC_REG_POWER_SUM_DUTY_1                 (volatile uint32_t *)0xff8175d8
 //Bit 31:26        reserved
 //Bit 25: 0        reg_ldc_power_sum_duty_1   // unsigned ,    RW, default = 0  the sum_duty of power_post_mapping_bl
-#define P_LDC_RW_POWER_SUM_DUTY_2                  (volatile uint32_t *)0xff8175dc
+#define P_LDC_REG_POWER_SUM_DUTY_2                 (volatile uint32_t *)0xff8175dc
 //Bit 31:26        reserved
 //Bit 25: 0        reg_ldc_power_sum_duty_2   // unsigned ,    RW, default = 0  the sum_duty of power_post_mapping_bl
-#define P_LDC_RW_POWER_SUM_DUTY_3                  (volatile uint32_t *)0xff8175e0
+#define P_LDC_REG_POWER_SUM_DUTY_3                 (volatile uint32_t *)0xff8175e0
 //Bit 31:26        reserved
 //Bit 25: 0        reg_ldc_power_sum_duty_3   // unsigned ,    RW, default = 0  the sum_duty of power_post_mapping_bl
 // synopsys translate_off
@@ -38277,7 +36291,7 @@
 //Bit 31:14       reserved
 //Bit 13          reg_hw_file_rdmif_clr       // unsigned ,   RW, default = 0 ,
 //Bit 12:10       reg_hw_file_cmd_intr_len    // unsigned ,   RW, default = 1 , 0-12,1-16,2-24,3-32,4-40,5-48,6-56,7-64,
-//Bit  9: 8       reg_hw_file_cmd_req_size    // unsigned ,   RW, default = 1 , 00:ram16, 01:ram32, 10:ram48, 11:ram8
+//Bit  9: 8       reg_hw_file_cmd_req_size    // unsigned ,   RW, default = 0 , 00:ram16, 01:ram32, 10:ram48, 11:ram8
 //Bit  7: 6       reg_hw_file_burst_len       // unsigned ,   RW, default = 3 , 00-single 01-bst4 10-bst8 11-bst16
 //Bit  5          reg_hw_file_swap_64bit      // unsigned ,   RW, default = 0 ,
 //Bit  4          reg_hw_file_little_endian   // unsigned ,   RW, default = 1 ,
@@ -38343,7 +36357,10 @@
 #define P_LDC_REG_HW_GATE_CLK_CTRL                 (volatile uint32_t *)0xff817668
 //Bit 31:0        reg_hw_clk_gate                 // unsigned ,    RW, default = 32'h80000000  ,bit[31]:reg clk gate
 #define P_LDC_REG_HW_FRM_CTRL                      (volatile uint32_t *)0xff81766c
-//Bit 31:11       reserved
+//Bit 31:14       reserved
+//Bit 13          reg_hw_cmp_cal_before_vs_en    //unsigned ,   RW, default = 0 , 0: cal time point vs  1: cal time point before vs
+//Bit 12          reg_hw_hs_polarity_sel         //unsigned ,   RW, default = 0 , 1: high level available  0: low level available
+//Bit 11          reg_hw_frm_rst_is_pose         //unsigned ,   RW, default = 1 , 1: frm_rst is pose, 0:frm_rst is nege
 //Bit 10          reg_hw_soft_cal_power_mode     //unsigned ,   RW, default = 0 , 0: hw cal power, 1:soft cal power
 //Bit 9           reg_hw_bypass_pix_intsty       //unsigned ,   RW, default = 0 , 0: work, 1:bypass
 //Bit 8           reg_hw_bypass_blk_intsty       //unsigned ,   RW, default = 0 , 0: work, 1:bypass
@@ -38355,8 +36372,9 @@
 //Bit 1           reg_hw_hist_source_sel         //unsigned ,   RW, default = 0 , 1: select main video to hist 0:select hist video to hist
 //Bit 0           reg_hw_is_first_frm            //unsigned ,   RW, default = 0 , 1: first frame
 #define P_LDC_RO_MEMORY_IDX                        (volatile uint32_t *)0xff817670
-//Bit 31: 2      reserved
-//Bit 1          ro_hw_power_buf_id              //unsigned ,    RO, default = 0 ,cur power duty write index mem
+//Bit 31: 8      reserved
+//Bit 7 : 2      ro_hw_dbg_blk_inty_cal_line     //unsigned ,    RO, default = 0 ,blk_inty cal line num when fst de arrive
+//Bit 1          ro_hw_power_buf_id              //unsigned ,    RO, default = 1 ,cur power duty write index mem
 //Bit 0          ro_hw_seg_hist_buf_id           //unsigned ,    RO, default = 0 ,cur seg hist write index mem
 #define P_LDC_REG_CURSOR_CTRL                      (volatile uint32_t *)0xff817674
 //Bit 31         reserved
@@ -38390,6 +36408,44 @@
 // synopsys translate_on
 //
 // Closing file:  ./ldc_top_reg_hw.h
+//
+//
+// Reading file:  ./lcd_glb_hist_reg_hw.h
+//
+// synopsys translate_off
+// synopsys translate_on
+#define P_LCD_HIST_REG_HW_PANEL_SIZE               (volatile uint32_t *)0xff817700
+//Bit 31:30      reserved
+//Bit 29:16      reg_hw_lcd_panel_width        // unsigned ,    RW, default = 1920  the panel width
+//Bit 15:14      reserved
+//Bit 13: 0      reg_hw_lcd_panel_height       // unsigned ,    RW, default = 1080  the panel height
+#define P_LCD_HIST_REG_HW_CTRL                     (volatile uint32_t *)0xff817704
+//Bit 31:19      reserved
+//Bit 18:17      reg_hw_lcd_hist_point_sel     // unsigned ,    RW, default = 0  hist sel:ldc in, 1:ldc out 2:gamma in 3:gamma out
+//Bit 16:14      reg_hw_lcd_clk_gate           // unsigned ,    RW, default = 1  clk gate
+//Bit 13         reg_hw_lcd_vs_polarity_sel    // unsigned ,    RW, default = 0  vs polarity sel
+//Bit 12:11      reg_hw_lcd_drop_point_sel     // unsigned ,    RW, default = 0  drop_point sel odd or even
+//Bit 10: 8      reg_hw_lcd_hist_data_sel      // unsigned ,    RW, default = 0  hist data sel MAX(RGB) R G B Y
+//Bit 7 : 0      reg_hw_lcd_y_gain             // unsigned ,    RW, default = 64 the gain for input pixel value,
+#define P_LCD_HIST_RO_HW_CLB_APL                   (volatile uint32_t *)0xff817708
+//Bit 31:12      reserved
+//Bit 11:0       ro_hw_lcd_glb_apl             // unsigned ,    RO, default = 0
+#define P_LCD_HIST_RO_HW_CLB_SUM                   (volatile uint32_t *)0xff81770c
+//Bit 31:23      reserved
+//Bit 22:0       ro_hw_lcd_glb_hist_cnt        // unsigned ,    RO, default = 0
+#define P_LCD_HIST_RO_HW_CLB_CNT                   (volatile uint32_t *)0xff817710
+//Bit 31:29      reserved
+//Bit 28:0       ro_hw_lcd_glb_hist_sum        // unsigned ,    RO, default = 0
+#define P_LCD_HIST_REG_HW_ADDR_PORT                (volatile uint32_t *)0xff817714
+//Bit 31: 6      reserved
+//Bit 5 : 0      reg_hw_lcd_glb_hist_addr      //unsigned ,    RW, default = 0
+#define P_LDC_HIST_REG_HW_DATA_PORT                (volatile uint32_t *)0xff817718
+//Bit 31: 22     reserved
+//Bit 21: 0      reg_hw_lcd_glb_hist_data      //unsigned ,    RW, default = 0
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./lcd_glb_hist_reg_hw.h
 //
 //===========================================================================
 //===========================================================================
@@ -38587,6 +36643,22 @@
 //
 // synopsys translate_off
 // synopsys translate_on
+#define P_VD1_1_SCALE_COEF_IDX                     (volatile uint32_t *)0xff818480
+//Bit 31:21        reserved
+//Bit 20:17        reg_type_index_ext        // unsigned ,    RW, default = 0  default = 0x0 ,type of index, 000: vertical coef, 001: vertical chroma coef: 010: horizontal coef part A, 011: horizontal coef part B, 100: horizontal chroma coef part A, 101: horizontal chroma coef part B
+//Bit 16           reg_ctype_ext_mode        // unsigned ,    RW, default = 0  default = 0x0 , if true use type_index_ext rather than reg_type_index
+//Bit 15           reg_index_inc             // unsigned ,    RW, default = 0  default	= 0x0 ,default = 0x0 ,index increment, if bit9 == 1  then (0: index increase 1, 1: index increase 2) else (index increase 2)
+//Bit 14           reg_rd_cbus_coef_en       // unsigned ,    RW, default = 0  default = 0x0 ,1: read coef through cbus enable, just for debug purpose in case when we wanna check the coef in ram in correct or not
+//Bit 13           reg_vf_sep_coef_en        // unsigned ,    RW, default = 0  default = 0x0 ,if true, vertical separated coef enable
+//Bit 12:10        reserved
+//Bit  9           reg_high_reso_en          // unsigned ,    RW, default = 0  default	= 0x0 ,default = 0x0 ,if true, use 9bit resolution coef, other use 8bit resolution coef
+//Bit  8: 7        reg_type_index            // unsigned ,    RW, default = 0  default	= 0x0 ,default = 0x0 ,type of index, 00: vertical coef, 01: vertical chroma coef: 10: horizontal coef, 11: resevered
+//Bit  6: 0        reg_coef_index            // unsigned ,    RW, default = 0  default	= 0x0 ,coef	index
+#define P_VD1_1_SCALE_COEF                         (volatile uint32_t *)0xff818484
+//Bit 31:24        reg_coef0                 // signed ,    RW, default = 0  default	= 0x0 ,	coefficients for vertical filter and horizontal	filter
+//Bit 23:16        reg_coef1                 // signed ,    RW, default = 0  default	= 0x0 ,	coefficients for vertical filter and horizontal	filter
+//Bit 15: 8        reg_coef2                 // signed ,    RW, default = 0  default	= 0x0 ,	coefficients for vertical filter and horizontal	filter
+//Bit  7: 0        reg_coef3                 // signed ,    RW, default = 0  default	= 0x0 ,	coefficients for vertical filter and horizontal	filter
 #define P_VD1_1_VSC_REGION12_STARTP                (volatile uint32_t *)0xff818488
 //Bit 31:29        reserved
 //Bit 28:16        reg_vsc_region1_startp    // unsigned ,    RW, default = 0  default	= 0	,region1 startp
@@ -38937,6 +37009,22 @@
 //
 // synopsys translate_off
 // synopsys translate_on
+#define P_VD2_1_SCALE_COEF_IDX                     (volatile uint32_t *)0xff818580
+//Bit 31:21        reserved
+//Bit 20:17        reg_type_index_ext        // unsigned ,    RW, default = 0  default = 0x0 ,type of index, 000: vertical coef, 001: vertical chroma coef: 010: horizontal coef part A, 011: horizontal coef part B, 100: horizontal chroma coef part A, 101: horizontal chroma coef part B
+//Bit 16           reg_ctype_ext_mode        // unsigned ,    RW, default = 0  default = 0x0 , if true use type_index_ext rather than reg_type_index
+//Bit 15           reg_index_inc             // unsigned ,    RW, default = 0  default	= 0x0 ,default = 0x0 ,index increment, if bit9 == 1  then (0: index increase 1, 1: index increase 2) else (index increase 2)
+//Bit 14           reg_rd_cbus_coef_en       // unsigned ,    RW, default = 0  default = 0x0 ,1: read coef through cbus enable, just for debug purpose in case when we wanna check the coef in ram in correct or not
+//Bit 13           reg_vf_sep_coef_en        // unsigned ,    RW, default = 0  default = 0x0 ,if true, vertical separated coef enable
+//Bit 12:10        reserved
+//Bit  9           reg_high_reso_en          // unsigned ,    RW, default = 0  default	= 0x0 ,default = 0x0 ,if true, use 9bit resolution coef, other use 8bit resolution coef
+//Bit  8: 7        reg_type_index            // unsigned ,    RW, default = 0  default	= 0x0 ,default = 0x0 ,type of index, 00: vertical coef, 01: vertical chroma coef: 10: horizontal coef, 11: resevered
+//Bit  6: 0        reg_coef_index            // unsigned ,    RW, default = 0  default	= 0x0 ,coef	index
+#define P_VD2_1_SCALE_COEF                         (volatile uint32_t *)0xff818584
+//Bit 31:24        reg_coef0                 // signed ,    RW, default = 0  default	= 0x0 ,	coefficients for vertical filter and horizontal	filter
+//Bit 23:16        reg_coef1                 // signed ,    RW, default = 0  default	= 0x0 ,	coefficients for vertical filter and horizontal	filter
+//Bit 15: 8        reg_coef2                 // signed ,    RW, default = 0  default	= 0x0 ,	coefficients for vertical filter and horizontal	filter
+//Bit  7: 0        reg_coef3                 // signed ,    RW, default = 0  default	= 0x0 ,	coefficients for vertical filter and horizontal	filter
 #define P_VD2_1_VSC_REGION12_STARTP                (volatile uint32_t *)0xff818588
 //Bit 31:29        reserved
 //Bit 28:16        reg_vsc_region1_startp    // unsigned ,    RW, default = 0  default	= 0	,region1 startp
@@ -39193,6 +37281,9 @@
 #define P_VD1_HDR2_HIST_SLC_X_ST_ED_1              (volatile uint32_t *)0xff818934
 #define P_VD1_HDR2_HIST_SLC_X_ST_ED_2              (volatile uint32_t *)0xff818938
 #define P_VD1_HDR2_HIST_SLC_X_ST_ED_3              (volatile uint32_t *)0xff81893c
+#define P_VD1_HDR2_ADPSCL1_COEF0                   (volatile uint32_t *)0xff818940
+#define P_VD1_HDR2_ADPSCL1_COEF1                   (volatile uint32_t *)0xff818944
+#define P_VD1_HDR2_RGB_GM_CTRL                     (volatile uint32_t *)0xff818948
 //vd2 0x80 - 0xcc
 #define P_VD1_1_HDR2_CTRL                          (volatile uint32_t *)0xff818a00
 #define P_VD1_1_HDR2_CLK_GATE                      (volatile uint32_t *)0xff818a04
@@ -39274,6 +37365,9 @@
 #define P_VD1_1_HDR2_HIST_SLC_X_ST_ED_1            (volatile uint32_t *)0xff818b34
 #define P_VD1_1_HDR2_HIST_SLC_X_ST_ED_2            (volatile uint32_t *)0xff818b38
 #define P_VD1_1_HDR2_HIST_SLC_X_ST_ED_3            (volatile uint32_t *)0xff818b3c
+#define P_VD1_1_HDR2_ADPSCL1_COEF0                 (volatile uint32_t *)0xff818b40
+#define P_VD1_1_HDR2_ADPSCL1_COEF1                 (volatile uint32_t *)0xff818b44
+#define P_VD1_1_HDR2_RGB_GM_CTRL                   (volatile uint32_t *)0xff818b48
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -39290,7 +37384,6 @@
 // REG_BASE:  VPP_VD2_HDR2_VCBUS_BASE = 0x63
 // -----------------------------------------------
 #define VD2_HDR2_OFFSET            0x00
-#define VD2_1_HDR2_OFFSET            0x80
 //`include "hdr2_top_reg.h"
 //vd1 0x00 - -x4c
 #define P_VD2_HDR2_CTRL                            (volatile uint32_t *)0xff818c00
@@ -39373,6 +37466,23 @@
 #define P_VD2_HDR2_HIST_SLC_X_ST_ED_1              (volatile uint32_t *)0xff818d34
 #define P_VD2_HDR2_HIST_SLC_X_ST_ED_2              (volatile uint32_t *)0xff818d38
 #define P_VD2_HDR2_HIST_SLC_X_ST_ED_3              (volatile uint32_t *)0xff818d3c
+#define P_VD2_HDR2_ADPSCL1_COEF0                   (volatile uint32_t *)0xff818d40
+#define P_VD2_HDR2_ADPSCL1_COEF1                   (volatile uint32_t *)0xff818d44
+#define P_VD2_HDR2_RGB_GM_CTRL                     (volatile uint32_t *)0xff818d48
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./vpp_vd2_hdr2_regs.h
+//
+//
+// Reading file:  ./vpp_vd2_1_hdr2_regs.h
+//
+// synopsys translate_off
+// synopsys translate_on
+// -----------------------------------------------
+// REG_BASE:  VPP_VD2_HDR2_VCBUS_BASE = 0x63
+// -----------------------------------------------
+#define VD2_1_HDR2_OFFSET            0x80
 //vd2 0x80 - 0xcc
 #define P_VD2_1_HDR2_CTRL                          (volatile uint32_t *)0xff818e00
 #define P_VD2_1_HDR2_CLK_GATE                      (volatile uint32_t *)0xff818e04
@@ -39454,10 +37564,13 @@
 #define P_VD2_1_HDR2_HIST_SLC_X_ST_ED_1            (volatile uint32_t *)0xff818f34
 #define P_VD2_1_HDR2_HIST_SLC_X_ST_ED_2            (volatile uint32_t *)0xff818f38
 #define P_VD2_1_HDR2_HIST_SLC_X_ST_ED_3            (volatile uint32_t *)0xff818f3c
+#define P_VD2_1_HDR2_ADPSCL1_COEF0                 (volatile uint32_t *)0xff818f40
+#define P_VD2_1_HDR2_ADPSCL1_COEF1                 (volatile uint32_t *)0xff818f44
+#define P_VD2_1_HDR2_RGB_GM_CTRL                   (volatile uint32_t *)0xff818f48
 // synopsys translate_off
 // synopsys translate_on
 //
-// Closing file:  ./vpp_vd2_hdr2_regs.h
+// Closing file:  ./vpp_vd2_1_hdr2_regs.h
 //
 //===========================================================================
 // -----------------------------------------------
@@ -39465,7 +37578,7 @@
 // -----------------------------------------------
 //===========================================================================
 //
-// Reading file:  ./gamut_top_regs.h
+// Reading file:  ./gamut_wrap0_regs.h
 //
 // synopsys translate_off
 // synopsys translate_on
@@ -39497,7 +37610,7 @@
 //Bit 12: 0        reg_matrix_coef_2_1       // signed ,    RW, default = -25  of the csc matrix,
 #define P_GAMUT_MAP0_MATRIX_COEF4                  (volatile uint32_t *)0xff819014
 //Bit 31:19        reserved
-//Bit 18:16        reg_matrix_3x3mtrx_rs     // signed ,    RW, default = 0  of the coef: 0: 4.8, 1: 3.9, 2: 2.10, 3. 1.11
+//Bit 18:16        reg_matrix_3x3mtrx_rs     // unsigned ,    RW, default = 0  of the coef: 0: 4.8, 1: 3.9, 2: 2.10, 3. 1.11
 //Bit 15:13        reserved
 //Bit 12: 0        reg_matrix_coef_2_2       // signed ,    RW, default = 286  of the csc matrix,
 #define P_GAMUT_MAP0_MATRIX_OFST_0                 (volatile uint32_t *)0xff819018
@@ -39517,10 +37630,110 @@
 //Bit 31:16        reg_oetf_pre_ofst         // signed ,    RW, default = 0  offset before oetf
 //Bit 15:13        reserved
 //Bit 12: 0        reg_oetf_pst_ofst         // signed ,    RW, default = 0  offset after oeft
+#define P_GAMUT_OOTF_COEF_0                        (volatile uint32_t *)0xff81902c
+//Bit 31:28        reserved
+//Bit 27:16        reg_ootf_ys_coef_1        // unsigned ,    RW, default = 2777  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+//Bit 15:12        reserved
+//Bit 11: 0        reg_ootf_ys_coef_0        // unsigned ,    RW, default = 1076  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+#define P_GAMUT_OOTF_COEF_1                        (volatile uint32_t *)0xff819030
+//Bit 31:12        reserved
+//Bit 11: 0        reg_ootf_ys_coef_2        // unsigned ,    RW, default = 243  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+#define P_GAMUT_OOTF_CTRL                          (volatile uint32_t *)0xff819034
+//Bit 31:16        reserved
+//Bit 15:12        reg_ootf_ys_shift         // unsigned ,    RW, default = 12  ys mult shift
+//Bit 11:10        reserved
+//Bit  9: 8        reg_ootf_data_mode        // unsigned ,    RW, default = 0  0, nolinear input, 1, max linear, 2, r
+//Bit  7: 5        reserved
+//Bit  4: 0        reg_ootf_gain_shift       // unsigned ,    RW, default = 8  ys mult shift
+#define P_GAMUT_OOTF_FINAL_ALPHA_0                 (volatile uint32_t *)0xff819038
+//Bit 31:30        reserved
+//Bit 29:16        reg_ootf_final_alpha_1    // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
+//Bit 15:14        reserved
+//Bit 13: 0        reg_ootf_final_alpha_0    // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
+#define P_GAMUT_OOTF_FINAL_ALPHA_1                 (volatile uint32_t *)0xff81903c
+//Bit 31:16        reserved
+//Bit 15:14        reserved
+//Bit 13: 0        reg_ootf_final_alpha_2    // unsigned ,    RW, default = 1024  gain(contrast) to linear RGB channel with 1/12 factor, normalized to 1024 as "1" , [0] for R, [1] for G and [2] for B;
+#define P_GAMUT_OOTF_BETA_OFST_0                   (volatile uint32_t *)0xff819040
+//Bit 31:25        reserved
+//Bit 24: 0        reg_adpscl_beta_ofst_0    // signed ,    RW, default = 0  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+#define P_GAMUT_OOTF_BETA_OFST_1                   (volatile uint32_t *)0xff819044
+//Bit 31:25        reserved
+//Bit 24: 0        reg_adpscl_beta_ofst_1    // signed ,    RW, default = 1  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
+#define P_GAMUT_OOTF_BETA_OFST_2                   (volatile uint32_t *)0xff819048
+//Bit 31:25        reserved
+//Bit 24: 0        reg_adpscl_beta_ofst_2    // signed ,    RW, default = 2  coef to calculate the Ys, normalized to 2048 as "1", leave one bit margin;
 // synopsys translate_off
 // synopsys translate_on
 //
-// Closing file:  ./gamut_top_regs.h
+// Closing file:  ./gamut_wrap0_regs.h
+//
+//
+// Reading file:  ./gamut_wrap1_regs.h
+//
+// synopsys translate_off
+// synopsys translate_on
+#define P_GAMUT_MAP1_RP_CTRL                       (volatile uint32_t *)0xff819080
+//Bit 31: 4        reserved
+//Bit  3           reg_matrix_en             // unsigned ,    RW, default = 0  gamut matrix1 enable
+//Bit  2           reg_eotf_en               // unsigned ,    RW, default = 0  eotf1 enable
+//Bit  1           reg_oetf_en               // unsigned ,    RW, default = 0  oetf1 enable
+//Bit  0           reserved
+#define P_GAMUT_MAP1_MATRIX_COEF0                  (volatile uint32_t *)0xff819084
+//Bit 31:29        reserved
+//Bit 28:16        reg_matrix_coef_0_0       // signed ,    RW, default = 425  of the csc matrix,
+//Bit 15:13        reserved
+//Bit 12: 0        reg_matrix_coef_0_1       // signed ,    RW, default = -150  of the csc matrix,
+#define P_GAMUT_MAP1_MATRIX_COEF1                  (volatile uint32_t *)0xff819088
+//Bit 31:29        reserved
+//Bit 28:16        reg_matrix_coef_0_2       // signed ,    RW, default = -18  of the csc matrix,
+//Bit 15:13        reserved
+//Bit 12: 0        reg_matrix_coef_1_0       // signed ,    RW, default = -31  of the csc matrix,
+#define P_GAMUT_MAP1_MATRIX_COEF2                  (volatile uint32_t *)0xff81908c
+//Bit 31:29        reserved
+//Bit 28:16        reg_matrix_coef_1_1       // signed ,    RW, default = 290  of the csc matrix,
+//Bit 15:13        reserved
+//Bit 12: 0        reg_matrix_coef_1_2       // signed ,    RW, default = -2  of the csc matrix,
+#define P_GAMUT_MAP1_MATRIX_COEF3                  (volatile uint32_t *)0xff819090
+//Bit 31:29        reserved
+//Bit 28:16        reg_matrix_coef_2_0       // signed ,    RW, default = -5  of the csc matrix,
+//Bit 15:13        reserved
+//Bit 12: 0        reg_matrix_coef_2_1       // signed ,    RW, default = -25  of the csc matrix,
+#define P_GAMUT_MAP1_MATRIX_COEF4                  (volatile uint32_t *)0xff819094
+//Bit 31:19        reserved
+//Bit 18:16        reg_matrix_3x3mtrx_rs     // unsigned ,    RW, default = 0  of the coef: 0: 4.8, 1: 3.9, 2: 2.10, 3. 1.11
+//Bit 15:13        reserved
+//Bit 12: 0        reg_matrix_coef_2_2       // signed ,    RW, default = 286  of the csc matrix,
+#define P_GAMUT_MAP1_MATRIX_OFST_0                 (volatile uint32_t *)0xff819098
+//Bit 31:16        reg_matrix_ofst_oup_0     // signed ,    RW, default = 0  after the conversion
+//Bit 15: 0        reg_matrix_ofst_inp_0     // signed ,    RW, default = 0  before input to the matrix
+#define P_GAMUT_MAP1_MATRIX_OFST_1                 (volatile uint32_t *)0xff81909c
+//Bit 31:16        reg_matrix_ofst_oup_1     // signed ,    RW, default = 0  after the conversion
+//Bit 15: 0        reg_matrix_ofst_inp_1     // signed ,    RW, default = 0  before input to the matrix
+#define P_GAMUT_MAP1_MATRIX_OFST_2                 (volatile uint32_t *)0xff8190a0
+//Bit 31:16        reg_matrix_ofst_oup_2     // signed ,    RW, default = 0  after the conversion
+//Bit 15: 0        reg_matrix_ofst_inp_2     // signed ,    RW, default = 0  before input to the matrix
+#define P_GAMUT_MAP1_EOTF_OFST                     (volatile uint32_t *)0xff8190a4
+//Bit 31:29        reserved
+//Bit 28:16        reg_eotf_pre_ofst         // signed ,    RW, default = 0  offset before eotf
+//Bit 15: 0        reg_eotf_pst_ofst         // signed ,    RW, default = 0  offset aftere eotf
+#define P_GAMUT_MAP1_OETF_OFST                     (volatile uint32_t *)0xff8190a8
+//Bit 31:16        reg_oetf_pre_ofst         // signed ,    RW, default = 0  offset before oetf
+//Bit 15:13        reserved
+//Bit 12: 0        reg_oetf_pst_ofst         // signed ,    RW, default = 0  offset after oeft
+//
+// Reading file:  ./gamut_ex_regs.h
+//
+#define P_GAMUT_MAP1_3DLUT_EN                      (volatile uint32_t *)0xff8190ac
+//Bit 31: 1        reserved
+//Bit  0           reg_3dlut_en               // unsigned ,    RW, default = 0
+//
+// Closing file:  ./gamut_ex_regs.h
+//
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./gamut_wrap1_regs.h
 //
 //
 // Reading file:  ./gamut_map_regs.h
@@ -39532,10 +37745,26 @@
 // Bit 23:16    Y
 // Bit 15:8     CB
 // Bit 7:0      CR
-#define P_GAMUT_EOTF_LUT_ADDR_PORT                 (volatile uint32_t *)0xff819200
-#define P_GAMUT_EOTF_LUT_DATA_PORT                 (volatile uint32_t *)0xff819204
-#define P_GAMUT_OETF_LUT_ADDR_PORT                 (volatile uint32_t *)0xff819208
-#define P_GAMUT_OETF_LUT_DATA_PORT                 (volatile uint32_t *)0xff81920c
+#define P_MAP0_GAMUT_EOTF_LUT_ADDR_PORT            (volatile uint32_t *)0xff819200
+//Bit 31:0  reg_eotf_lut_addr          //unsigned ,RW, default = 0
+#define P_MAP0_GAMUT_EOTF_LUT_DATA_PORT            (volatile uint32_t *)0xff819204
+//Bit 31:0  reg_eotf_lut_data          //unsigned ,RW, default = 0
+#define P_MAP0_GAMUT_OETF_LUT_ADDR_PORT            (volatile uint32_t *)0xff819208
+//Bit 31:0  reg_oetf_lut_addr          //unsigned ,RW, default = 0
+#define P_MAP0_GAMUT_OETF_LUT_DATA_PORT            (volatile uint32_t *)0xff81920c
+//Bit 31:0  reg_oetf_lut_data          //unsigned ,RW, default = 0
+#define P_GAMUT_OOTF_LUT_ADDR_PORT                 (volatile uint32_t *)0xff819210
+//Bit 31:0  reg_ootf_lut_addr          //unsigned ,RW, default = 0
+#define P_GAMUT_OOTF_LUT_DATA_PORT                 (volatile uint32_t *)0xff819214
+//Bit 31:0  reg_ootf_lut_data          //unsigned ,RW, default = 0
+#define P_MAP1_GAMUT_EOTF_LUT_ADDR_PORT            (volatile uint32_t *)0xff819240
+//Bit 31:0  reg_eotf_lut_addr          //unsigned ,RW, default = 0
+#define P_MAP1_GAMUT_EOTF_LUT_DATA_PORT            (volatile uint32_t *)0xff819244
+//Bit 31:0  reg_eotf_lut_data          //unsigned ,RW, default = 0
+#define P_MAP1_GAMUT_OETF_LUT_ADDR_PORT            (volatile uint32_t *)0xff819248
+//Bit 31:0  reg_oetf_lut_addr          //unsigned ,RW, default = 0
+#define P_MAP1_GAMUT_OETF_LUT_DATA_PORT            (volatile uint32_t *)0xff81924c
+//Bit 31:0  reg_oetf_lut_data          //unsigned ,RW, default = 0
 //
 // Closing file:  ./gamut_map_regs.h
 //
@@ -39551,7 +37780,7 @@
 // synopsys translate_on
 #define P_RMIF_TOP_CTRL                            (volatile uint32_t *)0xff819400
 //Bit 31    reg_luma_only     // unsigned , RW ,default = 0
-//Bit 30    reserved
+//Bit 30    reg_ram_rst       // unsigned , RW ,default = 0
 //Bit 29    reg_last_line_end // unsigned , RW ,default = 1
 //Bit 28    reg_last_line_mode// unsigned , RW ,default = 0
 //Bit 27:15 reg_luma_last_line_cnt // unsigned , RW ,default = 0
@@ -39808,7 +38037,7 @@
 // Reading file:  ././ip_inc/vfcd/vfcd_dec_regs.h
 //
 #define P_VFCD_AFBC_ENABLE                         (volatile uint32_t *)0xff819500
-//Bit   31:31     reserved
+//Bit   31:31     reg_bc_4k_444_10b      //unsigned, RW, default = 0
 //Bit   30:29     reg_head_comb_en       //unsigned, RW, default = 1, 0:dis 1:combx2 2:combx4 3:combx8
 //Bit   28:23     reg_gclk_ctrl_core     //unsigned, RW, default = 0,
 //Bit   22:21     reg_addr_link_en       //unsigned, RW, default = 1, 0:dis 1:link4  2:link8  3:link16
@@ -39967,7 +38196,8 @@
 //Bit 13:12 reg_afrc1_burst_len           //unsigned, RW, default=0
 //Bit 11: 0 reserved
 #define P_VFCD_AFRC0_CTRL                          (volatile uint32_t *)0xff819588
-//Bit 31:30 reserved
+//Bit 31:31 reserved
+//Bit 30:30 reg_afrc0_body_alg_mode            //unsigned, RW, default=0
 //Bit 29:28 reg_afrc0_partial_decode           //unsigned, RW, default=3
 //Bit 27:25 reserved
 //Bit 24:20 reg_afrc0_pix_bits                 //unsigned, RW, default=8
@@ -39983,7 +38213,8 @@
 //Bit 8:8   reg_afrc_core_bypass               //unsigned, RW, default=0
 //Bit 7:0   reg_afrc0_codec_params             //unsigned, RW, default=0
 #define P_VFCD_AFRC1_CTRL                          (volatile uint32_t *)0xff819590
-//Bit 31:30 reserved
+//Bit 31:31 reserved
+//Bit 30:30 reg_afrc1_body_alg_mode            //unsigned, RW, default=0
 //Bit 29:28 reg_afrc1_partial_decode           //unsigned, RW, default=3
 //Bit 27:25 reserved
 //Bit 24:20 reg_afrc1_pix_bits                 //unsigned, RW, default=8
@@ -40124,8 +38355,10 @@
 //Bit   6:2    reg_mmu_pre_num           //usigned, RW,default =4 ;
 //Bit   1      reg_mmu_pg_mode           //usigned, RW,default =0 ;
 //Bit   0      reg_mmu_mode_en           //usigned, RW,default =0 ;
-#define P_VFCD_DBG_CORE_0                          (volatile uint32_t *)0xff81962c
-//Bit   31:0    ro_core_info             //usigned, RO, comb_phs,cnt, core_phs,shft_phs,
+#define P_VFCD_DBG_CORE_0                          (volatile uint32_t *)0xff819628
+//Bit   31:0    ro_core_info_0           //usigned, RO, bc_comb_phs,cnt, core_phs,shft_phs,
+#define P_VFCD_DBG_CORE_1                          (volatile uint32_t *)0xff81962c
+//Bit   31:0    ro_core_info_1           //usigned, RO, rc_comb_phs,cnt, core_phs,shft_phs,
 #define P_VFCD_DBG_INFO_0                          (volatile uint32_t *)0xff819630
 //Bit   31:0    ro_dec_info_0            //usigned, RO, ro_axi_abort,commif_abort,frm_end
 #define P_VFCD_DBG_INFO_1                          (volatile uint32_t *)0xff819634
@@ -41056,7 +39289,7 @@
 //Bit  31:20     reg_intf_sw_rst               // unsigned ,   RW,  default = 0
 //Bit  19:18     reserved
 //Bit  17:16     reg_fgrain_sw_rst             // unsigned ,   RW,  default = 0
-//Bit  15        reserved
+//Bit  15        reg_dpe_info_sw_rst           // unsigned ,   RW,  default = 0
 //Bit  14:0      reg_vfcdxn_sw_rst             // unsigned ,   RW,  default = 0
 #define P_VPU_AXIRD_TUNNEL_CTRL0                   (volatile uint32_t *)0xff81b46c
 //Bit  31:0      reg_tunnel_ctrl0             // unsigned ,   RW,  default = 0
@@ -41082,6 +39315,8 @@
 //Bit  0      reg_prob_en              // unsigned ,   RW,  default = 0
 #define P_VPU_AXIRD_PROB_DAT                       (volatile uint32_t *)0xff81b494
 //Bit  31:0      ro_prob_dat0             // unsigned ,   RO
+#define P_VPU_AXIRD_PROB_DAT1                      (volatile uint32_t *)0xff81b498
+//Bit  31:0      ro_prob_dat1             // unsigned ,   RO
 #define P_VPU_AXIRD_CRC_CTRL                       (volatile uint32_t *)0xff81b4a0
 //Bit  31:20     reserved
 //Bit  19:16     reg_crc_sel                   // unsigned ,   RW,  default = 0
@@ -41166,6 +39401,12 @@
 //Bit  31:0      ro_line_sync_2             // unsigned ,   RO
 #define P_VPU_AXIRD_LLM_DAT3                       (volatile uint32_t *)0xff81b50c
 //Bit  31:0      ro_line_sync_3             // unsigned ,   RO
+#define P_VPU_AXI_ASYNC_CTRL                       (volatile uint32_t *)0xff81b510
+//Bit 31:19      reserved
+//Bit 18         axird0_req_en              // unsigned ,   RW,  default = 1
+//Bit 17         axird0_auto_gclk_en        // unsigned ,   RW,  default = 1
+//Bit 16         axird0_disable_clk         // unsigned ,   RW,  default = 0
+//Bit 15:0       axird0_hold_num            // unsigned ,   RW,  default = 16'h4040
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -41276,7 +39517,7 @@
 //
 // Closing file:  ./encl_top_reg.h
 //
-// 0xc0 - 0xdf  0xf0-0xf8
+// 0xc0-0xdf,0xf0-0xf8
 //
 // Reading file:  ./encl_reg.h
 //
@@ -41441,10 +39682,48 @@
 //
 // Closing file:  ./encl_reg.h
 //
-// 0xe0 - 0xef
+// 0xa0-0xaf,0xe0-0xef
 //
 // Reading file:  ./vencl_lcd_reg.h
 //
+#define P_LCD_GAMMA_CNTL_PORT                      (volatile uint32_t *)0xff81ca80
+#define P_LCD_GAMMA_DATA_PORT                      (volatile uint32_t *)0xff81ca84
+#define P_LCD_GAMMA_ADDR_PORT                      (volatile uint32_t *)0xff81ca88
+#define P_LCD_GAMMA_VCOM_HSWITCH_ADDR              (volatile uint32_t *)0xff81ca8c
+#define P_LCD_RGB_BASE_ADDR                        (volatile uint32_t *)0xff81ca94
+#define P_LCD_RGB_COEFF_ADDR                       (volatile uint32_t *)0xff81ca98
+#define P_LCD_POL_CNTL_ADDR                        (volatile uint32_t *)0xff81ca9c
+#define P_LCD_DITH_CNTL_ADDR                       (volatile uint32_t *)0xff81caa0
+//`define LCD_GAMMA_PROBE_CTRL         8'ha9
+//read only
+#define P_LCD_GAMMA_PROBE_COLOR_L                  (volatile uint32_t *)0xff81caa8
+#define P_LCD_GAMMA_PROBE_COLOR_H                  (volatile uint32_t *)0xff81caac
+#define P_LCD_GAMMA_PROBE_HL_COLOR                 (volatile uint32_t *)0xff81cab0
+#define P_LCD_GAMMA_PROBE_POS_X                    (volatile uint32_t *)0xff81cab4
+#define P_LCD_GAMMA_PROBE_POS_Y                    (volatile uint32_t *)0xff81cab8
+////////////////////////////////////////////////////////////
+//`define LCD_LCD_MCU_CTL              8'hb0
+//`define LCD_LCD_MCU_DATA_0           8'hb1
+//`define LCD_LCD_MCU_DATA_1           8'hb2
+//`define LCD_LCD_PORT_SWAP            8'hb3
+//`define LCD_GAMMA_CNTL_PORT0         8'hb4
+//`define LCD_GAMMA_DATA_PORT0         8'hb5
+//`define LCD_GAMMA_ADDR_PORT0         8'hb6
+//`define LCD_LDC_AXI_UGT              8'hb7
+//`define LCD_VAC9001_ADDR             8'hc0
+//`define LCD_VAC9001_DATA             8'hc1
+//`define LCD_VAC_CNTL                 8'hc2
+//`define LCD_VAC_DMA_H_BGN            8'hc3
+//`define LCD_VAC_DMA_V_BGN            8'hc4
+//`define LCD_VAC9001_DBG_CTRL         8'hc5
+//ambight
+//`define LDC_AMBIGHT_HSIZE            8'hc6
+//`define LDC_AMBIGHT_VSIZE            8'hc7
+//`define LDC_AMBIGHT_STAT_NUM         8'hc8
+//`define LDC_INTP_CTRL                8'hc9
+//`define LDC_SPI_INTP_CTRL            8'hca
+//`define LDC_RO_TO_BCON               8'hcb
+/////////////////////////////////////////////////////////////////////
 #define P_LCD_LCD_IF_CTRL                          (volatile uint32_t *)0xff81cb80
 //Bit 31    reserved
 //Bit 30:28 reg_rgb_pola                // unsigned, RW, default = 0,
@@ -41462,7 +39741,7 @@
 #define P_LCD_GAMMA_10B_CTRL                       (volatile uint32_t *)0xff81cb8c
 //Bit 31: 1 reserved
 //Bit  0    reg_disable_gamma_10b       // unsigned, RW, default = 0,
-//`define     LCD_GAMMA_PROBE_CTRL        8'he4
+#define P_LCD_GAMMA_PROBE_CTRL                     (volatile uint32_t *)0xff81cb90
 //Bit 31:16 reg_gamma_probe_hl_color    // unsigned, RW, default = 0,
 //Bit 15: 2 reserved
 //Bit  1: 0 reg_gamma_probe_ctrl        // unsigned, RW, default = 0,
@@ -41474,10 +39753,10 @@
 #define P_LCD_GAMMA_PROBE_COLOR                    (volatile uint32_t *)0xff81cb98
 //Bit 31:16 ro_gamma_probe_color_h      // unsigned, RO
 //Bit 15: 0 ro_gamma_probe_color_l      // unsigned, RO
-//`define     LCD_LDC_AXI_UGT             8'he7
+#define P_LCD_LDC_AXI_UGT                          (volatile uint32_t *)0xff81cb9c
 //Bit 31:16 reserved
 //Bit 15: 0 reg_ldc_ctrl                // unsigned, RW, default = 0,
-//`define     LCD_LCD_PORT_SWAP           8'he8
+#define P_LCD_LCD_PORT_SWAP                        (volatile uint32_t *)0xff81cba0
 //Bit 31:13 reserved
 //Bit 12    ro_lcd_port_swap            // unsigned, RO
 //Bit 11    reserved
@@ -41518,6 +39797,598 @@
 // REG_BASE:  TCON_VCBUS_BASE = 0x79
 // -----------------------------------------------
 ////===========================================================================
+///
+// -----------------------------------------------
+// REG_BASE:  VPPM_VCBUS_BASE = 0x7a
+// -----------------------------------------------
+//
+// Reading file:  ./vid_sharp_cd_page1_regs.h
+//
+// synopsys translate_off
+// synopsys translate_on
+#define P_VPP_PK_COLOR_PRCT_LUT_31                 (volatile uint32_t *)0xff81e800
+//Bit 31:28        reg_pk_color_prct_lut_255 // unsigned ,    RW, default = 0
+//Bit 27:24        reg_pk_color_prct_lut_254 // unsigned ,    RW, default = 0
+//Bit 23:20        reg_pk_color_prct_lut_253 // unsigned ,    RW, default = 0
+//Bit 19:16        reg_pk_color_prct_lut_252 // unsigned ,    RW, default = 0
+//Bit 15:12        reg_pk_color_prct_lut_251 // unsigned ,    RW, default = 0
+//Bit 11: 8        reg_pk_color_prct_lut_250 // unsigned ,    RW, default = 0
+//Bit  7: 4        reg_pk_color_prct_lut_249 // unsigned ,    RW, default = 0
+//Bit  3: 0        reg_pk_color_prct_lut_248 // unsigned ,    RW, default = 0
+#define P_VPP_PK_COLOR_PRCT_GAIN                   (volatile uint32_t *)0xff81e804
+//Bit 31:30        reg_pk_color_prct_in_sel  // unsigned ,    RW, default = 1
+//Bit 29: 8        reserved
+//Bit  7: 0        reg_pk_color_prct_gain    // unsigned ,    RW, default = 0  gain to de-boost of peak_dlt base on color region, norm to 64 as 1.0, set to 0 as disable
+#define P_VPP_PKTI_BLEND_MODE                      (volatile uint32_t *)0xff81e808
+//Bit 31: 4        reserved
+//Bit  3: 1        reserved
+//Bit  0           reg_pkti_blend_mode       // unsigned ,    RW, default = 0
+#define P_VPP_PKTI_EDGE_STR_GAIN_0                 (volatile uint32_t *)0xff81e80c
+//Bit 31:30        reserved
+//Bit 29:24        reg_pkti_edge_str_gain_3  // unsigned ,    RW, default = 20  the gain of the alpha blend with pk and ti, 16 normalize as "1"
+//Bit 23:22        reserved
+//Bit 21:16        reg_pkti_edge_str_gain_2  // unsigned ,    RW, default = 16  the gain of the alpha blend with pk and ti, 16 normalize as "1"
+//Bit 15:14        reserved
+//Bit 13: 8        reg_pkti_edge_str_gain_1  // unsigned ,    RW, default = 16  the gain of the alpha blend with pk and ti, 16 normalize as "1"
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_pkti_edge_str_gain_0  // unsigned ,    RW, default = 16  the gain of the alpha blend with pk and ti, 16 normalize as "1"
+#define P_VPP_PKTI_EDGE_STR_GAIN_1                 (volatile uint32_t *)0xff81e810
+//Bit 31:30        reserved
+//Bit 29:24        reg_pkti_edge_str_gain_7  // unsigned ,    RW, default = 28  the gain of the alpha blend with pk and ti, 16 normalize as "1"
+//Bit 23:22        reserved
+//Bit 21:16        reg_pkti_edge_str_gain_6  // unsigned ,    RW, default = 24  the gain of the alpha blend with pk and ti, 16 normalize as "1"
+//Bit 15:14        reserved
+//Bit 13: 8        reg_pkti_edge_str_gain_5  // unsigned ,    RW, default = 24  the gain of the alpha blend with pk and ti, 16 normalize as "1"
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_pkti_edge_str_gain_4  // unsigned ,    RW, default = 20  the gain of the alpha blend with pk and ti, 16 normalize as "1"
+#define P_VPP_PKTI_EDGE_STR_GAIN_F                 (volatile uint32_t *)0xff81e814
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_pkti_edge_str_gain_8  // unsigned ,    RW, default = 28  the gain of the alpha blend with pk and ti, 16 normalize as "1"
+#define P_VPP_OS_EN_SEL_MODE                       (volatile uint32_t *)0xff81e818
+//Bit 31:25        reserved
+//Bit 24           reg_os_en                 // unsigned ,    RW, default = 1
+//Bit 23:20        reserved
+//Bit 19:18        reserved
+//Bit 17:16        reg_os_win_h_mode         // unsigned ,    RW, default = 2  the mode of overshoot window h, 0: 5, 1: 7, 2: 9, 3:11
+//Bit 15:14        reserved
+//Bit 13:12        reg_os_win_v_mode         // unsigned ,    RW, default = 1  the mode of overshoot window h, 0: 3, 1: 5, 2: 7, 3:9
+//Bit 11:10        reserved
+//Bit  9: 8        reg_os_adp_blend_mode     // unsigned ,    RW, default = 1
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os_adp_blend_alpha    // unsigned ,    RW, default = 32
+#define P_VPP_OS_GAIN_VSLUMA_LUT_0                 (volatile uint32_t *)0xff81e81c
+//Bit 31:30        reserved
+//Bit 29:24        reg_os_gain_vsluma_lut_3  // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os_gain_vsluma_lut_2  // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os_gain_vsluma_lut_1  // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os_gain_vsluma_lut_0  // unsigned ,    RW, default = 63
+#define P_VPP_OS_GAIN_VSLUMA_LUT_1                 (volatile uint32_t *)0xff81e820
+//Bit 31:30        reserved
+//Bit 29:24        reg_os_gain_vsluma_lut_7  // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os_gain_vsluma_lut_6  // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os_gain_vsluma_lut_5  // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os_gain_vsluma_lut_4  // unsigned ,    RW, default = 63
+#define P_VPP_OS_GAIN_VSLUMA_LUT_2                 (volatile uint32_t *)0xff81e824
+//Bit 31:30        reserved
+//Bit 29:24        reg_os_gain_vsluma_lut_11 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os_gain_vsluma_lut_10 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os_gain_vsluma_lut_9  // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os_gain_vsluma_lut_8  // unsigned ,    RW, default = 63
+#define P_VPP_OS_GAIN_VSLUMA_LUT_3                 (volatile uint32_t *)0xff81e828
+//Bit 31:30        reserved
+//Bit 29:24        reg_os_gain_vsluma_lut_15 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os_gain_vsluma_lut_14 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os_gain_vsluma_lut_13 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os_gain_vsluma_lut_12 // unsigned ,    RW, default = 63
+#define P_VPP_OS_GAIN_VSLUMA_LUT_F                 (volatile uint32_t *)0xff81e82c
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_os_gain_vsluma_lut_16 // unsigned ,    RW, default = 63
+#define P_VPP_OS_UP_DN                             (volatile uint32_t *)0xff81e830
+//Bit 31:30        reserved
+//Bit 29:24        reg_os_up_gain            // unsigned ,    RW, default = 14  0); gain of os up, 8 normalize as "1"
+//Bit 23:22        reserved
+//Bit 21:16        reg_os_dn_gain            // unsigned ,    RW, default = 14  0); gain of os dn, 8 normalize as "1"
+//Bit 15: 8        reg_os_min                // unsigned ,    RW, default = 0
+//Bit  7: 0        reg_os_max                // unsigned ,    RW, default = 32
+#define P_VPP_OS1_ADP_LUT_0                        (volatile uint32_t *)0xff81e834
+//Bit 31:30        reserved
+//Bit 29:24        reg_os1_adp_lut_3         // unsigned ,    RW, default = 20
+//Bit 23:22        reserved
+//Bit 21:16        reg_os1_adp_lut_2         // unsigned ,    RW, default = 16
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os1_adp_lut_1         // unsigned ,    RW, default = 12
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os1_adp_lut_0         // unsigned ,    RW, default = 8
+#define P_VPP_OS1_ADP_LUT_1                        (volatile uint32_t *)0xff81e838
+//Bit 31:30        reserved
+//Bit 29:24        reg_os1_adp_lut_7         // unsigned ,    RW, default = 12
+//Bit 23:22        reserved
+//Bit 21:16        reg_os1_adp_lut_6         // unsigned ,    RW, default = 16
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os1_adp_lut_5         // unsigned ,    RW, default = 20
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os1_adp_lut_4         // unsigned ,    RW, default = 24
+#define P_VPP_OS1_ADP_LUT_F                        (volatile uint32_t *)0xff81e83c
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_os1_adp_lut_8         // unsigned ,    RW, default = 8
+#define P_VPP_OS1_EDGE_GAIN_THD                    (volatile uint32_t *)0xff81e840
+//Bit 31:28        reserved
+//Bit 27:24        reg_os1_edge_gain_thn     // unsigned ,    RW, default = 5
+//Bit 23:16        reg_os1_edge_gain_th0     // unsigned ,    RW, default = 8
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os1_edge_gain1        // unsigned ,    RW, default = 32  32
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os1_edge_gain0        // unsigned ,    RW, default = 63
+#define P_VPP_OS2_OFFSET_LUT_0                     (volatile uint32_t *)0xff81e844
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_minsad_vs_ofst_lut_3 // unsigned ,    RW, default = 0
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_minsad_vs_ofst_lut_2 // unsigned ,    RW, default = 0
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_minsad_vs_ofst_lut_1 // unsigned ,    RW, default = 0
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_minsad_vs_ofst_lut_0 // unsigned ,    RW, default = 0
+#define P_VPP_OS2_OFFSET_LUT_1                     (volatile uint32_t *)0xff81e848
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_minsad_vs_ofst_lut_7 // unsigned ,    RW, default = 0
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_minsad_vs_ofst_lut_6 // unsigned ,    RW, default = 0
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_minsad_vs_ofst_lut_5 // unsigned ,    RW, default = 0
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_minsad_vs_ofst_lut_4 // unsigned ,    RW, default = 0
+#define P_VPP_OS2_OFFSET_LUT_F                     (volatile uint32_t *)0xff81e84c
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_os2_minsad_vs_ofst_lut_8 // unsigned ,    RW, default = 0
+#define P_VPP_OS2_BLD_ALP_LUT_0                    (volatile uint32_t *)0xff81e850
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_max_diff_vs_bld_alp_lut_3 // unsigned ,    RW, default = 40
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_max_diff_vs_bld_alp_lut_2 // unsigned ,    RW, default = 56
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_max_diff_vs_bld_alp_lut_1 // unsigned ,    RW, default = 60
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_max_diff_vs_bld_alp_lut_0 // unsigned ,    RW, default = 63
+#define P_VPP_OS2_BLD_ALP_LUT_1                    (volatile uint32_t *)0xff81e854
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_max_diff_vs_bld_alp_lut_7 // unsigned ,    RW, default = 0
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_max_diff_vs_bld_alp_lut_6 // unsigned ,    RW, default = 8
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_max_diff_vs_bld_alp_lut_5 // unsigned ,    RW, default = 24
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_max_diff_vs_bld_alp_lut_4 // unsigned ,    RW, default = 40
+#define P_VPP_OS2_BLD_ALP_LUT_F                    (volatile uint32_t *)0xff81e858
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_os2_max_diff_vs_bld_alp_lut_8 // unsigned ,    RW, default = 0
+#define P_VPP_OS2_OSDIFF_LUT_0                     (volatile uint32_t *)0xff81e85c
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_os_diff_vs_bld_alp_lut_3 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_os_diff_vs_bld_alp_lut_2 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_os_diff_vs_bld_alp_lut_1 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_os_diff_vs_bld_alp_lut_0 // unsigned ,    RW, default = 63
+#define P_VPP_OS2_OSDIFF_LUT_1                     (volatile uint32_t *)0xff81e860
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_os_diff_vs_bld_alp_lut_7 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_os_diff_vs_bld_alp_lut_6 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_os_diff_vs_bld_alp_lut_5 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_os_diff_vs_bld_alp_lut_4 // unsigned ,    RW, default = 63
+#define P_VPP_OS2_OSDIFF_LUT_F                     (volatile uint32_t *)0xff81e864
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_os2_os_diff_vs_bld_alp_lut_8 // unsigned ,    RW, default = 63
+#define P_VPP_OS2_DELTA_VS_ALP_LUT_0               (volatile uint32_t *)0xff81e868
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_delta_vs_bld_alp_gain_lut_3 // unsigned ,    RW, default = 32
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_delta_vs_bld_alp_gain_lut_2 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_delta_vs_bld_alp_gain_lut_1 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_delta_vs_bld_alp_gain_lut_0 // unsigned ,    RW, default = 63
+#define P_VPP_OS2_DELTA_VS_ALP_LUT_1               (volatile uint32_t *)0xff81e86c
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_delta_vs_bld_alp_gain_lut_7 // unsigned ,    RW, default = 48
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_delta_vs_bld_alp_gain_lut_6 // unsigned ,    RW, default = 24
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_delta_vs_bld_alp_gain_lut_5 // unsigned ,    RW, default = 16
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_delta_vs_bld_alp_gain_lut_4 // unsigned ,    RW, default = 24
+#define P_VPP_OS2_DELTA_VS_ALP_LUT_F               (volatile uint32_t *)0xff81e870
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_os2_delta_vs_bld_alp_gain_lut_8 // unsigned ,    RW, default = 63
+#define P_VPP_OS2_OSMIN_GAIN_LUT_0                 (volatile uint32_t *)0xff81e874
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_os_min_gain_lut_3 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_os_min_gain_lut_2 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_os_min_gain_lut_1 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_os_min_gain_lut_0 // unsigned ,    RW, default = 63
+#define P_VPP_OS2_OSMIN_GAIN_LUT_1                 (volatile uint32_t *)0xff81e878
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_os_min_gain_lut_7 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_os_min_gain_lut_6 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_os_min_gain_lut_5 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_os_min_gain_lut_4 // unsigned ,    RW, default = 63
+#define P_VPP_OS2_OSMIN_GAIN_LUT_F                 (volatile uint32_t *)0xff81e87c
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_os2_os_min_gain_lut_8 // unsigned ,    RW, default = 63
+#define P_VPP_OS2_LUMA_OSMINGAIN_LUT_0             (volatile uint32_t *)0xff81e880
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_os_min_luma_gain_lut_3 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_os_min_luma_gain_lut_2 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_os_min_luma_gain_lut_1 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_os_min_luma_gain_lut_0 // unsigned ,    RW, default = 63
+#define P_VPP_OS2_LUMA_OSMINGAIN_LUT_1             (volatile uint32_t *)0xff81e884
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_os_min_luma_gain_lut_7 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_os_min_luma_gain_lut_6 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_os_min_luma_gain_lut_5 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_os_min_luma_gain_lut_4 // unsigned ,    RW, default = 63
+#define P_VPP_OS2_LUMA_OSMINGAIN_LUT_2             (volatile uint32_t *)0xff81e888
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_os_min_luma_gain_lut_11 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_os_min_luma_gain_lut_10 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_os_min_luma_gain_lut_9 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_os_min_luma_gain_lut_8 // unsigned ,    RW, default = 63
+#define P_VPP_OS2_LUMA_OSMINGAIN_LUT_3             (volatile uint32_t *)0xff81e88c
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_os_min_luma_gain_lut_15 // unsigned ,    RW, default = 0
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_os_min_luma_gain_lut_14 // unsigned ,    RW, default = 0
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_os_min_luma_gain_lut_13 // unsigned ,    RW, default = 16
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_os_min_luma_gain_lut_12 // unsigned ,    RW, default = 32
+#define P_VPP_OS2_LUMA_OSMINGAIN_LUT_F             (volatile uint32_t *)0xff81e890
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_os2_os_min_luma_gain_lut_16 // unsigned ,    RW, default = 0
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_0_0_0        (volatile uint32_t *)0xff81e894
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_maxdiff_osdiff_lut2d_0_8 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_maxdiff_osdiff_lut2d_0_7 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_maxdiff_osdiff_lut2d_0_6 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_0_5 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_1_0_0        (volatile uint32_t *)0xff81e898
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_maxdiff_osdiff_lut2d_0_4 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_maxdiff_osdiff_lut2d_0_3 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_maxdiff_osdiff_lut2d_0_2 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_0_1 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_2_0_0        (volatile uint32_t *)0xff81e89c
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_0_0 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_0_1_0        (volatile uint32_t *)0xff81e8a0
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_maxdiff_osdiff_lut2d_1_8 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_maxdiff_osdiff_lut2d_1_7 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_maxdiff_osdiff_lut2d_1_6 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_1_5 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_1_1_0        (volatile uint32_t *)0xff81e8a4
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_maxdiff_osdiff_lut2d_1_4 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_maxdiff_osdiff_lut2d_1_3 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_maxdiff_osdiff_lut2d_1_2 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_1_1 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_2_1_0        (volatile uint32_t *)0xff81e8a8
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_1_0 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_0_2_0        (volatile uint32_t *)0xff81e8ac
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_maxdiff_osdiff_lut2d_2_8 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_maxdiff_osdiff_lut2d_2_7 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_maxdiff_osdiff_lut2d_2_6 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_2_5 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_1_2_0        (volatile uint32_t *)0xff81e8b0
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_maxdiff_osdiff_lut2d_2_4 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_maxdiff_osdiff_lut2d_2_3 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_maxdiff_osdiff_lut2d_2_2 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_2_1 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_2_2_0        (volatile uint32_t *)0xff81e8b4
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_2_0 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_0_3_0        (volatile uint32_t *)0xff81e8b8
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_maxdiff_osdiff_lut2d_3_8 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_maxdiff_osdiff_lut2d_3_7 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_maxdiff_osdiff_lut2d_3_6 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_3_5 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_1_3_0        (volatile uint32_t *)0xff81e8bc
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_maxdiff_osdiff_lut2d_3_4 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_maxdiff_osdiff_lut2d_3_3 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_maxdiff_osdiff_lut2d_3_2 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_3_1 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_2_3_0        (volatile uint32_t *)0xff81e8c0
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_3_0 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_0_4_0        (volatile uint32_t *)0xff81e8c4
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_maxdiff_osdiff_lut2d_4_8 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_maxdiff_osdiff_lut2d_4_7 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_maxdiff_osdiff_lut2d_4_6 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_4_5 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_1_4_0        (volatile uint32_t *)0xff81e8c8
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_maxdiff_osdiff_lut2d_4_4 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_maxdiff_osdiff_lut2d_4_3 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_maxdiff_osdiff_lut2d_4_2 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_4_1 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_2_4_0        (volatile uint32_t *)0xff81e8cc
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_4_0 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_0_5_0        (volatile uint32_t *)0xff81e8d0
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_maxdiff_osdiff_lut2d_5_8 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_maxdiff_osdiff_lut2d_5_7 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_maxdiff_osdiff_lut2d_5_6 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_5_5 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_1_5_0        (volatile uint32_t *)0xff81e8d4
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_maxdiff_osdiff_lut2d_5_4 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_maxdiff_osdiff_lut2d_5_3 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_maxdiff_osdiff_lut2d_5_2 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_5_1 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_2_5_0        (volatile uint32_t *)0xff81e8d8
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_5_0 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_0_6_0        (volatile uint32_t *)0xff81e8dc
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_maxdiff_osdiff_lut2d_6_8 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_maxdiff_osdiff_lut2d_6_7 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_maxdiff_osdiff_lut2d_6_6 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_6_5 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_1_6_0        (volatile uint32_t *)0xff81e8e0
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_maxdiff_osdiff_lut2d_6_4 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_maxdiff_osdiff_lut2d_6_3 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_maxdiff_osdiff_lut2d_6_2 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_6_1 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_2_6_0        (volatile uint32_t *)0xff81e8e4
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_6_0 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_0_7_0        (volatile uint32_t *)0xff81e8e8
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_maxdiff_osdiff_lut2d_7_8 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_maxdiff_osdiff_lut2d_7_7 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_maxdiff_osdiff_lut2d_7_6 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_7_5 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_1_7_0        (volatile uint32_t *)0xff81e8ec
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_maxdiff_osdiff_lut2d_7_4 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_maxdiff_osdiff_lut2d_7_3 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_maxdiff_osdiff_lut2d_7_2 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_7_1 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_2_7_0        (volatile uint32_t *)0xff81e8f0
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_7_0 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_0_8_0        (volatile uint32_t *)0xff81e8f4
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_maxdiff_osdiff_lut2d_8_8 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_maxdiff_osdiff_lut2d_8_7 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_maxdiff_osdiff_lut2d_8_6 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_8_5 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_1_8_0        (volatile uint32_t *)0xff81e8f8
+//Bit 31:30        reserved
+//Bit 29:24        reg_os2_maxdiff_osdiff_lut2d_8_4 // unsigned ,    RW, default = 63
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_maxdiff_osdiff_lut2d_8_3 // unsigned ,    RW, default = 63
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_maxdiff_osdiff_lut2d_8_2 // unsigned ,    RW, default = 63
+//Bit  7: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_8_1 // unsigned ,    RW, default = 63
+#define P_VPP_OS_MAXDIFF_OSDIFF_LUT2D_2_8_0        (volatile uint32_t *)0xff81e8fc
+//Bit 31: 6        reserved
+//Bit  5: 0        reg_os2_maxdiff_osdiff_lut2d_8_0 // unsigned ,    RW, default = 63
+#define P_VPP_OS2_APL_INFO                         (volatile uint32_t *)0xff81e900
+//Bit 31:30        reserved
+//Bit 29:28        reg_os2_var_h_win_mode    // unsigned ,    RW, default = 2
+//Bit 27:25        reserved
+//Bit 24           reg_os2_var_v_win_mode    // unsigned ,    RW, default = 1
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_bld_alp_min       // unsigned ,    RW, default = 0
+//Bit 15:14        reserved
+//Bit 13: 8        reg_os2_bld_alp_max       // unsigned ,    RW, default = 63
+//Bit  7: 5        reserved
+//Bit  4           reg_os2_bld_alp_hflt_mode // unsigned ,    RW, default = 1  0:1x5   1:1x7
+//Bit  3: 2        reserved
+//Bit  1: 0        reg_os2_bld_alp_mode      // unsigned ,    RW, default = 2  0: cur,  1:lpf  2:min
+#define P_VPP_OS2_OS_MODE                          (volatile uint32_t *)0xff81e904
+//Bit 31:25        reserved
+//Bit 24           reg_os2_bld_alp_force_en  // unsigned ,    RW, default = 0  1:force
+//Bit 23:22        reserved
+//Bit 21:16        reg_os2_bld_alp_force_value // unsigned ,    RW, default = 0  value
+//Bit 15:14        reserved
+//Bit 13           reg_os2_os_max_mode       // unsigned ,    RW, default = 1  max 4os,  1:max 2os
+//Bit 12           reg_os2_os_min_mode       // unsigned ,    RW, default = 0  min 4os,  1:min 2os
+//Bit 11:10        reserved
+//Bit  9: 8        reg_os2_maxdiff_win_h_mode // unsigned ,    RW, default = 2
+//Bit  7: 6        reserved
+//Bit  5: 4        reg_os2_maxdiff_win_v_mode // unsigned ,    RW, default = 1
+//Bit  3: 1        reserved
+//Bit  0           reg_os2_cal_var_mode      // unsigned ,    RW, default = 0  rtl fix 0
+#define P_VPP_OS2_OS_MAX_LIMIT_OSMIN_INFO          (volatile uint32_t *)0xff81e908
+//Bit 31:16        reserved
+//Bit 15:13        reserved
+//Bit 12           reg_os2_osmin_hflt_mode   // unsigned ,    RW, default = 0
+//Bit 11:10        reserved
+//Bit  9: 8        reg_os2_osmin_mode        // unsigned ,    RW, default = 1
+//Bit  7: 0        reg_os2_limit             // unsigned ,    RW, default = 32
+#define P_VPP_OS2_HVAR_GAIN                        (volatile uint32_t *)0xff81e90c
+//Bit 31:24        reg_os2_hside_core        // unsigned ,    RW, default = 8
+//Bit 23:16        reg_os2_hside_gain        // unsigned ,    RW, default = 48
+//Bit 15: 8        reg_os2_hmid_core         // unsigned ,    RW, default = 2
+//Bit  7: 0        reg_os2_hmid_gain         // unsigned ,    RW, default = 48
+#define P_VPP_OS2_VVAR_GAIN                        (volatile uint32_t *)0xff81e910
+//Bit 31:24        reg_os2_vside_core        // unsigned ,    RW, default = 8
+//Bit 23:16        reg_os2_vside_gain        // unsigned ,    RW, default = 48
+//Bit 15: 8        reg_os2_vmid_core         // unsigned ,    RW, default = 2
+//Bit  7: 0        reg_os2_vmid_gain         // unsigned ,    RW, default = 48
+#define P_VPP_OS2_D0VAR_GAIN                       (volatile uint32_t *)0xff81e914
+//Bit 31:24        reg_os2_d0side_core       // unsigned ,    RW, default = 8
+//Bit 23:16        reg_os2_d0side_gain       // unsigned ,    RW, default = 48
+//Bit 15: 8        reg_os2_d0mid_core        // unsigned ,    RW, default = 2
+//Bit  7: 0        reg_os2_d0mid_gain        // unsigned ,    RW, default = 48
+#define P_VPP_OS2_D1VAR_GAIN                       (volatile uint32_t *)0xff81e918
+//Bit 31:24        reg_os2_d1side_core       // unsigned ,    RW, default = 8
+//Bit 23:16        reg_os2_d1side_gain       // unsigned ,    RW, default = 48
+//Bit 15: 8        reg_os2_d1mid_core        // unsigned ,    RW, default = 2
+//Bit  7: 0        reg_os2_d1mid_gain        // unsigned ,    RW, default = 48
+#define P_VPP_SR_CC_EN                             (volatile uint32_t *)0xff81e91c
+//Bit 31: 1        reserved
+//Bit  0           reg_sr_cc_en              // unsigned ,    RW, default = 1  sr color compensation enable
+#define P_VPP_SR_CC_YUV2RGB_OFSET                  (volatile uint32_t *)0xff81e920
+//Bit 31:24        reserved
+//Bit 23:12        reg_sr_cc_yuv2rgb_ofset_0 // unsigned ,    RW, default = 0  yuv2rgb pre-offset to yuv,
+//Bit 11: 0        reg_sr_cc_yuv2rgb_ofset_1 // unsigned ,    RW, default = 512  yuv2rgb pre-offset to yuv,
+#define P_VPP_SR_CC_YUV2RGB_MAT_0                  (volatile uint32_t *)0xff81e924
+//Bit 31:29        reserved
+//Bit 28:16        reg_sr_cc_yuv2rgb_mat3x3_1 // signed ,    RW, default = 0  yuv2rgb 3x3 matrix
+//Bit 15:13        reserved
+//Bit 12: 0        reg_sr_cc_yuv2rgb_mat3x3_0 // signed ,    RW, default = 1192  yuv2rgb 3x3 matrix
+#define P_VPP_SR_CC_YUV2RGB_MAT_1                  (volatile uint32_t *)0xff81e928
+//Bit 31:29        reserved
+//Bit 28:16        reg_sr_cc_yuv2rgb_mat3x3_3 // signed ,    RW, default = 1192  yuv2rgb 3x3 matrix
+//Bit 15:13        reserved
+//Bit 12: 0        reg_sr_cc_yuv2rgb_mat3x3_2 // signed ,    RW, default = 1836  yuv2rgb 3x3 matrix
+#define P_VPP_SR_CC_YUV2RGB_MAT_2                  (volatile uint32_t *)0xff81e92c
+//Bit 31:29        reserved
+//Bit 28:16        reg_sr_cc_yuv2rgb_mat3x3_5 // signed ,    RW, default = -547  yuv2rgb 3x3 matrix
+//Bit 15:13        reserved
+//Bit 12: 0        reg_sr_cc_yuv2rgb_mat3x3_4 // signed ,    RW, default = -218  yuv2rgb 3x3 matrix
+#define P_VPP_SR_CC_YUV2RGB_MAT_3                  (volatile uint32_t *)0xff81e930
+//Bit 31:29        reserved
+//Bit 28:16        reg_sr_cc_yuv2rgb_mat3x3_7 // signed ,    RW, default = 2166  yuv2rgb 3x3 matrix
+//Bit 15:13        reserved
+//Bit 12: 0        reg_sr_cc_yuv2rgb_mat3x3_6 // signed ,    RW, default = 1192  yuv2rgb 3x3 matrix
+#define P_VPP_SR_CC_YUV2RGB_MAT_F                  (volatile uint32_t *)0xff81e934
+//Bit 31:13        reserved
+//Bit 12: 0        reg_sr_cc_yuv2rgb_mat3x3_8 // signed ,    RW, default = 0  yuv2rgb 3x3 matrix
+#define P_VPP_SR_CC_YUV2RGB_CLIP_RS                (volatile uint32_t *)0xff81e938
+//Bit 31:28        reserved
+//Bit 27:16        reg_sr_cc_yuv2rgb_clip_0  // unsigned ,    RW, default = 0  yuv2rgb converted RGB clipping range
+//Bit 15: 4        reg_sr_cc_yuv2rgb_clip_1  // unsigned ,    RW, default = 1023  yuv2rgb converted RGB clipping range
+//Bit  3: 2        reserved
+//Bit  1: 0        reg_sr_cc_yuv2rgb_rs      // unsigned ,    RW, default = 0  matrix normalization right shift extra bits, norm= (1<<(10+rs))
+#define P_VPP_SR_CC_C_GAIN                         (volatile uint32_t *)0xff81e93c
+//Bit 31:16        reserved
+//Bit 15: 8        reg_sr_cc_low_c_gain      // unsigned ,    RW, default = 0  64 normalize as "1", dft=0
+//Bit  7: 0        reg_sr_cc_high_c_gain     // unsigned ,    RW, default = 32  64 normalize as "1", dft=32
+#define P_VPP_SR_CC_ADP_YWT_THD_GAIN               (volatile uint32_t *)0xff81e940
+//Bit 31:24        reg_sr_cc_adp_ywt_th1     // unsigned ,    RW, default = 220  th1 of adaptive luma weighting, dft = 220
+//Bit 23:16        reg_sr_cc_adp_ywt_th0     // unsigned ,    RW, default = 32  th0 of adaptive luma weighting, dft = 32
+//Bit 15: 8        reg_sr_cc_adp_ywt_gain1   // unsigned ,    RW, default = 64  gain1 of adaptive luma weighting, 16 normalize as "1", dft = 64
+//Bit  7: 0        reg_sr_cc_adp_ywt_gain0   // unsigned ,    RW, default = 32  gain0 of adaptive luma weighting, 16 normalize as "1", dft = 32
+#define P_VPP_SR_CC_ADP_CWT_THD_GAIN               (volatile uint32_t *)0xff81e944
+//Bit 31:24        reg_sr_cc_adp_cwt_th1     // unsigned ,    RW, default = 220  th1 of adaptive chroma weighting, dft = 220
+//Bit 23:16        reg_sr_cc_adp_cwt_th0     // unsigned ,    RW, default = 32  th0 of adaptive chroma weighting, dft = 32
+//Bit 15: 8        reg_sr_cc_adp_cwt_gain1   // unsigned ,    RW, default = 64  gain1 of adaptive chroma weighting, 16 normalize as "1", dft = 64
+//Bit  7: 0        reg_sr_cc_adp_cwt_gain0   // unsigned ,    RW, default = 32  gain0 of adaptive chroma weighting, 16 normalize as "1", dft = 32
+#define P_VPP_SR_DEBUG_DEMO_WND_EN                 (volatile uint32_t *)0xff81e948
+//Bit 31: 8        reserved
+//Bit  7: 5        reserved
+//Bit  4           reg_sr_debug_demo_en      // unsigned ,    RW, default = 0
+//Bit  3: 1        reserved
+//Bit  0           reg_sr_debug_demo_inverse // unsigned ,    RW, default = 0
+#define P_VPP_SR_DEBUG_DEMO_WND_COEF_1             (volatile uint32_t *)0xff81e94c
+//Bit 31:28        reserved
+//Bit 27:16        reg_debug_demo_wnd_3      // unsigned ,    RW, default = 2160  control debug window row size
+//Bit 15:12        reserved
+//Bit 11: 0        reg_debug_demo_wnd_2      // unsigned ,    RW, default = 1920  ontrol debug window col size
+#define P_VPP_SR_DEBUG_DEMO_WND_COEF_0             (volatile uint32_t *)0xff81e950
+//Bit 31:28        reserved
+//Bit 27:16        reg_debug_demo_wnd_1      // unsigned ,    RW, default = 0  control debug window row size
+//Bit 15:12        reserved
+//Bit 11: 0        reg_debug_demo_wnd_0      // unsigned ,    RW, default = 0  control debug window col size
+// synopsys translate_off
+// synopsys translate_on
+//
+// Closing file:  ./vid_sharp_cd_page1_regs.h
+//
 //=============================================================================================================
 //Vpss(clk1) Portion   8'h80-8'h9f
 //=============================================================================================================
@@ -44218,7 +43089,7 @@
 #define P_DPSS_SRC1_DCG_YDS_STEP                   (volatile uint32_t *)0xff871c98
 //Bit 31:0 reg_src1_dcg_yds_step              // unsigned ,  RW, default = 32'h8000 reg_src1_dcg_yds_step
 #define P_DPSS_SRC1_DCG_CDS_STEP                   (volatile uint32_t *)0xff871c9c
-//Bit 31:0 reg_src1_dcg_cds_step              // unsigned ,  RW, default = 32'h8000 reg_src1_dcg_cds_step
+//Bit 31:0 reg_src1_dcg_cds_step              // unsigned ,  RW, default = 32'h10000 reg_src1_dcg_cds_step
 #define P_DPSS_SRC1_DV_PYMD_STEP                   (volatile uint32_t *)0xff871ca0
 //Bit 31:0 reg_src1_dv_pymd_step              // unsigned ,  RW, default = 32'h8000 reg_src1_dv_pymd_step,must be burst4 align
 #define P_DPSS_SRC1_DV_HIST_STEP                   (volatile uint32_t *)0xff871ca4
@@ -46955,7 +45826,7 @@
 //
 #define P_INP_RMIF_TOP_CTRL                        (volatile uint32_t *)0xff876000
 //Bit 31    reg_luma_only     // unsigned , RW ,default = 0
-//Bit 30    reserved
+//Bit 30    reg_ram_rst     // unsigned , RW ,default = 0
 //Bit 29    reg_last_line_end // unsigned , RW ,default = 1
 //Bit 28    reg_last_line_mode// unsigned , RW ,default = 0
 //Bit 27:15 reg_luma_last_line_cnt // unsigned , RW ,default = 0
@@ -47156,7 +46027,8 @@
 //Bit 15:13     reserved
 //Bit 12:0      post_win_uv_end_v         //unsigned, RW, default = 0 ;
 #define P_INP_RMIF_MMU_CTRL                        (volatile uint32_t *)0xff87607c
-//Bit 31:7      reserved
+//Bit 31:30     reg_gclk_ctrl           //unsigned, RW ,default = 0 ;
+//Bit 29:7      reserved
 //Bit 6:2       reg_mmu_pre_num         //unsigned, RW, default = 4 ;
 //Bit 1         reg_mmu_pg_mode         //unsigned, RW ,default = 0 ;
 //Bit 0         reg_mmu_mode_en         //unsigned, RW, default = 0 ;
@@ -53272,7 +52144,7 @@
 //
 #define P_DAE_RMIF_TOP_CTRL                        (volatile uint32_t *)0xff87d300
 //Bit 31    reg_luma_only     // unsigned , RW ,default = 0
-//Bit 30    reserved
+//Bit 30    reg_ram_rst       // unsigned , RW ,default = 0
 //Bit 29    reg_last_line_end // unsigned , RW ,default = 1
 //Bit 28    reg_last_line_mode// unsigned , RW ,default = 0
 //Bit 27:15 reg_luma_last_line_cnt // unsigned , RW ,default = 0
@@ -53475,7 +52347,8 @@
 //Bit 15:13     reserved
 //Bit 12:0      post_win_uv_end_v         //unsigned, RW, default = 0 ;
 #define P_DAE_RMIF_MMU_CTRL                        (volatile uint32_t *)0xff87d37c
-//Bit 31:7      reserved
+//Bit 31:30     reg_gclk_ctrl           //unsigned, RW ,default = 0 ;
+//Bit 29:7      reserved
 //Bit 6:2       reg_mmu_pre_num         //unsigned, RW, default = 4 ;
 //Bit 1         reg_mmu_pg_mode         //unsigned, RW ,default = 0 ;
 //Bit 0         reg_mmu_mode_en         //unsigned, RW, default = 0 ;
@@ -54193,6 +53066,46 @@
 //Bit 28:16  reg_nr_out_win_vend            //unsigned, RW, default=0
 //Bit 15:13  reserved
 //Bit 12:0   reg_nr_out_win_vbgn            //unsigned, RW, default=0
+#define P_DPSS_DPE_BBD_IN_CFG                      (volatile uint32_t *)0xff8803c0
+//Bit 31:8  reserved
+//Bit 7:4   reg_bbd_in_path_sel                  //unsigned, RW, default=4'hf,0-nr wr,1-di wr,2-dv wr,3 pps wr
+//Bit 3     reserved
+//Bit 2:0   reg_bbd_in_sw_cfg                    //unsigned, RW, default=0
+#define P_DPSS_DPE_BBD_IN_X_SLC0                   (volatile uint32_t *)0xff8803c4
+//Bit 31:29 reserved
+//Bit 28:16 reg_bbd_in_slc0_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_bbd_in_slc0_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_BBD_IN_X_SLC1                   (volatile uint32_t *)0xff8803c8
+//Bit 31:29 reserved
+//Bit 28:16 reg_bbd_in_slc1_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_bbd_in_slc1_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_BBD_IN_X_SLC2                   (volatile uint32_t *)0xff8803cc
+//Bit 31:29 reserved
+//Bit 28:16 reg_bbd_in_slc2_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_bbd_in_slc2_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_BBD_IN_X_SLC3                   (volatile uint32_t *)0xff8803d0
+//Bit 31:29 reserved
+//Bit 28:16 reg_bbd_in_slc3_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_bbd_in_slc3_xbgn              //unsigned, RW, default=0
+#define P_DPSS_DPE_BBD_IN_FRM_SIZE                 (volatile uint32_t *)0xff8803d4
+//Bit 31:29 reserved
+//Bit 28:16 reg_bbd_in_frm_hsize              //unsigned, RW, default=1920
+//Bit 15:13 reserved
+//Bit 12:0  reg_bbd_in_frm_vsize              //unsigned, RW, default=1080
+#define P_DPSS_DPE_BBD_IN_SLC_OVLP01               (volatile uint32_t *)0xff8803d8
+//Bit 31:24 reg_bbd_in_slc1_rgt_ovlp              //unsigned, RW, default=0
+//Bit 23:16 reg_bbd_in_slc1_lft_ovlp              //unsigned, RW, default=0
+//Bit 15:8  reg_bbd_in_slc0_rgt_ovlp              //unsigned, RW, default=0
+//Bit  7:0  reg_bbd_in_slc0_lft_ovlp              //unsigned, RW, default=0
+#define P_DPSS_DPE_BBD_IN_SLC_OVLP23               (volatile uint32_t *)0xff8803dc
+//Bit 31:24 reg_bbd_in_slc3_rgt_ovlp              //unsigned, RW, default=0
+//Bit 23:16 reg_bbd_in_slc3_lft_ovlp              //unsigned, RW, default=0
+//Bit 15:8  reg_bbd_in_slc2_rgt_ovlp              //unsigned, RW, default=0
+//Bit  7:0  reg_bbd_in_slc2_lft_ovlp              //unsigned, RW, default=0
 #define P_DPSS_DPE_INTF_WRARB_BADDR                (volatile uint32_t *)0xff880180
 #define P_DPSS_DPE_INTF_RDARB0_BADDR               (volatile uint32_t *)0xff8801c0
 #define P_DPSS_DPE_INTF_RDARB1_BADDR               (volatile uint32_t *)0xff880200
@@ -54221,7 +53134,7 @@
 //Bit 6     reg_little_endian // unsigned , RW, default = 1, 1: little endian 0:big endian enable
 //Bit 5     reg_y_rev         // unsigned , RW, default = 0, vertical reverse enable
 //Bit 4     reg_x_rev         // unsigned , RW, default = 0, horizontal reverse enable
-//Bit 3     reserved
+//Bit 3     reg_ram_rst       // unsigned , RW, default = 0
 //Bit 2:0   reg_pack_mode     // unsigned , RW, default = 3, 0:4bit 1:8bit 2:16bit 3:32bit 4:64bit 5:128bit
 #define P_VPU_VPSS_RMIF_CTRL2                      (volatile uint32_t *)0xff880404
 //Bit 31:30 reg_sw_rst        // unsigned , RW, default = 0,
@@ -58110,7 +57023,7 @@
 //
 #define P_DCT_YCFLT_RMIF_TOP_CTRL                  (volatile uint32_t *)0xff885f00
 //Bit 31    reg_luma_only     // unsigned , RW ,default = 0
-//Bit 30    reserved
+//Bit 30    reg_ram_rst        // unsigned , RW ,default = 0
 //Bit 29    reg_last_line_end // unsigned , RW ,default = 1
 //Bit 28    reg_last_line_mode// unsigned , RW ,default = 0
 //Bit 27:15 reg_luma_last_line_cnt // unsigned , RW ,default = 0
@@ -58313,7 +57226,8 @@
 //Bit 15:13     reserved
 //Bit 12:0      post_win_uv_end_v         //unsigned, RW, default = 0 ;
 #define P_DCT_YCFLT_RMIF_MMU_CTRL                  (volatile uint32_t *)0xff885f7c
-//Bit 31:7      reserved
+//Bit 31:30     reg_gclk_ctrl           //unsigned, RW ,default = 0 ;
+//Bit 29:7      reserved
 //Bit 6:2       reg_mmu_pre_num         //unsigned, RW, default = 4 ;
 //Bit 1         reg_mmu_pg_mode         //unsigned, RW ,default = 0 ;
 //Bit 0         reg_mmu_mode_en         //unsigned, RW, default = 0 ;

@@ -7,7 +7,7 @@
 //
 // Project name: t6x
 //
-// Create time: Wed Mar 26 10:34:21 CST 2025 by testuser
+// Create time: Tue Jun 17 19:29:03 CST 2025 by testuser
 //
 // ./REG_LIST_RTL.h
 //
@@ -18,7 +18,7 @@
 #else
 #define REGISTER_H
 
-#if 0
+
 #ifndef VERIFICATION
     #define Wr64(addr, data) *(volatile uint64_t *)(addr)=(data)
     #define Rd64(addr) *(volatile uint64_t *)(addr)
@@ -30,10 +30,9 @@
       Wr(reg, ((Rd(reg) & ~(((1L<<(len))-1)<<(start))) | ((uint32_t)(val & ((1L<<len)-1)) << (start))))
 
 
-    #include "dos_register.h"
+    //#include "dos_register.h"
 #else
     #include "dpi.h"
-#endif
 #endif
 //
 // Reading file:  ./REG_LIST_RTL.h
@@ -2718,6 +2717,20 @@
 #define ETH_TEST_BUS                               ((0x0049  << 2) + 0xfe380000)
 #define ETH_EEE_CTRL                               ((0x0050  << 2) + 0xfe380000)
 #define PHY_CLK_CTRL                               ((0x0051  << 2) + 0xfe380000)
+#define PHY_BLW_CTRL                               ((0x0052  << 2) + 0xfe380000)
+#define TEST_EEE_TIMER                             ((0x0053  << 2) + 0xfe380000)
+#define TEST_IDLE_TIMER                            ((0x0054  << 2) + 0xfe380000)
+#define DESC_CTRL                                  ((0x0055  << 2) + 0xfe380000)
+#define TCTR_CTRL                                  ((0x0056  << 2) + 0xfe380000)
+#define DSP_ERR_CTRL                               ((0x0057  << 2) + 0xfe380000)
+#define DSP_WAKE_CNT                               ((0x0058  << 2) + 0xfe380000)
+#define DSP_ERR_SHIFT1                             ((0x0059  << 2) + 0xfe380000)
+#define DSP_ERR_SHIFT2                             ((0x0060  << 2) + 0xfe380000)
+#define DSP_ERR_SHIFT3                             ((0x0061  << 2) + 0xfe380000)
+#define DSP_ERR_SHIFT4                             ((0x0062  << 2) + 0xfe380000)
+#define DSP_DELAY_CFG1                             ((0x0063  << 2) + 0xfe380000)
+#define DSP_DELAY_CFG2                             ((0x0064  << 2) + 0xfe380000)
+#define DESC_CTRL2                                 ((0x0065  << 2) + 0xfe380000)
 //========================================================================
 //  Ethernet TOP
 //========================================================================
@@ -11613,6 +11626,7 @@
 #define VDIN_VSHRK_SIZE_M1                         ((0x12d9  << 2) + 0xff800000)
 #define VDIN_MAT1_SIZE                             ((0x12db  << 2) + 0xff800000)
 #define VDIN_MAT0_SIZE                             ((0x12dc  << 2) + 0xff800000)
+#define VDIN_IN_SIZE                               ((0x12dd  << 2) + 0xff800000)
 //dither
 #define VDIN_DITH_CTRL                             ((0x12e0  << 2) + 0xff800000)
 #define VDIN_DITH_LUT_1                            ((0x12e1  << 2) + 0xff800000)
@@ -11958,6 +11972,7 @@
 
 #define VDIN0_MAT1_SIZE                     VDIN_MAT1_SIZE
 #define VDIN0_MAT0_SIZE                     VDIN_MAT0_SIZE
+#define VDIN0_IN_SIZE                       VDIN_IN_SIZE
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -12262,7 +12277,7 @@
 
 #define VDIN1_MAT1_SIZE                    ((VDIN1_OFFSET << 2) +  VDIN_MAT1_SIZE    )
 #define VDIN1_MAT0_SIZE                    ((VDIN1_OFFSET << 2) +  VDIN_MAT0_SIZE    )
-
+#define VDIN1_IN_SIZE                      ((VDIN1_OFFSET << 2) +  VDIN_IN_SIZE      )
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -12273,50 +12288,7 @@
 // REG_BASE:  LCD0_VCBUS_BASE = 0x14
 // -----------------------------------------------
 //===========================================================================
-//
-// Reading file:  ./lcd_regs.h
-//
-// 0x00 - 0x9f
-//`include "ldc_cbus.h"  no use move out
-#define LCD_GAMMA_CNTL_PORT                        ((0x14a0  << 2) + 0xff800000)
-#define LCD_GAMMA_DATA_PORT                        ((0x14a1  << 2) + 0xff800000)
-#define LCD_GAMMA_ADDR_PORT                        ((0x14a2  << 2) + 0xff800000)
-#define LCD_GAMMA_VCOM_HSWITCH_ADDR                ((0x14a3  << 2) + 0xff800000)
-#define LCD_RGB_BASE_ADDR                          ((0x14a5  << 2) + 0xff800000)
-#define LCD_RGB_COEFF_ADDR                         ((0x14a6  << 2) + 0xff800000)
-#define LCD_POL_CNTL_ADDR                          ((0x14a7  << 2) + 0xff800000)
-#define LCD_DITH_CNTL_ADDR                         ((0x14a8  << 2) + 0xff800000)
-#define LCD_GAMMA_PROBE_CTRL                       ((0x14a9  << 2) + 0xff800000)
-//read only
-#define LCD_GAMMA_PROBE_COLOR_L                    ((0x14aa  << 2) + 0xff800000)
-#define LCD_GAMMA_PROBE_COLOR_H                    ((0x14ab  << 2) + 0xff800000)
-#define LCD_GAMMA_PROBE_HL_COLOR                   ((0x14ac  << 2) + 0xff800000)
-#define LCD_GAMMA_PROBE_POS_X                      ((0x14ad  << 2) + 0xff800000)
-#define LCD_GAMMA_PROBE_POS_Y                      ((0x14ae  << 2) + 0xff800000)
-#define LCD_LCD_MCU_CTL                            ((0x14b0  << 2) + 0xff800000)
-#define LCD_LCD_MCU_DATA_0                         ((0x14b1  << 2) + 0xff800000)
-#define LCD_LCD_MCU_DATA_1                         ((0x14b2  << 2) + 0xff800000)
-#define LCD_LCD_PORT_SWAP                          ((0x14b3  << 2) + 0xff800000)
-//`define LCD_GAMMA_CNTL_PORT0         8'hb4
-//`define LCD_GAMMA_DATA_PORT0         8'hb5
-//`define LCD_GAMMA_ADDR_PORT0         8'hb6
-#define LCD_LDC_AXI_UGT                            ((0x14b7  << 2) + 0xff800000)
-#define LCD_VAC9001_ADDR                           ((0x14c0  << 2) + 0xff800000)
-#define LCD_VAC9001_DATA                           ((0x14c1  << 2) + 0xff800000)
-#define LCD_VAC_CNTL                               ((0x14c2  << 2) + 0xff800000)
-#define LCD_VAC_DMA_H_BGN                          ((0x14c3  << 2) + 0xff800000)
-#define LCD_VAC_DMA_V_BGN                          ((0x14c4  << 2) + 0xff800000)
-#define LCD_VAC9001_DBG_CTRL                       ((0x14c5  << 2) + 0xff800000)
-//ambight
-//`define LDC_AMBIGHT_HSIZE            8'hc6
-//`define LDC_AMBIGHT_VSIZE            8'hc7
-//`define LDC_AMBIGHT_STAT_NUM         8'hc8
-//`define LDC_INTP_CTRL                8'hc9
-//`define LDC_SPI_INTP_CTRL            8'hca
-//`define LDC_RO_TO_BCON               8'hcb
-//
-// Closing file:  ./lcd_regs.h
-//
+//`include "lcd_regs.h"
 //===========================================================================
 // -----------------------------------------------
 // REG_BASE:  LCD1_VCBUS_BASE = 0x15
@@ -13057,6 +13029,8 @@
 // Bit 15: 8 R, Cr or B
 // Bit  7: 0 R, Output Alpha[8:1]
 #define VIU_OSD1_TEST_RDDATA2                      ((0x1a60  << 2) + 0xff800000)
+#define VIU_OSD1_BG_ED_SEL                         ((0x1a63  << 2) + 0xff800000)
+#define VIU_OSD1_WIN_SIZE                          ((0x1a68  << 2) + 0xff800000)
 // Bit    15 RW, prot_en: 1=Borrow PROT's FIFO storage, either for rotate or non-rotate.
 // Bit 12: 0 RW, effective FIFO size when prot_en=1.
 #define VIU_OSD1_PROT_CTRL                         ((0x1a2e  << 2) + 0xff800000)
@@ -13196,6 +13170,8 @@
 // Bit 15: 8 R, Cr or B
 // Bit  7: 0 R, Output Alpha[8:1]
 #define VIU_OSD2_TEST_RDDATA2                      ((0x1a61  << 2) + 0xff800000)
+#define VIU_OSD2_BG_ED_SEL                         ((0x1a62  << 2) + 0xff800000)
+#define VIU_OSD2_WIN_SIZE                          ((0x1a69  << 2) + 0xff800000)
 // Bit    15 RW, prot_en: 1=Borrow PROT's FIFO storage, either for rotate or non-rotate.
 // Bit 12: 0 RW, effective FIFO size when prot_en=1.
 #define VIU_OSD2_PROT_CTRL                         ((0x1a4e  << 2) + 0xff800000)
@@ -14659,6 +14635,7 @@
 //Bit 31:16  vertical scaler field initial phase for bottom field
 //Bit 15:0  vertical scaler field initial phase for top field
 #define VPP_VSC_INI_PHASE                          ((0x1d0e  << 2) + 0xff800000)
+#define VPP_PATH_CTRL                              ((0x1d0f  << 2) + 0xff800000)
 //Bit 28:16 region1 startp
 //Bit 12:0 region2 startp
 #define VPP_HSC_REGION12_STARTP                    ((0x1d10  << 2) + 0xff800000)
@@ -15074,7 +15051,7 @@
 
 
 
-//  for blowing each low, high, low_slope, high_slope group:
+//  for following each low, high, low_slope, high_slope group:
 //            a_____________b
 //            /             \               a = low  + 2^low_slope
 //           /               \              b = high - 2^high_slope
@@ -17728,6 +17705,7 @@
 //Bit    9    vpu_dma_intr_sw1         //unsigned, W1T, sw trigger for lut_dma
 //Bit    8    vpu_dma_intr_sw0         //unsigned, W1T, sw trigger for lut_dma
 //Bit  7:0    vpu_dma_intr_sel0        //unsigned, RW, select dma interrupt 0:venc2_go_field 1:tcon_intr 2,3: reserved
+#define VPU_VDIN_DV_HOLD_CTRL                      ((0x2718  << 2) + 0xff800000)
 // [31:21] Reserved.
 // [20:18] cntl_encx_clk_sel
 // [17:16] cntl_vencl_dpi_sel_clk
@@ -18383,6 +18361,8 @@
 #define VPU_ARB_CTRL0                              ((0x273b  << 2) + 0xff800000)
 #define VPU_ARB_CTRL1                              ((0x273c  << 2) + 0xff800000)
 #define VPU_ARB_CTRL2                              ((0x273d  << 2) + 0xff800000)
+#define VPU_ARB_CTRL3                              ((0x273e  << 2) + 0xff800000)
+#define VPU_ARB_SW_RST                             ((0x273f  << 2) + 0xff800000)
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -20918,14 +20898,14 @@
 //Bit  31:16   mark_hsize				// unsigned, RW, default =1820
 //Bit  15:0    mark_vsize				// unsigned, RW, default =1820
 #define WM_FREQ_DIST_LEFT                          ((0x31b4  << 2) + 0xff800000)
-//Bit  31:30  reserved
-//Bit  29:0  freq_dist_left				// unsigned, RW, default =21092          // frequency_distance [n][0]  each is 10bits, there is 3 dist
+//Bit  31:21  reserved
+//Bit  20:0  freq_dist_left				// unsigned, RW, default =21092          // frequency_distance [n][0]  each is 10bits, there is 3 dist
 #define WM_FREQ_DIST_RIGHT                         ((0x31b5  << 2) + 0xff800000)
-//Bit  31:30  reserved
-//Bit  29:0  freq_dist_right			// unsigned, RW, default =21092          // frequency_distance [n][0]  each is 10bits, there is 3 dist
+//Bit  31:21  reserved
+//Bit  20:0  freq_dist_right			// unsigned, RW, default =21092          // frequency_distance [n][0]  each is 10bits, there is 3 dist
 #define WM_FREQ_DIST_TOP                           ((0x31b6  << 2) + 0xff800000)
-//Bit  31:30  reserved
-//Bit  29:0  freq_dist_top				// unsigned, RW, default =21092          // frequency_distance [n][0]  each is 10bits, there is 3 dist
+//Bit  31:21  reserved
+//Bit  20:0  freq_dist_top				// unsigned, RW, default =21092          // frequency_distance [n][0]  each is 10bits, there is 3 dist
 #define WM_SYMBOLS_XPOS                            ((0x31b7  << 2) + 0xff800000)
 //Bit  31:16  symbols_xpos_start		// unsigned, RW, default =1536      // SYMBOLS_XPOS * h_res
 //Bit  15:0   symbols_xpos_end			// unsigned, RW, default =3356        // SYMBOLS_XPOS * h_res + mark_hsize
@@ -20933,34 +20913,38 @@
 //Bit  31:16  symbols_ypos_start		// unsigned, RW, default =756      // SYMBOLS_yPOS * y_res
 //Bit  15:0   symbols_ypos_end			// unsigned, RW, default =1536        // SYMBOLS_yPOS * y_res + mark_vsize
 #define WM_STORAGE_SETTING                         ((0x31b9  << 2) + 0xff800000)
-//Bit  31:16  direction_max				// unsigned, RW, default = 80
+//Bit  31:30  reserved
+//Bit  29:16  direction_max				// unsigned, RW, default = 80
 //Bit	  15  reserved
 //Bit   14:8  storage_s					// unsigned, RW, default =18    // biggest is 72      S
 //Bit      7  reserved
 //Bit    6:0  storage_max_distance		// unsigned, RW, default =36    // biggest is 72      max_distance
 #define WM_VIDEO_RESOLUTION                        ((0x31ba  << 2) + 0xff800000)
-//Bit  31:16  h_res						// unsigned, RW, default =3840                   // video hsize
-//Bit  15:0   v_res						// unsigned, RW, default =2160                   // video vsize
+//Bit  31:16  h_res						// unsigned, RW, default =0                   // video hsize
+//Bit  15:0   v_res						// unsigned, RW, default =0                   // video vsize
+#define WM_NOISE_SHIFT                             ((0x31bb  << 2) + 0xff800000)
+//Bit 31:13	reserved
+//Bit 12:0  end_pos_x_reg_rd			//unsigned, RW, default =0
 //-------- 0xbb -> 0xc6 RESERVED: Previously EMBEDDING_STRENGTH_THRESHOLD/BG
 //0xbb->0xbf in use. 0xc0 to 0xc6 not in use
-#define WM_SYM_8K_SHIFT                            ((0x31bb  << 2) + 0xff800000)
+//`define WM_SYM_8K_SHIFT 8'hbb
 //Bit 31:12  reserved
 //Bit 11:8   ol_symbols_xed        		// unsigned, RW, default =15
 //Bit 7:4    reserved
 //Bit 3:0    ol_symbols_xst        		// unsigned, RW, default =0
-#define WM_SYM_SCALE_8K_SHIFT0                     ((0x31bc  << 2) + 0xff800000)
+//`define WM_SYM_SCALE_8K_SHIFT0 8'hbc
 //Bit 31:27     reserved
 //Bit 26:20  step_line_start_ext    	// unsigned, RW, default =0
 //Bit 19:18  mark_stat_xed          	// unsigned, RW, default =3
 //Bit 17:16  mark_stat_xst          	// unsigned, RW, default =0
 //Bit 15:0   end_pos_x_storage_ext  	// unsigned, RW, default = 0
-#define WM_SYM_SCALE_8K_SHIFT1                     ((0x31bd  << 2) + 0xff800000)
+//`define WM_SYM_SCALE_8K_SHIFT1 8'hbd
 //Bit 31:16   scale_hcnt_xed        	// unsigned, RW, default =63
 //Bit 15:0    scale_hcnt_xst        	// unsigned, RW, default =0
-#define WM_SYM_SCALE_8K_SHIFT2                     ((0x31be  << 2) + 0xff800000)
+//`define WM_SYM_SCALE_8K_SHIFT2 8'hbe
 //Bit 31:16  sym_hcnt_xed           	// unsigned, RW, default =31
 //Bit 15:0   sym_hcnt_xst           	// unsigned, RW, default =0
-#define WM_BLEND_8K_SHIFT                          ((0x31bf  << 2) + 0xff800000)
+//`define WM_BLEND_8K_SHIFT 8'hbf
 //Bit 31:16  pic_ext_xed            	// unsigned, RW, default =65535
 //Bit 15:0   pic_ext_xst            	// unsigned, RW, default =0
 #define WM_AM_LUT_DATA_PORT                        ((0x31c7  << 2) + 0xff800000)
@@ -23537,6 +23521,8 @@
 #define VIU_OSD3_FIFO_CTRL_STAT                    ((0x3d9c  << 2) + 0xff800000)
 #define VIU_OSD3_TEST_RDDATA                       ((0x3d9d  << 2) + 0xff800000)
 #define VIU_OSD3_TEST_RDDATA2                      ((0x3da2  << 2) + 0xff800000)
+#define VIU_OSD3_BG_ED_SEL                         ((0x3da3  << 2) + 0xff800000)
+#define VIU_OSD3_WIN_SIZE                          ((0x3da4  << 2) + 0xff800000)
 #define VIU_OSD3_PROT_CTRL                         ((0x3d9e  << 2) + 0xff800000)
 #define VIU_OSD3_MALI_UNPACK_CTRL                  ((0x3d9f  << 2) + 0xff800000)
 #define VIU_OSD3_DIMM_CTRL                         ((0x3da0  << 2) + 0xff800000)
@@ -23586,6 +23572,8 @@
 #define VIU_OSD4_FIFO_CTRL_STAT                    ((0x3ddc  << 2) + 0xff800000)
 #define VIU_OSD4_TEST_RDDATA                       ((0x3ddd  << 2) + 0xff800000)
 #define VIU_OSD4_TEST_RDDATA2                      ((0x3de2  << 2) + 0xff800000)
+#define VIU_OSD4_BG_ED_SEL                         ((0x3de3  << 2) + 0xff800000)
+#define VIU_OSD4_WIN_SIZE                          ((0x3de4  << 2) + 0xff800000)
 #define VIU_OSD4_PROT_CTRL                         ((0x3dde  << 2) + 0xff800000)
 #define VIU_OSD4_MALI_UNPACK_CTRL                  ((0x3ddf  << 2) + 0xff800000)
 #define VIU_OSD4_DIMM_CTRL                         ((0x3de0  << 2) + 0xff800000)
@@ -26811,11 +26799,11 @@
 #define VPU_DOLBY_IRQ_CTRL0                        ((0x4503  << 2) + 0xff800000)
 //Bit 31:21         reserved
 //Bit 20            reg_irq0_flg_sel                  // unsigned ,  RW,  default = 0
-//Bit 19:18         reserved
-//Bit 17:0          reg_irq0_en                       // unsigned ,  RW,  default = 0
+//Bit 19            reserved
+//Bit 18:0          reg_irq0_en                       // unsigned ,  RW,  default = 0
 #define VPU_DOLBY_IRQ_CTRL1                        ((0x4504  << 2) + 0xff800000)
-//Bit 31:18         reserved
-//Bit 17:0          reg_irq0_clr                      // unsigned ,  RW,  default = 0
+//Bit 31:19         reserved
+//Bit 18:0          reg_irq0_clr                      // unsigned ,  RW,  default = 0
 #define VPU_DOLBY_IRQ_CTRL2                        ((0x4505  << 2) + 0xff800000)
 //Bit 31:21         reserved
 //Bit 20            reg_irq1_flg_sel                  // unsigned ,  RW,  default = 0
@@ -26829,7 +26817,8 @@
 //Bit 30:18         reg_detunnel_hsize                // unsigned ,  RW,  default = 1920
 //Bit 17:0          reg_detunnel_sel                  // unsigned ,  RW,  default = 34658
 #define VPU_DOLBY_WRAP_PROB_CTRL                   ((0x4508  << 2) + 0xff800000)
-//Bit 31:8          reserved                        // unsigned
+//Bit 31:10         reserved                        // unsigned
+//Bit 9:8           reg_prob_slc_idx_sel            // unsigned ,  RW,  default = 0
 //Bit 7:2           reg_prob_sel                    // unsigned ,  RW,  default = 0
 //Bit 1:1           reg_prob_clr                    // unsigned ,  RW,  default = 0
 //Bit 0:0           reg_prob_en                     // unsigned ,  RW,  default = 0
@@ -27012,8 +27001,8 @@
 //Bit 7:1           reserved
 //Bit 0             reg_hdr2_rdma_trig_sel            //unsigned, RW, default = 0
 #define VPU_DOLBY_WRAP_RO_IRQ0                     ((0x4530  << 2) + 0xff800000)
-//Bit 31:18        reserved
-//Bit 17:0         ro_irq0_status                    // unsigned ,  RO,  default = 0
+//Bit 31:19        reserved
+//Bit 18:0         ro_irq0_status                    // unsigned ,  RO,  default = 0
 #define VPU_DOLBY_WRAP_RO_IRQ1                     ((0x4531  << 2) + 0xff800000)
 //Bit 31:17        reserved
 //Bit 16:0         ro_irq1_status                    // unsigned ,  RO,  default = 0
@@ -27457,7 +27446,7 @@
 //Bit 6         reg_little_endian        //unsigned, RW, default=1
 //Bit 5         reg_y_rev                //unsigned, RW, default=0
 //Bit 4         reg_x_rev                //unsigned, RW, default=0
-//Bit 3         reserved
+//Bit 3         reg_ram_rst              //unsigned, RW, default=0
 //Bit 2:0       reg_pack_mode            //unsigned, RW, default=0
 #define DOLBY_TOP2_PYUP_RMIF_CTRL2                 ((0x4812  << 2) + 0xff800000)
 //Bit 31:30       reg_sw_rst            //unsigned, RW, default=0
@@ -29133,8 +29122,8 @@
 //Bit 31: 6        reserved
 //Bit  5: 0        reg_pi_os_adp_lut_8       // unsigned ,    RW, default = 0
 #define VPP_PI_GLB_GAIN                            ((0x5088  << 2) + 0xff800000)
-//Bit 31: 6        reserved
-//Bit  5: 0        reg_pi_glb_gain           // unsigned ,    RW, default = 63
+//Bit 31: 8        reserved
+//Bit  7: 0        reg_pi_glb_gain           // unsigned ,    RW, default = 63
 #define VPP_PI_OS_UP_DN_GAIN                       ((0x5089  << 2) + 0xff800000)
 //Bit 31:14        reserved
 //Bit 13: 8        reg_pi_os_up_gain         // signed ,    RW, default = 0
@@ -33841,6 +33830,10 @@
 //Bit 5:4 reg_alp_map_mode
 //Bit 2:1 reg_div_gclk_en
 //Bit 0   reg_div_alpha_en
+#define VPP_OSD_SC_BUF_SIZE                        ((0x5a0f  << 2) + 0xff800000)
+//Bit 10:0   reg_buf_size         //unsigned, RW, default=128
+//Bit 23:11  reg_fifo_line        //unsigned, RW, default=1919
+///Bit 24    osd_sc_fifo_force    //unsigned, RW, default=0
  // synopsys translate_off
 // synopsys translate_on
 //
@@ -34015,6 +34008,10 @@
 //Bit 5:4 reg_alp_map_mode
 //Bit 2:1 reg_div_gclk_en
 //Bit 0   reg_div_alpha_en
+#define OSD2_SC_BUF_SIZE                           ((0x5a4f  << 2) + 0xff800000)
+//Bit 10:0   reg_buf_size         //unsigned, RW, default=128
+//Bit 23:11  reg_fifo_line        //unsigned, RW, default=1919
+///Bit 24    osd_sc_fifo_force    //unsigned, RW, default=0
  // synopsys translate_off
 // synopsys translate_on
 //
@@ -37624,7 +37621,7 @@
 //Bit 12: 0        reg_matrix_coef_2_1       // signed ,    RW, default = -25  of the csc matrix,
 #define GAMUT_MAP0_MATRIX_COEF4                    ((0x6405  << 2) + 0xff800000)
 //Bit 31:19        reserved
-//Bit 18:16        reg_matrix_3x3mtrx_rs     // signed ,    RW, default = 0  of the coef: 0: 4.8, 1: 3.9, 2: 2.10, 3. 1.11
+//Bit 18:16        reg_matrix_3x3mtrx_rs     // unsigned ,    RW, default = 0  of the coef: 0: 4.8, 1: 3.9, 2: 2.10, 3. 1.11
 //Bit 15:13        reserved
 //Bit 12: 0        reg_matrix_coef_2_2       // signed ,    RW, default = 286  of the csc matrix,
 #define GAMUT_MAP0_MATRIX_OFST_0                   ((0x6406  << 2) + 0xff800000)
@@ -37715,7 +37712,7 @@
 //Bit 12: 0        reg_matrix_coef_2_1       // signed ,    RW, default = -25  of the csc matrix,
 #define GAMUT_MAP1_MATRIX_COEF4                    ((0x6425  << 2) + 0xff800000)
 //Bit 31:19        reserved
-//Bit 18:16        reg_matrix_3x3mtrx_rs     // signed ,    RW, default = 0  of the coef: 0: 4.8, 1: 3.9, 2: 2.10, 3. 1.11
+//Bit 18:16        reg_matrix_3x3mtrx_rs     // unsigned ,    RW, default = 0  of the coef: 0: 4.8, 1: 3.9, 2: 2.10, 3. 1.11
 //Bit 15:13        reserved
 //Bit 12: 0        reg_matrix_coef_2_2       // signed ,    RW, default = 286  of the csc matrix,
 #define GAMUT_MAP1_MATRIX_OFST_0                   ((0x6426  << 2) + 0xff800000)
@@ -37759,18 +37756,26 @@
 // Bit 23:16    Y
 // Bit 15:8     CB
 // Bit 7:0      CR
-#define GAMUT_EOTF_LUT_ADDR_PORT                   ((0x6480  << 2) + 0xff800000)
+#define MAP0_GAMUT_EOTF_LUT_ADDR_PORT              ((0x6480  << 2) + 0xff800000)
 //Bit 31:0  reg_eotf_lut_addr          //unsigned ,RW, default = 0
-#define GAMUT_EOTF_LUT_DATA_PORT                   ((0x6481  << 2) + 0xff800000)
+#define MAP0_GAMUT_EOTF_LUT_DATA_PORT              ((0x6481  << 2) + 0xff800000)
 //Bit 31:0  reg_eotf_lut_data          //unsigned ,RW, default = 0
-#define GAMUT_OETF_LUT_ADDR_PORT                   ((0x6482  << 2) + 0xff800000)
+#define MAP0_GAMUT_OETF_LUT_ADDR_PORT              ((0x6482  << 2) + 0xff800000)
 //Bit 31:0  reg_oetf_lut_addr          //unsigned ,RW, default = 0
-#define GAMUT_OETF_LUT_DATA_PORT                   ((0x6483  << 2) + 0xff800000)
+#define MAP0_GAMUT_OETF_LUT_DATA_PORT              ((0x6483  << 2) + 0xff800000)
 //Bit 31:0  reg_oetf_lut_data          //unsigned ,RW, default = 0
 #define GAMUT_OOTF_LUT_ADDR_PORT                   ((0x6484  << 2) + 0xff800000)
 //Bit 31:0  reg_ootf_lut_addr          //unsigned ,RW, default = 0
 #define GAMUT_OOTF_LUT_DATA_PORT                   ((0x6485  << 2) + 0xff800000)
 //Bit 31:0  reg_ootf_lut_data          //unsigned ,RW, default = 0
+#define MAP1_GAMUT_EOTF_LUT_ADDR_PORT              ((0x6490  << 2) + 0xff800000)
+//Bit 31:0  reg_eotf_lut_addr          //unsigned ,RW, default = 0
+#define MAP1_GAMUT_EOTF_LUT_DATA_PORT              ((0x6491  << 2) + 0xff800000)
+//Bit 31:0  reg_eotf_lut_data          //unsigned ,RW, default = 0
+#define MAP1_GAMUT_OETF_LUT_ADDR_PORT              ((0x6492  << 2) + 0xff800000)
+//Bit 31:0  reg_oetf_lut_addr          //unsigned ,RW, default = 0
+#define MAP1_GAMUT_OETF_LUT_DATA_PORT              ((0x6493  << 2) + 0xff800000)
+//Bit 31:0  reg_oetf_lut_data          //unsigned ,RW, default = 0
 //
 // Closing file:  ./gamut_map_regs.h
 //
@@ -37786,7 +37791,7 @@
 // synopsys translate_on
 #define RMIF_TOP_CTRL                              ((0x6500  << 2) + 0xff800000)
 //Bit 31    reg_luma_only     // unsigned , RW ,default = 0
-//Bit 30    reserved
+//Bit 30    reg_ram_rst       // unsigned , RW ,default = 0
 //Bit 29    reg_last_line_end // unsigned , RW ,default = 1
 //Bit 28    reg_last_line_mode// unsigned , RW ,default = 0
 //Bit 27:15 reg_luma_last_line_cnt // unsigned , RW ,default = 0
@@ -39321,6 +39326,8 @@
 //Bit  0      reg_prob_en              // unsigned ,   RW,  default = 0
 #define VPU_AXIRD_PROB_DAT                         ((0x6d25  << 2) + 0xff800000)
 //Bit  31:0      ro_prob_dat0             // unsigned ,   RO
+#define VPU_AXIRD_PROB_DAT1                        ((0x6d26  << 2) + 0xff800000)
+//Bit  31:0      ro_prob_dat1             // unsigned ,   RO
 #define VPU_AXIRD_CRC_CTRL                         ((0x6d28  << 2) + 0xff800000)
 //Bit  31:20     reserved
 //Bit  19:16     reg_crc_sel                   // unsigned ,   RW,  default = 0
@@ -39521,7 +39528,7 @@
 //
 // Closing file:  ./encl_top_reg.h
 //
-// 0xc0 - 0xdf  0xf0-0xf8
+// 0xc0-0xdf,0xf0-0xf8
 //
 // Reading file:  ./encl_reg.h
 //
@@ -39686,10 +39693,48 @@
 //
 // Closing file:  ./encl_reg.h
 //
-// 0xe0 - 0xef
+// 0xa0-0xaf,0xe0-0xef
 //
 // Reading file:  ./vencl_lcd_reg.h
 //
+#define LCD_GAMMA_CNTL_PORT                        ((0x72a0  << 2) + 0xff800000)
+#define LCD_GAMMA_DATA_PORT                        ((0x72a1  << 2) + 0xff800000)
+#define LCD_GAMMA_ADDR_PORT                        ((0x72a2  << 2) + 0xff800000)
+#define LCD_GAMMA_VCOM_HSWITCH_ADDR                ((0x72a3  << 2) + 0xff800000)
+#define LCD_RGB_BASE_ADDR                          ((0x72a5  << 2) + 0xff800000)
+#define LCD_RGB_COEFF_ADDR                         ((0x72a6  << 2) + 0xff800000)
+#define LCD_POL_CNTL_ADDR                          ((0x72a7  << 2) + 0xff800000)
+#define LCD_DITH_CNTL_ADDR                         ((0x72a8  << 2) + 0xff800000)
+//`define LCD_GAMMA_PROBE_CTRL         8'ha9
+//read only
+#define LCD_GAMMA_PROBE_COLOR_L                    ((0x72aa  << 2) + 0xff800000)
+#define LCD_GAMMA_PROBE_COLOR_H                    ((0x72ab  << 2) + 0xff800000)
+#define LCD_GAMMA_PROBE_HL_COLOR                   ((0x72ac  << 2) + 0xff800000)
+#define LCD_GAMMA_PROBE_POS_X                      ((0x72ad  << 2) + 0xff800000)
+#define LCD_GAMMA_PROBE_POS_Y                      ((0x72ae  << 2) + 0xff800000)
+////////////////////////////////////////////////////////////
+//`define LCD_LCD_MCU_CTL              8'hb0
+//`define LCD_LCD_MCU_DATA_0           8'hb1
+//`define LCD_LCD_MCU_DATA_1           8'hb2
+//`define LCD_LCD_PORT_SWAP            8'hb3
+//`define LCD_GAMMA_CNTL_PORT0         8'hb4
+//`define LCD_GAMMA_DATA_PORT0         8'hb5
+//`define LCD_GAMMA_ADDR_PORT0         8'hb6
+//`define LCD_LDC_AXI_UGT              8'hb7
+//`define LCD_VAC9001_ADDR             8'hc0
+//`define LCD_VAC9001_DATA             8'hc1
+//`define LCD_VAC_CNTL                 8'hc2
+//`define LCD_VAC_DMA_H_BGN            8'hc3
+//`define LCD_VAC_DMA_V_BGN            8'hc4
+//`define LCD_VAC9001_DBG_CTRL         8'hc5
+//ambight
+//`define LDC_AMBIGHT_HSIZE            8'hc6
+//`define LDC_AMBIGHT_VSIZE            8'hc7
+//`define LDC_AMBIGHT_STAT_NUM         8'hc8
+//`define LDC_INTP_CTRL                8'hc9
+//`define LDC_SPI_INTP_CTRL            8'hca
+//`define LDC_RO_TO_BCON               8'hcb
+/////////////////////////////////////////////////////////////////////
 #define LCD_LCD_IF_CTRL                            ((0x72e0  << 2) + 0xff800000)
 //Bit 31    reserved
 //Bit 30:28 reg_rgb_pola                // unsigned, RW, default = 0,
@@ -39707,7 +39752,7 @@
 #define LCD_GAMMA_10B_CTRL                         ((0x72e3  << 2) + 0xff800000)
 //Bit 31: 1 reserved
 //Bit  0    reg_disable_gamma_10b       // unsigned, RW, default = 0,
-//`define     LCD_GAMMA_PROBE_CTRL        8'he4
+#define LCD_GAMMA_PROBE_CTRL                       ((0x72e4  << 2) + 0xff800000)
 //Bit 31:16 reg_gamma_probe_hl_color    // unsigned, RW, default = 0,
 //Bit 15: 2 reserved
 //Bit  1: 0 reg_gamma_probe_ctrl        // unsigned, RW, default = 0,
@@ -39719,10 +39764,10 @@
 #define LCD_GAMMA_PROBE_COLOR                      ((0x72e6  << 2) + 0xff800000)
 //Bit 31:16 ro_gamma_probe_color_h      // unsigned, RO
 //Bit 15: 0 ro_gamma_probe_color_l      // unsigned, RO
-//`define     LCD_LDC_AXI_UGT             8'he7
+#define LCD_LDC_AXI_UGT                            ((0x72e7  << 2) + 0xff800000)
 //Bit 31:16 reserved
 //Bit 15: 0 reg_ldc_ctrl                // unsigned, RW, default = 0,
-//`define     LCD_LCD_PORT_SWAP           8'he8
+#define LCD_LCD_PORT_SWAP                          ((0x72e8  << 2) + 0xff800000)
 //Bit 31:13 reserved
 //Bit 12    ro_lcd_port_swap            // unsigned, RO
 //Bit 11    reserved
@@ -45792,7 +45837,7 @@
 //
 #define INP_RMIF_TOP_CTRL                          ((0x9800  << 2) + 0xff850000)
 //Bit 31    reg_luma_only     // unsigned , RW ,default = 0
-//Bit 30    reserved
+//Bit 30    reg_ram_rst     // unsigned , RW ,default = 0
 //Bit 29    reg_last_line_end // unsigned , RW ,default = 1
 //Bit 28    reg_last_line_mode// unsigned , RW ,default = 0
 //Bit 27:15 reg_luma_last_line_cnt // unsigned , RW ,default = 0
@@ -45993,7 +46038,8 @@
 //Bit 15:13     reserved
 //Bit 12:0      post_win_uv_end_v         //unsigned, RW, default = 0 ;
 #define INP_RMIF_MMU_CTRL                          ((0x981f  << 2) + 0xff850000)
-//Bit 31:7      reserved
+//Bit 31:30     reg_gclk_ctrl           //unsigned, RW ,default = 0 ;
+//Bit 29:7      reserved
 //Bit 6:2       reg_mmu_pre_num         //unsigned, RW, default = 4 ;
 //Bit 1         reg_mmu_pg_mode         //unsigned, RW ,default = 0 ;
 //Bit 0         reg_mmu_mode_en         //unsigned, RW, default = 0 ;
@@ -52109,7 +52155,7 @@
 //
 #define DAE_RMIF_TOP_CTRL                          ((0xb4c0  << 2) + 0xff850000)
 //Bit 31    reg_luma_only     // unsigned , RW ,default = 0
-//Bit 30    reserved
+//Bit 30    reg_ram_rst       // unsigned , RW ,default = 0
 //Bit 29    reg_last_line_end // unsigned , RW ,default = 1
 //Bit 28    reg_last_line_mode// unsigned , RW ,default = 0
 //Bit 27:15 reg_luma_last_line_cnt // unsigned , RW ,default = 0
@@ -52312,7 +52358,8 @@
 //Bit 15:13     reserved
 //Bit 12:0      post_win_uv_end_v         //unsigned, RW, default = 0 ;
 #define DAE_RMIF_MMU_CTRL                          ((0xb4df  << 2) + 0xff850000)
-//Bit 31:7      reserved
+//Bit 31:30     reg_gclk_ctrl           //unsigned, RW ,default = 0 ;
+//Bit 29:7      reserved
 //Bit 6:2       reg_mmu_pre_num         //unsigned, RW, default = 4 ;
 //Bit 1         reg_mmu_pg_mode         //unsigned, RW ,default = 0 ;
 //Bit 0         reg_mmu_mode_en         //unsigned, RW, default = 0 ;
@@ -53030,6 +53077,46 @@
 //Bit 28:16  reg_nr_out_win_vend            //unsigned, RW, default=0
 //Bit 15:13  reserved
 //Bit 12:0   reg_nr_out_win_vbgn            //unsigned, RW, default=0
+#define DPSS_DPE_BBD_IN_CFG                        ((0xc0f0  << 2) + 0xff850000)
+//Bit 31:8  reserved
+//Bit 7:4   reg_bbd_in_path_sel                  //unsigned, RW, default=4'hf,0-nr wr,1-di wr,2-dv wr,3 pps wr
+//Bit 3     reserved
+//Bit 2:0   reg_bbd_in_sw_cfg                    //unsigned, RW, default=0
+#define DPSS_DPE_BBD_IN_X_SLC0                     ((0xc0f1  << 2) + 0xff850000)
+//Bit 31:29 reserved
+//Bit 28:16 reg_bbd_in_slc0_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_bbd_in_slc0_xbgn              //unsigned, RW, default=0
+#define DPSS_DPE_BBD_IN_X_SLC1                     ((0xc0f2  << 2) + 0xff850000)
+//Bit 31:29 reserved
+//Bit 28:16 reg_bbd_in_slc1_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_bbd_in_slc1_xbgn              //unsigned, RW, default=0
+#define DPSS_DPE_BBD_IN_X_SLC2                     ((0xc0f3  << 2) + 0xff850000)
+//Bit 31:29 reserved
+//Bit 28:16 reg_bbd_in_slc2_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_bbd_in_slc2_xbgn              //unsigned, RW, default=0
+#define DPSS_DPE_BBD_IN_X_SLC3                     ((0xc0f4  << 2) + 0xff850000)
+//Bit 31:29 reserved
+//Bit 28:16 reg_bbd_in_slc3_xend              //unsigned, RW, default=0
+//Bit 15:13 reserved
+//Bit 12:0  reg_bbd_in_slc3_xbgn              //unsigned, RW, default=0
+#define DPSS_DPE_BBD_IN_FRM_SIZE                   ((0xc0f5  << 2) + 0xff850000)
+//Bit 31:29 reserved
+//Bit 28:16 reg_bbd_in_frm_hsize              //unsigned, RW, default=1920
+//Bit 15:13 reserved
+//Bit 12:0  reg_bbd_in_frm_vsize              //unsigned, RW, default=1080
+#define DPSS_DPE_BBD_IN_SLC_OVLP01                 ((0xc0f6  << 2) + 0xff850000)
+//Bit 31:24 reg_bbd_in_slc1_rgt_ovlp              //unsigned, RW, default=0
+//Bit 23:16 reg_bbd_in_slc1_lft_ovlp              //unsigned, RW, default=0
+//Bit 15:8  reg_bbd_in_slc0_rgt_ovlp              //unsigned, RW, default=0
+//Bit  7:0  reg_bbd_in_slc0_lft_ovlp              //unsigned, RW, default=0
+#define DPSS_DPE_BBD_IN_SLC_OVLP23                 ((0xc0f7  << 2) + 0xff850000)
+//Bit 31:24 reg_bbd_in_slc3_rgt_ovlp              //unsigned, RW, default=0
+//Bit 23:16 reg_bbd_in_slc3_lft_ovlp              //unsigned, RW, default=0
+//Bit 15:8  reg_bbd_in_slc2_rgt_ovlp              //unsigned, RW, default=0
+//Bit  7:0  reg_bbd_in_slc2_lft_ovlp              //unsigned, RW, default=0
 #define DPSS_DPE_INTF_WRARB_BADDR                  ((0xc060  << 2) + 0xff850000)
 #define DPSS_DPE_INTF_RDARB0_BADDR                 ((0xc070  << 2) + 0xff850000)
 #define DPSS_DPE_INTF_RDARB1_BADDR                 ((0xc080  << 2) + 0xff850000)
@@ -53058,7 +53145,7 @@
 //Bit 6     reg_little_endian // unsigned , RW, default = 1, 1: little endian 0:big endian enable
 //Bit 5     reg_y_rev         // unsigned , RW, default = 0, vertical reverse enable
 //Bit 4     reg_x_rev         // unsigned , RW, default = 0, horizontal reverse enable
-//Bit 3     reserved
+//Bit 3     reg_ram_rst       // unsigned , RW, default = 0
 //Bit 2:0   reg_pack_mode     // unsigned , RW, default = 3, 0:4bit 1:8bit 2:16bit 3:32bit 4:64bit 5:128bit
 #define VPU_VPSS_RMIF_CTRL2                        ((0xc101  << 2) + 0xff850000)
 //Bit 31:30 reg_sw_rst        // unsigned , RW, default = 0,
@@ -56947,7 +57034,7 @@
 //
 #define DCT_YCFLT_RMIF_TOP_CTRL                    ((0xd7c0  << 2) + 0xff850000)
 //Bit 31    reg_luma_only     // unsigned , RW ,default = 0
-//Bit 30    reserved
+//Bit 30    reg_ram_rst        // unsigned , RW ,default = 0
 //Bit 29    reg_last_line_end // unsigned , RW ,default = 1
 //Bit 28    reg_last_line_mode// unsigned , RW ,default = 0
 //Bit 27:15 reg_luma_last_line_cnt // unsigned , RW ,default = 0
@@ -57150,7 +57237,8 @@
 //Bit 15:13     reserved
 //Bit 12:0      post_win_uv_end_v         //unsigned, RW, default = 0 ;
 #define DCT_YCFLT_RMIF_MMU_CTRL                    ((0xd7df  << 2) + 0xff850000)
-//Bit 31:7      reserved
+//Bit 31:30     reg_gclk_ctrl           //unsigned, RW ,default = 0 ;
+//Bit 29:7      reserved
 //Bit 6:2       reg_mmu_pre_num         //unsigned, RW, default = 4 ;
 //Bit 1         reg_mmu_pg_mode         //unsigned, RW ,default = 0 ;
 //Bit 0         reg_mmu_mode_en         //unsigned, RW, default = 0 ;

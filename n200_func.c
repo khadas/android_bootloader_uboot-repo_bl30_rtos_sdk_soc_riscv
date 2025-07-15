@@ -82,7 +82,7 @@ uint32_t config_pmp(void)
 	int pmp_entry_used = 0;
 	uint32_t pmp_region_base = start_text_addr;
 
-	PMP_PRINT("PMP config range %lx ~ %lx\n", start_text_addr, end_text_addr);
+	PMP_PRINT("PMP config range %x ~ %x\n", start_text_addr, end_text_addr);
 
 	while (text_len_left > 0) {
 		if ((text_len_left >= SIZE_64K) && ((pmp_region_base & (SIZE_64K - 1)) == 0))
@@ -108,9 +108,9 @@ uint32_t config_pmp(void)
 		}
 
 		text_len_left -= next_seg_len;
-		PMP_PRINT_DEBUG("pm pregion base: %lx\n", pmp_region_base);
-		PMP_PRINT_DEBUG("segment length : %lx\n", next_seg_len);
-		PMP_PRINT_DEBUG("length left    : %lx\n", text_len_left);
+		PMP_PRINT_DEBUG("pm pregion base: %x\n", pmp_region_base);
+		PMP_PRINT_DEBUG("segment length : %x\n", next_seg_len);
+		PMP_PRINT_DEBUG("length left    : %x\n", text_len_left);
 
 		pmp_addr[pmp_entry_used] = pmpaddr_encode(pmp_region_base,
 						pmpcfg_order_get(next_seg_len));

@@ -327,7 +327,7 @@ int int_src_sel(uint32_t ulIrq, uint32_t src)
 
 	if ((ulIrq < ECLIC_INTERNAL_NUM_INTERRUPTS) || (ulIrq > ECLIC_NUM_INTERRUPTS - 1) ||
 	    (src > IRQ_NUM_MAX)) {
-		//printf("irq src select err, internal Irq: %ld src: %ld\n", ulIrq, src);
+		//printf("irq src select err, internal Irq: %d src: %d\n", ulIrq, src);
 		return -1;
 	}
 
@@ -404,7 +404,7 @@ int RegisterIrq(uint32_t int_num, uint32_t int_priority, function_ptr_t handler)
 	/* Prevent duplicate registration with the same interrupt. */
 	for (irq = ECLIC_INTERNAL_NUM_INTERRUPTS; irq < ECLIC_NUM_INTERRUPTS; irq++) {
 		if (eclic_interrupt_inner[irq - ECLIC_INTERNAL_NUM_INTERRUPTS] == int_num) {
-			printf("Warning: irq %ld already registered!\n", int_num);
+			printf("Warning: irq %d already registered!\n", int_num);
 			return 0;
 		}
 	}
@@ -414,7 +414,7 @@ int RegisterIrq(uint32_t int_num, uint32_t int_priority, function_ptr_t handler)
 			break;
 	}
 	if (eclic_map_interrupt(irq, int_num) < 0) {
-		printf("irq %ld register fail\n", int_num);
+		printf("irq %d register fail\n", int_num);
 		return -1;
 	}
 	eclic_interrupt_inner[irq - ECLIC_INTERNAL_NUM_INTERRUPTS] = int_num;
@@ -435,7 +435,7 @@ int UnRegisterIrq(uint32_t ulIrq)
 	}
 
 	if (int_src_clean(irq)) {
-		printf("irq %ld unregister fail!\n", ulIrq);
+		printf("irq %d unregister fail!\n", ulIrq);
 		return -1;
 	}
 	eclic_interrupt_inner[irq - ECLIC_INTERNAL_NUM_INTERRUPTS] = 0;

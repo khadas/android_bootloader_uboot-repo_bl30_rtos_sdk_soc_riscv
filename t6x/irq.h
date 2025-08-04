@@ -35,6 +35,9 @@ extern void eclic_irq50_handler(void);
 
 /* cec */
 
+/* eth mac */
+#define IRQ_ETH_MAC 74
+
 /*wol*/
 #define IRQ_ETH_PMT_NUM 76
 

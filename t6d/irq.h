@@ -64,4 +64,6 @@ extern void eclic_irq50_handler(void);
 #define IRQ_NUM_TIMER IRQ_NUM_TIMERJ
 #define IRQ_TIMER_PROI 8
 
+#define IRQ_WATCHDOG 9
+
 #endif

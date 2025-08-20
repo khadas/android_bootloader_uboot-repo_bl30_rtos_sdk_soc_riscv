@@ -10,6 +10,7 @@
 __BEGIN_DECLS
 
 #include "n200_timer.h"
+#include "register.h"
 #ifdef CONFIG_N200_REVA
 #include "interrupt_control_pic.h"
 #else
@@ -95,6 +96,9 @@ void interrupt_disable(void);
 
 void interrupt_enable(void);
 
+#ifdef AOCPU_TIMER_DIV
+void config_ao_timer_freq(uint32_t freq);
+#endif
 __END_DECLS
 
 #endif

@@ -8,3 +8,8 @@ config SOC_OLD_ARCH
 	bool "Soc Old Arch"
 	help
 	  chip old architecture
+
+config TIMEBASE_MTIME
+	bool "Use aocpu internal timer for time base"
+	help
+	  Enable aocpu internal timer for time base

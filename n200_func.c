@@ -186,7 +186,7 @@ void switch_m2u_mode(void)
 
 uint32_t mtime_lo(void)
 {
-#ifdef configSOC_TIMER_AS_TICK
+#if ((defined configSOC_TIMER_AS_TICK) && !(defined CONFIG_TIMEBASE_MTIME))
 	return *(volatile uint32_t *)TIMERE_LOW_REG;
 #else
 	return *(volatile uint32_t *)(TIMER_CTRL_ADDR + TIMER_MTIME);
@@ -195,7 +195,7 @@ uint32_t mtime_lo(void)
 
 uint32_t mtime_hi(void)
 {
-#ifdef configSOC_TIMER_AS_TICK
+#if ((defined configSOC_TIMER_AS_TICK) && !(defined CONFIG_TIMEBASE_MTIME))
 	return *(volatile uint32_t *)TIMERE_HIG_REG;
 #else
 	return *(volatile uint32_t *)(TIMER_CTRL_ADDR + TIMER_MTIME + 4);
@@ -304,4 +304,14 @@ unsigned int xPortIsIsrContext(void)
 	return read_csr_msubmode;
 }
 
+#endif
+
+#ifdef AOCPU_TIMER_DIV
+void config_ao_timer_freq(uint32_t freq)
+{
+	/* AO internal timer frequency: (24M/(div+1)*2) */
+	uint32_t ao_timer_src = 24000000;
+	uint32_t ao_timer_div = ao_timer_src / freq * 2 - 1;
+	*(volatile uint32_t *)AOCPU_TIMER_DIV = ao_timer_div;
+}
 #endif

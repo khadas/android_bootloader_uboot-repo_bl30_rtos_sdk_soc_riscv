@@ -186,52 +186,11 @@ void disable_pll(int id)
 int oscin_ctrl_reg;
 void vCLK_resume(uint32_t st_f)
 {
-	if (st_f) {
-		/* switch osc_clk back*/
-		REG32(CLKCTRL_SYSOSCIN_CTRL) = 1;
-		REG32(CLKCTRL_OSCIN_CTRL) = oscin_ctrl_reg | (1 << 31);
-		udelay(2000);
-		/* switching tick timer (using osc_clk) */
-		alt_timebase(0);
-
-		set_sys_div_clk(0, 0); // osc_clk
-		set_axi_div_clk(0, 0); // osc_clk
-		vUartChangeBaudrate_resume(921600);
-		udelay(1000);
-		//disable_pll(PLL_RTC);
-		power_switch_to_wraper(PWR_ON);
-		/* open mem_pd of srama and sramb */
-		REG32(PWRCTRL_MEM_PD2) = 0x0;
-	}
 	// In a55 boot code
 	REG32(PWRCTRL_ACCESS_CTRL) = 0x0; // default access pwrctrl
 }
 
 void vCLK_suspend(uint32_t st_f)
 {
-	int xIdx = 0;
-
 	printf("a5 enter vCLK_suspend\n");
-
-	if (st_f) {
-		/* close mem_pd of srama and sramb */
-		REG32(PWRCTRL_MEM_PD2) = 0xfffffffc;
-		/* poweroff wrapper */
-		power_switch_to_wraper(PWR_OFF);
-		udelay(2000);
-		/* switch to RTC pll */
-		set_sys_div_clk(6, 10); // rtc pll (11.171MHz)
-		set_axi_div_clk(6, 0); // rtc pll (122.88MHz)
-		alt_timebase(1); // 1us/10us/100us/1ms/xtal3 = 1 us tick  11.171/11
-
-		udelay(2000);
-		vUartChangeBaudrate_suspend(11171000, 921600);
-		udelay(1000);
-
-		/* power off osc_clk */
-		REG32(CLKCTRL_SYSOSCIN_CTRL) = 0;
-		oscin_ctrl_reg = REG32(CLKCTRL_OSCIN_CTRL);
-		REG32(CLKCTRL_OSCIN_CTRL) = 0;
-		printf("run at 11.171MHz, 24MHz osc clk off\n");
-	}
 }

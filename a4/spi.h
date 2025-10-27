@@ -187,6 +187,7 @@ typedef struct xSpiController {
 	uint8_t				ucChipSelectMask;
 	uint32_t			uIMinSpeedHz;
 	uint32_t			uIMaxSpeedHz;
+	BaseType_t			xIsSlave;
 	void				*pvDevData;
 	void				(*setup)(xSpiDevice_t *pSpiDev);
 	uint32_t			(*transfer)(xSpiDevice_t *pSpiDev, xSpiMessage_t *mesg);
@@ -201,7 +202,7 @@ typedef struct xSpiController {
  * @return {pdPASS - Success, pdFAIL -Failed}
  * @param {xSpiMaster_t} master_id spi master ID
  */
-BaseType_t xSpiBusInitialize(xSpiMaster_t xMasterId);
+BaseType_t xSpiBusInitialize(xSpiMaster_t xMasterId, BaseType_t xIsSlave);
 
 /**
  * @description: add a spi slave

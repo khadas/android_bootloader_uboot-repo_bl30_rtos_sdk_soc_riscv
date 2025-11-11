@@ -23,12 +23,20 @@ enum meson_pwm_id {
 	MESON_PWM_D,
 	MESON_PWM_E,
 	MESON_PWM_F,
+	MESON_PWM_G,
+	MESON_PWM_H,
+	MESON_PWM_I,
+	MESON_PWM_J,
+	MESON_PWM_K,
+	MESON_PWM_L,
+	MESON_PWM_M,
+	MESON_PWM_N,
 	MESON_PWM_INVALID,
 };
 
 #define PwmMesonVolt_Duty 1
 
-/* There are x pwm controllers in s6 */
+/* There are x pwm controllers in a9 */
 enum pwm_chip_id {
 	PWM_A = 0,
 	PWM_B,
@@ -36,6 +44,14 @@ enum pwm_chip_id {
 	PWM_D,
 	PWM_E,
 	PWM_F,
+	PWM_G,
+	PWM_H,
+	PWM_I,
+	PWM_J,
+	PWM_K,
+	PWM_L,
+	PWM_M,
+	PWM_N,
 	PWM_MUX,
 };
 

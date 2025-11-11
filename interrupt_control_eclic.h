@@ -19,6 +19,7 @@ void eclic_enable_interrupt(uint32_t source);
 void eclic_disable_interrupt(uint32_t source);
 
 void eclic_set_pending(uint32_t source);
+uint8_t eclic_get_pending(uint32_t source);
 void eclic_clear_pending(uint32_t source);
 
 void eclic_set_intctrl(uint32_t source, uint8_t intctrl);

@@ -213,6 +213,24 @@ uint64_t get_timer_value(void)
 	}
 }
 
+inline void mtime_start(void)
+{
+#ifdef CONFIG_N200_REVA
+	set_csr_mcounterstop(1);
+#else
+	*(volatile uint8_t *)(TIMER_CTRL_ADDR + TIMER_MSTOP) = 0;
+#endif
+}
+
+inline void mtime_stop(void)
+{
+#ifdef CONFIG_N200_REVA
+	clear_csr_mcounterstop(1);
+#else
+	*(volatile uint8_t *)(TIMER_CTRL_ADDR + TIMER_MSTOP) = 1;
+#endif
+}
+
 uint32_t get_timer_freq(void)
 {
 	return TIMER_FREQ;
@@ -307,11 +325,9 @@ unsigned int xPortIsIsrContext(void)
 #endif
 
 #ifdef AOCPU_TIMER_DIV
-void config_ao_timer_freq(uint32_t freq)
+inline void config_ao_timer_freq(uint32_t src, uint32_t freq)
 {
-	/* AO internal timer frequency: (24M/(div+1)*2) */
-	uint32_t ao_timer_src = 24000000;
-	uint32_t ao_timer_div = ao_timer_src / freq * 2 - 1;
-	*(volatile uint32_t *)AOCPU_TIMER_DIV = ao_timer_div;
+	/* AO internal timer frequency: (src/(div+1)*2) */
+	*(volatile uint32_t *)AOCPU_TIMER_DIV = src / freq * 2 - 1;
 }
 #endif

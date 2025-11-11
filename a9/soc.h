@@ -57,4 +57,7 @@
 #define AOCPU_ALIVE_REG_VAL_WR (*(volatile uint32_t *)MAILBOX_WR_MBOX04)
 #define AOCPU_ALIVE_REG_VAL_RD (*(volatile uint32_t *)MAILBOX_RD_MBOX04)
 
+#define AO_TIMER_DIV_DEFAULT 3
+#define AO_TIMER_SRC 24000000
+
 #endif

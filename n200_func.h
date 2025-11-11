@@ -69,6 +69,10 @@ uint32_t mtime_hi(void);
 
 uint64_t get_mtime_value(void);
 
+inline void mtime_start(void);
+
+inline void mtime_stop(void);
+
 uint64_t get_instret_value(void);
 
 uint64_t get_cycle_value(void);
@@ -106,7 +110,7 @@ void interrupt_enable(void);
 unsigned int xPortIsIsrContext(void);
 
 #ifdef AOCPU_TIMER_DIV
-void config_ao_timer_freq(uint32_t freq);
+void config_ao_timer_freq(uint32_t src, uint32_t freq);
 #endif
 __END_DECLS
 

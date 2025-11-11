@@ -57,6 +57,11 @@ void eclic_set_pending(uint32_t source)
 	*(volatile uint8_t *)(ECLIC_ADDR_BASE + ECLIC_INT_IP_OFFSET + source * 4) = 1;
 }
 
+uint8_t eclic_get_pending(uint32_t source)
+{
+	return *(volatile uint8_t *)(ECLIC_ADDR_BASE + ECLIC_INT_IP_OFFSET + source * 4);
+}
+
 void eclic_clear_pending(uint32_t source)
 {
 	*(volatile uint8_t *)(ECLIC_ADDR_BASE + ECLIC_INT_IP_OFFSET + source * 4) = 0;

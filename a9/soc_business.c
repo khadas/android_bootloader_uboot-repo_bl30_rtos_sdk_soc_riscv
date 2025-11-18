@@ -16,6 +16,7 @@
 #include "stick_mem.h"
 #include "soc_business.h"
 #include "suspend.h"
+#include "ao_domain_ress.h"
 
 static void config_eclic_irqs(void)
 {
@@ -59,7 +60,7 @@ void check_poweroff_status(void)
 uint32_t xGetTicklessTimerNewFreq(void)
 {
 	/* need to use a flag to distinguish suspend or not */
-	if (get_suspend_flag())
+	if (ao_domain_in_lpm_mode())
 		return AO_TICKLESS_TIMER_FREQ_STR;
 	else
 		return AO_TICKLESS_TIMER_FREQ_NORMAL;
@@ -69,7 +70,7 @@ inline void vPreSleepProcessing(uint32_t xModifiableIdleTime)
 {
 	(void)xModifiableIdleTime;
 	/* need to use a flag to distinguish suspend or not */
-	if (!get_suspend_flag())
+	if (!ao_domain_in_lpm_mode())
 		return;
 
 #ifdef AOCPU_TIMER_DIV
@@ -78,20 +79,23 @@ inline void vPreSleepProcessing(uint32_t xModifiableIdleTime)
 #endif
 
 	/* switch ao clk to 32K */
+	aoclk_to_32k();
 }
 
 inline void vPostSleepProcessing(uint32_t xExpectedIdleTime)
 {
 	(void)xExpectedIdleTime;
 	/* need to use a flag to distinguish suspend or not */
-	if (!get_suspend_flag())
+	if (!ao_domain_in_lpm_mode())
 		return;
 
-	/* restore ao clk to 24M */
+	pre_aoclk_to_24m();
 
 #ifdef AOCPU_TIMER_DIV
 	/* restore ao timer freq */
 	REG32(AOCPU_TIMER_DIV) = AO_TIMER_DIV_TIMEBASE_MTIME;
 #endif
+	/* restore ao clk to 24M */
+	aoclk_to_24m();
 }
 #endif

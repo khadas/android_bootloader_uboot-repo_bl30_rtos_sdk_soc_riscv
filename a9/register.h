@@ -13,7 +13,7 @@
 //
 // Project name: a9
 //
-// Create time: Wed Oct 15 11:52:46 CST 2025 by chong.gu
+// Create time: Tue Nov 11 11:10:51 CST 2025 by chong.gu
 //
 // ./REG_LIST_RTL.h
 //
@@ -24,20 +24,16 @@
 #else
 #define REGISTER_H
 
-#if 0
-#ifndef VERIFICATION
-    #define Wr64(addr, data) *(volatile uint64_t *)(addr)=(data)
-    #define Rd64(addr) *(volatile uint64_t *)(addr)
-    #define Wr8(addr, data) *(volatile uint8_t *)(addr)=(data)
-    #define Rd8(addr) *(volatile uint8_t *)(addr)
-    #define Wr(addr, data) *(volatile uint32_t *)(addr)=(data)
-    #define Rd(addr) *(volatile uint32_t *)(addr)
-    #define Wr_reg_bits(reg, val, start, len) \
-      Wr(reg, ((Rd(reg) & ~(((1L<<(len))-1)<<(start))) | ((uint32_t)(val & ((1L<<len)-1)) << (start))))
-#else
-    #include "dpi.h"
-#endif
-#endif
+#include "p_register.h"
+
+#define ANACTRL_VDAC_CTRL0             ((0x00b0  << 2) + 0xfe008000)
+#define CLKCTRL_PWM_CLK_A_CTRL                    ((0x00a8  << 2) + 0xfe000000)
+#define PADCTRL_MUTE_CTRL                         ((0x00e0  << 2) + 0xfe004000)
+#define PADCTRL_MUTE_TDM_DISA                      ((0x00e1  << 2) + 0xfe004000)
+#define CLKCTRL_NAND_CLK_CTRL                      ((0x00a4  << 2) + 0xfe000000)
+#define ANACTRL_ADC_PLL_CNTL                       ((0x0097  << 2) + 0xfe008000)
+#define OTP_LIC                                    ((0x0010  << 2) + 0xfe440000)
+#define CLKCTRL_NAND_CLK_CTRL                      ((0x00a4  << 2) + 0xfe000000)
 
 //
 // Reading file:  ./REG_LIST_RTL.h
@@ -396,36 +392,74 @@
 //`define TS_GPU_STAT8                            8'h18
 //`define TS_GPU_STAT9                            8'h19
 //========================================================================
-//  RNG
-//========================================================================
-// -----------------------------------------------
-// REG_BASE:  REGISTER_BASE_ADDR = 0xfe034000
-// -----------------------------------------------
-//========================================================================
-//  ACODEC
+//  mali_mcr
 //========================================================================
 // -----------------------------------------------
 // REG_BASE:  REGISTER_BASE_ADDR = 0xfe01a000
 // -----------------------------------------------
-#define ACODEC_0                                   ((0x0000  << 2) + 0xfe01a000)
-#define ACODEC_1                                   ((0x0001  << 2) + 0xfe01a000)
-#define ACODEC_2                                   ((0x0002  << 2) + 0xfe01a000)
-#define ACODEC_3                                   ((0x0003  << 2) + 0xfe01a000)
-#define ACODEC_4                                   ((0x0004  << 2) + 0xfe01a000)
-#define ACODEC_5                                   ((0x0005  << 2) + 0xfe01a000)
-#define ACODEC_6                                   ((0x0006  << 2) + 0xfe01a000)
-#define ACODEC_7                                   ((0x0007  << 2) + 0xfe01a000)
-#define ACODEC_8                                   ((0x0008  << 2) + 0xfe01a000)
-#define ACODEC_ALC_0                               ((0x0010  << 2) + 0xfe01a000)
-#define ACODEC_ALC_1                               ((0x0011  << 2) + 0xfe01a000)
-#define ACODEC_ALC_2                               ((0x0012  << 2) + 0xfe01a000)
-#define ACODEC_ALC_3                               ((0x0013  << 2) + 0xfe01a000)
-#define ACODEC_ALC_4                               ((0x0014  << 2) + 0xfe01a000)
-#define ACODEC_ALC_5                               ((0x0015  << 2) + 0xfe01a000)
-#define ACODEC_ALC_6                               ((0x0016  << 2) + 0xfe01a000)
-#define ACODEC_ALC_7                               ((0x0017  << 2) + 0xfe01a000)
-#define ACODEC_ALC_8                               ((0x0018  << 2) + 0xfe01a000)
-#define ACODEC_ALC_9                               ((0x0019  << 2) + 0xfe01a000)
+//========================================================================
+//  mali_avbcd
+//========================================================================
+// -----------------------------------------------
+// REG_BASE:  REGISTER_BASE_ADDR = 0xfe01b000
+// -----------------------------------------------
+#define GPU_MCR_EN                                 ((0x0000  << 2) + 0xfe01b000)
+#define GPU_AXI_CTRL                               ((0x0001  << 2) + 0xfe01b000)
+#define GPU_UV_SWAP                                ((0x0002  << 2) + 0xfe01b000)
+#define SECURE_FAIL_DUMMY_DATA                     ((0x0003  << 2) + 0xfe01b000)
+#define FAKE_MISS_DUMMY_DATA                       ((0x0004  << 2) + 0xfe01b000)
+#define BYPASS_DUMMY_YDATA                         ((0x0005  << 2) + 0xfe01b000)
+#define BYPASS_DUMMY_UVDATA                        ((0x0006  << 2) + 0xfe01b000)
+#define GPU_HEIGHT_WIDTH_MAP                       ((0x0010  << 2) + 0xfe01b000)
+#define AVBC_HEIGHT_WIDTH_MAP                      ((0x0011  << 2) + 0xfe01b000)
+#define GPU_FORMAT_MAP                             ((0x0012  << 2) + 0xfe01b000)
+#define GPU_FAKE_ADDR_BASE_MAP_LOW                 ((0x0013  << 2) + 0xfe01b000)
+#define GPU_FAKE_ADDR_BASE_MAP_HIGH                ((0x0014  << 2) + 0xfe01b000)
+#define GPU_MAP_EN_LOW                             ((0x0015  << 2) + 0xfe01b000)
+#define GPU_MAP_EN_HIGH                            ((0x0016  << 2) + 0xfe01b000)
+#define MCR_CACHE_SW_RESET_LOW                     ((0x0017  << 2) + 0xfe01b000)
+#define MCR_CACHE_SW_RESET_HIGH                    ((0x0018  << 2) + 0xfe01b000)
+#define GPU_SECURE_LOW                             ((0x0019  << 2) + 0xfe01b000)
+#define GPU_SECURE_HIGH                            ((0x001a  << 2) + 0xfe01b000)
+#define GPU_TOP_BYPASS_DUMMY                       ((0x001b  << 2) + 0xfe01b000)
+#define GPU_BYPASS_DUMMY_LOW                       ((0x001c  << 2) + 0xfe01b000)
+#define GPU_BYPASS_DUMMY_HIGH                      ((0x001d  << 2) + 0xfe01b000)
+#define GPU_HEIGHT_WIDTH_INDX                      ((0x0020  << 2) + 0xfe01b000)
+#define AVBC_HEIGHT_WIDTH_INDX                     ((0x0021  << 2) + 0xfe01b000)
+#define GPU_FORMAT_MAP_INDX                        ((0x0022  << 2) + 0xfe01b000)
+#define GPU_FAKE_ADDR_BASE_INDX                    ((0x0023  << 2) + 0xfe01b000)
+#define GPU_AR_CACHE                               ((0x0030  << 2) + 0xfe01b000)
+#define MCR_PIX_HEIGHT                             ((0x0031  << 2) + 0xfe01b000)
+#define GPU_MCR_FIFO_CNT                           ((0x0032  << 2) + 0xfe01b000)
+#define GPU_MCR_FSM_STATUS                         ((0x0033  << 2) + 0xfe01b000)
+#define GPU_AR_ERROR_STATUS                        ((0x0034  << 2) + 0xfe01b000)
+#define GPU_AW_ERROR_STATUS                        ((0x0035  << 2) + 0xfe01b000)
+ //unused
+ //========================================================================
+ //  ACODEC
+ //========================================================================
+// -----------------------------------------------
+// REG_BASE:  REGISTER_BASE_ADDR = 0xfe034000
+// -----------------------------------------------
+#define ACODEC_0                                   ((0x0000  << 2) + 0xfe034000)
+#define ACODEC_1                                   ((0x0001  << 2) + 0xfe034000)
+#define ACODEC_2                                   ((0x0002  << 2) + 0xfe034000)
+#define ACODEC_3                                   ((0x0003  << 2) + 0xfe034000)
+#define ACODEC_4                                   ((0x0004  << 2) + 0xfe034000)
+#define ACODEC_5                                   ((0x0005  << 2) + 0xfe034000)
+#define ACODEC_6                                   ((0x0006  << 2) + 0xfe034000)
+#define ACODEC_7                                   ((0x0007  << 2) + 0xfe034000)
+#define ACODEC_8                                   ((0x0008  << 2) + 0xfe034000)
+#define ACODEC_ALC_0                               ((0x0010  << 2) + 0xfe034000)
+#define ACODEC_ALC_1                               ((0x0011  << 2) + 0xfe034000)
+#define ACODEC_ALC_2                               ((0x0012  << 2) + 0xfe034000)
+#define ACODEC_ALC_3                               ((0x0013  << 2) + 0xfe034000)
+#define ACODEC_ALC_4                               ((0x0014  << 2) + 0xfe034000)
+#define ACODEC_ALC_5                               ((0x0015  << 2) + 0xfe034000)
+#define ACODEC_ALC_6                               ((0x0016  << 2) + 0xfe034000)
+#define ACODEC_ALC_7                               ((0x0017  << 2) + 0xfe034000)
+#define ACODEC_ALC_8                               ((0x0018  << 2) + 0xfe034000)
+#define ACODEC_ALC_9                               ((0x0019  << 2) + 0xfe034000)
 //========================================================================
 //  AML USB PHY A
 //========================================================================
@@ -5110,7 +5144,8 @@
 #define EARC_TX_CMDC_VSM_CTRL9                     ((0x0041  << 2) + 0xffae5000)
 //Bit      31:0,     cmdc_vsm_ctrl9        //unsigned, RW, default = 0
 #define EARC_TX_CMDC_SENDER_CTRL0                  ((0x0042  << 2) + 0xffae5000)
-//Bit      31:2,     sender_ctrl0                 unsigned, RW, default = 0,
+//Bit      31:3,     sender_ctrl0                 unsigned, RW, default = 0,
+//Bit      2,        opcode_ready_clr             unsigned, RW, default = 0,
 //Bit      1,        hb_chg_conf_auto             unsigned, RW, default = 1,
 //Bit      0,        hb_chg_auto                  unsigned, RW, default = 0,
 #define EARC_TX_CMDC_PACKET_CTRL0                  ((0x0043  << 2) + 0xffae5000)
@@ -9304,7 +9339,7 @@
 #define WAIT_TIMER                                 ((0x0001  << 2) + 0xfe099000)
 #define SECURE_MODE                                ((0x0002  << 2) + 0xfe099000)
 #define IRQ_MASKED                                 ((0x0004  << 2) + 0xfe099000)
-#define IRQ_MASK                                   ((0x0005  << 2) + 0xfe099000)
+//#define IRQ_MASK                                   ((0x0005  << 2) + 0xfe099000)
 #define IRQ_RAW                                    ((0x0006  << 2) + 0xfe099000)
 #define STS_REPORT                                 ((0x0007  << 2) + 0xfe099000)
 #define SWRST                                      ((0x0008  << 2) + 0xfe099000)
@@ -16020,8 +16055,8 @@
 #define AO_CLKCTRL_PWM_CLK_G_CTRL                  ((0x000d  << 2) + 0xffa00000)
 #define AO_CLKCTRL_CECB_CTRL0                      ((0x000e  << 2) + 0xffa00000)
 #define AO_CLKCTRL_CECB_CTRL1                      ((0x000f  << 2) + 0xffa00000)
-#define AO_CLKCTRL_SPISG_CLK_CTRL                  ((0x0010  << 2) + 0xffa00000)
-#define AO_CLKCTRL_SPISG_CLK_CTRL1                 ((0x0011  << 2) + 0xffa00000)
+//`define AO_CLKCTRL_SPISG_CLK_CTRL       6'h10
+//`define AO_CLKCTRL_SPISG_CLK_CTRL1      6'h11
 #define AO_CLKCTRL_ROUGH_32K_CTRL                  ((0x0012  << 2) + 0xffa00000)
 #define AO_CLKCTRL_AOCLK_CTRL                      ((0x0013  << 2) + 0xffa00000)
 #define AO_CLKCTRL_RTC_BY_OSCIN_CTRL0              ((0x0014  << 2) + 0xffa00000)
@@ -28212,8 +28247,8 @@
 //                               2'b0x: whole line is left or right;
 //                               2'b10: d2p_lar=1(D2P_PARAM_1), rlrlrlrl inteleave in one line,
 //                                      d2p_lar=0(D2P_PARAM_1), lrlrlrlr inteleave in one line,
-//                               2'b11: d2p_lar=1(D2P_PARAM_1), rrrrr­lllll, half line is right, another half is left,
-//                                      d2p_lar=0(D2P_PARAM_1), lllll­rrrrr, half line is left, another half is right,
+//                               2'b11: d2p_lar=1(D2P_PARAM_1), rrrrrï¿½lllll, half line is right, another half is left,
+//                                      d2p_lar=0(D2P_PARAM_1), lllllï¿½rrrrr, half line is left, another half is right,
 #define D2D3_DBR_DDD_CTRL                          ((0x2b2c  << 2) + 0xff500000)
 // Bit 31:0  RW, ddd_dbg_ctrl,   no use
 #define D2D3_DBR_DDD_DBG                           ((0x2b2d  << 2) + 0xff500000)
@@ -57549,6 +57584,7 @@
 //Bit 14: 5      pic_w_d8m1           // Unsigned   , RW  , default = 0x0      encode pic_width divide 8 and minus 1
 //Bit 24:15      pic_h_d8m1           // Unsigned   , RW  , default = 0x0      encode pic_height divide 8 and minus 1
 //Bit 30:25      slice_qp_y           // Unsigned   , RW  , default = 0x0      slice luma qp
+//Bit    31      pic_rst              // Unsigned   , RW  , default = 0x0      pic_rst
 #define TAHOE_EC_SYN                               ((0x0701  << 2) + 0xfe370000)
 //Bit     0      pcm_en               // Unsigned   , RW  , default = 0x0      merge_cand_num_m1
 //Bit     1      cabac_init_flag      // Unsigned   , RW  , default = 0x0      cabac_init_flag
@@ -57631,9 +57667,9 @@
 #define TAHOE_EC_SLICE_HDR15                       ((0x071a  << 2) + 0xfe370000)
 //Bit 31: 0      slice_hdr_data15     // Unsigned   , RW  , default = 0x0      slice_hdr_data15
 #define TAHOE_EC_ROWRC                             ((0x071b  << 2) + 0xfe370000)
-//Bit    16      interrupt_mode       // Unsigned   , RW  , default = 0x0      interrupt_mode
-//Bit 15: 8      interrupt_1_num      // Unsigned   , RW  , default = 0x80     interrupt_1_num
-//Bit  7: 0      interrupt_0_num      // Unsigned   , RW  , default = 0x80     interrupt_0_num
+//Bit    20      interrupt_mode       // Unsigned   , RW  , default = 0x0      interrupt_mode
+//Bit 19:10      interrupt_1_num      // Unsigned   , RW  , default = 0x80     interrupt_1_num
+//Bit  9: 0      interrupt_0_num      // Unsigned   , RW  , default = 0x80     interrupt_0_num
 #define TAHOE_EC_ROW_EVEN                          ((0x071c  << 2) + 0xfe370000)
 //Bit 31: 0      row_even             // Unsigned   , RO  , default = 0x0      row_even
 #define TAHOE_EC_ROW_ODD                           ((0x071d  << 2) + 0xfe370000)
@@ -57649,6 +57685,14 @@
 //Bit 31: 0      ec_crc               // Unsigned   , RO  , default = 0x0      ec_crc
 #define TAHOE_EC_DBG                               ((0x0722  << 2) + 0xfe370000)
 //Bit 31: 0      ec_dbg               // Unsigned   , RO  , default = 0x0      ec_dbg
+#define TAHOE_EC_BINCOUNT                          ((0x0723  << 2) + 0xfe370000)
+//Bit 31: 0      ec_bincount          // Unsigned   , RO  , default = 0x0      ec_bincount
+#define TAHOE_EC_NUMBYTE                           ((0x0724  << 2) + 0xfe370000)
+//Bit 31: 0      ec_numbyte           // Unsigned   , RO  , default = 0x0      ec_numbyte
+#define TAHOE_EC_ROW_EVEN0                         ((0x0725  << 2) + 0xfe370000)
+//Bit 31: 0      row_even             // Unsigned   , RO  , default = 0x0      row_even0
+#define TAHOE_EC_ROW_ODD0                          ((0x0726  << 2) + 0xfe370000)
+//Bit 31: 0      row_odd              // Unsigned   , RO  , default = 0x0      row_odd0
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -57670,7 +57714,7 @@
 //Bit     0      sync_rst             // Unsigned   , RW  , default = 0x0      soft reset
 //Bit  3: 1      video_std            // Unsigned   , RW  , default = 0x0      video standard 0:h264 1:h265 2:av1 3:vvc 4:lcevc
 //Bit  8: 4      clk_forceon          // Unsigned   , RW  , default = 0x0      clock forced on ([0]cfg [1]fltdbk [2]mdsao [3]fltsao [4]fbc)
-//Bit 11: 9      lf_common_rsv0       // Unsigned   , RW  , default = 0x0      LPF common Reserved 0
+//Bit 11: 9      lf_sts_sel           // Unsigned   , RW  , default = 0x0      LPF selection for status1: 0:fltdbk 1:sao_status0 2:sao_status1 3:mdsao_status0 4:mdsao_statu1 5:mdsao_status2 6:mdsao_statu3
 //Bit    12      lf_pcm_disabled      // Unsigned   , RW  , default = 0x0      sps pcm_loop_filter_disabled_flag
 //Bit    13      lf_across_slice_c    // Unsigned   , RW  , default = 0x0      sh_loop_filter_across_slices_enabled of current slice
 //Bit    14      lf_across_slice_t    // Unsigned   , RW  , default = 0x0      sh_loop_filter_across_slices_enabled of top slice
@@ -57809,9 +57853,9 @@
 #define TAHOE_FBC_STATUS                           ((0x0624  << 2) + 0xfe370000)
 //Bit 31: 0      fbc_status           // Unsigned   , RO  , default = 0x0      fbc_status
 #define TAHOE_LPF_STATUS0                          ((0x0625  << 2) + 0xfe370000)
-//Bit 31: 0      lpf_status0          // Unsigned   , RO  , default = 0x0      lpf status 0
+//Bit 31: 0      lpf_status0          // Unsigned   , RO  , default = 0x0      lpf status 0, [0]dbk_busy [1]fltsao_busy [2]mdsao_busy [3]fbc_busy
 #define TAHOE_LPF_STATUS1                          ((0x0626  << 2) + 0xfe370000)
-//Bit 31: 0      lpf_status1          // Unsigned   , RO  , default = 0x0      lpf status 1
+//Bit 31: 0      lpf_status1          // Unsigned   , RO  , default = 0x0      lpf status 1, contents depend on lf_sts_sel in tahoe_lpf_common setting register
 #define TAHOE_LPF_CRC_VAL                          ((0x0627  << 2) + 0xfe370000)
 //Bit 31: 0      lpf_crc_val          // Unsigned   , RO  , default = 0x0      lpf crc val
 // synopsys translate_off
@@ -57889,15 +57933,13 @@
 //Bit 15: 8      u_padding_value      // Unsigned   , RW  , default = 0x0      U padding value
 //Bit 23:16      v_padding_value      // Unsigned   , RW  , default = 0x0      V padding value
 //Bit 31:24      pdval_rsv            // Unsigned   , RO  , default = 0x0      reserved
-#if 0
 #define TAHOE_PRP_MFDI_FMTCONV_LOWDLY              ((0x020d  << 2) + 0xfe370000)
-//Bit     0      mfdi_r2y_en          // Unsigned   , RW  , default = 0x0      RGB2YUV enable, 0: off; 1: on;(RGB/YUV444)
+//Bit     0      mfdi_r2y_en          // Unsigned   , RW  , default = 0x0      RGB2YUV enable, 0: off; 1: on;(RGB/YUV444) //not use
 //Bit     1      mfdi_range_mode      // Unsigned   , RW  , default = 0x0      Range mode, 0: full; 1: limited.
 //Bit     2      mfdi_color_convert_mode // Unsigned   , RW  , default = 0x0      Range mode, 0: BT601; 1: BT709.
 //Bit  7: 3      mfdi_fmtconv_rsv     // Unsigned   , RO  , default = 0x0      reserved
 //Bit 15: 8      mfdi_low_dly_units   // Unsigned   , RW  , default = 0x0      one_stripe_ddr_lines/64 - 1
 //Bit 31:16      mfdi_low_dly_room    // Unsigned   , RW  , default = 0x0      total_ddr_lines
-#endif
 #define TAHOE_PRP_AQ_CTRL                          ((0x020e  << 2) + 0xfe370000)
 //Bit     0      aq_enable            // Unsigned   , RW  , default = 0x0      qp adjust enable
 //Bit  2: 1      aq_level             // Unsigned   , RW  , default = 0x0      qp adjust level
@@ -58504,6 +58546,18 @@
 //Bit 31: 0      ring_end_cr_l1       // Unsigned   , RW  , default = 0x0      ring_end_cr_l1
 #define TAHOE_FBD_CRC                              ((0x0822  << 2) + 0xfe370000)
 //Bit 31: 0      fbd_crc              // Unsigned   , RO  , default = 0x0      fbd_crc
+#define TAHOE_FBD_MULTISLICE                       ((0x0823  << 2) + 0xfe370000)
+//Bit 13: 0      slice_start_x        // Unsigned   , RW  , default = 0x0      slice_start_x_pos
+//Bit 27:14      slice_start_y        // Unsigned   , RW  , default = 0x0      slice_start_y_pos
+//Bit    31      m_slice_enable       // Unsigned   , RW  , default = 0x0      multi_slice_enable
+#define TAHOE_FBD_HDURGENT0                        ((0x0824  << 2) + 0xfe370000)
+//Bit 16: 0      hdurgent0            // Unsigned   , RW  , default = 0x410c   hdurgent0
+#define TAHOE_FBD_HDURGENT1                        ((0x0825  << 2) + 0xfe370000)
+//Bit 16: 0      hdurgent1            // Unsigned   , RW  , default = 0x410c   hdurgent1
+#define TAHOE_FBD_BDURGENT0                        ((0x0826  << 2) + 0xfe370000)
+//Bit 17: 0      bdurgent0            // Unsigned   , RW  , default = 0x810c   bdurgent0
+#define TAHOE_FBD_BDURGENT1                        ((0x0827  << 2) + 0xfe370000)
+//Bit 17: 0      bdurgent1            // Unsigned   , RW  , default = 0x810c   bdurgent1
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -58526,7 +58580,7 @@
 //Bit 15: 1      vrisc_hao_rsv        // Unsigned   , RW  , default = 0x0      Reserved
 //Bit 31:16      vrisc_hao_rsv2       // Unsigned   , RW  , default = 0x0      Reserved 2
 #define TAHOE_VRISC_MISC                           ((0x0001  << 2) + 0xfe370000)
-//Bit 15: 0      soft_reset           // Unsigned   , RW  , default = 0x0      Top level software resets, [0]reserved [1]vrisc_cpu [2]vrisc_rdma/preload [3]vrisc_others [4]tctrl [5]prp [6]imd [7]me [8]rfmu [9]rdo [10]lpf [11]ec [12]dma [15:13]reserved
+//Bit 15: 0      soft_reset           // Unsigned   , RW  , default = 0x0      VRISC level software resets, [1:0]reserved [2]vrisc_rdma/preload [3]reserved [4]tctrl [5]prp [6]imd [7]me [8]rfmu [9]rdo [10]lpf [11]ec [12]dma [13]last axi arbiter [15:14]reserved
 //Bit 17:16      baseaddr_ilm_higher  // Unsigned   , RW  , default = 0x0      [33:32]bits of ILM preload base address
 //Bit 19:18      baseaddr_rdma_higher // Unsigned   , RW  , default = 0x0      [33:32]bits of RDMA preload base address
 //Bit    20      scatchw_irq_mask     // Unsigned   , RW  , default = 0x0      scratching register write interrupt : mask enable
@@ -58672,7 +58726,7 @@
 //Bit 31: 0      vrisc_debug          // Unsigned   , RW  , default = 0x0      debug register
 #define TAHOE_PATH_MONITOR_CTRL                    ((0x0038  << 2) + 0xfe370000)
 //Bit    15      disable_ddr_rcount   // Unsigned   , RW  , default = 0x0      disable_ddr_rcount
-//Bit    14      disable_ddr_ar-count  // Unsigned   , RW  , default = 0x0      disable_ddr_ar-count
+//Bit    14      disable_ddr_arcount  // Unsigned   , RW  , default = 0x0      disable_ddr_arcount
 //Bit    13      disable_ddr_wcount   // Unsigned   , RW  , default = 0x0      disable_ddr_wcount
 //Bit    12      disable_ddr_awcount  // Unsigned   , RW  , default = 0x0      disable_ddr_awcount
 //Bit 10: 4      path_monitor_idx     // Unsigned   , RW  , default = 0x0      path_monitor_idx
@@ -58681,12 +58735,23 @@
 #define TAHOE_PATH_MONITOR_DATA                    ((0x0039  << 2) + 0xfe370000)
 //Bit 31: 0      path_monitor_data    // Unsigned   , RO  , default = 0x0      path_monitor_data
 #define TAHOE_TOPARB_CTRL                          ((0x003a  << 2) + 0xfe370000)
-//Bit  7: 0      toparb_8to1_ctrl     // Unsigned   , RW  , default = 0x0      top axi arbiter 8to1 control
-//Bit 15: 8      toparb_4to1_ctrl     // Unsigned   , RW  , default = 0x0      top axi arbiter 4to1 control
-//Bit 23:16      toparb_4extra_ctrl   // Unsigned   , RW  , default = 0x0      top axi arbiter 4to1 extra control
+//Bit  7: 0      toparb_8to1_ctrl     // Unsigned   , RW  , default = 0x3      top axi arbiter 8to1 control
+//Bit 15: 8      toparb_4to1_ctrl     // Unsigned   , RW  , default = 0x3      top axi arbiter 4to1 control
+//Bit 23:16      toparb_4extra_ctrl   // Unsigned   , RW  , default = 0x3      top axi arbiter 4to1 extra control
 //Bit 31:24      toparb_rsv           // Unsigned   , RW  , default = 0x0      reserved
 #define TAHOE_TOPARB_8TO1_STATUS0                  ((0x003b  << 2) + 0xfe370000)
-//Bit 31: 0      toparb_8to1_status0  // Unsigned   , RO  , default = 0x0      top axi arbiter 8to1 status0
+//Bit 31:28      others               // Unsigned   , RO  , default = 0x0      top axi arbiter 8to1 status0 other bits
+//Bit    27      read_ar_cnt[3]|read_arb_disabled // Unsigned   , RO  , default = 0x0      top axi arbiter 8to1 read req cnt[3] | read_arb_disable
+//Bit 26:24      read_ar_cnt[2:0]     // Unsigned   , RO  , default = 0x0      top axi arbiter 8to1 read req cnt[2:0]
+//Bit    23      write_aw_cnt[3]|write_arb_disabled // Unsigned   , RO  , default = 0x0      top axi arbiter 8to1 write req cnt[3] | write_arb_disable
+//Bit 22:20      write_aw_cnt[2:0]    // Unsigned   , RO  , default = 0x0      top axi arbiter 8to1 write req cnt[2:0]
+//Bit    19      arvalid_axi_s0       // Unsigned   , RO  , default = 0x0      top axi arbiter 8to1 arvalid_axi_s0
+//Bit    18      arready_axi_s0       // Unsigned   , RO  , default = 0x0      top axi arbiter 8to1 arready_axi_s0
+//Bit    17      awvalid_axi_s0       // Unsigned   , RO  , default = 0x0      top axi arbiter 8to1 awvalid_axi_s0
+//Bit    16      awready_axi_s0       // Unsigned   , RO  , default = 0x0      top axi arbiter 8to1 awready_axi_s0
+//Bit 15:11      read_fifo_cnt        // Unsigned   , RO  , default = 0x0      top axi arbiter 8to1 read data cnt
+//Bit 10: 5      write_pending_cnt    // Unsigned   , RO  , default = 0x0      top axi arbiter 8to1 bresp cnt
+//Bit  4: 0      write_fifo_cnt       // Unsigned   , RO  , default = 0x0      top axi arbiter 8to1 write data cnt
 #define TAHOE_TOPARB_8TO1_STATUS1                  ((0x003c  << 2) + 0xfe370000)
 //Bit 31: 0      toparb_8to1_status1  // Unsigned   , RO  , default = 0x0      top axi arbiter 8to1 status1
 #define TAHOE_TOPARB_4TO1_STATUS0                  ((0x003d  << 2) + 0xfe370000)
@@ -58767,8 +58832,8 @@
 //Bit     0      soft_reset           // Unsigned   , RW  , default = 0x0      1 active
 //Bit  3: 1      cfg_fmt              // Unsigned   , RW  , default = 0x1      0: h264; 1: h265;   2:av1; 3:266 others: reserve
 //Bit  5: 4      slice_type           // Unsigned   , RW  , default = 0x2      h265 slice type, 0: B slice 1: P slice 2: I slice ; h264 slice type, 0: P slice 1: B slice 2: I slice
-//Bit 18: 6      pic_width            // Unsigned   , RW  , default = 0x160    encode pic_width
-//Bit 31:19      pic_height           // Unsigned   , RW  , default = 0x120    encode pic_height
+//Bit 18: 6      pic_width            // Unsigned   , RW  , default = 0x160    encode pic_width minus 1
+//Bit 31:19      pic_height           // Unsigned   , RW  , default = 0x120    encode pic_height minus 1
 #define TAHOE_DQME_WDMA_CFG                        ((0x0401  << 2) + 0xfe370000)
 //Bit  3: 0      dqme_wid             // Unsigned   , RW  , default = 0x0      dqme_downsample  axi_wid
 //Bit  7: 4      dqme_awlen           // Unsigned   , RW  , default = 0x3      dqme_downsample axi_awlen,default = 3
@@ -58843,6 +58908,10 @@
 //Bit     6      dqme_search_refwin_mvp_en // Unsigned   , RW  , default = 0x0      0: disable dqme_search_refwin_mvp_crc  1: enable dqme_search_refwin_mvp_crc
 //Bit     7      dqme_search_refwin_en // Unsigned   , RW  , default = 0x0      0: disable dqme_search_refwin_crc  1: enable dqme_search_refwin_crc
 //Bit 31: 8      dqme_rsv6            // Unsigned   , RW  , default = 0x0      reserved
+#define TAHOE_ME_MULTISLICE                        ((0x0410  << 2) + 0xfe370000)
+//Bit 13: 0      me_slice_start_x     // Unsigned   , RW  , default = 0x0      slice_start_x_pos
+//Bit 27:14      me_slice_start_y     // Unsigned   , RW  , default = 0x0      slice_start_y_pos
+//Bit    31      me_multislice_enable // Unsigned   , RW  , default = 0x0      multi_slice_enable
 // synopsys translate_off
 // synopsys translate_on
 //
@@ -59182,31 +59251,34 @@
 // SECURE  module level register offset
 //------------------------------------------------------------------------------
 // -----------------------------------------------
-// REG_BASE:  TAHOE_CORE_TOP_BASE = 0x15
+// REG_BASE:  TAHOE_CORE_TOP_BASE = 0x0f
 // -----------------------------------------------
 //
 // Reading file:  ./tahoe_core_regs.h
 //
 // synopsys translate_off
 // synopsys translate_on
-// REGISTER_BASE_ADDR 'h40005400
-#define TAHOE_TOP_SW_RST                           ((0x1500  << 2) + 0xfe370000)
-//Bit     0      sw_reset             // Unsigned   , RW  , default = 0x0      reserved
-#define TAHOE_SECURE_CTL_INDEX                     ((0x1501  << 2) + 0xfe370000)
+// REGISTER_BASE_ADDR 'h40003c00
+#define TAHOE_TOP_SW_RST                           ((0x0f00  << 2) + 0xfe370000)
+//Bit 15: 0      sw_reset             // Unsigned   , RW  , default = 0x0      0:reserved 1:vrisc_cpu 2:vrisc_rdma/preload 3:vrisc others 4:tctrl 5:prp 6:imd 7:me 8:rfmu 9:rdo 10:lpf 11:ec 12:dma except last axi arbiter 13:last axi arbiter
+//Bit 31:16      top_sw_rst_rsv       // Unsigned   , RW  , default = 0x0      reserved
+#define TAHOE_SECURE_CTL_INDEX                     ((0x0f01  << 2) + 0xfe370000)
 //Bit  4: 0      secure_idx           // Unsigned   , RW  , default = 0x0      index of secure register
 //Bit    31      secure_en            // Unsigned   , RW  , default = 0x0      secure enable
-#define TAHOE_SECURE_CTL_DATA                      ((0x1502  << 2) + 0xfe370000)
+#define TAHOE_SECURE_CTL_DATA                      ((0x0f02  << 2) + 0xfe370000)
 //Bit 31: 0      secure_data          // Unsigned   , RW  , default = 0x0      data of secure register
-#define TAHOE_AXI_RID_MAP_0                        ((0x1503  << 2) + 0xfe370000)
-//Bit 31: 0      axi_map_rd[31:0]     // Unsigned   , RW  , default = 0x0      axi rid[31:0]
-#define TAHOE_AXI_RID_MAP_1                        ((0x1504  << 2) + 0xfe370000)
-//Bit 23: 0      axi_map_rd[55:32]    // Unsigned   , RW  , default = 0x0      axi rid[55:32]
+#define TAHOE_AXI_RID_MAP_0                        ((0x0f03  << 2) + 0xfe370000)
+//Bit 31: 0      axi_map_rd_31_0      // Unsigned   , RW  , default = 0x0      axi rid[31:0]
+#define TAHOE_AXI_RID_MAP_1                        ((0x0f04  << 2) + 0xfe370000)
+//Bit 23: 0      axi_map_rd_55_32     // Unsigned   , RW  , default = 0x0      axi rid[55:32]
 //Bit    31      lock_down_rd         // Unsigned   , RW  , default = 0x0      lock_down_rd
-#define TAHOE_AXI_WID_MAP_0                        ((0x1505  << 2) + 0xfe370000)
-//Bit 31: 0      axi_map_wr[31:0]     // Unsigned   , RW  , default = 0x0      axi wid[31:0]
-#define TAHOE_AXI_WID_MAP_1                        ((0x1506  << 2) + 0xfe370000)
-//Bit 23: 0      axi_map_wr[55:32]    // Unsigned   , RW  , default = 0x0      axi wid[55:32]
+#define TAHOE_AXI_WID_MAP_0                        ((0x0f05  << 2) + 0xfe370000)
+//Bit 31: 0      axi_map_wr_31_0      // Unsigned   , RW  , default = 0x0      axi wid[31:0]
+#define TAHOE_AXI_WID_MAP_1                        ((0x0f06  << 2) + 0xfe370000)
+//Bit 23: 0      axi_map_wr_55_32     // Unsigned   , RW  , default = 0x0      axi wid[55:32]
 //Bit    31      lock_down_wr         // Unsigned   , RW  , default = 0x0      lock_down_wr
+#define TAHOE_HCODEC_AXI_CTRL                      ((0x0f07  << 2) + 0xfe370000)
+//Bit  7: 0      axi_2to1_arb_ctrl    // Unsigned   , RW  , default = 0x03     axi_2to1_arb_ctrl
 // synopsys translate_off
 // synopsys translate_on
 //

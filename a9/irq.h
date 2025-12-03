@@ -26,17 +26,17 @@ extern void eclic_irq50_handler(void);
 #define DECLARE_IRQ(irq, routine)
 
 /* IRQ_NUM define list */
-#define IRQ_NUM_MAX  98
+#define IRQ_NUM_MAX  107
 
 /* ee timerA~timerJ */
-#define IRQ_NUM_TIMERA 42
-#define IRQ_NUM_TIMERB 43
-#define IRQ_NUM_TIMERC 44
-#define IRQ_NUM_TIMERD 45
-#define IRQ_NUM_TIMERG 46
-#define IRQ_NUM_TIMERH 47
-#define IRQ_NUM_TIMERI 48
-#define IRQ_NUM_TIMERJ 49
+#define IRQ_NUM_TIMERA 44
+#define IRQ_NUM_TIMERB 45
+#define IRQ_NUM_TIMERC 46
+#define IRQ_NUM_TIMERD 47
+#define IRQ_NUM_TIMERG 48
+#define IRQ_NUM_TIMERH 49
+#define IRQ_NUM_TIMERI 50
+#define IRQ_NUM_TIMERJ 51
 
 #define IRQ_NUM_TIMER IRQ_NUM_TIMERJ
 #define IRQ_TIMER_PROI 8
@@ -57,9 +57,9 @@ extern void eclic_irq50_handler(void);
 #define IRQ_NUM_WATCHDOG 39
 
 /* ee wol */
-#define IRQ_ETH_PMT_NUM 68
+#define IRQ_ETH_PMT_NUM 79
 
 /* ee mbox to ao */
-#define IRQ_NUM_MBOX 81
+#define IRQ_NUM_MBOX 82
 
 #endif

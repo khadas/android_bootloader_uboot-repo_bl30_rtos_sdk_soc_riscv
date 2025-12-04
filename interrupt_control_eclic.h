@@ -68,6 +68,4 @@ void clean_int_src(void);
 int int_src_sel(uint32_t ulIrq, uint32_t src);
 int int_src_clean(uint32_t ulIrq);
 
-extern uint32_t vector_base;
-
 #endif

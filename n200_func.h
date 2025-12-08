@@ -46,9 +46,16 @@ __BEGIN_DECLS
 extern uint32_t _text;
 extern uint32_t _etext;
 
+uintptr_t handle_nmi(void);
+uintptr_t handle_trap(uintptr_t mcause, uintptr_t sp);
+#ifdef CONFIG_N200_REVA
+uint32_t handle_irq(uint32_t int_num);
+#endif
+
 uint32_t config_pmp(void);
-#ifdef CONFIG_AOCPU_BUSRESPERR_DETECTION
+#if !defined(CONFIG_N200_REVA) && defined(CONFIG_AOCPU_BUSRESPERR_DETECTION)
 void config_eclic_busresperr_irq(void);
+void vBusRespERRHandler(void);
 #endif
 void pmp_open_all_space(void);
 
@@ -95,6 +102,8 @@ unsigned long interrupt_status_get(void);
 void interrupt_disable(void);
 
 void interrupt_enable(void);
+
+unsigned int xPortIsIsrContext(void);
 
 #ifdef AOCPU_TIMER_DIV
 void config_ao_timer_freq(uint32_t freq);

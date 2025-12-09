@@ -186,11 +186,13 @@ void disable_pll(int id)
 int oscin_ctrl_reg;
 void vCLK_resume(uint32_t st_f)
 {
+	(void)st_f;
 	// In a55 boot code
 	REG32(PWRCTRL_ACCESS_CTRL) = 0x0; // default access pwrctrl
 }
 
 void vCLK_suspend(uint32_t st_f)
 {
+	(void)st_f;
 	printf("a5 enter vCLK_suspend\n");
 }

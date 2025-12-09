@@ -11,7 +11,7 @@
 #include "p_register.h"
 #include "timer_source.h"
 
-int is_domain_power_on(enum PM domain)
+static int is_domain_power_on(enum PM domain)
 {
 	int ret = 0;
 	int id = (int)domain;
@@ -63,7 +63,7 @@ int is_domain_power_on(enum PM domain)
 	return ret;
 }
 
-int get_domain_id(enum PM domain)
+static int get_domain_id(enum PM domain)
 {
 	int id = 0;
 
@@ -72,7 +72,7 @@ int get_domain_id(enum PM domain)
 	return id;
 }
 
-void do_power_switch(enum PM domain, uint32_t pwr_state)
+static void do_power_switch(enum PM domain, uint32_t pwr_state)
 {
 	int id = get_domain_id(domain);
 
@@ -139,7 +139,7 @@ void do_power_switch(enum PM domain, uint32_t pwr_state)
 	}
 }
 
-void do_power_memory(enum PM domain, uint32_t pwr_state)
+static void do_power_memory(enum PM domain, uint32_t pwr_state)
 {
 	if (pwr_state == PWR_OFF) {
 		switch (domain) {
@@ -256,7 +256,7 @@ void do_power_memory(enum PM domain, uint32_t pwr_state)
 	}
 }
 
-void do_iso_en(enum PM domain, uint32_t pwr_state)
+static void do_iso_en(enum PM domain, uint32_t pwr_state)
 {
 	int id = get_domain_id(domain);
 
@@ -324,7 +324,7 @@ void do_iso_en(enum PM domain, uint32_t pwr_state)
 	}
 }
 
-char *get_domain_name(enum PM domain)
+static char *get_domain_name(enum PM domain)
 {
 	char *domain_name = NULL;
 
@@ -410,7 +410,7 @@ void start_hw_pwrctrl_cpu_on(int id)
 	}
 }
 
-void do_reset(enum PM domain, uint32_t pwr_state)
+static void do_reset(enum PM domain, uint32_t pwr_state)
 {
 	int id = get_domain_id(domain);
 

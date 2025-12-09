@@ -186,7 +186,7 @@ void disable_pll(int id)
 	}
 }
 
-void start_off_fsm_of_chip_core(void)
+static void start_off_fsm_of_chip_core(void)
 {
 	// start fsm to shut down chip_core
 	REG32(AO_PWRCTRL_SHUT_DN) = 1;
@@ -195,7 +195,7 @@ void start_off_fsm_of_chip_core(void)
 	REG32(AO_PWRCTRL_SW_COUNT) += 1;
 }
 
-void init_ao_pwr_ctrl(void)
+static void init_ao_pwr_ctrl(void)
 {
 	// pmic_sleep high valid
 	REG32(AO_PWRCTRL_MODE) |= (0<<1);  // high valid

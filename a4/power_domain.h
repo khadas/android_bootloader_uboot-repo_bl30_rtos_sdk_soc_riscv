@@ -74,7 +74,9 @@ enum PM {
 	PM_SYS_WRAP = 32 // 32
 };
 
+int is_domain_power_on(enum PM domain);
 void power_switch_to_domains(enum PM domain, uint32_t pwr_state);
+void start_hw_pwrctrl_fsm_off(enum PM domain);
 void start_hw_pwrctrl_cpu_on(int id);
 void power_switch_to_wraper(uint32_t pwr_state);
 void dump_fsm_status(void);

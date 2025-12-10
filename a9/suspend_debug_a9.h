@@ -15,7 +15,7 @@ extern struct xPwmMesonVoltage vdd_ddr_table[];
 
 static inline void show_pwm_regs(void)
 {
-	uint32_t duty_reg, vol, table_size, board_id;
+	uint32_t duty_reg, vol = 0, table_size, board_id;
 
 	if (IS_EN(BL30_SHOW_PWM_VOLT)) {
 		// printf("PADCTRL_PIN_MUX_REGD 0x%x\n", REG32(PADCTRL_PIN_MUX_REGD));
@@ -29,7 +29,7 @@ static inline void show_pwm_regs(void)
 
 		duty_reg = REG32(PWM_PWM_D);
 		table_size = vPwmMesonGetVoltTableSize(VDDEE_VOLT);
-		for (int i = 0; i < table_size; i++)
+		for (uint32_t i = 0; i < table_size; i++)
 			if (duty_reg == vddee_table[i].Duty_reg) {
 				vol = vddee_table[i].Voltage_mv;
 				break;
@@ -38,7 +38,7 @@ static inline void show_pwm_regs(void)
 
 		duty_reg = REG32(PWM_PWM_A);
 		table_size = vPwmMesonGetVoltTableSize(VDDDDR_VOLT);
-		for (int i = 0; i < table_size; i++)
+		for (uint32_t i = 0; i < table_size; i++)
 			if (duty_reg == vdd_ddr_table[i].Duty_reg) {
 				vol = vdd_ddr_table[i].Voltage_mv;
 				break;

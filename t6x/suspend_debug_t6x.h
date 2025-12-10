@@ -12,7 +12,7 @@ extern struct xPwmMesonVoltage vddee_table[];
 extern struct xPwmMesonVoltage vddcpu_table[];
 static inline void show_pwm_regs(void)
 {
-	uint32_t temp_val, vol, table_size;
+	uint32_t temp_val, vol = 0, table_size;
 
 	if (IS_EN(BL30_SHOW_PWM_VOLT)) {
 		printf("PWM_CLK_AB 0x%x\n", REG32(CLKCTRL_PWM_CLK_AB_CTRL));
@@ -23,7 +23,7 @@ static inline void show_pwm_regs(void)
 
 		temp_val = REG32(PWM_PWM_A);
 		table_size = vPwmMesonGetVoltTableSize(VDDEE_VOLT);
-		for (int i = 0; i < table_size; i++)
+		for (uint32_t i = 0; i < table_size; i++)
 			if (temp_val == vddee_table[i].Duty_reg) {
 				vol = vddee_table[i].Voltage_mv;
 				break;
@@ -33,7 +33,7 @@ static inline void show_pwm_regs(void)
 		if (REG32(PWM_MISC_REG_B) & (1 << 0)) {
 			temp_val = REG32(PWM_PWM_B);
 			table_size = vPwmMesonGetVoltTableSize(VDDCPU_VOLT);
-			for (int i = 0; i < table_size; i++)
+			for (uint32_t i = 0; i < table_size; i++)
 				if (temp_val == vddcpu_table[i].Duty_reg) {
 					vol = vddcpu_table[i].Voltage_mv;
 					break;

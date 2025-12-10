@@ -212,6 +212,13 @@ BaseType_t xSpiBusInitialize(xSpiMaster_t xMasterId, BaseType_t xIsSlave);
 xSpiDevice_t *xSpiAddDevice(xSpiBoardInfo_t pxSlaveInfo);
 
 /**
+ * @description: Remove a spi slave
+ * @return {*}
+ * @param {xSpiDevice_t} spi device handle
+ */
+BaseType_t vSpiRemoveDevice(xSpiDevice_t *xSpiDev);
+
+/**
  * @description:init msg queue
  * @return {*}
  * @param {xSpiDevice_t} spi device handle

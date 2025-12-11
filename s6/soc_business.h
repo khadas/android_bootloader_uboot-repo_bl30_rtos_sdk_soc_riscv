@@ -10,6 +10,7 @@
 void create_mte_fix_task(void);
 void delete_mte_fix_task(void);
 void soc_business_process(void);
+void check_poweroff_status(void);
 
 #endif
 

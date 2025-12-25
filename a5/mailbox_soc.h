@@ -54,6 +54,7 @@
 #define AO2REE_LED       AO2REE5
 #define AO2REE_ETH       AO2REE6
 #define AO2REE_SPINLOCK  AO2REE7
+#define AO2REE_CLK_SYNC  AO2REE8
 
 /* ARMREE to AOCPU client ID */
 #define REE2AO_DRV       REE2AO0

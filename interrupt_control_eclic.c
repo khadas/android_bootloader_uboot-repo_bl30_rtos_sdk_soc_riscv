@@ -11,6 +11,8 @@
 #include "register.h"
 
 static uint8_t CLICINTCTLBITS;
+static uint32_t eclic_interrupt_inner[SOC_ECLIC_NUM_INTERRUPTS];
+#define ECLIC_INT_NUM_INIT 0xffff
 
 // Configure PMP to make all the address space accesable and executable
 void eclic_init(uint32_t num_irq)
@@ -35,6 +37,9 @@ void eclic_init(uint32_t num_irq)
 	clean_int_src();
 
 	CLICINTCTLBITS = eclic_get_clicintctlbits();
+
+	for (int i = 0; i < SOC_ECLIC_NUM_INTERRUPTS; i++)
+		eclic_interrupt_inner[i] = ECLIC_INT_NUM_INIT;
 }
 
 void eclic_enable_interrupt(uint32_t source)
@@ -396,7 +401,6 @@ int eclic_map_interrupt(uint32_t ulIrq, uint32_t src)
 	return 0;
 }
 
-uint32_t eclic_interrupt_inner[SOC_ECLIC_NUM_INTERRUPTS] = { 0 };
 extern uint32_t vector_base[ECLIC_NUM_INTERRUPTS];
 
 int RegisterIrq(uint32_t int_num, uint32_t int_priority, function_ptr_t handler)
@@ -412,7 +416,8 @@ int RegisterIrq(uint32_t int_num, uint32_t int_priority, function_ptr_t handler)
 	}
 
 	for (irq = ECLIC_INTERNAL_NUM_INTERRUPTS; irq < ECLIC_NUM_INTERRUPTS; irq++) {
-		if (eclic_interrupt_inner[irq - ECLIC_INTERNAL_NUM_INTERRUPTS] == 0)
+		if (eclic_interrupt_inner[irq - ECLIC_INTERNAL_NUM_INTERRUPTS] ==
+		    ECLIC_INT_NUM_INIT)
 			break;
 	}
 	if (eclic_map_interrupt(irq, int_num) < 0) {
@@ -440,7 +445,7 @@ int UnRegisterIrq(uint32_t ulIrq)
 		printf("irq %d unregister fail!\n", ulIrq);
 		return -1;
 	}
-	eclic_interrupt_inner[irq - ECLIC_INTERNAL_NUM_INTERRUPTS] = 0;
+	eclic_interrupt_inner[irq - ECLIC_INTERNAL_NUM_INTERRUPTS] = ECLIC_INT_NUM_INIT;
 	vector_base[irq] = 0;
 
 	return 0;

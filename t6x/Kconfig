@@ -10,6 +10,7 @@ config SOC_T6X
 	select AOCPU_BUSRESPERR_DETECTION
 	select BL30_VERSION_SAVE
 	select STACK_PROTECTOR_STRONG
+	select ALIVE_CHECK
 	help
 	  Enable T6X SOC of RISCV.
 

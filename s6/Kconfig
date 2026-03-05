@@ -11,5 +11,6 @@ config SOC_S6
 	select BL30_VERSION_SAVE
 	select STACK_PROTECTOR_STRONG
 	select MAILBOX_SEND
+	select ALIVE_CHECK
 	help
 	  Enable S6 SOC of RISCV.

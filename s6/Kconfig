@@ -10,5 +10,6 @@ config SOC_S6
 	select AOCPU_BUSRESPERR_DETECTION
 	select BL30_VERSION_SAVE
 	select STACK_PROTECTOR_STRONG
+	select MAILBOX_SEND
 	help
 	  Enable S6 SOC of RISCV.

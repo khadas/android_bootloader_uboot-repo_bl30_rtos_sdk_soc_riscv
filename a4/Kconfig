@@ -9,5 +9,6 @@ config SOC_A4
 	select AOCPU_ALIVE_DETECTION
 	select AOCPU_BUSRESPERR_DETECTION
 	select MAILBOX_SEND
+	select RTC_USE_RESETCTRL
 	help
 	  Enable A4 SOC of RISCV.

@@ -11,7 +11,10 @@
 #include "suspend.h"
 #include "n200_func.h"
 #include "timer_source.h"
+#include "meson-pm.h"
+#include "board_common.h"
 
+#define RTC_SELF_TEST	(0)
 #define UNUSED(x) ((void)(x))
 
 int __lpm_flag;
@@ -73,12 +76,11 @@ static inline void aoclk_to_sysclk(void)
 //static uint32_t oscin_ctrl_val;
 inline void aoclk_to_24m(void)
 {
-
 	/* Switch aoclk to 24M */
 	REG32(AO_CLKCTRL_OSCIN_CTRL) = pre_oscin_ctrl_val;
 	REG32_CLR_BITS(AO_CLKCTRL_TIMEBASE_CTRL0, GENMASK(31, 24) | GENMASK(9, 8));
 	REG32(AO_CLKCTRL_AOCLK_CTRL) = ao_clk_gate;
-
+	ao_domain_clr_lpm_flag();
 }
 
 static void init_ao_pwrctrl_fsm_32k(void)
@@ -86,12 +88,23 @@ static void init_ao_pwrctrl_fsm_32k(void)
 	// wait 600000ns/600us for cpu power-down itself
 	//sel pwr_on and str_on pinmux
 
+	/* Check 32K in pinmux */
+	printf("PADCTRL_PIN_MUX_REGAO_2:0x%x\n", REG32(PADCTRL_PIN_MUX_REGAO_2));
+	REG32_UPDATE_BITS(PADCTRL_PIN_MUX_REGAO_2,
+			GENMASK(19, 16),
+			0x3 << 16); // 0x3: CLK_32K_IN
+	printf("PADCTRL_PIN_MUX_REGAO_2:0x%x\n", REG32(PADCTRL_PIN_MUX_REGAO_2));
+
 	/* unit 32us */
 	REG32(AO_PWRCTRL_OFF_DLY0) = 3;
 	REG32(AO_PWRCTRL_OFF_DLY1) = 3;
 	REG32(AO_PWRCTRL_OFF_DLY2) = 3;
 	REG32(AO_PWRCTRL_ON_DLY1) = 1;
 	REG32(AO_PWRCTRL_ON_DLY2) = 1;
+
+//	REG32_SET_BITS(AO_PWRCTRL_MODE, BIT(16));
+//	REG32_CLR_BITS(AO_PWRCTRL_MODE, BIT(20));
+//	printf("AO_PWRCTRL_MODE:0x%x\n", REG32(AO_PWRCTRL_MODE));
 }
 
 static void ao_domain_set_ee_reset(void)
@@ -139,11 +152,16 @@ static void wait_ao_pwrctrl_fsm(uint32_t pwr_state)
 	printf("RTC pwr_ctrl Switching Done!!\n");
 }
 
+static void trigger_fsm_start_on(void)
+{
+	REG32(AO_PWRCTRL_PWRUP_AOCPU) = 1;
+	wait_ao_pwrctrl_fsm(PWR_EE_ON);
+	REG32(AO_PWRCTRL_PWRUP_AOCPU) = 0;
+}
+
 static void trigger_fsm_start_off(void)
 {
 	// start fsm to shut down chip_core
-	ao_domain_set_ee_reset();
-
 	/* control secure sram to enter retention mode when ee domain power off */
 	REG32(AO_SEC_RAM_REFRESH_DIS) = 0x1;  //
 	REG32(AO_PWRCTRL_SHUT_DN) = 0x1;
@@ -152,13 +170,6 @@ static void trigger_fsm_start_off(void)
 	// Counter increases 1
 	REG32(AO_PWRCTRL_SW_COUNT0) += 1;
 	REG32(AO_PWRCTRL_SW_COUNT1) += 1;
-}
-
-static void trigger_fsm_start_on(void)
-{
-	REG32(AO_PWRCTRL_PWRUP_AOCPU) = 1;
-	wait_ao_pwrctrl_fsm(PWR_EE_ON);
-	REG32(AO_PWRCTRL_PWRUP_AOCPU) = 0;
 }
 
 /***********************FOR DEBUG*************************************************/
@@ -188,7 +199,7 @@ static inline void start_rtc_timer(void)
 	REG32_SET_BITS(AO_RTC_CTRL, BIT(8) | BIT(4));
 	REG32_SET_BITS(AO_RTC_OSCIN_CTRL0, BIT(31));
 #else
-	REG32_SET_BITS(AO_RTC_CTRL, BIT(4));
+//	REG32_SET_BITS(AO_RTC_CTRL, BIT(4));
 #endif
 	udelay(100);
 	REG32_SET_BITS(AO_RTC_CTRL, BIT(12));
@@ -262,7 +273,7 @@ static void clear_alarm(int id)
 
 static void cfg_awake_source(void)
 {
-#define ALARM_CNT	50
+#define ALARM_CNT	10
 	start_rtc_timer();
 	rtc_int_enable(0);
 	rtc_int_enable(1);
@@ -308,12 +319,26 @@ int ao_domain_suspend(int flag)
 {
 	(void) flag;
 
-	init_ao_pwrctrl_fsm_32k();
-	trigger_fsm_start_off();
-	ao_domain_set_lpm_flag();
+	printf("deep mode:0x%x\n", SYS_DEEP_MODE);
 
+	init_ao_pwrctrl_fsm_32k();
+	if (GET_MODULE_VAL(DDR, SYS_DEEP_MODE) != DDR_NORMAL) {
+		ao_domain_set_ee_reset();
+		ao_domain_set_lpm_flag();
+	} else
+		printf("DDR is normal, don't reset EE..\n");
+
+	if (GET_MODULE_VAL(EE_PWR_DN, SYS_DEEP_MODE))
+		trigger_fsm_start_off();
+	else
+		printf("EE not off, don't enable iso.\n");
+
+#if (RTC_SELF_TEST)
 	/* For wakeup self-test */
 	set_wakeup_trigger();
+#else
+	UNUSED(set_wakeup_trigger);
+#endif
 
 	return 0;
 }
@@ -322,13 +347,26 @@ int ao_domain_resume(int flag)
 {
 	(void) flag;
 
+	printf("ao_domain_resume..\n");
+
+#if (RTC_SELF_TEST)
 	clr_wakeup_trigger();
+#else
+	UNUSED(clr_wakeup_trigger);
+#endif
 	dump_register();
 	UNUSED(aoclk_to_sysclk);
 	UNUSED(dump_rtc_reg_status);
 	ao_domain_clr_lpm_flag();
-	trigger_fsm_start_on();
-	ao_domain_clr_ee_reset();
+	if (GET_MODULE_VAL(EE_PWR_DN, SYS_DEEP_MODE))
+		trigger_fsm_start_on();
+	else
+		printf("EE not off, don't enable iso.\n");
+
+	if (GET_MODULE_VAL(DDR, SYS_DEEP_MODE) != DDR_NORMAL)
+		ao_domain_clr_ee_reset();
+	else
+		printf("DDR is normal, don't reset EE..\n");
 
 	return 0;
 }

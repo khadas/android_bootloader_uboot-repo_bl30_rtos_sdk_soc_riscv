@@ -60,4 +60,7 @@
 #define AO_TIMER_DIV_DEFAULT 3
 #define AO_TIMER_SRC 24000000
 
+#define SYSTEM_MODE_REG		SYSCTRL_SEC_STICKY_REG0
+#define SYS_DEEP_MODE		(*(volatile uint32_t *)SYSTEM_MODE_REG)
+
 #endif

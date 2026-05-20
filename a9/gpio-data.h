@@ -16,13 +16,13 @@ extern "C" {
 #endif
 #define GPIO_NUM_MAX		132	/* actual numbers of pins */
 #define BANK_NUM_MAX		13	/* numbers of gpio bank */
-#define IRQ_REG_NUM		12	/* numbers of irq relative reg */
+#define IRQ_REG_NUM		8	/* numbers of irq relative reg */
 
 #define GPIO_INVALID		0xffff
 
 #define GPIO_AO_IRQ_BASE	PADCTRL_GPIOAO_IRQ_CTRL0
 
-#define GPIO_AO_EXT_IRQ_NUM	20
+#define GPIO_AO_EXT_IRQ_NUM	13	/* numbers of irq(ao) relative reg */
 
 /* GPIO_B */
 #define GPIOB_NUM_BASE		(0 << 5)

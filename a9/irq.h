@@ -56,6 +56,15 @@ extern void eclic_irq50_handler(void);
 /* ao rtc irq39 ao_watchdog */
 #define IRQ_NUM_WATCHDOG 39
 
+/* eth mac_a */
+#define IRQ_ETH_MAC_A 78
+
+/* eth mac_b */
+#define IRQ_ETH_MAC_B 107
+
+/* eth mac */
+#define IRQ_ETH_MAC IRQ_ETH_MAC_A
+
 /* ee wol */
 #define IRQ_ETH_PMT_NUM 79
 

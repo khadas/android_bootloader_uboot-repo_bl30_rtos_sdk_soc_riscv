@@ -56,6 +56,4 @@ extern int __lpm_flag;
 
 #define AO_CLK_ALWAYS_ON()	(~0U)
 
-
-
 #endif

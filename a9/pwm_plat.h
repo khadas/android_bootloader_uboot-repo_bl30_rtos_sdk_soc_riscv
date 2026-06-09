@@ -55,12 +55,14 @@ enum pwm_chip_id {
 	PWM_MUX,
 };
 
-/* VDDEE VDDCPU in s6 */
+/* VDDEE VDDCPU in a9 */
 enum pwm_voltage_id {
-	VDDEE_VOLT = 0,
-	VDDCPU_VOLT,
-	VDDDDR_VOLT,
-	VDDCPU_VOLT2,
+	VDDCPU_A78_VOLT = 0,
+	VDDCPU_A78_SRAM_VOLT,
+	VDDCPU_A55_SRAM_VOLT,
+	VDDCPU_A55_VOLT,
+	VDDEE_DDR_GPU_VOLT,
+	VDD_NPU_VOLT,
 };
 
 struct xPwmMesonVoltage {

@@ -71,4 +71,9 @@ extern void eclic_irq50_handler(void);
 /* ee mbox to ao */
 #define IRQ_NUM_MBOX 82
 
+/* ee irq sel to ao */
+/* ee adc irq 181 sel to ao irq 85 */
+#define IRQ_NUM_SEL2AO_AUX_ADC 85
+/* ee adc irq 182 sel to ao irq 86 */
+#define IRQ_NUM_SEL2AO_AUX_ADC_PD_OUT 86
 #endif

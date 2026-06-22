@@ -8,6 +8,7 @@
 #define _SARADC_DATA_H_
 
 #include <register.h>
+#include "irq.h"
 
 #define SAR_CLK_BASE CLKCTRL_SAR_CLK_CTRL0
 #define SARADC_BASE SAR_ADC_REG0
@@ -29,5 +30,7 @@
 #define SARADC_REG11_INIT 0xf0d0b090
 
 #define SARADC_REG_NUM ((0x3c >> 2) + 2)
+
+#define SARADC_INTERRUPT_NUM IRQ_NUM_SEL2AO_AUX_ADC
 
 #endif

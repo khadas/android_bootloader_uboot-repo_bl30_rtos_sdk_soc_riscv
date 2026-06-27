@@ -13,7 +13,10 @@
 #include "timer_source.h"
 #include "meson-pm.h"
 #include "board_common.h"
+#include "gpio.h"
 
+GE_GPIO_CTRL(LED, GPIOD_11, NOINVERT)
+#define CLK_TEST_32K	(0)
 #define RTC_SELF_TEST	(0)
 #define UNUSED(x) ((void)(x))
 
@@ -39,6 +42,16 @@ static inline void dump_register(void)
 {
 	DBG_REG(AO_CLKCTRL_TIMEBASE_CTRL0);
 	DBG_REG(AO_CLKCTRL_OSCIN_CTRL);
+}
+
+static inline void delay_ms_osc32k(int n)
+{
+	int i;
+
+#define OSC32K_DELAY_CELL_1MS	2
+
+	for (i = 0; i < OSC32K_DELAY_CELL_1MS * n; i++)
+		;
 }
 
 static uint32_t pre_oscin_ctrl_val;
@@ -77,10 +90,20 @@ static inline void aoclk_to_sysclk(void)
 inline void aoclk_to_24m(void)
 {
 	/* Switch aoclk to 24M */
+	REG32_SET_BITS(AO_CLKCTRL_OSCIN_CTRL, BIT(3));
+	delay_ms_osc32k(2);
+
 	REG32(AO_CLKCTRL_OSCIN_CTRL) = pre_oscin_ctrl_val;
 	REG32_CLR_BITS(AO_CLKCTRL_TIMEBASE_CTRL0, GENMASK(31, 24) | GENMASK(9, 8));
 	REG32(AO_CLKCTRL_AOCLK_CTRL) = ao_clk_gate;
 	ao_domain_clr_lpm_flag();
+}
+
+inline void aoclk_switch_32k_to_24m(void)
+{
+	REG32(AO_CLKCTRL_OSCIN_CTRL) = 9;
+	delay_ms_osc32k(2);
+	REG32(AO_CLKCTRL_OSCIN_CTRL) = BIT(3);
 }
 
 static void init_ao_pwrctrl_fsm_32k(void)
@@ -102,9 +125,9 @@ static void init_ao_pwrctrl_fsm_32k(void)
 	REG32(AO_PWRCTRL_ON_DLY1) = 1;
 	REG32(AO_PWRCTRL_ON_DLY2) = 1;
 
-//	REG32_SET_BITS(AO_PWRCTRL_MODE, BIT(16));
-//	REG32_CLR_BITS(AO_PWRCTRL_MODE, BIT(20));
-//	printf("AO_PWRCTRL_MODE:0x%x\n", REG32(AO_PWRCTRL_MODE));
+	/* Temporary: Disable isolation */
+	REG32_CLR_BITS(AO_PWRCTRL_MODE, BIT(20));
+	printf("AO_PWRCTRL_MODE:0x%x\n", REG32(AO_PWRCTRL_MODE));
 }
 
 static void ao_domain_set_ee_reset(void)
@@ -193,17 +216,22 @@ static inline void start_rtc_timer(void)
 #ifdef RTC_CLK_SRC_USE_24M
 	/*
 	 * BIT[4] : test_bypass (fast mode for 1Hz)
-	 * BIT[8] : osc_sel 24M
+	 * BIT[8] : 1: osc_sel 24M  0: osc 32k
 	 * BIT[12]: Enable RTC
 	 */
 	REG32_SET_BITS(AO_RTC_CTRL, BIT(8) | BIT(4));
 	REG32_SET_BITS(AO_RTC_OSCIN_CTRL0, BIT(31));
 #else
+	REG32_CLR_BITS(AO_RTC_CTRL, BIT(8));
 //	REG32_SET_BITS(AO_RTC_CTRL, BIT(4));
 #endif
+#if (!CLK_TEST_32K)
 	udelay(100);
+#endif
 	REG32_SET_BITS(AO_RTC_CTRL, BIT(12));
+#if (!CLK_TEST_32K)
 	udelay(100);
+#endif
 }
 
 static inline void rtc_int_enable(int id)
@@ -273,7 +301,15 @@ static void clear_alarm(int id)
 
 static void cfg_awake_source(void)
 {
+#if (CLK_TEST_32K)
 #define ALARM_CNT	10
+#else
+#define ALARM_CNT	10
+#endif
+
+	REG32_CLR_BITS(RTCCTRL_REG_CTRL1, BIT(0));
+	REG32_SET_BITS(RTCCTRL_REG_CTRL1, BIT(0));
+
 	start_rtc_timer();
 	rtc_int_enable(0);
 	rtc_int_enable(1);
@@ -290,6 +326,8 @@ static inline void wake_system_trigger(void)
 
 	clear_alarm(0);
 	clear_alarm(1);
+	REG32_CLR_BITS(RTCCTRL_REG_CTRL1, BIT(0));
+	REG32_SET_BITS(RTCCTRL_REG_CTRL1, BIT(0));
 
 	printf("Wake up system by rtc..\n");
 	buf[0] = POWER_KEY_WAKEUP;
@@ -304,6 +342,7 @@ static void vRTCIntteruptHandler(void)
 /* For self test */
 static inline void set_wakeup_trigger(void)
 {
+	UnRegisterIrq(IRQ_NUM_RTC);
 	RegisterIrq(IRQ_NUM_RTC, 2, vRTCIntteruptHandler);
 	EnableIrq(IRQ_NUM_RTC);
 	cfg_awake_source();
@@ -322,32 +361,48 @@ int ao_domain_suspend(int flag)
 	printf("deep mode:0x%x\n", SYS_DEEP_MODE);
 
 	init_ao_pwrctrl_fsm_32k();
-	if (GET_MODULE_VAL(DDR, SYS_DEEP_MODE) != DDR_NORMAL) {
+
+	/* Switch clk to 32K */
+#if (CLK_TEST_32K)
+	aoclk_to_32k();
+#endif
+
+	if (GET_MODULE_VAL(EE_PWR_DN, SYS_DEEP_MODE)) {
+		/* Temporary: Forbid clock switching to 32K */
+		//ao_domain_set_lpm_flag();
 		ao_domain_set_ee_reset();
-		ao_domain_set_lpm_flag();
-	} else
-		printf("DDR is normal, don't reset EE..\n");
-
-	if (GET_MODULE_VAL(EE_PWR_DN, SYS_DEEP_MODE))
 		trigger_fsm_start_off();
-	else
-		printf("EE not off, don't enable iso.\n");
+	} else
+		printf("EE not off, don't enable iso and reset ee.\n");
 
+	return 0;
+}
+
+inline int post_aodomain_suspend(int flag)
+{
+	UNUSED(flag);
 #if (RTC_SELF_TEST)
+	LED_on();
 	/* For wakeup self-test */
 	set_wakeup_trigger();
 #else
 	UNUSED(set_wakeup_trigger);
 #endif
+	return 0;
+}
 
+inline int pre_aodomain_resume(int flag)
+{
+	UNUSED(flag);
+#if (CLK_TEST_32K)
+	aoclk_to_24m();
+#endif
 	return 0;
 }
 
 int ao_domain_resume(int flag)
 {
 	(void) flag;
-
-	printf("ao_domain_resume..\n");
 
 #if (RTC_SELF_TEST)
 	clr_wakeup_trigger();
@@ -358,15 +413,14 @@ int ao_domain_resume(int flag)
 	UNUSED(aoclk_to_sysclk);
 	UNUSED(dump_rtc_reg_status);
 	ao_domain_clr_lpm_flag();
-	if (GET_MODULE_VAL(EE_PWR_DN, SYS_DEEP_MODE))
-		trigger_fsm_start_on();
-	else
-		printf("EE not off, don't enable iso.\n");
 
-	if (GET_MODULE_VAL(DDR, SYS_DEEP_MODE) != DDR_NORMAL)
+	if (GET_MODULE_VAL(EE_PWR_DN, SYS_DEEP_MODE)) {
+		trigger_fsm_start_on();
 		ao_domain_clr_ee_reset();
+	}
 	else
-		printf("DDR is normal, don't reset EE..\n");
+		printf("EE not off, don't enable iso and reset ee.\n");
 
 	return 0;
 }
+

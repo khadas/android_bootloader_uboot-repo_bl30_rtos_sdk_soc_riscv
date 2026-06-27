@@ -14,12 +14,15 @@
 #define RESUME	1
 
 int ao_domain_suspend(int flag);
+inline int post_aodomain_suspend(int flag);
+inline int pre_aodomain_resume(int flag);
 int ao_domain_resume(int flag);
 inline void aoclk_to_24m(void);
 inline void aoclk_to_32k(void);
+inline void aoclk_switch_32k_to_24m(void);
 extern int __lpm_flag;
 #define ao_domain_in_lpm_mode()	__lpm_flag
-#define pre_aoclk_to_24m()	(REG32(AO_CLKCTRL_OSCIN_CTRL) = (1 << 3))
+#define pre_aoclk_to_24m()	(aoclk_switch_32k_to_24m())
 
 #define AO_CLK_SYS_SPISG_2		BIT(31)
 #define AO_CLK_SYS_SPISG_1		BIT(30)
@@ -55,5 +58,10 @@ extern int __lpm_flag;
 #define AO_CLK_SYS_I3C			BIT(0)
 
 #define AO_CLK_ALWAYS_ON()	(~0U)
+//#define AO_CLK_ALWAYS_ON()	(AO_CLK_SYS_RTC_REG
+//				| AO_CLK_SYS_CLKTREE| AO_CLK_SYS_RST_CTRL
+//				| AO_SYS_CLK_PAD| AO_CLK_SYS_RTC_DIG
+//				| AO_CLK_SYS_IRQ| AO_CLK_SYS_PWRCTRL
+//				|AO_CLK_SYS_AOCPU| AO_CLK_SYS_SRAM)
 
 #endif

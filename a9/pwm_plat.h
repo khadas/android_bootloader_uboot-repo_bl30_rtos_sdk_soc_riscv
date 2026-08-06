@@ -63,6 +63,12 @@ enum pwm_voltage_id {
 	VDDCPU_A55_VOLT,
 	VDDEE_DDR_GPU_VOLT,
 	VDD_NPU_VOLT,
+	//a9 HW1
+	VDDCPU_A78_VOLT_HW1,
+	VDDCPU_A55_VOLT_HW1,
+	VDD_NPU_EE_VOLT_HW1,
+	VDD_GPU_VOLT_HW1,
+	VDD_DDR_VOLT_HW1,
 };
 
 struct xPwmMesonVoltage {

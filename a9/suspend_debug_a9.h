@@ -8,97 +8,92 @@
 #define __SUSPEND_DEBUG_A9_H__
 
 #if BL30_SUSPEND_DEBUG_EN
-extern struct xPwmMesonVoltage vddcpu_a78_table[];
-extern struct xPwmMesonVoltage vddcpu_a78sram_table[];
-extern struct xPwmMesonVoltage vddcpu_a55sram_table[];
-extern struct xPwmMesonVoltage vddcpu_a55_table[];
-extern struct xPwmMesonVoltage vddee_ddr_gpu_table[];
-extern struct xPwmMesonVoltage vddnpu_table[];
+extern struct xPwmMesonVoltage vddcpu_table[];
+extern struct xPwmMesonVoltage vddgpu_ddr_HW0ee_table[];
+extern struct xPwmMesonVoltage vddnpu_HW1ee_table[];
 
-static inline void show_pwm_regs(void)
+static void get_board_id(uint32_t *hw_id)
 {
-	uint32_t duty_reg, vol = 0, table_size;
+	uint32_t hw_id_reg, hw_id_mask = 0xff00, hw_id_shift = 0x8;
 
-	if (IS_EN(BL30_SHOW_PWM_VOLT)) {
-		printf("PIN_MUX_REGD0 0x%x\n", REG32(PADCTRL_PIN_MUX_REGAO_0));
-		printf("PIN_MUX_REGD1 0x%x\n", REG32(PADCTRL_PIN_MUX_REGAO_1));
-		printf("GPIOAO_DS 0x%x\n", REG32(PADCTRL_GPIOAO_DS));
-		printf("PWM_CLK_A 0x%x\n", REG32(AO_CLKCTRL_PWM_CLK_A_CTRL));
-		printf("PWM_CLK_B 0x%x\n", REG32(AO_CLKCTRL_PWM_CLK_B_CTRL));
-		printf("PWM_CLK_C 0x%x\n", REG32(AO_CLKCTRL_PWM_CLK_C_CTRL));
-		printf("PWM_CLK_D 0x%x\n", REG32(AO_CLKCTRL_PWM_CLK_D_CTRL));
-		printf("PWM_CLK_E 0x%x\n", REG32(AO_CLKCTRL_PWM_CLK_E_CTRL));
-		printf("PWM_CLK_F 0x%x\n", REG32(AO_CLKCTRL_PWM_CLK_F_CTRL));
-		printf("PWM_REG_A 0x%x\n", REG32(AO_PWM_MISC_REG_A));//A78
-		printf("PWM_REG_B 0x%x\n", REG32(AO_PWM_MISC_REG_B));//A78_SRAM
-		printf("PWM_REG_C 0x%x\n", REG32(AO_PWM_MISC_REG_C));//A55_SRAM
-		printf("PWM_REG_D 0x%x\n", REG32(AO_PWM_MISC_REG_D));//A55
-		printf("PWM_REG_E 0x%x\n", REG32(AO_PWM_MISC_REG_E));//EE_DDR_GPU
-		printf("PWM_REG_F 0x%x\n", REG32(AO_PWM_MISC_REG_F));//NPU
+	hw_id_reg = REG32(SYSCTRL_SEC_STATUS_REG4);
+	*hw_id = (hw_id_reg & hw_id_mask) >> hw_id_shift;
+	printf("hw_id: %u\n", *hw_id);
+}
 
-		if (xGpioGetValue(GPIO_TEST_N) != GPIO_LEVEL_LOW) {
-			duty_reg = REG32(AO_PWM_PWM_E);
-			table_size = vPwmMesonGetVoltTableSize(VDDEE_DDR_GPU_VOLT);
-			for (uint32_t i = 0; i < table_size; i++)
-				if (duty_reg == vddee_ddr_gpu_table[i].Duty_reg) {
-					vol = vddee_ddr_gpu_table[i].Voltage_mv;
-					break;
-				}
-			printf("PWM_E 0x%x, ee ddr gpu %d mV\n", duty_reg, vol);
-		} else {
-			printf("ee ddr gpu sram is poweroff\n");
+static inline void find_vol_by_pwm(u32 duty_reg, enum pwm_voltage_id pwm_id,
+	struct xPwmMesonVoltage *vdd_table, char *pwm_name, char *vol_name)
+{
+	u32 duty_data, vol = 0, table_size;
+
+	duty_data = REG32(duty_reg);
+	table_size = vPwmMesonGetVoltTableSize(pwm_id);
+	for (u32 i = 0; i < table_size; i++)
+		/* coverity[overrun-local : FALSE] */
+		if (duty_data == vdd_table[i].Duty_reg) {
+			/* coverity[overrun-local : FALSE] */
+			vol = vdd_table[i].Voltage_mv;
+			break;
 		}
+	printf("%s 0x%x, %s %d mV\n", pwm_name, duty_data, vol_name, vol);
+}
 
-		if (xGpioGetValue(GPIOD_2) != GPIO_LEVEL_LOW) {
-			duty_reg = REG32(AO_PWM_PWM_A);
-			table_size = vPwmMesonGetVoltTableSize(VDDCPU_A78_VOLT);
-			for (uint32_t i = 0; i < table_size; i++)
-				if (duty_reg == vddcpu_a78_table[i].Duty_reg) {
-					vol = vddcpu_a78_table[i].Voltage_mv;
-					break;
-				}
-			printf("PWM_A 0x%x, a78 %d mV\n", duty_reg, vol);
+static inline void show_pwm_regs(uint32_t hw_id)
+{
+	if (!IS_EN(BL30_SHOW_PWM_VOLT))
+		return;
 
-			duty_reg = REG32(AO_PWM_PWM_B);
-			table_size = vPwmMesonGetVoltTableSize(VDDCPU_A78_SRAM_VOLT);
-			for (uint32_t i = 0; i < table_size; i++)
-				if (duty_reg == vddcpu_a78sram_table[i].Duty_reg) {
-					vol = vddcpu_a78sram_table[i].Voltage_mv;
-					break;
-				}
-			printf("PWM_B 0x%x, a78sram %d mV\n", duty_reg, vol);
+	printf("GPIOAO_DS 0x%x\n", REG32(PADCTRL_GPIOAO_DS));
+	printf("PIN_MUX_REGD0~1 0x%x 0x%x\n",
+		REG32(PADCTRL_PIN_MUX_REGAO_0), REG32(PADCTRL_PIN_MUX_REGAO_1));
+	printf("PWM_CLK_A~F 0x%x 0x%x 0x%x 0x%x 0x%x 0x%x\n",
+		REG32(AO_CLKCTRL_PWM_CLK_A_CTRL), REG32(AO_CLKCTRL_PWM_CLK_B_CTRL),
+		REG32(AO_CLKCTRL_PWM_CLK_C_CTRL), REG32(AO_CLKCTRL_PWM_CLK_D_CTRL),
+		REG32(AO_CLKCTRL_PWM_CLK_E_CTRL), REG32(AO_CLKCTRL_PWM_CLK_F_CTRL));
+	printf("PWM_REG_A~F 0x%x 0x%x 0x%x 0x%x 0x%x 0x%x\n",
+		REG32(AO_PWM_MISC_REG_A), REG32(AO_PWM_MISC_REG_B), REG32(AO_PWM_MISC_REG_C),
+		REG32(AO_PWM_MISC_REG_D), REG32(AO_PWM_MISC_REG_E), REG32(AO_PWM_MISC_REG_F));
+	printf("hw_id reg: 0x%x\n", REG32(SYSCTRL_SEC_STATUS_REG4));
 
-			duty_reg = REG32(AO_PWM_PWM_C);
-			table_size = vPwmMesonGetVoltTableSize(VDDCPU_A55_SRAM_VOLT);
-			for (uint32_t i = 0; i < table_size; i++)
-				if (duty_reg == vddcpu_a55sram_table[i].Duty_reg) {
-					vol = vddcpu_a55sram_table[i].Voltage_mv;
-					break;
-				}
-			printf("PWM_C 0x%x, a55sram %d mV\n", duty_reg, vol);
+	if (xGpioGetValue(GPIO_TEST_N) != GPIO_LEVEL_LOW)
+		if (hw_id == 0 || hw_id == 10 || hw_id == 11)
+			// by401 HW v0 and by408 hw v10 by409 hw v11
+			find_vol_by_pwm(AO_PWM_PWM_E,
+					VDDEE_DDR_GPU_VOLT,
+					vddgpu_ddr_HW0ee_table, "PWM_E", "EE_DDR_GPU");
+		else	//by401 HW v1 or v2...
+			find_vol_by_pwm(AO_PWM_PWM_F,
+					VDD_NPU_EE_VOLT_HW1,
+					vddnpu_HW1ee_table, "PWM_F", "EE_NNA");
+	else
+		printf("EE, DDR GPU(hw0) or NNA(hw1) is poweroff\n");
 
-			duty_reg = REG32(AO_PWM_PWM_D);
-			table_size = vPwmMesonGetVoltTableSize(VDDCPU_A55_VOLT);
-			for (uint32_t i = 0; i < table_size; i++)
-				if (duty_reg == vddcpu_a55_table[i].Duty_reg) {
-					vol = vddcpu_a55_table[i].Voltage_mv;
-					break;
-				}
-			printf("PWM_D 0x%x, a55 %d mV\n", duty_reg, vol);
-
-			duty_reg = REG32(AO_PWM_PWM_F);
-			table_size = vPwmMesonGetVoltTableSize(VDD_NPU_VOLT);
-			for (uint32_t i = 0; i < table_size; i++)
-				if (duty_reg == vddnpu_table[i].Duty_reg) {
-					vol = vddnpu_table[i].Voltage_mv;
-					break;
-				}
-			printf("PWM_F 0x%x, npu %d mV\n", duty_reg, vol);
-
-		} else {
-			printf("a78 a55 npu gpu ddr cpusram is poweroff\n");
+	if (xGpioGetValue(GPIOD_2) != GPIO_LEVEL_LOW)
+		if (hw_id == 0 || hw_id == 10 || hw_id == 11) {
+			// by401 HW v0 and by408 hw v10 by409 hw v11
+			find_vol_by_pwm(AO_PWM_PWM_A,
+					VDDCPU_A78_VOLT, vddcpu_table, "PWM_A", "A78");
+			find_vol_by_pwm(AO_PWM_PWM_B,
+					VDDCPU_A78_SRAM_VOLT, vddcpu_table, "PWM_B", "A78_SRAM");
+			find_vol_by_pwm(AO_PWM_PWM_C,
+					VDDCPU_A55_SRAM_VOLT, vddcpu_table, "PWM_C", "A55_SRAM");
+			find_vol_by_pwm(AO_PWM_PWM_D,
+					VDDCPU_A55_VOLT, vddcpu_table, "PWM_D", "A55");
+			find_vol_by_pwm(AO_PWM_PWM_F,
+					VDD_NPU_VOLT, vddnpu_HW1ee_table, "PWM_F", "NNA");
+		} else {//by401 HW v1 or v2...
+			find_vol_by_pwm(AO_PWM_PWM_A,
+					VDDCPU_A78_VOLT_HW1, vddcpu_table, "PWM_A", "A78");
+			find_vol_by_pwm(AO_PWM_PWM_D,
+					VDDCPU_A55_VOLT_HW1, vddcpu_table, "PWM_D", "A55");
+			find_vol_by_pwm(AO_PWM_PWM_E,
+					VDD_GPU_VOLT_HW1, vddgpu_ddr_HW0ee_table, "PWM_E", "GPU");
+			find_vol_by_pwm(AO_PWM_PWM_B,
+					VDD_DDR_VOLT_HW1, vddgpu_ddr_HW0ee_table, "PWM_B", "DDR");
 		}
-	} //BL30_SHOW_PWM_VOLT
+	else
+		printf("a78 a55, hw0:npu or hw1:gpu ddr is poweroff\n");
+
 }
 static const char * const cpu_str[] = {
 	[0] = "CPU_TOP",
